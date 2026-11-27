@@ -1,0 +1,551 @@
+/* =========================================
+   MAIN WRAPPER
+========================================= */
+
+.teen8-wrapper {
+  width: 100%;
+  overflow-x: auto;
+  background: var(--app-casino-mogambo-bg);
+  box-sizing: border-box;
+  padding: 0 5px 5px;
+}
+
+
+/* =========================================
+   TOP CARDS
+========================================= */
+
+.teen8-cards-row {
+  width: 100%;
+  min-width: 680px;
+
+  display: grid;
+  grid-template-columns: repeat(8, 1fr);
+
+  background: rgba(255, 255, 255, 0.08);
+
+  padding: 8px 1px;
+
+  box-sizing: border-box;
+}
+
+
+/* =========================================
+   PLAYER CARD GROUP
+========================================= */
+
+.teen8-player-cards {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+
+  min-width: 0;
+}
+
+
+/* Player number */
+
+.teen8-card-number {
+  color: var(--app-teenpatti-header-text);
+
+  font-size: 15px;
+  font-weight: 700;
+
+  line-height: 20px;
+
+  margin-bottom: 3px;
+
+  text-align: center;
+}
+
+
+/* Cards container */
+
+.teen8-cards {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  gap: 3px;
+
+  width: 100%;
+}
+
+
+/* Individual card */
+
+.teen8-card {
+  width: 22px;
+  height: 30px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  object-fit: contain;
+  background: #ccc;
+
+  font-size: 17px;
+  font-weight: 700;
+
+  box-sizing: border-box;
+}
+
+
+/* =========================================
+   COMMON GRID
+========================================= */
+
+.teen8-grid {
+  width: 100%;
+  min-width: 600px;
+
+  display: grid;
+
+  grid-template-columns:
+    150px
+    repeat(8, minmax(65px, 1fr));
+
+  align-items: center;
+
+  box-sizing: border-box;
+}
+
+
+/* =========================================
+   PLAYER HEADER
+========================================= */
+
+.teen8-player-header-row {
+  margin-top: 8px;
+}
+
+.teen8-player-header {
+  height: 38px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  color: var(--app-teenpatti-header-text);
+
+  font-size: 12px;
+  font-weight: 700;
+
+  text-align: center;
+}
+
+
+/* =========================================
+   LEFT LABEL
+========================================= */
+
+.teen8-row-label {
+  height: 30px;
+
+  display: flex;
+  align-items: center;
+
+  padding-left: 6px;
+
+  background-color: var(--app-teenpatti-input-bg);
+
+  color: var(--app-casino-title-text);
+
+  font-size: 14px;
+  font-weight: 700;
+
+  box-sizing: border-box;
+}
+
+
+/* =========================================
+   DATA ROW
+========================================= */
+
+.teen8-data-row {
+  margin-bottom: 6px;
+}
+
+
+
+.teen8-bet-box {
+  height: 36px;
+
+  margin-left: 5px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  position: relative;
+
+  background: color-mix(
+    in srgb,
+    var(--app-teenpatti-box-bg) 45%,
+    rgba(0, 0, 0, 0.5)
+  );
+
+  border: 2px solid #73c8ff;
+
+  color: var(--app-teenpatti-header-text);
+
+  box-sizing: border-box;
+
+  cursor: pointer;
+
+  overflow: hidden;
+}
+
+.teen8-data-row .teen8-row-label + .teen8-bet-box {
+  margin-left: 0;
+}
+
+
+/* =========================================
+   BET CONTENT
+========================================= */
+
+.teen8-bet-content {
+  width: 100%;
+  height: 100%;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  position: relative;
+
+  box-sizing: border-box;
+}
+
+
+/* Odds */
+
+.teen8-odd {
+  font-size: 16px;
+  font-weight: 700;
+
+  text-align: center;
+}
+
+
+/* Profit */
+
+.teen8-profit {
+  position: absolute;
+
+  bottom: -4px;
+  left: 50%;
+
+  transform: translateX(-50%);
+
+  font-size: 10px;
+  font-weight: 600;
+
+  white-space: nowrap;
+  z-index: 1000;
+}
+
+
+/* =========================================
+   SUSPENDED
+========================================= */
+
+.teen8-locked {
+  cursor: not-allowed !important;
+
+  background-color: var(
+    --app-lucky-suspended-box-bg
+  ) !important;
+}
+
+.teen8-locked::before {
+  content: "";
+
+  position: absolute;
+
+  inset: 0;
+
+  background-color: var(
+    --app-lucky-suspended-box-bg
+  );
+
+  z-index: 5;
+
+  pointer-events: none;
+}
+
+
+/* Lock */
+
+.teen8-locked .lock-img {
+  position: absolute !important;
+
+  top: 50%;
+  left: 50%;
+
+  transform: translate(-50%, -50%);
+
+  width: 20px !important;
+  height: 20px !important;
+
+  z-index: 10 !important;
+
+  display: block !important;
+
+  pointer-events: none;
+
+  filter: var(
+    --app-poison-lock-filter
+  ) !important;
+}
+
+
+/* =====================================================
+   DESKTOP / MOBILE VISIBILITY
+===================================================== */
+
+.teen8-desktop-view {
+  display: block;
+}
+
+.teen8-mobile-view {
+  display: none;
+}
+
+
+
+.teen8-wrapper {
+  width: 100% !important;
+  max-width: 100% !important;
+  overflow-x: hidden !important;
+  overflow-y: visible !important;
+  box-sizing: border-box;
+}
+
+.teen8-desktop-view {
+  width: 100%;
+  max-width: 100%;
+  overflow-x: hidden !important;
+}
+
+.teen8-grid,
+.teen8-cards-row {
+  min-width: 0 !important;
+  max-width: 100%;
+  box-sizing: border-box;
+}
+
+@media (max-width: 767px) {
+
+  /* Hide existing desktop layout */
+  .teen8-desktop-view {
+    display: none;
+  }
+
+  /* Show new mobile layout */
+  .teen8-mobile-view {
+    display: block;
+    width: 100%;
+  }
+
+
+  /* =========================================
+     HEADER
+  ========================================= */
+
+  .teen8-mobile-header {
+    width: 100%;
+
+    display: grid;
+
+    grid-template-columns:
+      105px
+      repeat(3, minmax(0, 1fr));
+
+    align-items: center;
+  }
+
+  .teen8-mobile-player-title {
+    height: 25px;
+  }
+
+  .teen8-mobile-header-title {
+    height: 25px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    color: var(--app-teenpatti-header-text);
+
+    font-size: 12px;
+    font-weight: 700;
+
+    text-align: center;
+  }
+
+
+  /* =========================================
+     PLAYER ROW
+  ========================================= */
+
+  .teen8-mobile-row {
+    width: 100%;
+
+    display: grid;
+
+    grid-template-columns:
+      105px
+      repeat(3, minmax(0, 1fr));
+
+    align-items: center;
+
+    margin-bottom: 5px;
+
+    box-sizing: border-box;
+  }
+
+
+  /* =========================================
+     PLAYER + CARDS
+  ========================================= */
+
+  .teen8-mobile-player {
+    height: 44px;
+
+    display: flex;
+    flex-direction: column;
+
+    align-items: flex-start;
+    justify-content: center;
+
+    min-width: 0;
+  }
+
+  .teen8-mobile-player-name {
+    width: 100%;
+
+    padding-left: 4px;
+
+    color: var(--app-teenpatti-header-text);
+
+    font-size: 11px;
+    font-weight: 700;
+
+    line-height: 13px;
+
+    white-space: nowrap;
+  }
+
+
+  /* =========================================
+     CARDS
+  ========================================= */
+
+  .teen8-mobile-cards {
+    display: flex;
+
+    align-items: center;
+
+    gap: 1px;
+
+    padding-left: 4px;
+
+    height: 29px;
+
+    box-sizing: border-box;
+  }
+
+  .teen8-mobile-card {
+    width: 20px;
+    height: 27px;
+
+    display: block;
+
+    object-fit: contain;
+  }
+
+
+  /* =========================================
+     BET COLUMN
+  ========================================= */
+
+  .teen8-mobile-bet {
+    height: 44px;
+
+    min-width: 0;
+
+    display: flex;
+    align-items: center;
+
+    padding-left: 3px;
+
+    box-sizing: border-box;
+  }
+
+
+  /* =========================================
+     MOBILE BET BOX
+  ========================================= */
+
+  .teen8-mobile-bet .teen8-bet-box {
+    width: 100%;
+    height: 40px;
+    margin-left: 0;
+  }
+
+  .teen8-mobile-bet .teen8-odd {
+    font-size: 11px;
+  }
+
+  .teen8-mobile-bet .teen8-profit {
+    font-size: 10px;
+  }
+
+
+  /* =========================================
+     LOCK
+  ========================================= */
+
+  .teen8-mobile-bet
+    .teen8-locked
+    .lock-img {
+
+    width: 18px !important;
+    height: 18px !important;
+  }
+}
+
+
+/* =====================================================
+   SMALL MOBILE
+===================================================== */
+
+@media (max-width: 380px) {
+
+  .teen8-mobile-header,
+  .teen8-mobile-row {
+    grid-template-columns:
+      92px
+      repeat(3, minmax(0, 1fr));
+  }
+
+  .teen8-mobile-card {
+    width: 18px;
+    height: 25px;
+  }
+
+  .teen8-mobile-player-name {
+    font-size: 10px;
+  }
+
+  .teen8-mobile-header-title {
+    font-size: 10px;
+  }
+
+  .teen8-mobile-bet .teen8-odd {
+    font-size: 10px;
+  }
+}

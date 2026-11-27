@@ -1,0 +1,231 @@
+.casino-page {
+    display: flex;
+    width: 100%;
+    gap: 0;
+    align-items: flex-start;
+    margin-top: 15px;
+}
+
+
+/* =========================
+   SIDEBAR = 16.666667%
+========================= */
+
+.casino-sidebar {
+    flex: 0 0 16.666667%;
+    max-width: 16.666667%;
+    width: 16.666667%;
+
+    padding: 0 8px;
+
+    box-sizing: border-box;
+}
+
+
+/* =========================
+   CONTENT = 83.333333%
+========================= */
+
+.home-page-casino-list {
+    flex: 0 0 83.333333%;
+    max-width: 83.333333%;
+    width: 83.333333%;
+
+    min-width: 0;
+
+    box-sizing: border-box;
+    padding: 0 10px 0 0;
+}
+
+
+/* =========================
+   6 IMAGES PER ROW
+========================= */
+
+.casino-list {
+    width: 100%;
+
+    display: grid;
+
+    grid-template-columns: repeat(6, minmax(0, 1fr));
+
+    gap: 8px;
+
+    box-sizing: border-box;
+}
+
+
+/* =========================
+   GAME CARD
+========================= */
+
+.casino-list-item {
+    width: 100%;
+    min-width: 0;
+}
+
+
+/* =========================
+   IMAGE
+========================= */
+
+.casino-list-item img {
+    width: 100%;
+    aspect-ratio: 16 / 9;
+
+    object-fit: cover;
+
+    display: block;
+
+    border-radius: 6px;
+}
+
+
+.casino-mobile-title-row {
+    display: none;
+}
+
+  .casino-fancy-title {
+    display: none;
+  }
+@media (max-width: 767px) {
+
+    .home-page-casino-list{
+        padding:  0 2px 0 0;
+    }
+    .casino-page {
+        width: 100%;
+        display: flex;
+        flex-direction: column;
+        gap: 0;
+        align-items: stretch;
+        overflow: hidden;
+    }
+
+
+    .casino-page .casino-sidebar {
+        width: 100%;
+        max-width: 100%;
+        flex: 0 0 100%;
+
+        display: grid;
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+
+        gap: 3px;
+
+        padding: 0 4px;
+
+        box-sizing: border-box;
+
+        min-width: 0;
+    }
+
+
+    .casino-page .casino-sidebar-card {
+        width: 100%;
+        min-width: 0;
+        min-height: 50px;
+        height: 50px;
+        padding: 2px;
+        box-sizing: border-box;
+        overflow: hidden;
+    }
+
+
+    .casino-page .casino-sidebar-card span {
+        margin-top: 2px;
+        width: 100%;
+        font-size: 11px;
+        line-height: 10px;
+        white-space: normal;
+        text-align: center;
+        overflow: hidden;
+        display: -webkit-box;
+        -webkit-line-clamp: 2;
+        -webkit-box-orient: vertical;
+    }
+
+
+
+    .casino-page .casino-sidebar-card img {
+        height: 25px;
+        max-height: 25px;
+        max-width: 50px;
+        margin-bottom: 5px;
+    }
+
+
+
+    .casino-page .home-page-casino-list {
+        width: 100%;
+        max-width: 100%;
+        flex: 0 0 100%;
+        min-width: 0;
+        box-sizing: border-box;
+        margin-top: 15px;
+    }
+
+
+
+    .casino-page .casino-list {
+        width: 100%;
+        display: grid;
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        gap: 5px;
+        padding: 0 3px;
+
+        box-sizing: border-box;
+    }
+
+
+    .casino-page .casino-list-item {
+        width: 100%;
+        min-width: 0;
+    }
+
+
+    .casino-page .casino-list-item img {
+        width: 100%;
+        height: auto;
+
+        aspect-ratio: 16 / 9;
+
+        object-fit: cover;
+
+        display: block;
+
+        border-radius: 2px;
+    }
+
+
+
+
+
+
+
+
+
+    .casino-page .casino-category-slider::-webkit-scrollbar {
+        display: none;
+    }
+
+    .casino-page .casino-category-slider:active {
+        cursor: grabbing;
+    }
+
+
+
+    .casino-fancy-title {
+        padding: 2px 5px;
+        margin-bottom: 5px;
+        height: 40px;
+        display: flex;
+        align-items: center;
+        width: 100%;
+        color: #FDCF13;
+        font-size: 14px;
+    }
+
+
+
+}

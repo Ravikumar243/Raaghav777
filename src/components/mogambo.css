@@ -1,0 +1,191 @@
+/* .mogambo-nation-details-box {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+} */
+
+.mogambo-nation-detail {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 12px;
+  /* position: relative;
+    top: 10px; */
+}
+
+.mogambo-nation-detail .white-space-nowrap-mogambo {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: aliceblue !important;
+  width: auto !important;
+  min-width: 0 !important;
+
+  padding: 0 !important;
+  margin: 0 !important;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.mogambo-nation-detail .casino-nation-book {
+  margin-top: 0;
+  margin-left: auto;
+}
+
+/* =========================================================
+   MOGAMBO SUSPENDED BOX
+========================================================= */
+
+.mogambo-locked {
+  position: relative !important;
+  overflow: hidden !important;
+  cursor: not-allowed !important;
+
+  /* Parent ki opacity change nahi karni */
+  opacity: 1 !important;
+}
+
+
+/* =========================================================
+   DARK SUSPENDED OVERLAY
+   Only individual Back / Lay box
+========================================================= */
+
+.mogambo-locked::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background-color: var(--app-lucky-suspended-box-bg);
+  z-index: 5;
+  pointer-events: none;
+}
+
+
+/* =========================================================
+   LOCK ICON
+   Center of overlay
+========================================================= */
+
+.mogambo-locked .lock-img {
+  position: absolute !important;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+
+  width: 20px !important;
+  height: 20px !important;
+
+  z-index: 10 !important;
+  display: block !important;
+  pointer-events: none;
+
+  filter: var(--app-poison-lock-filter) !important;
+}
+
+
+
+
+/* =========================================================
+   Make sure odds stay underneath overlay
+========================================================= */
+
+.mogambo-locked .casino-odds,
+.mogambo-locked .casino-volume {
+  position: relative;
+  z-index: 1;
+}
+
+.mogambo .back-margin {
+  margin-left: 5px !important;
+}
+
+
+.mogambo-row {
+  display: flex;
+  gap: 2px !important;
+  align-items: center;
+}
+
+
+/* =========================================================
+   MOGAMBO MOBILE FIX
+========================================================= */
+
+@media (max-width: 767px) {
+ .mogambo .com-casino-table-box .responsive-w-40{
+       width: 105px;
+       height: 48px;
+  }
+
+  .mogambo .three-card-total {
+    width: 100% !important;
+
+    display: flex !important;
+    justify-content: center !important;
+    align-items: center !important;
+
+    margin: 6px 0 0 !important;
+    padding: 0 !important;
+  }
+
+  .mogambo .three-card-total .com-casino-table-child-box {
+    width: auto !important;
+    min-width: 0 !important;
+    max-width: none !important;
+
+    margin: 0 auto !important;
+  }
+
+
+
+
+  .mogambo .three-card-total .mogambo-row {
+    width: auto !important;
+
+    display: flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+
+    gap: 3px !important;
+  }
+
+
+  /* =======================================================
+     3 CARD TOTAL LABEL
+  ======================================================= */
+
+  .mogambo .three-card-total .responsive-w-60 {
+    width: 130px !important;
+    min-width: 130px !important;
+    max-width: 130px !important;
+  }
+
+
+  /* =======================================================
+     LAY + BACK BOXES
+  ======================================================= */
+
+  .mogambo .three-card-total .responsive-w-20 {
+    width: 48px !important;
+    min-width: 48px !important;
+    max-width: 48px !important;
+
+    height: 48px !important;
+
+    box-sizing: border-box !important;
+  }
+
+
+  /* Odds */
+  .mogambo .three-card-total .casino-odds {
+    font-size: 11px !important;
+  }
+
+
+  /* Volume */
+  .mogambo .three-card-total .casino-volume {
+    font-size: 9px !important;
+  }
+
+}

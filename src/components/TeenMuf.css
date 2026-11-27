@@ -1,0 +1,536 @@
+
+
+.teenMuf-main-box {
+  width: 100%;
+
+  display: flex;
+
+  align-items: stretch;
+
+  background: var(--app-casino-mogambo-bg);
+
+  box-sizing: border-box;
+
+  padding: 0 5px;
+}
+
+
+/* =========================================================
+   PLAYER BOX
+========================================================= */
+
+.teenMuf-player-box {
+  width: calc(50% - 7px);
+
+  min-width: 0;
+
+  box-sizing: border-box;
+
+  padding: 0;
+}
+
+
+.teenMuf-player-title {
+  width: 100%;
+  height: 38px;
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  box-sizing: border-box;
+  font-size: 14px;
+  font-weight: 200;
+}
+
+
+/* PLAYER A */
+
+.teenMuf-player-a {
+  color: #ff3b3b;
+}
+
+
+/* PLAYER B */
+
+.teenMuf-player-b {
+  color: #ffd21c;
+}
+
+
+/* =========================================================
+   MIDDLE DIVIDER
+========================================================= */
+
+.teenMuf-middle-divider {
+  width: 2px;
+
+  margin: 0 7px;
+
+  background: #777;
+
+  flex-shrink: 0;
+}
+
+
+/* =========================================================
+   THREE BET COLUMNS
+========================================================= */
+
+.teenMuf-bet-section {
+  width: 100%;
+
+  display: grid;
+
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+
+  gap: 8px;
+  padding-bottom: 6px;
+  box-sizing: border-box;
+}
+
+
+/* =========================================================
+   EACH COLUMN
+========================================================= */
+
+.teenMuf-bet-column {
+  min-width: 0;
+
+  display: flex;
+
+  flex-direction: column;
+
+  align-items: stretch;
+}
+
+
+/* =========================================================
+   LABEL
+========================================================= */
+
+.teenMuf-bet-label {
+  width: 100%;
+
+  height: 32px;
+
+  display: flex;
+
+  align-items: center;
+
+  justify-content: center;
+
+  color: var(--app-teenpatti-header-text);
+
+  font-size: 14px;
+
+  font-weight: 700;
+
+  white-space: nowrap;
+
+  overflow: hidden;
+
+  text-overflow: ellipsis;
+
+  box-sizing: border-box;
+}
+
+
+/* =========================================================
+   ODDS BOX
+========================================================= */
+
+.teenMuf-bet-box {
+  width: 100%;
+
+  height: 45px;
+
+  min-width: 0;
+
+  display: flex;
+
+  align-items: center;
+
+  justify-content: center;
+
+  position: relative;
+
+  box-sizing: border-box;
+
+  background: #72bbef40;
+ 
+
+  border: 2px solid #72bbef;
+
+  color: var(--announcement-text);
+
+  cursor: pointer;
+
+  overflow: hidden;
+}
+
+
+/* =========================================================
+   VALUE
+========================================================= */
+
+.teenMuf-value-container {
+  width: 100%;
+
+  height: 100%;
+
+  display: flex;
+
+  align-items: center;
+
+  justify-content: center;
+
+  position: relative;
+}
+
+
+.teenMuf-odd-value {
+  font-size: 16px;
+
+  font-weight: 700;
+
+  line-height: 1;
+}
+
+
+/* =========================================================
+   PROFIT / LOSS
+========================================================= */
+
+.teenMuf-profit-loss {
+  position: absolute;
+
+  bottom: -3px;
+
+  left: 0;
+
+  right: 0;
+
+  display: flex;
+
+  justify-content: center;
+
+  font-size: 12px;
+  z-index: 1000;
+}
+
+
+/* =========================================================
+   LOCK
+========================================================= */
+
+.teenMuf-locked {
+  position: relative !important;
+
+  overflow: hidden !important;
+}
+
+
+.teenMuf-locked::before {
+  content: "";
+
+  position: absolute;
+
+  inset: 0;
+
+  background-color: var(
+    --app-lucky-suspended-box-bg
+  );
+
+  z-index: 5;
+
+  pointer-events: none;
+}
+
+
+.teenMuf-locked .lock-img {
+  position: absolute !important;
+
+  top: 50% !important;
+
+  left: 50% !important;
+
+  transform: translate(-50%, -50%) !important;
+
+  width: 20px !important;
+
+  height: 20px !important;
+
+  z-index: 20 !important;
+
+  display: block !important;
+
+  pointer-events: none;
+
+  filter: var(
+    --app-poison-lock-filter
+  ) !important;
+}
+
+
+/* =========================================================
+   HOVER
+========================================================= */
+
+.teenMuf-bet-box:hover {
+  background: #46545d;
+}
+
+
+/* =========================================================
+   MOBILE
+========================================================= */
+
+/* =========================================================
+   MOBILE ONLY
+========================================================= */
+
+@media (max-width: 767px) {
+
+  /* MAIN: Player A | Player B */
+  .teenMuf-main-box {
+    width: 100%;
+    display: flex;
+    flex-direction: row;
+    align-items: stretch;
+    padding: 0 3px;
+    box-sizing: border-box;
+  }
+
+
+  /* =======================================================
+     PLAYER A / PLAYER B
+  ======================================================= */
+
+  .teenMuf-player-box {
+    width: calc(50% - 3px);
+    min-width: 0;
+    flex: 1 1 0;
+    box-sizing: border-box;
+    padding: 0;
+  }
+
+
+  /* =======================================================
+     PLAYER TITLE
+  ======================================================= */
+
+  .teenMuf-player-title {
+    width: 100%;
+    height: 30px;
+
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+
+    padding-left: 4px;
+
+    font-size: 10px;
+    box-sizing: border-box;
+  }
+
+
+  /* Player A */
+  .teenMuf-player-a {
+    color: #ff3b3b;
+  }
+
+
+  /* Player B */
+  .teenMuf-player-b {
+    color: #ffd21c;
+  }
+
+
+  /* =======================================================
+     CENTER VERTICAL DIVIDER
+  ======================================================= */
+
+  .teenMuf-middle-divider {
+    width: 1px;
+    height: auto;
+
+    margin: 0 3px;
+
+    background: #777;
+
+    flex-shrink: 0;
+  }
+
+
+  /* =======================================================
+     BET SECTION
+     3 BETS VERTICALLY
+  ======================================================= */
+
+  .teenMuf-bet-section {
+    width: 100%;
+
+    display: flex;
+    flex-direction: column;
+
+    gap: 3px;
+
+    box-sizing: border-box;
+  }
+
+
+  /* =======================================================
+     EACH BET
+  ======================================================= */
+
+  .teenMuf-bet-column {
+    width: 100%;
+    min-width: 0;
+
+    display: flex;
+    flex-direction: column;
+
+    align-items: stretch;
+  }
+
+
+  /* =======================================================
+     LABEL
+  ======================================================= */
+
+  .teenMuf-bet-label {
+    width: 100%;
+
+    height: 24px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    font-size: 12px;
+    font-weight: 700;
+
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+
+    box-sizing: border-box;
+  }
+
+
+  /* =======================================================
+     ODDS BOX
+  ======================================================= */
+
+  .teenMuf-bet-box {
+    width: 100%;
+
+    height: 40px;
+
+    min-width: 0;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    position: relative;
+
+    box-sizing: border-box;
+
+    border-width: 2px;
+
+    overflow: hidden;
+  }
+
+
+  /* =======================================================
+     VALUE
+  ======================================================= */
+
+  .teenMuf-value-container {
+    width: 100%;
+    height: 100%;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    position: relative;
+  }
+
+
+  .teenMuf-odd-value {
+    font-size: 11px;
+    font-weight: 700;
+    line-height: 1;
+  }
+
+
+  /* =======================================================
+     PROFIT / LOSS
+  ======================================================= */
+
+  .teenMuf-profit-loss {
+    position: absolute;
+
+    bottom: -2px;
+
+    left: 0;
+    right: 0;
+
+    display: flex;
+    justify-content: center;
+
+    font-size: 12px;
+    line-height: 1;
+  }
+
+
+  /* =======================================================
+     LOCK
+  ======================================================= */
+
+  .teenMuf-locked {
+    position: relative !important;
+    overflow: hidden !important;
+  }
+
+
+  .teenMuf-locked::before {
+    content: "";
+
+    position: absolute;
+
+    inset: 0;
+
+    background-color: var(
+      --app-lucky-suspended-box-bg
+    );
+
+    z-index: 5;
+
+    pointer-events: none;
+  }
+
+
+  .teenMuf-locked .lock-img {
+    position: absolute !important;
+
+    top: 50% !important;
+    left: 50% !important;
+
+    transform: translate(-50%, -50%) !important;
+
+    width: 14px !important;
+    height: 14px !important;
+
+    z-index: 20 !important;
+
+    display: block !important;
+
+    pointer-events: none;
+
+    filter: var(
+      --app-poison-lock-filter
+    ) !important;
+  }
+}

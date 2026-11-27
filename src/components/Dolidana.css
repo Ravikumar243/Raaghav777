@@ -1,0 +1,766 @@
+/* =========================================
+   DOLIDANA MAIN LAYOUT
+========================================= */
+
+.dolidana-layout {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  background: var(--app-live-casino-bg);
+  box-sizing: border-box;
+}
+
+.dolidana-layout *,
+.dolidana-layout *::before,
+.dolidana-layout *::after {
+  box-sizing: border-box;
+}
+
+
+/* =========================================
+   TOP SECTION
+========================================= */
+
+.dolidana-layout > .w-100 {
+  width: 100%;
+  background: var(--app-live-casino-bg) !important;
+}
+
+.dolidana-layout .doli-main {
+  width: 100%;
+  display: flex;
+  align-items: stretch;
+}
+
+
+/* =========================================
+   PLAYER SECTION
+========================================= */
+
+.dolidana-layout .players-bet {
+  width: 40%;
+  min-width: 0;
+
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+
+  gap: 8px;
+}
+
+.dolidana-layout .casino-table-row {
+  width: 100%;
+  min-height: 32px;
+
+  display: flex;
+  align-items: stretch;
+}
+
+
+/* Player name */
+
+.dolidana-layout .casino-nation-detail {
+  flex: 1;
+  min-width: 0;
+
+  min-height: 32px;
+
+  display: flex;
+  align-items: center;
+
+  padding: 0 10px;
+
+  background: var(--app-teenpatti-input-bg);
+  border-radius: 2px;
+}
+
+.dolidana-layout .casino-nation-name {
+  width: 100%;
+  color: var(--announcement-text);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+  font-size: 14px;
+  font-weight: 700;
+}
+
+
+/* Player odds */
+
+.dolidana-layout .casino-table-row > .doli-odds-box {
+  width: 80px;
+  min-width: 80px;
+  height: 32px !important;
+}
+
+
+/* =========================================
+   RIGHT SIDE BETS
+========================================= */
+
+.dolidana-layout .side-bets {
+  width: 60%;
+  min-width: 0;
+
+  display: flex;
+  align-items: stretch;
+  gap: 4px;
+}
+
+
+/* =========================================
+   COMMON ODDS BOX
+========================================= */
+
+.dolidana-layout .doli-odds-box {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: stretch;
+
+  min-width: 0;
+}
+
+.dolidana-layout .casino-odds-box {
+  width: 100%;
+  min-height: 32px;
+  height: 32px !important;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  border: 2px solid #72bbef;
+
+  background: #72bbef40;
+
+  cursor: pointer;
+
+  transition: 0.15s ease;
+}
+.dolidana-layout .any-pair .casino-odds-box {
+  height: 50px !important;
+}
+.dolidana-layout .odd-even-pair .casino-odds-box {
+  height: 50px !important;
+  width: 52px !important;
+}
+.dolidana-layout .lucky7-pair .casino-odds-box {
+  height: 50px !important;
+  width: 46px !important;
+}
+
+.dolidana-layout .casino-odds-box:hover {
+  filter: brightness(1.08);
+}
+
+.dolidana-layout .casino-odds {
+  font-size: 14px;
+  font-weight: 700;
+  line-height: 1;
+}
+
+
+/* Label above odds */
+
+.dolidana-layout .odd-name {
+  min-height: 20px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--app-game-bet-text);
+  margin-bottom: 4px;
+
+  font-size: 12px;
+  font-weight: 600;
+
+  white-space: nowrap;
+}
+
+
+/* =========================================
+   ANY PAIR
+========================================= */
+
+.dolidana-layout .any-pair {
+  width: 20%;
+  min-width: 0;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  padding: 8px;
+
+  /* background: var(--app-casino-player-bg); */
+  border-radius: 4px;
+}
+
+.dolidana-layout .any-pair .doli-odds-box {
+  width: 100%;
+}
+
+
+/* =========================================
+   ODD / EVEN
+========================================= */
+
+.dolidana-layout .odd-even-pair {
+  width: 32%;
+  min-width: 0;
+
+  padding: 8px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  background: var(--app-casino-player-bg);
+  border-radius: 4px;
+}
+
+.dolidana-layout .odd-even-pair .bets-box {
+  width: 100%;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  align-items: end;
+}
+
+.dolidana-layout .odd-even-pair .doli-odds-box {
+  width: 100%;
+}
+
+
+/* =========================================
+   LUCKY 7
+========================================= */
+
+.dolidana-layout .lucky7-pair {
+  width: 45%;
+  min-width: 0;
+
+  padding: 8px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  background: var(--app-casino-player-bg);
+  border-radius: 4px;
+}
+
+.dolidana-layout .lucky7-pair .bets-box {
+  width: 100%;
+
+  display: grid;
+  grid-template-columns:
+    minmax(0, 1fr)
+    65px
+    minmax(0, 1fr);
+
+  gap: 8px;
+
+  align-items: end;
+}
+
+.dolidana-layout .lucky7-pair .doli-odds-box {
+  width: 100%;
+}
+
+
+/* Seven image */
+
+.dolidana-layout .seven-box {
+  height: 100%;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.dolidana-layout .seven-box img {
+  width: auto;
+  height: 70px;
+
+  object-fit: contain;
+}
+
+
+/* =========================================
+   BOTTOM SECTION
+========================================= */
+
+.dolidana-layout .doli-other-bets {
+  width: 100%;
+
+  display: flex;
+  align-items: stretch;
+
+  gap: 12px;
+
+  margin-top: 10px;
+}
+
+
+/* =========================================
+   PARTICULAR PAIR
+========================================= */
+
+.dolidana-layout .particular-pair {
+  width: 35%;
+  min-width: 0;
+
+  padding: 12px;
+
+  display: flex;
+  flex-direction: column;
+
+  background: var(--app-casino-player-bg);
+  border-radius: 5px;
+}
+
+.dolidana-layout .particular-pair h4,
+.dolidana-layout .sum-odds h4 {
+  width: 100%;
+
+  margin: 0 0 12px;
+  color: var(--app-game-bet-text);
+  font-size: 16px;
+  font-weight: 700;
+}
+
+
+/* Particular pair grid */
+
+.dolidana-layout .particular-pair .bets-box {
+  width: 100%;
+
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+
+  gap: 8px;
+
+  align-items: stretch;
+}
+
+.dolidana-layout .particular-pair .doli-odds-box {
+  width: 100%;
+
+  min-height: 88px;
+}
+
+.dolidana-layout .particular-pair .casino-odds-box {
+  height: 50px !important;
+  min-height: 50px;
+}
+
+.dolidana-layout .particular-pair .odd-name {
+  min-height: 24px;
+
+  font-size: 13px;
+}
+
+
+/* =========================================
+   SUM TOTAL
+========================================= */
+
+.dolidana-layout .sum-odds {
+  width: 65%;
+  min-width: 0;
+
+  padding: 12px;
+
+  display: flex;
+  flex-direction: column;
+
+  background: var(--app-casino-player-bg);
+  border-radius: 5px;
+}
+
+
+/* Sum total grid */
+
+.dolidana-layout .sum-odds .bets-box {
+  width: 100%;
+  display: grid;
+  grid-template-columns:
+    repeat(6, minmax(0, 1fr));
+  gap: 8px;
+  align-items: stretch;
+}
+
+.dolidana-layout .sum-odds .doli-odds-box {
+  width: 100%;
+  min-height: 88px;
+}
+
+.dolidana-layout .sum-odds .casino-odds-box {
+  height: 50px !important;
+  min-height: 50px;
+}
+
+.dolidana-layout .sum-odds .odd-name {
+  min-height: 24px;
+  font-size: 12px;
+  white-space: normal;
+  text-align: center;
+}
+
+
+.dolidana-layout .casino-nation-book {
+  line-height: 1;
+}
+
+.dolidana-layout .market-book {
+  font-size: 12px;
+  font-weight: 600;
+}
+
+
+
+/* =========================================================
+   DOLIDANA SUSPENDED BOX
+========================================================= */
+
+.dolidana-layout .casino-odds-box.bt-suspended-box {
+  position: relative !important;
+  overflow: hidden !important;
+
+  background: transparent !important;
+  background-color: transparent !important;
+  background-image: none !important;
+
+  border: 2px solid #72bbef !important;
+
+  opacity: 1 !important;
+  filter: none !important;
+
+  cursor: not-allowed !important;
+
+  display: flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+}
+
+
+/* =========================================================
+   OVERLAY
+========================================================= */
+
+.dolidana-layout
+.casino-odds-box.bt-suspended-box::before {
+  content: "";
+
+  position: absolute;
+  inset: 0;
+
+  background-color: var(
+    --app-lucky-suspended-box-bg
+  );
+
+  z-index: 5;
+
+  pointer-events: none;
+}
+
+
+/* =========================================================
+   LOCK
+   Same approach as Teen20
+========================================================= */
+
+.dolidana-layout
+.casino-odds-box.bt-suspended-box
+.lock-img {
+  position: absolute !important;
+
+  top: 50% !important;
+  left: 50% !important;
+
+  transform: translate(-50%, -50%) !important;
+
+  width: 20px !important;
+  height: 20px !important;
+
+  z-index: 10 !important;
+
+  display: block !important;
+
+  pointer-events: none;
+
+  filter: var(--app-poison-lock-filter) !important;
+}
+
+
+/* =========================================================
+   HOVER
+========================================================= */
+
+.dolidana-layout
+.casino-odds-box.bt-suspended-box:hover {
+  background: transparent !important;
+  background-color: transparent !important;
+  background-image: none !important;
+  filter: none !important;
+}
+
+/* =========================================
+   RESPONSIVE
+========================================= */
+
+@media (max-width: 1200px) {
+  .dolidana-layout .doli-main {
+    flex-wrap: wrap;
+  }
+
+  .dolidana-layout .players-bet {
+    width: 100%;
+  }
+
+  .dolidana-layout .side-bets {
+    width: 100%;
+  }
+
+  .dolidana-layout .doli-other-bets {
+    flex-wrap: wrap;
+  }
+
+  .dolidana-layout .particular-pair {
+    width: 100%;
+  }
+
+  .dolidana-layout .sum-odds {
+    width: 100%;
+  }
+}
+
+
+@media (max-width: 768px) {
+  .dolidana-layout .side-bets {
+    flex-wrap: wrap;
+  }
+
+  .dolidana-layout .any-pair,
+  .dolidana-layout .odd-even-pair,
+  .dolidana-layout .lucky7-pair {
+    width: 100%;
+  }
+
+  .dolidana-layout .sum-odds .bets-box {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+
+  .dolidana-layout .particular-pair .bets-box {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+
+  .dolidana-layout .casino-nation-name{
+    font-size: 12px;
+  }
+}
+
+
+/* =========================================================
+   MOBILE - PARTICULAR PAIR + SUM TOTAL
+========================================================= */
+
+@media (max-width: 768px) {
+
+  /* =======================================================
+     PARTICULAR PAIR
+  ======================================================= */
+
+  .dolidana-layout .particular-pair {
+    width: 100% !important;
+    padding: 6px !important;
+    box-sizing: border-box;
+  }
+
+  .dolidana-layout .particular-pair h4 {
+    font-size: 16px !important;
+    margin: 0 0 5px !important;
+  }
+  
+  .dolidana-layout .casino-table-row > .doli-odds-box{
+    min-width:127px;
+    width:127px;
+  }
+     
+
+  .dolidana-layout .particular-pair .bets-box {
+    width: 100% !important;
+
+    display: grid !important;
+
+    /* EXACTLY 6 BOXES IN ONE ROW */
+    grid-template-columns: repeat(6, minmax(0, 1fr)) !important;
+
+    gap: 4px !important;
+
+    align-items: stretch;
+  }
+
+  .dolidana-layout .particular-pair .doli-odds-box {
+    width: 100% !important;
+    min-width: 0 !important;
+    min-height: 0 !important;
+  }
+
+  .dolidana-layout .particular-pair .odd-name {
+    min-height: 18px !important;
+
+    font-size: 9px !important;
+    line-height: 10px !important;
+
+    margin-bottom: 2px !important;
+
+    white-space: nowrap !important;
+    overflow: hidden;
+    text-overflow: ellipsis;
+  }
+
+  .dolidana-layout .particular-pair .casino-odds-box {
+    width: 100% !important;
+
+    height: 38px !important;
+    min-height: 38px !important;
+
+    /* border-width: 1px !important; */
+  }
+
+  .dolidana-layout .particular-pair .casino-odds {
+    font-size: 10px !important;
+  }
+
+
+  /* =======================================================
+     ODDS OF SUM TOTAL
+  ======================================================= */
+
+  .dolidana-layout .sum-odds {
+    width: 100% !important;
+    padding: 6px !important;
+    box-sizing: border-box;
+  }
+
+  .dolidana-layout .sum-odds h4 {
+    font-size: 16px !important;
+    margin: 0 0 5px !important;
+  }
+
+  .dolidana-layout .sum-odds .bets-box {
+    width: 100% !important;
+
+    display: grid !important;
+
+    /* EXACTLY 6 BOXES IN ONE ROW */
+    grid-template-columns: repeat(6, minmax(0, 1fr)) !important;
+
+    gap: 4px !important;
+
+    align-items: stretch;
+  }
+
+  .dolidana-layout .sum-odds .doli-odds-box {
+    width: 100% !important;
+    min-width: 0 !important;
+    min-height: 0 !important;
+  }
+
+  .dolidana-layout .sum-odds .odd-name {
+    min-height: 18px !important;
+
+    font-size: 9px !important;
+    line-height: 10px !important;
+
+    margin-bottom: 2px !important;
+
+    white-space: nowrap !important;
+    overflow: hidden;
+    text-overflow: ellipsis;
+  }
+
+  .dolidana-layout .sum-odds .casino-odds-box {
+    width: 100% !important;
+
+    height: 38px !important;
+    min-height: 38px !important;
+
+    /* border-width: 1px !important; */
+  }
+
+  .dolidana-layout .sum-odds .casino-odds {
+    font-size: 10px !important;
+  }
+}
+
+
+/* =========================================================
+   VERY SMALL MOBILE
+========================================================= */
+
+@media (max-width: 480px) {
+
+  .dolidana-layout .particular-pair .bets-box {
+    grid-template-columns: repeat(6, minmax(0, 1fr)) !important;
+    gap: 3px !important;
+  }
+
+  .dolidana-layout .sum-odds .bets-box {
+    grid-template-columns: repeat(6, minmax(0, 1fr)) !important;
+    gap: 3px !important;
+  }
+  .dolidana-layout .odd-name{
+    font-size: 9px !important;
+  }
+
+ 
+
+  .dolidana-layout .particular-pair .casino-odds-box,
+  .dolidana-layout .sum-odds .casino-odds-box {
+    height: 50px !important;
+    min-height: 50px !important;
+  }
+
+  .dolidana-layout .particular-pair .casino-odds,
+  .dolidana-layout .sum-odds .casino-odds {
+    font-size: 12px !important;
+  }
+}
+
+@media (max-width: 480px) {
+
+  .dolidana-layout .sum-odds .bets-box {
+    display: flex !important;
+    flex-wrap: wrap !important;
+    gap: 3px !important;
+  }
+
+  .dolidana-layout .sum-odds .doli-odds-box {
+    min-width: 0 !important;
+    width: calc((100% - 15px) / 6) !important;
+    flex: 0 0 calc((100% - 15px) / 6) !important;
+  }
+
+  /* First 6 */
+  .dolidana-layout .sum-odds .doli-odds-box:nth-child(-n + 6) {
+    width: calc((100% - 15px) / 6) !important;
+    flex-basis: calc((100% - 15px) / 6) !important;
+  }
+
+  /* Remaining 5 */
+  .dolidana-layout .sum-odds .doli-odds-box:nth-child(n + 7) {
+    width: calc((100% - 12px) / 5) !important;
+    flex-basis: calc((100% - 12px) / 5) !important;
+  }
+
+
+
+  .dolidana-layout .sum-odds .casino-odds {
+    font-size: 12px !important;
+  }
+}

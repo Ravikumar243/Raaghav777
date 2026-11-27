@@ -1,0 +1,581 @@
+.casino-category-slider-wrapper {
+  position: relative;
+
+  width: 100%;
+  height: 72px;
+
+  display: flex;
+  align-items: center;
+
+  overflow: hidden;
+
+  margin-bottom: 10px;
+
+  box-sizing: border-box;
+}
+
+/* =================================
+   CATEGORY SLIDER
+================================= */
+
+.casino-category-slider {
+    width: calc(100% - 116px);
+
+  height: 72px;
+
+  display: flex;
+  align-items: center;
+
+  gap: 8px;
+
+  padding: 0 48px;
+
+  overflow-x: auto;
+  overflow-y: hidden;
+
+  scroll-behavior: smooth;
+
+  scrollbar-width: none;
+
+  white-space: nowrap;
+
+  box-sizing: border-box;
+
+  padding-right: 55px;
+}
+
+.casino-category-slider::-webkit-scrollbar {
+  display: none;
+}
+
+/* =================================
+   CATEGORY ITEM
+================================= */
+
+.casino-category-item {
+  flex: 0 0 auto;
+
+  min-width: 40px;
+
+  height: 60px;
+
+  display: flex;
+  flex-direction: column;
+
+  align-items: center;
+  justify-content: center;
+
+  cursor: pointer;
+
+  color: #929292;
+
+  transition: all 0.2s ease;
+}
+
+/* =================================
+   ICON
+================================= */
+
+.casino-category-icon {
+  width: 30px;
+  height: 30px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  margin-bottom: 2px;
+}
+
+.casino-category-icon img {
+  width: 20px;
+  height: 20px;
+
+  object-fit: contain;
+
+  filter: grayscale(100%);
+  opacity: 0.75;
+
+  transition: 0.2s ease;
+}
+
+/* =================================
+   TEXT
+================================= */
+
+.casino-category-item span {
+  font-size: 13px;
+
+  line-height: 18px;
+
+  white-space: nowrap;
+
+  color: #909090;
+
+  font-weight: 500;
+
+  text-align: center;
+}
+
+/* =================================
+   HOVER
+================================= */
+
+.casino-category-item:hover {
+  color: #ffffff;
+}
+
+.casino-category-item:hover img {
+  filter: grayscale(0%);
+  opacity: 1;
+}
+
+.casino-category-item:hover span {
+  color: #ffffff;
+}
+
+/* =================================
+   ACTIVE
+================================= */
+
+.casino-category-item.active {
+  color: #ffffff;
+}
+
+.casino-category-item.active img {
+  filter: grayscale(0%);
+  opacity: 1;
+}
+
+.casino-category-item.active span {
+  color: #ffffff;
+}
+
+/* =================================
+   ARROWS
+================================= */
+
+.casino-category-arrow {
+  position: absolute;
+
+  top: 50%;
+
+  transform: translateY(-50%);
+
+  z-index: 20;
+
+  width: 30px;
+  height: 30px;
+
+  border: none;
+
+  border-radius: 50%;
+
+  background: #34383c;
+
+  color: #999;
+
+  font-size: 16px;
+
+  line-height: 36px;
+
+  display: flex;
+
+  align-items: center;
+
+  justify-content: center;
+
+  cursor: pointer;
+
+  transition: 0.2s ease;
+}
+
+.casino-category-arrow:hover {
+  background: #454a4f;
+
+  color: #ffffff;
+}
+
+/* LEFT */
+
+.casino-category-arrow-left {
+  left: 0;
+}
+
+/* RIGHT */
+
+.casino-category-arrow-right {
+  right: 70px;
+}
+
+/* =================================
+   SEARCH CONTAINER
+================================= */
+
+.casino-search-container {
+  position: absolute;
+
+  right: 0;
+  top: 5px;
+
+  height: 56px;
+
+  width: 70px;
+
+  z-index: 30;
+
+  display: flex;
+
+  align-items: center;
+
+  justify-content: center;
+
+  background: #20252a;
+
+  transition: width 0.25s ease;
+}
+
+/* OPEN SEARCH */
+
+.casino-search-container.search-active {
+  width: 280px;
+
+  background: #696969;
+
+  padding: 0 12px;
+
+  box-sizing: border-box;
+}
+
+/* =================================
+   SEARCH INPUT
+================================= */
+
+.casino-search-container input {
+  width: 100%;
+
+  height: 48px;
+
+  border: none;
+
+  outline: none;
+
+  background: transparent;
+
+  color: #ffffff;
+
+  font-size: 13px;
+
+  padding: 0 45px 0 5px;
+
+  box-sizing: border-box;
+}
+
+.casino-search-container input::placeholder {
+  color: #ffffff;
+
+  opacity: 1;
+}
+
+/* =================================
+   SEARCH BUTTON
+================================= */
+
+.casino-search-button {
+  position: absolute;
+
+  right: 0;
+
+  top: 50%;
+
+  transform: translateY(-50%);
+
+  width: 70px;
+
+  height: 56px;
+
+  border: none;
+
+  background: #696969;
+
+  color: #ffffff;
+
+  font-size: 34px;
+
+  cursor: pointer;
+
+  display: flex;
+
+  align-items: center;
+
+  justify-content: center;
+}
+
+.casino-search-button:hover {
+  background: #777777;
+}
+
+/* SEARCH CLOSED */
+
+.casino-search-container:not(.search-active)
+  .casino-search-button {
+  width: 55px;
+
+  height: 50px;
+
+  background: #696969;
+
+  font-size: 32px;
+}
+
+
+.casino-category-arrow-right {
+    right: 70px;
+}
+
+.casino-category-slider-wrapper.search-open
+.casino-category-arrow-right {
+    right: 280px;
+}
+
+/* =====================================================
+   MOBILE CASINO CATEGORY
+===================================================== */
+/* =====================================================
+   MOBILE TITLE ROW
+===================================================== */
+
+.casino-mobile-title-row {
+    display: none;
+}
+
+
+/* =====================================================
+   MOBILE
+===================================================== */
+
+@media (max-width: 767px) {
+
+    /* TITLE ROW */
+    .casino-page .casino-mobile-title-row {
+        display: flex;
+        width: 100%;
+        height: 25px;
+
+        align-items: center;
+        justify-content: space-between;
+
+        padding-left: 5px;
+
+        box-sizing: border-box;
+
+        position: relative;
+        z-index: 100;
+        margin: 6px 0;
+    }
+
+
+    .casino-page .casino-mobile-title-row > span {
+        color: #FDCF13;
+
+        font-size: 14px;
+        font-weight: 700;
+
+        line-height: 25px;
+    }
+
+
+    .casino-page .casino-mobile-search-container {
+        position: absolute;
+
+        right: 0;
+        top: 0;
+
+        width: 50px;
+        height: 34px;
+
+        display: flex;
+        align-items: center;
+
+        background: #696969;
+
+        z-index: 200;
+
+        transition: width 0.25s ease;
+
+        overflow: hidden;
+    }
+
+
+    /* SEARCH OPEN */
+    .casino-page
+    .casino-mobile-search-container.mobile-search-active {
+        width: 220px;
+
+        background: #696969;
+    }
+
+
+    .casino-page .casino-mobile-search-container input {
+        width: 100%;
+        height: 25px;
+
+        border: none;
+        outline: none;
+
+        background: transparent;
+
+        color: #ffffff;
+
+        font-size: 13px;
+
+        padding: 0 40px 0 8px;
+
+        box-sizing: border-box;
+    }
+
+
+    .casino-page .casino-mobile-search-container input::placeholder {
+        color: #ffffff;
+        opacity: 1;
+    }
+
+
+    .casino-page .casino-mobile-search-button {
+        position: absolute;
+
+        right: 0;
+        top: 0;
+
+        width: 50px;
+        height: 34px;
+
+        border: none;
+
+        background: #696969;
+
+        color: #ffffff;
+
+        font-size: 13px;
+
+        padding: 0;
+
+        display: flex;
+        align-items: center;
+        justify-content: center;
+
+        cursor: pointer;
+
+        z-index: 10;
+    }
+
+
+    .casino-page .casino-mobile-search-button:hover {
+        background: #777777;
+    }
+
+
+    .casino-page .casino-mobile-search-button:active {
+        background: #555555;
+    }
+
+
+    .casino-page .casino-search-container {
+        display: none !important;
+    }
+
+    .casino-page .casino-category-arrow {
+        display: none !important;
+    }
+
+
+
+    .casino-page .casino-category-slider-wrapper {
+        width: 100%;
+        height: 80px;
+
+        display: block;
+
+        overflow: hidden;
+
+        position: relative;
+
+        margin-bottom: 3px;
+    }
+
+
+    .casino-page .casino-category-slider {
+        width: 100%;
+        height: 55px;
+
+        display: flex;
+
+        gap: 5px;
+
+        padding: 0 8px;
+
+        box-sizing: border-box;
+
+        overflow-x: auto;
+        overflow-y: hidden;
+
+        -webkit-overflow-scrolling: touch;
+
+        scrollbar-width: none;
+
+        touch-action: pan-x;
+
+        cursor: grab;
+    }
+
+
+    .casino-page .casino-category-slider::-webkit-scrollbar {
+        display: none;
+    }
+
+
+    .casino-page .casino-category-slider:active {
+        cursor: grabbing;
+    }
+
+
+    /* CATEGORY ITEM */
+
+    .casino-page .casino-category-item {
+        flex: 0 0 auto;
+
+        min-width: 48px;
+        height: 52px;
+
+        display: flex;
+
+        flex-direction: column;
+
+        align-items: center;
+        justify-content: center;
+    }
+
+
+    .casino-page .casino-category-icon {
+        width: 20px;
+        height: 20px;
+
+        margin-bottom: 0;
+    }
+
+
+    .casino-page .casino-category-icon img {
+        width: 20px;
+        height: 20px;
+    }
+
+
+    .casino-page .casino-category-item span {
+        font-size: 9px;
+        line-height: 11px;
+
+        white-space: nowrap;
+    }
+}
+
+

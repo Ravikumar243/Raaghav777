@@ -1,0 +1,694 @@
+.compact-login-form {
+    display: flex;
+    justify-content: flex-end;
+    /* align-items: center; */
+    gap: 6px;
+    flex: 1;
+    min-width: 0;
+    margin-right: 4px;
+}
+
+/* Username + Password */
+.compact-field {
+    flex: 1 1 0;
+    width: auto;
+    min-width: 0;
+    height: 40px;
+
+    background: var(--app-input-bg);
+
+    outline: 1px solid var(--app-input-border);
+
+    display: flex;
+    align-items: center;
+
+    padding: 0 10px;
+    box-sizing: border-box;
+}
+
+/* Both fields exactly equal */
+.compact-username,
+.compact-password {
+    flex: 1 1 0;
+    width: 0;
+    min-width: 0;
+
+}
+
+/* Password */
+.compact-password {
+    position: relative;
+    display: flex;
+    padding-right: 44px;
+
+}
+
+/* Input */
+.compact-input {
+    width: 100%;
+    height: 100%;
+
+    background: transparent !important;
+    box-shadow: none !important;
+
+    font-size: 15px;
+    color: var(--app-input-placeholder-text) !important;
+
+    padding: 0;
+}
+
+.compact-input:focus,
+.compact-input:focus-visible {
+    outline: none !important;
+    box-shadow: none !important;
+    border: none !important;
+}
+
+/* Placeholder WHITE */
+.compact-input::placeholder {
+    color: var(--app-input-placeholder-text) !important;
+    opacity: 1;
+}
+
+/* Password eye */
+.password-eye-btn {
+    position: absolute;
+    top: 0;
+    right: 0;
+
+    width: 44px;
+    height: 100%;
+
+    border: none !important;
+    outline: none;
+
+    background: #6f7982;
+    color: #fff;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    cursor: pointer;
+    font-size: 21px;
+    padding: 0;
+}
+
+.password-eye-btn:hover {
+    background: #7c8791;
+}
+
+/* Button wrapper */
+.compact-btn-wrap {
+    flex-shrink: 0;
+}
+
+/* Common button */
+.compact-btn {
+    height: 40px;
+    width: auto;
+
+    border: none;
+    background: var(--app-primary);
+    color: #fff;
+
+    font-size: 14px;
+    font-weight: 500;
+
+    padding: 0 8px;
+    cursor: pointer;
+}
+
+/* APK */
+.apk-btn {
+    min-width: 55px;
+    padding: 0 12px;
+}
+
+
+/* ========================================
+   LOGIN MODAL
+======================================== */
+
+/* Bootstrap / CommonModal root */
+.login-modal {
+    padding: 0 !important;
+}
+
+/* Dialog */
+.login-modal .modal-dialog {
+    width: 500px !important;
+    max-width: calc(100% - 20px) !important;
+
+    margin: 20px auto !important;
+
+    height: auto !important;
+    min-height: 0 !important;
+}
+
+/* Content */
+.login-modal .modal-content {
+    width: 100% !important;
+
+    height: auto !important;
+    min-height: 0 !important;
+    max-height: none !important;
+
+    padding: 0 !important;
+
+    /* background: var(--app-theme-box-bg) !important;
+
+    border: 5px solid #333 !important; */
+    border-radius: 0 !important;
+
+    /* box-shadow: none !important; */
+
+    overflow: visible !important;
+}
+
+/* Hide CommonModal header */
+.login-modal .modal-header {
+    display: none !important;
+
+    height: 0 !important;
+    min-height: 0 !important;
+
+    padding: 0 !important;
+    margin: 0 !important;
+
+    border: 0 !important;
+}
+
+/* CommonModal body */
+.login-modal .modal-body {
+    display: block !important;
+
+    width: 100% !important;
+
+    height: auto !important;
+    min-height: 0 !important;
+    max-height: none !important;
+
+    padding: 0 !important;
+    margin: 0 !important;
+
+    background: #000 !important;
+
+    overflow: visible !important;
+}
+
+
+/* ========================================
+   LOGIN WRAPPER
+======================================== */
+
+.modal-login-wrapper {
+    display: block !important;
+
+    width: 100% !important;
+
+    height: auto !important;
+    min-height: 0 !important;
+    max-height: none !important;
+
+    margin: 0 !important;
+    padding: 0 !important;
+
+    background: #000 !important;
+
+    color: #fff !important;
+
+    overflow: visible !important;
+}
+
+
+/* ========================================
+   LOGIN HEADER
+======================================== */
+
+.modal-login-header {
+    display: flex !important;
+
+    width: 100% !important;
+    height: 50px !important;
+    min-height: 50px !important;
+
+    align-items: center !important;
+    justify-content: space-between !important;
+
+    padding: 0 8px 0 10px !important;
+    margin: 0 !important;
+
+    background: var(--app-theme-box-bg) !important;
+
+    border-bottom: 2px solid #333 !important;
+
+    box-sizing: border-box !important;
+}
+
+.modal-login-header span {
+    display: block !important;
+
+    margin: 0 !important;
+    padding: 0 !important;
+
+    color: var(--app-login-form-label-text) !important;
+
+    font-size: 21px !important;
+    font-weight: 500 !important;
+
+    line-height: 1 !important;
+}
+
+
+/* ========================================
+   CLOSE
+======================================== */
+
+.modal-login-close {
+    width: 34px !important;
+    height: 34px !important;
+
+    min-width: 34px !important;
+    min-height: 34px !important;
+
+    display: flex !important;
+
+    align-items: center !important;
+    justify-content: center !important;
+
+    padding: 0 !important;
+    margin: 0 !important;
+
+    border: 2px solid red !important;
+    border-radius: 50% !important;
+
+    background: transparent !important;
+    color: var(--app-login-form-label-text) !important;
+
+    font-size: 25px !important;
+    font-weight: 400 !important;
+
+    line-height: 1 !important;
+
+    cursor: pointer;
+}
+
+
+/* ========================================
+   LOGIN BODY
+======================================== */
+
+.modal-login-body {
+    display: block !important;
+
+    width: 100% !important;
+
+    height: auto !important;
+    min-height: 0 !important;
+    max-height: none !important;
+
+    padding: 20px 18px 20px !important;
+    margin: 0 !important;
+
+    background: var(--app-theme-box-bg) !important;
+
+    box-sizing: border-box !important;
+
+    overflow: visible !important;
+}
+
+
+/* ========================================
+   FORM
+======================================== */
+
+.modal-login-form {
+    display: block !important;
+
+    width: 100% !important;
+
+    height: auto !important;
+    min-height: 0 !important;
+
+    margin: 0 !important;
+    padding: 0 !important;
+
+    background: var(--app-theme-box-bg) !important;
+
+    overflow: visible !important;
+}
+
+
+/* ========================================
+   FIELD
+======================================== */
+
+.modal-login-field {
+    display: block !important;
+
+    width: 100% !important;
+
+    margin: 0 0 20px 0 !important;
+    padding: 0 !important;
+}
+
+.modal-login-field label {
+    display: block !important;
+
+    width: 100% !important;
+
+    margin: 0 0 6px 0 !important;
+    padding: 0 !important;
+
+    color: var(--app-login-form-label-text) !important;
+
+    font-size: 14px !important;
+    font-weight: 500 !important;
+
+    line-height: 1 !important;
+}
+
+
+/* ========================================
+   INPUT
+======================================== */
+
+.modal-login-input {
+    display: block !important;
+
+    width: 100% !important;
+    height: 42px !important;
+
+    margin: 0 !important;
+
+    padding: 0 14px !important;
+
+    background: var(--app-login-form-input-bg) !important;
+
+    border: 1px solid var(--app-login-form-input-border) !important;
+    border-radius: 0 !important;
+
+    color: var(--app-login-form-input-text) !important;
+
+    font-size: 15px !important;
+
+    outline: none !important;
+    box-shadow: none !important;
+
+    box-sizing: border-box !important;
+}
+
+.modal-login-input::placeholder {
+    color: var(--app-login-form-input-text) !important;
+    opacity: 1 !important;
+}
+
+.modal-login-input:focus {
+    background: var(--app-login-form-input-bg) !important;
+
+    color: var(--app-login-form-input-text) !important;
+
+    border-color: var(--app-login-form-input-border) !important;
+
+    outline: none !important;
+    box-shadow: none !important;
+}
+
+
+/* ========================================
+   PASSWORD
+======================================== */
+
+.modal-password-wrapper {
+    position: relative !important;
+
+    display: block !important;
+
+    width: 100% !important;
+
+    height: 42px !important;
+}
+
+.modal-password-wrapper .modal-login-input {
+    padding-right: 55px !important;
+}
+
+.modal-password-eye {
+    position: absolute !important;
+
+    top: 0 !important;
+    right: 0 !important;
+
+    width: 55px !important;
+    height: 42px !important;
+
+    display: flex !important;
+
+    align-items: center !important;
+    justify-content: center !important;
+
+    padding: 0 !important;
+    margin: 0 !important;
+
+    border: 0 !important;
+    border-radius: 0 !important;
+
+    background: #68727a !important;
+
+    color: #fff !important;
+
+    font-size: 18px !important;
+
+    cursor: pointer;
+}
+
+
+/* ========================================
+   TERMS
+======================================== */
+
+.modal-login-terms {
+    display: flex !important;
+
+    width: 100% !important;
+
+    align-items: flex-start !important;
+
+    gap: 8px !important;
+
+    margin: 8px 0 16px !important;
+    padding: 0 !important;
+
+    color: var(--app-login-form-label-text) !important;
+
+    font-size: 14px !important;
+    line-height: 19px !important;
+
+    box-sizing: border-box !important;
+}
+
+.modal-login-terms a {
+    color: #00bfa5 !important;
+
+    text-decoration: underline !important;
+}
+
+.modal-login-terms u {
+    color: #ff5252 !important;
+}
+
+.terms-check {
+    flex: 0 0 20px !important;
+
+    width: 20px !important;
+    min-width: 20px !important;
+    height: 20px !important;
+
+    display: flex !important;
+
+    align-items: center !important;
+    justify-content: center !important;
+
+    background: #fff !important;
+
+    color: #000 !important;
+
+    font-size: 13px !important;
+    font-weight: bold !important;
+
+    line-height: 1 !important;
+}
+
+
+/* ========================================
+   LOGIN BUTTON
+======================================== */
+
+.modal-login-submit {
+    display: flex !important;
+
+    align-items: center !important;
+    justify-content: center !important;
+
+    width: 100% !important;
+    height: 63px !important;
+
+    margin: 0 !important;
+    padding: 0 !important;
+
+    border: 0 !important;
+    border-radius: 0 !important;
+
+    background: #07543f !important;
+
+    color: #fff !important;
+
+    font-size: 18px !important;
+    font-weight: 600 !important;
+
+    cursor: pointer;
+}
+
+.modal-login-submit:hover {
+    background: #07543f !important;
+}
+
+.modal-login-submit:disabled {
+    opacity: 0.7;
+}
+
+
+/* ========================================
+   OR
+======================================== */
+
+.modal-login-or {
+    position: relative !important;
+
+    display: flex !important;
+
+    align-items: center !important;
+    justify-content: center !important;
+
+    width: 100% !important;
+    height: 22px !important;
+
+    margin: 10px 0 !important;
+    padding: 0 !important;
+}
+
+.modal-login-or::before {
+    content: "";
+
+    position: absolute;
+
+    left: 0;
+    right: 0;
+
+    top: 50%;
+
+    height: 1px;
+
+    background: #c9b500;
+}
+
+.modal-login-or span {
+    position: relative !important;
+
+    z-index: 2;
+
+    display: block !important;
+
+    padding: 0 12px !important;
+    margin: 0 !important;
+
+    background: #000 !important;
+
+    color: #fff !important;
+
+    font-size: 14px !important;
+    font-weight: 600 !important;
+}
+
+
+/* ========================================
+   REQUEST DEMO
+======================================== */
+
+.modal-demo-button {
+    display: flex !important;
+
+    align-items: center !important;
+    justify-content: center !important;
+
+    width: 100% !important;
+    height: 64px !important;
+
+    margin: 0 !important;
+    padding: 0 !important;
+
+    border: 0 !important;
+    border-radius: 0 !important;
+
+    background: #0b7158 !important;
+
+    color: #fff !important;
+
+    font-size: 18px !important;
+    font-weight: 600 !important;
+
+    cursor: pointer;
+}
+
+.modal-demo-button:hover {
+    background: #0b7158 !important;
+}
+
+
+/* ========================================
+   ERROR
+======================================== */
+
+.modal-login-form .error-form {
+    display: block !important;
+
+    margin: 4px 0 0 !important;
+    padding: 0 !important;
+
+    color: #ff4d4d !important;
+
+    font-size: 12px !important;
+}
+
+
+/* ========================================
+   MOBILE
+======================================== */
+
+@media (max-width: 576px) {
+
+    .login-modal .modal-dialog {
+        width: calc(100% - 5px) !important;
+        max-width: none !important;
+
+        margin: 5px auto !important;
+    }
+
+    .login-modal .modal-content {
+        border-width: 4px !important;
+    }
+
+    .modal-login-header {
+        height: 50px !important;
+        min-height: 50px !important;
+    }
+
+    .modal-login-body {
+        padding: 20px 18px 20px !important;
+    }
+
+    .modal-login-input {
+        height: 42px !important;
+    }
+}

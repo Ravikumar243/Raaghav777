@@ -1,0 +1,1919 @@
+/* =========================================================
+   BACCARAT MAIN CONTAINER
+========================================================= */
+
+.stats-container {
+  width: 100%;
+  display: flex;
+  align-items: stretch;
+  /* border: 1px solid var(--table-border); */
+  background-color: #2c3339;
+  margin-top: 5px;
+  box-sizing: border-box;
+  min-height: 290px;
+  overflow: hidden;
+}
+
+
+/* =========================================================
+   LEFT SIDE - ODDS
+========================================================= */
+
+.baccarat-odds-container {
+  width: 76%;
+  padding: 10px 0 10px 0px;
+  box-sizing: border-box;
+}
+
+
+/* =========================================================
+   RIGHT SIDE - STATISTICS
+========================================================= */
+
+.baccarat-graph {
+  width: 24%;
+  min-width: 220px;
+  display: flex;
+  justify-content: center;
+  /* align-items: center; */
+  box-sizing: border-box;
+}
+
+.pie-chart-section {
+  width: 100%;
+  text-align: center;
+}
+
+.pie-chart-section h4 {
+  margin: 0 0 5px;
+  font-size: 17px !important;
+  font-weight: 700;
+  color: #aaa;
+}
+
+
+/* =========================================================
+   TOP 4 BETS
+========================================================= */
+
+.odds-grid {
+  width: 108%;
+  display: flex;
+  align-items: stretch;
+  gap: 5px;
+  box-sizing: border-box;
+}
+
+/* =========================================
+   4 BOXES
+   First bigger → second → third → fourth
+========================================= */
+
+.odds-grid-four .baccarat-other-odd-box-container:nth-child(1) {
+  width: 30%;
+}
+
+.odds-grid-four .baccarat-other-odd-box-container:nth-child(2) {
+  width: 20%;
+}
+
+.odds-grid-four .baccarat-other-odd-box-container:nth-child(3) {
+  width: 20%;
+}
+
+.odds-grid-four .baccarat-other-odd-box-container:nth-child(4) {
+  width: 30%;
+}
+
+
+/* =========================================
+   5 BOXES
+   ALL EQUAL
+========================================= */
+
+.odds-grid-five .baccarat-other-odd-box-container {
+  width: 20%;
+  flex-shrink: 0;
+  box-sizing: border-box;
+}
+
+
+/* =========================================
+   BOX CONTENT
+========================================= */
+
+.odds-grid .box-baccarat {
+  width: 100%;
+  min-width: 0;
+
+  height: auto;
+  /* min-height: 55px; */
+
+  padding: 8px 5px;
+
+  box-sizing: border-box;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  text-align: center;
+
+  /* IMPORTANT FOR 5 BOXES */
+  white-space: normal;
+  overflow-wrap: break-word;
+  word-break: normal;
+
+  line-height: 1.25;
+  text-transform: uppercase;
+}
+
+.odds-grid .baccarat-other-odd-box-container {
+  width: 19%;
+  box-sizing: border-box;
+}
+
+
+/* Top bet box */
+
+.odds-grid .box-baccarat {
+  height: 37px;
+  padding: 9px 5px;
+  box-sizing: border-box;
+
+  background: #444;
+  color: #eee;
+
+  font-size: 13px;
+  line-height: 1.3;
+
+  text-align: center;
+}
+
+
+/* =========================================================
+   MAIN 5 BETS
+========================================================= */
+
+.baccarat-main-odds {
+  width: 105%;
+  height: 165px;
+
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+  position: relative;
+
+  margin-top: 10px;
+  padding-right: 5px;
+
+  box-sizing: border-box;
+}
+
+
+/* =========================================================
+   PLAYER PAIR
+========================================================= */
+
+.baccarat-main-odds .baccarat-other-odd-box-container:nth-child(1) {
+  width: 15%;
+  flex-shrink: 0;
+}
+
+
+/* =========================================================
+   PLAYER
+========================================================= */
+
+.baccarat-main-odds .baccarat-other-odd-box-container:nth-child(2) {
+  width: 35%;
+  flex-shrink: 0;
+}
+
+
+
+
+
+/* Tie actual box */
+
+.baccarat-main-odds .baccarat-other-odd-box-container:nth-child(3) .box-baccarat {
+  width: 180px;
+  height: 180px;
+
+  border-radius: 50%;
+
+  background-color: #12ae4b;
+
+  border: 3px solid #000;
+
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+
+  box-sizing: border-box;
+
+  font-size: 18px;
+  line-height: 1.6;
+
+  padding: 10px;
+}
+
+
+/* =========================================================
+   BANKER
+========================================================= */
+
+.baccarat-main-odds .baccarat-other-odd-box-container:nth-child(4) {
+  width: 35%;
+  flex-shrink: 0;
+}
+
+
+/* =========================================================
+   BANKER PAIR
+========================================================= */
+
+.baccarat-main-odds .baccarat-other-odd-box-container:nth-child(5) {
+  width: 15%;
+  flex-shrink: 0;
+}
+
+
+/* =========================================================
+   MAIN BOX
+========================================================= */
+
+.baccarat-main-odds .baccarat-other-odd-box-container .box-baccarat {
+  height: 160px;
+
+  padding: 12px 5px;
+
+  box-sizing: border-box;
+
+  color: #fff;
+
+  text-align: center;
+
+  font-size: 18px;
+  line-height: 1.35;
+
+  overflow: hidden;
+}
+
+
+/* =========================================================
+   MAIN COLORS
+========================================================= */
+
+.box.blue-main {
+  background-color: #4d94ed;
+}
+
+.box.green {
+  background-color: #12ae4b;
+}
+
+.box.red {
+  background-color: #d9363e;
+}
+
+.dark {
+  background-color: #004466;
+}
+
+
+/* =========================================================
+   ROUND EDGES
+========================================================= */
+
+/* Player Pair */
+
+.baccarat-main-odds .baccarat-other-odd-box-container:nth-child(1) .box-baccarat {
+  border-radius: 0;
+}
+
+
+/* Banker Pair */
+
+.baccarat-main-odds .baccarat-other-odd-box-container:nth-child(5) .box-baccarat {
+  border-radius: 0;
+}
+
+
+/* =========================================================
+   CARDS
+========================================================= */
+
+.baccarat-cards {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  margin-top: 8px;
+
+  position: relative;
+  z-index: 25;
+}
+
+.box-baccarat img {
+  height: 42px;
+  width: auto;
+
+  margin-right: 4px;
+
+  position: relative;
+  z-index: 30;
+}
+
+
+/* =========================================================
+   CARD ROTATION
+========================================================= */
+
+.rotate-banker {
+  transform: rotate(90deg);
+}
+
+.rotate-player {
+  transform: rotate(270deg);
+}
+
+
+/* =========================================================
+   BET LOCK
+========================================================= */
+
+.baccarat-main-odds .baccarat-other-odd-box-container .bet-lock {
+  z-index: 100;
+}
+
+
+/* =========================================================
+   PROFIT / LOSS
+========================================================= */
+
+.casino-nation-book {
+  position: relative;
+  z-index: 110;
+  min-height: 18px;
+}
+
+
+/* =========================================================
+   RESPONSIVE
+========================================================= */
+
+@media (max-width: 900px) {
+
+  .stats-container {
+    flex-direction: column;
+  }
+
+  .baccarat-odds-container {
+    width: 100%;
+  }
+
+  .baccarat-graph {
+    width: 100%;
+    min-width: unset;
+    min-height: 180px;
+  }
+
+}
+
+
+@media (max-width: 600px) {
+
+  .odds-grid {
+    gap: 2px;
+    width: 104%;
+  }
+
+  .odds-grid .box-baccarat {
+    font-size: 12px;
+  }
+
+  .baccarat-main-odds .baccarat-other-odd-box-container:nth-child(3) {
+    width: 120px !important;
+    height: 120px;
+  }
+
+  .baccarat-main-odds .baccarat-other-odd-box-container:nth-child(3) .box-baccarat {
+    width: 120px;
+    height: 120px;
+    font-size: 14px;
+  }
+
+  .baccarat-main-odds .baccarat-other-odd-box-container .box-baccarat {
+    font-size: 13px;
+  }
+
+  .box-baccarat img {
+    height: 28px;
+  }
+
+}
+
+
+/* =========================================================
+   BACCARAT - FINAL LAYOUT OVERRIDES
+   Add this at the VERY END of Baccarat.css
+========================================================= */
+
+/* Main betting area */
+.baccarat-main-odds {
+  width: 105%;
+  height: 180px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  position: relative;
+  margin-top: 10px;
+  padding-right: 5px;
+  box-sizing: border-box;
+}
+
+.baccarat-main-odds>.baccarat-other-odd-box-container:first-child {
+  margin-right: 10px;
+}
+
+.baccarat-main-odds>.baccarat-other-odd-box-container:last-child {
+  margin-left: 2px;
+}
+
+
+/* =========================================================
+   PLAYER PAIR
+========================================================= */
+
+.baccarat-main-odds .baccarat-other-odd-box-container:nth-child(1) {
+  width: 15%;
+  height: 90px;
+  flex-shrink: 0;
+
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.baccarat-main-odds .baccarat-other-odd-box-container:nth-child(1) .box-baccarat {
+  width: 100%;
+  height: 135px;
+
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+
+  box-sizing: border-box;
+
+  padding: 8px 5px;
+
+  font-size: 13px;
+  line-height: 1.35;
+
+  border-radius: 0;
+}
+
+
+/* =========================================================
+   PLAYER
+========================================================= */
+
+.baccarat-main-odds .baccarat-other-odd-box-container:nth-child(2) {
+  width: 35%;
+  height: 120px;
+  flex-shrink: 0;
+}
+
+.baccarat-main-odds .baccarat-other-odd-box-container:nth-child(2) .box-baccarat {
+  width: 100%;
+  height: 120px;
+
+  box-sizing: border-box;
+
+  padding: 12px 5px;
+
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+
+  font-size: 13px;
+  line-height: 1.35;
+}
+
+
+/* =========================================================
+   TIE - CIRCLE
+========================================================= */
+
+.baccarat-main-odds .baccarat-other-odd-box-container:nth-child(3) {
+  position: absolute;
+
+  width: 100px !important;
+  height: 100px !important;
+
+  left: 50%;
+  top: 50%;
+
+  transform: translate(-50%, -50%);
+
+  margin: 0;
+
+  padding: 0;
+
+  z-index: 50;
+
+  flex-shrink: 0;
+}
+
+
+/* Tie circle itself */
+
+.baccarat-main-odds .baccarat-other-odd-box-container:nth-child(3) .box-baccarat {
+  width: 108px !important;
+  height: 108px !important;
+
+  min-width: 108px;
+
+  border-radius: 50%;
+
+  border: 3px solid #000;
+
+  background-color: #12ae4b;
+
+  box-sizing: border-box;
+
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+
+  padding: 10px;
+
+  font-size: 18px;
+  line-height: 1.6;
+
+  overflow: hidden;
+}
+
+
+/* =========================================================
+   BANKER
+========================================================= */
+
+.baccarat-main-odds .baccarat-other-odd-box-container:nth-child(4) {
+  width: 35%;
+  height: 120px;
+  flex-shrink: 0;
+}
+
+.baccarat-main-odds .baccarat-other-odd-box-container:nth-child(4) .box-baccarat {
+  width: 100%;
+  height: 120px;
+
+  box-sizing: border-box;
+
+  padding: 12px 5px;
+
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+
+  font-size: 18px;
+  line-height: 1.35;
+}
+
+
+/* =========================================================
+   BANKER PAIR
+========================================================= */
+
+.baccarat-main-odds .baccarat-other-odd-box-container:nth-child(5) {
+  width: 15%;
+  height: 95px;
+  flex-shrink: 0;
+
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.baccarat-main-odds .baccarat-other-odd-box-container:nth-child(5) .box-baccarat {
+  width: 100%;
+  height: 135px;
+
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+
+  box-sizing: border-box;
+
+  padding: 8px 5px;
+
+  font-size: 18px;
+  line-height: 1.35;
+
+  border-radius: 0;
+}
+
+
+/* =========================================================
+   COLORS
+========================================================= */
+
+.baccarat-main-odds .baccarat-other-odd-box-container:nth-child(1) .box-baccarat {
+  background-color: #4d94ed;
+}
+
+.baccarat-main-odds .baccarat-other-odd-box-container:nth-child(2) .box-baccarat {
+  background-color: #4d94ed;
+}
+
+.baccarat-main-odds .baccarat-other-odd-box-container:nth-child(3) .box-baccarat {
+  background-color: #12ae4b;
+}
+
+.baccarat-main-odds .baccarat-other-odd-box-container:nth-child(4) .box-baccarat {
+  background-color: #d9363e;
+}
+
+.baccarat-main-odds .baccarat-other-odd-box-container:nth-child(5) .box-baccarat {
+  background-color: #d9363e;
+}
+
+
+/* =========================================================
+   CARDS
+========================================================= */
+
+.baccarat-cards {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  margin-top: 8px;
+
+  position: relative;
+
+  z-index: 60;
+}
+
+.box-baccarat img {
+  height: 32px;
+  width: auto;
+
+  /* margin-right: 6px; */
+
+  position: relative;
+
+  z-index: 70;
+}
+
+
+/* =========================================================
+   P/L SHOULD NOT CHANGE THE BOX HEIGHT
+========================================================= */
+
+.baccarat-other-odd-box-container .casino-nation-book {
+  min-height: 25px;
+  height: 18px;
+
+  position: relative;
+  z-index: 100;
+}
+
+/* .box-baccarat-player span {
+  margin: 2px;
+} */
+
+.baccarat-main-odds>.baccarat-other-odd-box-container:nth-child(2) .box-baccarat-player {
+  position: absolute;
+  top: 20%;
+  left: 10px;
+}
+
+.baccarat-main-odds>.baccarat-other-odd-box-container:nth-child(2) .box-baccarat-player {
+  position: absolute;
+  top: 20%;
+  left: 10px;
+}
+
+.baccarat-main-odds>.baccarat-other-odd-box-container:nth-child(2) .baccarat-cards {
+  position: absolute;
+  top: 40%;
+  left: 10px;
+}
+
+.baccarat-main-odds>.baccarat-other-odd-box-container:nth-child(4) .box-baccarat-player {
+  position: absolute;
+  top: 20%;
+  right: 10px;
+}
+
+.baccarat-main-odds>.baccarat-other-odd-box-container:nth-child(4) .baccarat-cards {
+  position: absolute;
+  top: 40%;
+  right: 10px;
+}
+
+/* =========================================================
+   BACCARAT SUSPENDED OVERLAY
+   Only covers the current betting box
+========================================================= */
+
+.box-baccarat.baccarat-suspended {
+  position: relative !important;
+  overflow: hidden !important;
+}
+
+
+/* =========================================================
+   DARK OVERLAY
+========================================================= */
+
+.box-baccarat.baccarat-suspended::before {
+  content: "";
+
+  position: absolute;
+
+  inset: 0;
+
+  background: rgba(35, 35, 35, 0.65);
+
+  z-index: 10;
+
+  pointer-events: none;
+}
+
+
+/* =========================================================
+   LOCK WRAPPER
+   Must stay ABOVE overlay
+========================================================= */
+
+.box-baccarat.baccarat-suspended .bet-lock {
+  position: absolute !important;
+
+  inset: 0 !important;
+
+  width: 100% !important;
+  height: 100% !important;
+
+  display: flex !important;
+
+  align-items: center !important;
+  justify-content: center !important;
+
+  z-index: 50 !important;
+
+  pointer-events: none !important;
+}
+
+
+/* =========================================================
+   LOCK ICON
+========================================================= */
+
+.box-baccarat.baccarat-suspended .bet-lock .lock-img {
+  position: absolute !important;
+
+  top: 50% !important;
+  left: 50% !important;
+
+  transform: translate(-50%, -50%) !important;
+
+  width: 22px !important;
+  height: 22px !important;
+
+  display: block !important;
+
+  z-index: 60 !important;
+
+  pointer-events: none !important;
+}
+
+/* =========================================================
+   PLAYER PAIR LOCK - TOP LEFT
+========================================================= */
+
+.baccarat-main-odds>.baccarat-other-odd-box-container:nth-child(1) .box-baccarat.baccarat-suspended .bet-lock {
+  position: absolute !important;
+
+  top: 8px !important;
+  left: 8px !important;
+
+  width: 24px !important;
+  height: 24px !important;
+
+  display: flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+
+  z-index: 50 !important;
+  pointer-events: none !important;
+}
+
+
+/* =========================================================
+   PLAYER LOCK - TOP RIGHT
+========================================================= */
+
+.baccarat-main-odds>.baccarat-other-odd-box-container:nth-child(2) .box-baccarat.baccarat-suspended .bet-lock {
+  position: absolute !important;
+
+  top: 4px !important;
+  left: 10px !important;
+
+  right: auto !important;
+
+  width: 24px !important;
+  height: 24px !important;
+
+  transform: translateX(-50%) !important;
+
+  display: flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+
+  z-index: 50 !important;
+  pointer-events: none !important;
+}
+
+
+/* =========================================================
+   TIE LOCK - TOP CENTER
+========================================================= */
+
+.baccarat-main-odds>.baccarat-other-odd-box-container:nth-child(3) .box-baccarat.baccarat-suspended .bet-lock {
+  position: absolute !important;
+
+  top: 40% !important;
+  left: 50% !important;
+
+  right: auto !important;
+
+  width: 24px !important;
+  height: 24px !important;
+
+  transform: translateX(-50%) !important;
+
+  display: flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+
+  z-index: 50 !important;
+  pointer-events: none !important;
+}
+
+
+/* =========================================================
+   BANKER LOCK - TOP LEFT
+========================================================= */
+
+.baccarat-main-odds>.baccarat-other-odd-box-container:nth-child(4) .box-baccarat.baccarat-suspended .bet-lock {
+  position: absolute !important;
+
+  top: 4px !important;
+  right: 8px !important;
+
+  left: auto !important;
+
+  width: 24px !important;
+  height: 24px !important;
+
+  display: flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+
+  z-index: 50 !important;
+  pointer-events: none !important;
+}
+
+
+/* =========================================================
+   BANKER PAIR LOCK - TOP RIGHT
+========================================================= */
+
+.baccarat-main-odds>.baccarat-other-odd-box-container:nth-child(5) .box-baccarat.baccarat-suspended .bet-lock {
+  position: absolute !important;
+
+  top: 8px !important;
+  right: 8px !important;
+
+  left: auto !important;
+
+  width: 24px !important;
+  height: 24px !important;
+
+  display: flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+
+  z-index: 50 !important;
+  pointer-events: none !important;
+}
+
+/* =========================================================
+   BACCARAT STATISTICS
+========================================================= */
+
+.baccarat-graph {
+  width: 24%;
+  min-width: 220px;
+
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+
+  box-sizing: border-box;
+
+  padding: 0;
+}
+
+
+/* =========================================================
+   STATISTICS SECTION
+========================================================= */
+
+.baccarat-graph .pie-chart-section {
+  width: 100%;
+
+  position: relative;
+
+  display: flex;
+  flex-direction: column;
+
+  align-items: center;
+
+  box-sizing: border-box;
+  margin-top: 20px;
+}
+
+
+/* =========================================================
+   STATISTICS TITLE
+========================================================= */
+
+.baccarat-graph .pie-chart-section h4 {
+  width: 100%;
+
+  margin: 0;
+
+  padding: 0;
+
+  text-align: center;
+
+  font-size: 13px !important;
+  font-weight: 700;
+  
+  color: #aaa;
+}
+
+
+/* =========================================================
+   CUSTOM LEGEND
+========================================================= */
+
+.baccarat-chart-legend {
+  width: 100%;
+
+  display: flex;
+  flex-direction: column;
+
+  align-items: flex-end;
+
+  padding-right: 2px;
+
+  margin-top: 8px;
+
+  box-sizing: border-box;
+}
+
+
+/* Each legend row */
+
+.baccarat-legend-item {
+  display: flex;
+
+  align-items: center;
+
+  justify-content: flex-start;
+
+  width: 75px;
+
+  height: 20px;
+
+  font-size: 12px;
+
+  color: #111;
+
+  line-height: 1;
+}
+
+
+/* Legend dot */
+
+.baccarat-legend-dot {
+  width: 12px;
+  height: 12px;
+
+  min-width: 12px;
+
+  border-radius: 50%;
+
+  display: inline-block;
+
+  margin-right: 5px;
+}
+
+
+/* Player */
+
+.player-dot {
+  background-color: #005BAC;
+}
+
+
+/* Banker */
+
+.banker-dot {
+  background-color: #B5212A;
+}
+
+
+/* Tie */
+
+.tie-dot {
+  background-color: #2E9649;
+}
+
+
+/* =========================================================
+   PIE CHART
+========================================================= */
+
+.baccarat-pie-chart {
+  width: 100%;
+
+  display: flex;
+
+  justify-content: center;
+
+  align-items: center;
+
+  margin-top: 5px;
+
+  box-sizing: border-box;
+}
+
+
+
+@media (max-width: 767px) {
+
+  .odds-grid .baccarat-other-odd-box-container {
+    height:30px
+  }
+
+  .baccarat-main-odds {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0;
+    width: 100%;
+    box-sizing: border-box;
+  }
+
+
+  /* =====================================================
+     FIRST + LAST BOX
+     56px x 60px
+  ===================================================== */
+
+  .baccarat-main-odds
+  .baccarat-other-odd-box-container:nth-child(1),
+  .baccarat-main-odds
+  .baccarat-other-odd-box-container:nth-child(5) {
+
+    width: 56px !important;
+    min-width: 56px !important;
+    max-width: 56px !important;
+
+    height: 60px !important;
+    min-height: 60px !important;
+    max-height: 60px !important;
+
+    flex: 0 0 56px !important;
+
+    overflow: hidden !important;
+    box-sizing: border-box;
+  }
+
+
+  /* Actual box must stay inside 56x60 */
+  .baccarat-main-odds
+  .baccarat-other-odd-box-container:nth-child(1)
+  .box-baccarat,
+
+  .baccarat-main-odds
+  .baccarat-other-odd-box-container:nth-child(5)
+  .box-baccarat {
+
+    width: 56px !important;
+    min-width: 56px !important;
+    max-width: 56px !important;
+
+    height: 60px !important;
+    min-height: 60px !important;
+    max-height: 60px !important;
+
+    padding: 0 !important;
+    margin: 0 !important;
+
+    overflow: hidden !important;
+
+    box-sizing: border-box;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+
+
+  /* =====================================================
+     FIRST/LAST BOX TEXT
+  ===================================================== */
+
+  .baccarat-main-odds
+  .baccarat-other-odd-box-container:nth-child(1)
+  .box-baccarat-player,
+
+  .baccarat-main-odds
+  .baccarat-other-odd-box-container:nth-child(5)
+  .box-baccarat-player {
+
+    width: 100% !important;
+    max-width: 100% !important;
+
+    min-width: 0 !important;
+
+    padding: 0 3px !important;
+    margin: 0 !important;
+
+    box-sizing: border-box;
+
+    display: flex !important;
+    flex-direction: column !important;
+
+    align-items: center !important;
+    justify-content: center !important;
+
+    text-align: center !important;
+
+    overflow: hidden !important;
+  }
+
+
+  /* Player Pair / Banker Pair */
+  .baccarat-main-odds
+  .baccarat-other-odd-box-container:nth-child(1)
+  .box-baccarat-player span,
+
+  .baccarat-main-odds
+  .baccarat-other-odd-box-container:nth-child(5)
+  .box-baccarat-player span {
+
+    display: block;
+
+    width: 100%;
+
+    max-width: 100%;
+
+    text-align: center;
+
+    white-space: normal !important;
+
+    overflow: hidden;
+
+    text-overflow: ellipsis;
+
+    font-size: 10px !important;
+
+    line-height: 1.1 !important;
+
+    word-break: break-word;
+    text-transform: uppercase;
+  }
+
+
+  /* =====================================================
+     LOCK ICON - KEEP INSIDE FIRST/LAST BOX
+  ===================================================== */
+
+  .baccarat-main-odds
+  .baccarat-other-odd-box-container:nth-child(1)
+  .bet-lock,
+
+  .baccarat-main-odds
+  .baccarat-other-odd-box-container:nth-child(5)
+  .bet-lock {
+
+    position: absolute !important;
+
+    inset: 0 !important;
+
+    width: 100% !important;
+    height: 100% !important;
+
+    max-width: 100% !important;
+    max-height: 100% !important;
+
+    margin: 0 !important;
+    padding: 0 !important;
+
+    display: flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+
+    overflow: hidden !important;
+
+    box-sizing: border-box;
+
+    z-index: 20;
+  }
+
+
+  /* Lock image itself */
+  .baccarat-main-odds
+  .baccarat-other-odd-box-container:nth-child(1)
+  .bet-lock .lock-img,
+
+  .baccarat-main-odds
+  .baccarat-other-odd-box-container:nth-child(5)
+  .bet-lock .lock-img {
+
+    width: 16px !important;
+    height: 16px !important;
+
+    max-width: 16px !important;
+    max-height: 16px !important;
+
+    margin: 0 !important;
+
+    object-fit: contain;
+
+    flex-shrink: 0;
+  }
+
+
+  /* =====================================================
+     MIDDLE 3 BOXES
+  ===================================================== */
+
+  .baccarat-main-odds
+  .baccarat-other-odd-box-container:nth-child(2),
+
+  .baccarat-main-odds
+  .baccarat-other-odd-box-container:nth-child(3),
+
+  .baccarat-main-odds
+  .baccarat-other-odd-box-container:nth-child(4) {
+
+    width: 133px !important;
+    min-width: 133px !important;
+    max-width: 133px !important;
+
+    height: 90px !important;
+
+    flex: 0 0 130px !important;
+
+    box-sizing: border-box;
+  }
+
+
+  /* =====================================================
+     TIE = 90 x 90
+  ===================================================== */
+
+  .baccarat-main-odds
+  .baccarat-other-odd-box-container:nth-child(3) {
+
+    width: 90px !important;
+    min-width: 90px !important;
+    max-width: 90px !important;
+
+    height: 90px !important;
+
+    flex: 0 0 90px !important;
+  }
+
+
+  .baccarat-main-odds
+  .baccarat-other-odd-box-container:nth-child(3)
+  .box-baccarat {
+
+    width: 90px !important;
+    min-width: 90px !important;
+    max-width: 90px !important;
+
+    height: 90px !important;
+
+    box-sizing: border-box;
+  }
+
+
+  /* =====================================================
+     PLAYER / BANKER BOX
+  ===================================================== */
+
+  .baccarat-main-odds
+  .baccarat-other-odd-box-container:nth-child(2)
+  .box-baccarat,
+
+  .baccarat-main-odds
+  .baccarat-other-odd-box-container:nth-child(4)
+  .box-baccarat {
+
+    width: 100% !important;
+    height: 90px !important;
+
+    box-sizing: border-box;
+
+    overflow: hidden !important;
+  }
+
+
+  /* =====================================================
+     GENERAL MOBILE BOX
+  ===================================================== */
+
+  .baccarat-main-odds
+  .baccarat-other-odd-box-container
+  .box-baccarat {
+
+    box-sizing: border-box;
+
+    overflow: hidden;
+  }
+
+
+  /* Keep cards inside */
+  .baccarat-main-odds .baccarat-cards {
+
+    max-width: 100%;
+
+    overflow: hidden;
+
+    display: flex;
+
+    justify-content: center;
+
+    align-items: center;
+  }
+
+  .box-baccarat-player {
+    font-size: 10px !important;
+  }
+ .box-baccarat img{
+  height: 30px !important;
+ }
+  .baccarat-main-odds>.baccarat-other-odd-box-container:first-child{
+    margin-right: 0px;
+  }
+}
+
+@media (max-width: 767px) {
+
+  /* ================================
+     MOBILE STATISTICS
+  ================================= */
+
+  .baccarat-graph {
+    width: 100% !important;
+    height: auto !important;
+    margin: 0 !important;
+    padding: 0 !important;
+  }
+
+  .baccarat-graph .pie-chart-section {
+    width: 100% !important;
+    height: 125px !important;
+
+    margin: 0 !important;
+    padding: 0 !important;
+
+    display: grid !important;
+    grid-template-columns: 70% 30% !important;
+    grid-template-rows: 18px 105px !important;
+
+    box-sizing: border-box;
+  }
+
+  /* STATISTICS */
+  .baccarat-graph .pie-chart-section h4 {
+    grid-column: 1 / -1 !important;
+    grid-row: 1 !important;
+
+    margin: 0 !important;
+    padding: 0 !important;
+
+    text-align: left !important;
+
+    font-size: 9px !important;
+    line-height: 18px !important;
+  }
+
+  /* ================================
+     BIGGER PIE CHART - MOBILE ONLY
+  ================================= */
+
+  .baccarat-pie-chart {
+    grid-column: 1 !important;
+    grid-row: 2 !important;
+
+    width: 100% !important;
+    height: 105px !important;
+
+    display: flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+
+    margin: 0 !important;
+    padding: 0 !important;
+  }
+
+  /*
+    Google Chart wrapper
+  */
+  .baccarat-pie-chart > div {
+    width: 100% !important;
+    height: 105px !important;
+  }
+
+  /*
+    Google Chart SVG
+  */
+  .baccarat-pie-chart svg {
+    width: 100% !important;
+    height: 105px !important;
+  }
+
+  /* ================================
+     LEGEND
+  ================================= */
+
+  .baccarat-chart-legend {
+    grid-column: 2 !important;
+    grid-row: 2 !important;
+
+    width: 100% !important;
+    height: 105px !important;
+
+    display: flex !important;
+    flex-direction: column !important;
+
+    align-items: flex-start !important;
+    justify-content: center !important;
+
+    gap: 4px !important;
+
+    margin: 0 !important;
+    padding: 0 !important;
+  }
+
+  .baccarat-legend-item {
+    display: flex !important;
+    align-items: center !important;
+
+    gap: 4px !important;
+
+    font-size: 8px !important;
+    line-height: 10px !important;
+
+    margin: 0 !important;
+    padding: 0 !important;
+
+    white-space: nowrap !important;
+  }
+
+  .baccarat-legend-dot {
+    width: 7px !important;
+    height: 7px !important;
+
+    min-width: 7px !important;
+    min-height: 7px !important;
+
+    border-radius: 50% !important;
+  }
+}
+
+@media (max-width: 767px) {
+
+  .odds-grid {
+    height: 30px !important;
+    min-height: 30px !important;
+  }
+
+  .odds-grid .baccarat-other-odd-box-container {
+    height: 30px !important;
+    min-height: 30px !important;
+  }
+
+  .odds-grid .box-baccarat {
+    height: 30px !important;
+    min-height: 30px !important;
+  }
+
+  .odds-grid .box-baccarat-player {
+    min-height: 30px !important;
+
+    font-size: 12px !important;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-wrap: wrap;
+    text-transform: uppercase;
+    /* flex-direction: column; */
+  }
+  .odds-grid .box-baccarat-player.baccarat2 {
+    flex-direction: column !important;
+}
+
+}
+
+@media (max-width: 767px) {
+
+  /* ================================
+     MOBILE STATISTICS
+  ================================= */
+
+  .baccarat-graph {
+    width: 100% !important;
+    height: auto !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    overflow: visible !important;
+  }
+
+  .baccarat-graph .pie-chart-section {
+    width: 100% !important;
+    height: auto !important;               /* ← important: no fixed height */
+    min-height: 0;
+    margin: 0 !important;
+    padding: 4px 0 12px 0 !important;      /* bottom padding so chart is not cut */
+
+    display: flex !important;              /* switch to flex for simplicity */
+    flex-direction: column !important;
+    align-items: stretch !important;
+
+    box-sizing: border-box;
+    overflow: visible !important;
+  }
+
+  /* Title on mobile */
+  .baccarat-graph .pie-chart-section .stats-toggle-title {
+    width: 100%;
+    justify-content: flex-start !important;
+    padding-left: 4px;
+    font-size: 11px !important;
+    margin-bottom: 6px !important;
+  }
+
+  /* When chart is visible – layout like before */
+  .baccarat-graph .pie-chart-section .baccarat-chart-legend,
+  .baccarat-graph .pie-chart-section .baccarat-pie-chart {
+    /* we keep the side-by-side layout with grid only when open */
+  }
+
+  /* Use grid only for the content area when open */
+  .baccarat-graph .pie-chart-section:has(.baccarat-pie-chart) {
+    display: grid !important;
+    grid-template-columns: 70% 30% !important;
+    grid-template-rows: auto 150px !important;   /* title auto + chart 150px */
+  }
+
+  .baccarat-graph .pie-chart-section .stats-toggle-title {
+    grid-column: 1 / -1 !important;
+    grid-row: 1 !important;
+  }
+
+  .baccarat-pie-chart {
+    grid-column: 1 !important;
+    grid-row: 2 !important;
+
+    width: 100% !important;
+    height: 150px !important;              /* bigger chart */
+
+    display: flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+
+    margin: 0 !important;
+    padding: 0 !important;
+    overflow: visible !important;
+  }
+
+  .baccarat-pie-chart > div {
+    width: 100% !important;
+    height: 150px !important;
+  }
+
+  .baccarat-pie-chart svg {
+    width: 100% !important;
+    height: 150px !important;
+    overflow: visible !important;
+  }
+
+  .baccarat-chart-legend {
+    grid-column: 2 !important;
+    grid-row: 2 !important;
+
+    width: 100% !important;
+    height: 150px !important;
+
+    display: flex !important;
+    flex-direction: column !important;
+    align-items: flex-start !important;
+    justify-content: center !important;
+    gap: 6px !important;
+
+    margin: 0 !important;
+    padding: 0 0 0 4px !important;
+  }
+
+  .baccarat-legend-item {
+    font-size: 9px !important;
+    line-height: 12px !important;
+    gap: 5px !important;
+  }
+
+  .baccarat-legend-dot {
+    width: 8px !important;
+    height: 8px !important;
+    min-width: 8px !important;
+    min-height: 8px !important;
+  }
+}
+
+/* =========================================================
+   WHEN STATS ARE HIDDEN → COLLAPSE COMPLETELY
+========================================================= */
+
+/* Default (desktop + mobile) */
+.baccarat-graph .pie-chart-section {
+  height: auto !important;
+  min-height: 0 !important;
+  padding-bottom: 0 !important;
+}
+
+/* Mobile specific */
+@media (max-width: 767px) {
+
+  .baccarat-graph {
+    height: auto !important;
+    min-height: 0 !important;
+    padding: 0 !important;
+    margin: 0 !important;
+  }
+
+  .baccarat-graph .pie-chart-section {
+    height: auto !important;
+    min-height: 0 !important;
+    padding: 4px 0 0 0 !important;   /* only top padding when closed */
+    margin: 0 !important;
+  }
+
+  /* When chart is hidden, title should take almost no extra space */
+  .baccarat-graph .pie-chart-section .stats-toggle-title {
+    margin-bottom: 0 !important;
+    padding-bottom: 2px !important;
+  }
+
+  /* Important: remove the fixed grid row height when chart is not present */
+  .baccarat-graph .pie-chart-section:not(:has(.baccarat-pie-chart)) {
+    display: block !important;          /* cancel the grid */
+    grid-template-rows: none !important;
+    height: auto !important;
+    min-height: 0 !important;
+  }
+
+
+  .baccarat-main-odds .baccarat-other-odd-box-container:nth-child(1) .box-baccarat .box-baccarat-player span{
+    margin-left: 8px;
+  }
+}
+
+
+
+
+@media (max-width: 400px) {
+
+  /* Player Pair and Banker Pair: 56px to 51px */
+  .baccarat-main-odds
+  .baccarat-other-odd-box-container:nth-child(1),
+  .baccarat-main-odds
+  .baccarat-other-odd-box-container:nth-child(5) {
+    width: 51px !important;
+    min-width: 51px !important;
+    max-width: 51px !important;
+    flex: 0 0 51px !important;
+  }
+
+  .baccarat-main-odds
+  .baccarat-other-odd-box-container:nth-child(1) .box-baccarat,
+  .baccarat-main-odds
+  .baccarat-other-odd-box-container:nth-child(5) .box-baccarat {
+    width: 51px !important;
+    min-width: 51px !important;
+    max-width: 51px !important;
+  }
+
+  /* Player and Banker: 133px to 123px */
+  .baccarat-main-odds
+  .baccarat-other-odd-box-container:nth-child(2),
+  .baccarat-main-odds
+  .baccarat-other-odd-box-container:nth-child(4) {
+    width: 123px !important;
+    min-width: 123px !important;
+    max-width: 123px !important;
+    flex: 0 0 123px !important;
+  }
+
+  .baccarat-main-odds
+  .baccarat-other-odd-box-container:nth-child(2) .box-baccarat,
+  .baccarat-main-odds
+  .baccarat-other-odd-box-container:nth-child(4) .box-baccarat {
+    width: 100% !important;
+  }
+
+  /* Keep Tie unchanged at 90px */
+  .baccarat-main-odds
+  .baccarat-other-odd-box-container:nth-child(3),
+  .baccarat-main-odds
+  .baccarat-other-odd-box-container:nth-child(3) .box-baccarat {
+    width: 90px !important;
+    min-width: 90px !important;
+    max-width: 90px !important;
+  }
+
+  /* Remove extra text spacing */
+  .baccarat-main-odds
+  .baccarat-other-odd-box-container
+  .box-baccarat-player span {
+    margin-left: 0 !important;
+  }
+
+  /* Text should not be cropped */
+  .baccarat-main-odds .box-baccarat-player {
+    max-width: 100% !important;
+    box-sizing: border-box !important;
+    white-space: normal !important;
+    overflow: visible !important;
+    text-overflow: unset !important;
+    overflow-wrap: break-word !important;
+  }
+}
+
+
+
+@media (max-width:400px){
+      .box-baccarat img{
+        height: 20px !important;
+      }
+}
+
+/* =========================================
+   BACCARAT TOP BOXES - 360px
+========================================= */
+
+
+
+
+
+@media (max-width: 400px) {
+
+  /* ONLY TOP FOUR BACCARAT BOXES */
+  .odds-grid .box-baccarat-player.baccarat {
+    width: 100% !important;
+    display: flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    text-align: center !important;
+    gap: 2px !important;
+    padding: 0 !important;
+    box-sizing: border-box !important;
+  }
+
+  /* ACTIVE - Two lines */
+  .odds-grid .box-baccarat:not(.baccarat-suspended) {
+    height: 48px !important;
+    min-height: 48px !important;
+    padding: 4px 2px !important;
+    box-sizing: border-box !important;
+  }
+
+  .odds-grid .box-baccarat:not(.baccarat-suspended)
+  .box-baccarat-player.baccarat {
+    height: 100% !important;
+    flex-direction: column !important;
+    gap: 3px !important;
+  }
+
+  .odds-grid .box-baccarat-player.baccarat
+  .baccarat-bet-name,
+  .odds-grid .box-baccarat-player.baccarat
+  .baccarat-bet-odds {
+    display: block !important;
+    width: 100% !important;
+    font-size: 12px !important;
+    line-height: 12px !important;
+    white-space: nowrap !important;
+    text-align: center !important;
+  }
+
+  /* SUSPENDED - Single line */
+  .odds-grid .box-baccarat.baccarat-suspended {
+    height: 34px !important;
+    min-height: 34px !important;
+    padding: 2px !important;
+    box-sizing: border-box !important;
+  }
+
+  .odds-grid .box-baccarat.baccarat-suspended
+  .box-baccarat-player.baccarat {
+    height: 100% !important;
+    flex-direction: row !important;
+    gap: 2px !important;
+    white-space: nowrap !important;
+  }
+
+  .odds-grid .box-baccarat.baccarat-suspended
+  .baccarat-bet-name,
+  .odds-grid .box-baccarat.baccarat-suspended
+  .baccarat-bet-odds {
+    display: inline !important;
+    width: auto !important;
+    font-size: 10px !important;
+    line-height: 10px !important;
+    white-space: nowrap !important;
+  }
+
+}
+
+
+
+
+@media (max-width: 700px) {
+
+  /* Same gap between Player Pair and Player */
+  .baccarat-main-odds >
+  .baccarat-other-odd-box-container:first-child {
+    margin-right: 2px !important;
+  }
+
+}
+
+
+/* =========================================
+   ONLY BACCARAT 2
+   Mobile: 401px to 767px
+   Two-line layout
+========================================= */
+
+@media (min-width: 401px) and (max-width: 767px) {
+
+  .odds-grid .box-baccarat-player.baccarat2 {
+    display: flex !important;
+    flex-direction: column !important;
+    align-items: center !important;
+    justify-content: center !important;
+    width: 100% !important;
+    height: 100% !important;
+  }
+
+  .odds-grid .box-baccarat-player.baccarat2 > span {
+    display: block !important;
+    width: 53px !important;
+    max-width: 100% !important;
+
+    white-space: normal !important;
+    word-break: normal !important;
+    overflow-wrap: normal !important;
+
+    text-align: center !important;
+    font-size: 10px !important;
+    line-height: 12px !important;
+  }
+
+  .odds-grid .box-baccarat:has(.box-baccarat-player.baccarat2) {
+    height: 48px !important;
+    min-height: 48px !important;
+    padding: 3px 2px !important;
+  }
+}

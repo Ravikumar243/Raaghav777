@@ -1,0 +1,1498 @@
+/* =========================================================
+   NOTE NUMBER - NEW DIV LAYOUT
+========================================================= */
+
+.note-number {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+
+    background: var(--app-casino-mogambo-bg);
+    color: var(--announcement-text);
+
+    padding: 5px;
+
+    box-sizing: border-box;
+}
+
+
+/* =========================================================
+   TOP 3 COLUMN SECTION
+
+   ODD/EVENT | BLACK/RED | LOW/HIGH
+========================================================= */
+
+.note-number-top {
+    width: 100%;
+
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+
+    gap: 10px;
+
+    box-sizing: border-box;
+}
+
+
+/* Each column */
+
+.note-market-column {
+    min-width: 0;
+
+    display: flex;
+    flex-direction: column;
+
+    gap: 8px;
+}
+
+
+/* =========================================================
+   INDIVIDUAL MARKET
+========================================================= */
+
+.note-market-column .casino-odd-box-container-not-num {
+
+    width: 100% !important;
+
+    margin: 0 !important;
+
+    padding: 0 !important;
+
+    display: flex;
+    flex-direction: column;
+
+    box-sizing: border-box;
+}
+
+
+/* =========================================================
+   MARKET TITLE + CARDS
+========================================================= */
+
+.note-market-column .casino-nation-name {
+
+    width: 100%;
+
+    min-height: 48px;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    flex-wrap: wrap;
+    color: var(--app-game-bet-text);
+    gap: 3px;
+
+    margin: 0 0 4px !important;
+
+    box-sizing: border-box;
+}
+
+
+/* Title */
+
+.note-market-column .casino-nation-name>span {
+
+    color: var(--announcement-text);
+
+    font-size: 13px;
+
+    font-weight: 700;
+
+    white-space: nowrap;
+}
+
+
+/* Cards */
+
+.note-market-column .casino-nation-name img {
+
+    width: 32px !important;
+
+    height: 45px !important;
+
+    object-fit: contain;
+
+    margin: 0 !important;
+
+    flex: 0 0 auto;
+}
+
+.note-market-column .casino-nation-name .casino-nation-color-card img {
+    height: 30px !important;
+    width: 30px !important;
+    max-width: 30px !important;
+    min-width: 30px !important;
+}
+
+
+/* =========================================================
+   BACK / LAY BOXES
+========================================================= */
+
+.note-market-column .casino-odd-box-container-not-num .casino-odds-box {
+
+    width: calc(50% - 4px) !important;
+
+    min-height: 40px;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    position: relative;
+
+    box-sizing: border-box;
+
+    font-size: 14px;
+
+    font-weight: 700;
+
+    border-radius: 0 !important;
+
+    overflow: hidden;
+}
+
+
+/* Container for odds */
+
+.note-market-column .casino-odd-box-container-not-num {
+
+    display: flex !important;
+
+    flex-direction: row !important;
+
+    flex-wrap: wrap !important;
+
+    justify-content: space-between !important;
+
+    align-items: center;
+
+    gap: 5px;
+}
+
+
+/* =========================================================
+   SUSPENDED
+========================================================= */
+
+.note-market-locked {
+    position: relative !important;
+
+    overflow: hidden !important;
+
+    cursor: not-allowed !important;
+}
+
+
+.note-suspended-overlay {
+
+    position: absolute !important;
+
+    inset: 0 !important;
+
+    width: 100% !important;
+
+    height: 100% !important;
+
+    background: var(--app-lucky-suspended-box-bg) !important;
+
+    display: flex !important;
+
+    align-items: center !important;
+
+    justify-content: center !important;
+
+    z-index: 20 !important;
+
+    pointer-events: none !important;
+}
+
+
+.note-suspended-overlay .lock-img {
+
+    position: absolute !important;
+
+    top: 50% !important;
+
+    left: 50% !important;
+
+    transform: translate(-50%, -50%) !important;
+
+    width: 24px !important;
+
+    height: 24px !important;
+
+    display: block !important;
+
+    z-index: 30 !important;
+
+    pointer-events: none !important;
+
+    filter: var(--app-poison-lock-filter) !important;
+}
+
+
+/* =========================================================
+   PROFIT / LOSS
+========================================================= */
+
+.note-market-column .casino-nation-book {
+
+    /* position: absolute !important;
+
+    left: 50%; */
+
+    bottom: 2px;
+
+    transform: translateX(-50%);
+
+    z-index: 35;
+
+    font-size: 11px;
+}
+
+
+/* =========================================================
+   BACCARAT SECTION
+========================================================= */
+
+.note-baccarat-section {
+
+    width: 100%;
+
+    display: grid;
+
+    grid-template-columns: 1fr 2fr;
+
+    gap: 12px;
+
+    box-sizing: border-box;
+}
+
+
+/* =========================================================
+   BACCARAT LEFT
+========================================================= */
+
+.note-baccarat-left {
+
+    width: 100%;
+
+    display: flex;
+
+    flex-direction: column;
+
+    gap: 12px;
+
+    min-width: 0;
+}
+
+
+.note-baccarat-market {
+
+    width: 100%;
+
+    display: flex;
+
+    flex-direction: column;
+
+    gap: 6px;
+
+    box-sizing: border-box;
+}
+
+
+/* Baccarat title */
+
+.note-baccarat-title {
+
+    width: 100%;
+
+    padding: 0 10px;
+
+    color: var(--app-game-bet-text);
+
+    font-size: 14px;
+
+    line-height: 1.3;
+
+    box-sizing: border-box;
+}
+
+
+.note-baccarat-title span {
+
+    color: #ffc400;
+    font-weight: 300;
+    /* margin-left: 3px; */
+}
+
+
+/* Baccarat odds */
+
+.note-baccarat-odds {
+
+    width: 100%;
+
+    height: 40px;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    position: relative;
+
+    border: 2px solid #72bbef;
+
+    background: rgba(114, 187, 239, 0.12);
+
+    color: var(--app-game-bet-text);
+
+    font-size: 18px;
+
+    font-weight: 700;
+
+    cursor: pointer;
+
+    overflow: hidden;
+
+    box-sizing: border-box;
+}
+
+
+/* =========================================================
+   CARD GRID RIGHT
+========================================================= */
+
+.note-card-grid {
+
+    width: 100%;
+
+    display: grid;
+
+    grid-template-columns:
+        repeat(5, minmax(60px, 1fr));
+
+    column-gap: 12px;
+
+    row-gap: 10px;
+
+    align-items: start;
+
+    box-sizing: border-box;
+}
+
+
+/* Individual card */
+
+.note-card-item {
+
+    width: 100%;
+
+    min-width: 0;
+
+    display: flex;
+
+    flex-direction: column;
+
+    align-items: center;
+
+    box-sizing: border-box;
+}
+
+
+/* Card odd */
+
+.note-card-odd {
+
+    width: 100%;
+
+    height: 25px;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    color: var(--app-game-bet-text);
+
+    font-size: 14px;
+
+    font-weight: 600;
+}
+
+
+/* Card image wrapper */
+
+.note-card-image {
+
+    width: 60px;
+
+    height: 84px;
+
+    position: relative;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    cursor: pointer;
+
+    overflow: hidden;
+}
+
+
+/* Card */
+
+.note-card-image img {
+
+    width: 60px !important;
+
+    height: 84px !important;
+
+    object-fit: contain;
+
+    display: block;
+}
+
+
+/* Card book */
+
+.note-card-book {
+
+    min-height: 16px;
+
+    font-size: 11px;
+
+    text-align: center;
+}
+
+
+/* =========================================================
+   DESKTOP
+========================================================= */
+
+@media (min-width: 1200px) {
+
+    .note-number {
+        padding: 8px;
+    }
+
+    .note-number-top {
+        gap: 15px;
+    }
+
+    .note-card-grid {
+        grid-template-columns:
+            repeat(5, minmax(65px, 1fr));
+
+        column-gap: 15px;
+    }
+
+    .note-card-image {
+        width: 40px;
+        height: 56px;
+    }
+
+    .note-card-image img {
+        width: 40px !important;
+        height: 56px !important;
+    }
+
+    .note-market-column .casino-nation-name img {
+        width: 20px !important;
+        height: 30px !important;
+    }
+}
+
+
+/* =========================================================
+   TABLET
+========================================================= */
+
+@media (max-width: 992px) {
+
+    .note-number-top {
+        gap: 6px;
+    }
+
+    .note-market-column .casino-nation-name>span {
+        font-size: 14px;
+    }
+
+    .note-market-column .casino-nation-name img {
+        width: 28px !important;
+        height: 40px !important;
+    }
+
+    .note-market-column .casino-odds-box {
+        min-height: 50px;
+        font-size: 14px;
+    }
+
+    .note-baccarat-section {
+        grid-template-columns: 1fr 2fr;
+        gap: 8px;
+    }
+
+    .note-card-grid {
+        column-gap: 6px;
+    }
+
+    .note-card-image,
+    .note-card-image img {
+        width: 50px !important;
+        height: 70px !important;
+    }
+}
+
+.casino-nation-card {
+    display: flex;
+    gap: 4px;
+}
+
+.casino-nation-color-card {
+    display: flex;
+    gap: 4px;
+}
+
+@media (max-width: 768px) {
+
+    /* Main wrapper */
+    .note-number {
+        width: 100%;
+        padding: 2px !important;
+        gap: 5px !important;
+        box-sizing: border-box;
+    }
+
+    /* =====================================================
+       TOP MARKETS
+       Mobile order:
+       Odd
+       Even
+       Black
+       Red
+       Low
+       High
+    ===================================================== */
+
+    .note-number-top {
+        width: 100% !important;
+
+        /* IMPORTANT: one column on mobile */
+        display: flex !important;
+        flex-direction: column !important;
+
+        gap: 3px !important;
+        margin: 0 !important;
+        padding: 0 !important;
+    }
+
+    /* Remove 3-column desktop structure */
+    .note-market-column {
+        width: 100% !important;
+        min-width: 0 !important;
+
+        display: flex !important;
+        flex-direction: column !important;
+
+        gap: 3px !important;
+        margin: 0 !important;
+        padding: 0 !important;
+    }
+
+    /* Each market becomes:
+       --------------------------------
+       | TITLE/CARDS | BACK | LAY     |
+       --------------------------------
+    */
+
+    .note-market-column .casino-odd-box-container-not-num {
+
+        width: 100% !important;
+
+        display: grid !important;
+
+        /*
+           Left = title/cards
+           Middle = Back
+           Right = Lay
+        */
+        grid-template-columns:
+            1fr 0.5fr 0.5fr !important;
+
+        flex-direction: unset !important;
+        flex-wrap: unset !important;
+
+        gap: 3px !important;
+
+        align-items: stretch !important;
+
+        margin: 0 !important;
+        padding: 0 !important;
+
+        min-height: 0 !important;
+        box-sizing: border-box;
+    }
+
+
+    /* =====================================================
+       MARKET TITLE + CARDS
+    ===================================================== */
+
+    .note-market-column .casino-nation-name {
+
+        width: 100% !important;
+
+        min-height: 36px !important;
+        height: 36px !important;
+
+        margin: 0 !important;
+        padding: 0 2px !important;
+
+        display: flex !important;
+        justify-content: space-between !important;
+
+        flex-wrap: nowrap !important;
+
+        gap: 2px !important;
+
+        overflow: hidden !important;
+
+        box-sizing: border-box;
+        background-color: var(--app-teenpatti-input-bg);
+    }
+
+
+    /* Market title */
+
+    .note-market-column .casino-nation-name>span {
+
+        flex: 0 0 auto !important;
+
+        margin: 0 2px 0 0 !important;
+
+        font-size: 10px !important;
+
+        line-height: 1 !important;
+
+        white-space: nowrap !important;
+
+        overflow: hidden !important;
+    }
+
+
+    /* Small cards beside title */
+
+    .note-market-column .casino-nation-name img {
+
+        width: 10px !important;
+        height: 15px !important;
+
+        min-width: 10px !important;
+        max-width: 15px !important;
+
+        object-fit: contain !important;
+
+        margin: 0 !important;
+
+        flex: 0 0 auto !important;
+    }
+
+    .note-market-column .casino-nation-name .casino-nation-color-card img {
+        min-width: 25px !important;
+        max-width: 25px !important;
+        width: 25px !important;
+        height: 25px !important;
+    }
+
+
+    /* =====================================================
+       BACK / LAY
+    ===================================================== */
+
+    .note-market-column .casino-odds-box {
+
+        width: 100% !important;
+
+        min-width: 0 !important;
+
+        min-height: 36px !important;
+        height: 36px !important;
+
+        margin: 0 !important;
+
+        display: flex !important;
+
+        align-items: center !important;
+        justify-content: center !important;
+
+        font-size: 10px !important;
+        font-weight: 700 !important;
+
+        border-width: 2px !important;
+
+        box-sizing: border-box !important;
+    }
+
+
+    /* =====================================================
+       PROFIT / LOSS
+    ===================================================== */
+
+    .note-market-column .casino-nation-book {
+
+        bottom: 1px !important;
+
+        font-size: 8px !important;
+
+        line-height: 1 !important;
+    }
+
+
+    /* =====================================================
+       SUIT ICONS - BLACK / RED
+    ===================================================== */
+
+    .note-market-column .casino-nation-name:has(img[src*="spade"]),
+    .note-market-column .casino-nation-name:has(img[src*="heart"]) {
+
+        gap: 3px !important;
+    }
+
+
+    /* =====================================================
+       BACCARAT
+    ===================================================== */
+
+    .note-baccarat-section {
+
+        width: 100% !important;
+
+        display: flex !important;
+
+        flex-direction: column !important;
+
+        gap: 5px !important;
+
+        margin: 0 !important;
+        padding: 0 !important;
+    }
+
+
+    /* Baccarat 1 + Baccarat 2 side by side */
+
+    .note-baccarat-left {
+
+        width: 100% !important;
+
+        display: grid !important;
+
+        grid-template-columns: 1fr 1fr !important;
+
+        gap: 4px !important;
+
+        flex-direction: unset !important;
+    }
+
+
+    .note-baccarat-market {
+
+        width: 100% !important;
+
+        min-width: 0 !important;
+
+        gap: 3px !important;
+
+        margin: 0 !important;
+    }
+
+
+    /* Baccarat titles */
+
+    .note-baccarat-title {
+
+        width: 100% !important;
+
+        padding: 0 !important;
+
+        text-align: center !important;
+
+        font-size: 12px !important;
+
+        line-height: 2.0 !important;
+
+        white-space: normal !important;
+    }
+
+
+    .note-baccarat-title b {
+
+        display: block !important;
+    }
+
+
+    .note-baccarat-title span {
+
+        display: block !important;
+
+        margin: 1px 0 0 !important;
+
+        font-size: 12px !important;
+
+        color: #ffc400 !important;
+    }
+
+
+    /* Baccarat locked boxes */
+
+    .note-baccarat-odds {
+
+        width: 100% !important;
+
+        height: 38px !important;
+        min-height: 38px !important;
+
+        font-size: 11px !important;
+
+        border-width: 2px !important;
+
+        box-sizing: border-box !important;
+    }
+
+
+    /* =====================================================
+       CARD GRID
+       Full width BELOW Baccarat boxes
+    ===================================================== */
+
+    .note-card-grid {
+
+        width: 100% !important;
+
+        display: grid !important;
+
+        grid-template-columns:
+            repeat(5, minmax(0, 1fr)) !important;
+
+        column-gap: 3px !important;
+        row-gap: 3px !important;
+
+        margin: 0 !important;
+        padding: 0 4px !important;
+
+        box-sizing: border-box !important;
+    }
+
+
+    /* Individual card */
+
+    .note-card-item {
+
+        width: 100% !important;
+
+        min-width: 0 !important;
+
+        display: flex !important;
+
+        flex-direction: column !important;
+
+        align-items: center !important;
+        margin: 4px 0;
+    }
+
+
+    /* Card odd number */
+
+    .note-card-odd {
+
+        width: 100% !important;
+
+        height: 15px !important;
+
+        font-size: 12px !important;
+
+        line-height: 20px !important;
+    }
+
+
+    /* Card image */
+
+    .note-card-image {
+
+        width: 34px !important;
+        height: 48px !important;
+
+        max-width: 100% !important;
+
+        position: relative !important;
+
+        display: flex !important;
+
+        align-items: center !important;
+        justify-content: center !important;
+    }
+
+
+    .note-card-image img {
+
+        width: 34px !important;
+        height: 48px !important;
+
+        object-fit: contain !important;
+
+        display: block !important;
+    }
+
+
+    /* Card profit/loss */
+
+    .note-card-book {
+
+        min-height: 13px !important;
+
+        height: 13px !important;
+
+        font-size: 7px !important;
+
+        line-height: 13px !important;
+
+        text-align: center !important;
+    }
+}
+
+
+
+
+@media (max-width: 768px) {
+
+    .note-market-column .casino-odd-box-container-not-num {
+
+        width: 100% !important;
+
+        display: grid !important;
+
+        /* EXACTLY LIKE SECOND IMAGE */
+        grid-template-columns:
+            2fr 1fr 1fr !important;
+
+        gap: 3px !important;
+
+        align-items: stretch !important;
+
+        margin: 0 !important;
+        padding: 0 !important;
+
+        box-sizing: border-box !important;
+    }
+
+
+
+
+    /* Small cards */
+
+    .note-market-column .casino-nation-name img {
+
+        width: 10px !important;
+        height: 15px !important;
+
+        min-width: 10px !important;
+        max-width: 10px !important;
+
+        object-fit: contain !important;
+
+        margin: 0 !important;
+
+        flex: 0 0 auto !important;
+    }
+
+
+    /* =====================================================
+       BLUE BACK BOX
+    ===================================================== */
+
+    .note-market-column .casino-odd-box-container-not-num .casino-odds-box.back {
+
+        grid-column: 2 !important;
+
+        width: 100% !important;
+
+        height: 36px !important;
+        min-height: 36px !important;
+
+        margin: 0 !important;
+
+        display: flex !important;
+
+        align-items: center !important;
+        justify-content: center !important;
+
+        font-size: 10px !important;
+
+        box-sizing: border-box !important;
+    }
+
+
+    /* =====================================================
+       PINK LAY BOX
+    ===================================================== */
+
+    .note-market-column .casino-odd-box-container-not-num .casino-odds-box.lay {
+
+        grid-column: 3 !important;
+
+        width: 100% !important;
+
+        height: 36px !important;
+        min-height: 36px !important;
+
+        margin: 0 !important;
+
+        display: flex !important;
+
+        align-items: center !important;
+        justify-content: center !important;
+
+        font-size: 10px !important;
+
+        box-sizing: border-box !important;
+    }
+
+
+    /* =====================================================
+       MAKE SURE LEFT COLUMN IS GRID COLUMN 1
+    ===================================================== */
+
+    .note-market-column .casino-odd-box-container-not-num .casino-nation-name {
+
+        grid-column: 1 !important;
+        grid-row: 1 !important;
+    }
+
+    .casino-nation-card {
+        display: flex;
+        gap: 4px;
+    }
+
+    .casino-nation-card img {
+        width: 10px !important;
+        height: 15px !important;
+    }
+
+    .note-market-column .casino-odd-box-container-not-num .casino-odds-box.back {
+
+        grid-row: 1 !important;
+    }
+
+    .note-market-column .casino-odd-box-container-not-num .casino-odds-box.lay {
+
+        grid-row: 1 !important;
+    }
+}
+
+/* =====================================================
+   DESKTOP - ALIGN ALL 3 MARKET COLUMNS
+===================================================== */
+
+@media (min-width: 769px) {
+
+    /* Make all six markets part of one common grid */
+    .note-number-top {
+        display: grid !important;
+        grid-template-columns: repeat(3, minmax(0, 1fr)) !important;
+        grid-template-rows: auto auto !important;
+        align-items: stretch !important;
+        column-gap: 15px !important;
+        row-gap: 12px !important;
+    }
+
+    /* Remove column wrapper from grid layout */
+    .note-market-column {
+        display: contents !important;
+    }
+
+    /* FIRST ROW: Odd, Black, Low */
+    .note-market-column:nth-child(1)>.casino-odd-box-container-not-num:nth-child(1) {
+        grid-column: 1;
+        grid-row: 1;
+    }
+
+    .note-market-column:nth-child(2)>.casino-odd-box-container-not-num:nth-child(1) {
+        grid-column: 2;
+        grid-row: 1;
+    }
+
+    .note-market-column:nth-child(3)>.casino-odd-box-container-not-num:nth-child(1) {
+        grid-column: 3;
+        grid-row: 1;
+    }
+
+    /* SECOND ROW: Even, Red, High */
+    .note-market-column:nth-child(1)>.casino-odd-box-container-not-num:nth-child(2) {
+        grid-column: 1;
+        grid-row: 2;
+    }
+
+    .note-market-column:nth-child(2)>.casino-odd-box-container-not-num:nth-child(2) {
+        grid-column: 2;
+        grid-row: 2;
+    }
+
+    .note-market-column:nth-child(3)>.casino-odd-box-container-not-num:nth-child(2) {
+        grid-column: 3;
+        grid-row: 2;
+    }
+
+    /* Each market: title, odds, amount */
+    .note-market-column .casino-odd-box-container-not-num {
+        width: 100% !important;
+        display: grid !important;
+
+        grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+
+        grid-template-rows: auto auto auto !important;
+
+        gap: 5px !important;
+
+        align-content: start !important;
+        align-items: center !important;
+
+        box-sizing: border-box !important;
+    }
+
+    /* Title and cards */
+    .note-market-column .casino-nation-name {
+        grid-column: 1 / -1 !important;
+        grid-row: 1 !important;
+        width: 100% !important;
+    }
+
+    /* Back */
+    .note-market-column .casino-odds-box.back {
+        grid-column: 1 !important;
+        grid-row: 2 !important;
+        width: 100% !important;
+        margin: 0 !important;
+    }
+
+    /* Lay */
+    .note-market-column .casino-odds-box.lay {
+        grid-column: 2 !important;
+        grid-row: 2 !important;
+        width: 100% !important;
+        margin: 0 !important;
+    }
+
+    /* Profit/Loss below BOTH boxes */
+    .note-market-column .casino-nation-book {
+        grid-column: 1 / -1 !important;
+        grid-row: 3 !important;
+
+        position: static !important;
+
+        width: 100% !important;
+
+        display: block !important;
+
+        left: auto !important;
+        bottom: auto !important;
+
+        transform: none !important;
+
+        text-align: center !important;
+
+        margin: 2px 0 0 !important;
+        padding: 0 !important;
+
+        min-height: 20px !important;
+
+        font-size: 15px !important;
+        line-height: 20px !important;
+    }
+
+    .note-market-column .casino-nation-book .market-book {
+        display: inline-block !important;
+        font-size: 15px !important;
+    }
+}
+
+/* =====================================================
+   MOBILE - PROFIT/LOSS BELOW NATION NAME
+===================================================== */
+
+@media (max-width: 768px) {
+
+
+    .note-market-column .casino-odd-box-container-not-num {
+        display: grid !important;
+        grid-template-columns: 2fr 1fr 1fr !important;
+        grid-template-rows: auto auto !important;
+        gap: 3px !important;
+        align-items: center !important;
+    }
+
+    /* Nation name / card icons */
+    .note-market-column .casino-nation-name {
+        grid-column: 1 !important;
+        grid-row: 1 !important;
+
+        width: 100% !important;
+        height: 36px !important;
+        min-height: 36px !important;
+    }
+
+    /* Back box */
+    .note-market-column .casino-odds-box.back {
+        grid-column: 2 !important;
+        grid-row: 1 !important;
+    }
+
+    /* Lay box */
+    .note-market-column .casino-odds-box.lay {
+        grid-column: 3 !important;
+        grid-row: 1 !important;
+    }
+
+    /* Profit/Loss below nation name */
+    .note-market-column .casino-nation-book {
+        grid-column: 1 !important;
+        grid-row: 2 !important;
+
+        position: static !important;
+
+        width: 100% !important;
+        height: auto !important;
+        min-height: 14px !important;
+
+        display: flex !important;
+        align-items: center !important;
+        justify-content: center !important;
+
+        transform: none !important;
+
+        margin: 0 !important;
+        padding: 0 !important;
+
+        font-size: 9px !important;
+        line-height: 13px !important;
+
+        text-align: center !important;
+    }
+
+    .note-market-column .casino-nation-book .market-book {
+        font-size: 9px !important;
+        font-weight: 600 !important;
+    }
+}
+
+/* Hide mobile amount on desktop */
+.note-market-column .casino-nation-book.mobile-market-book {
+    display: none !important;
+}
+
+/* Desktop amount */
+@media (min-width: 769px) {
+    .note-market-column .casino-nation-book.desktop-market-book {
+        display: block !important;
+    }
+}
+
+/* Mobile amount below market name */
+@media (max-width: 768px) {
+
+    .note-market-column .casino-nation-book.desktop-market-book {
+        display: none !important;
+    }
+
+    .note-market-column .casino-nation-book.mobile-market-book {
+        display: block !important;
+        position: static !important;
+        transform: none !important;
+
+        width: 100% !important;
+        margin: 3px 0 0 !important;
+        padding: 0 !important;
+
+        font-size: 9px !important;
+        line-height: 12px !important;
+        text-align: left !important;
+    }
+
+    .mobile-market-book .market-book {
+        font-size: 9px !important;
+        font-weight: 600 !important;
+    }
+
+    .mobile-market-bet-name {
+        height: auto !important;
+        min-height: 36px !important;
+
+        display: flex !important;
+        align-items: center !important;
+        justify-content: space-between !important;
+    }
+
+    .mobile-market-bet-name>span {
+        display: flex !important;
+        flex-direction: column !important;
+        align-items: flex-start !important;
+        justify-content: center !important;
+        gap: 2px !important;
+    }
+}
+
+
+
+/* =====================================================
+   BACCARAT ODDS + BET AMOUNT
+   Only affects Baccarat 1 and Baccarat 2
+===================================================== */
+
+.note-baccarat-odds {
+    height: auto !important;
+    min-height: 40px !important;
+
+    display: flex !important;
+    flex-direction: column !important;
+
+    align-items: center !important;
+    justify-content: center !important;
+
+    gap: 2px !important;
+
+    padding: 3px 2px !important;
+
+    box-sizing: border-box !important;
+    overflow: visible !important;
+}
+
+/* Odds value */
+.note-baccarat-odd-value {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    width: 100%;
+
+    line-height: 1.1;
+    text-align: center;
+}
+
+/* Bet amount below odds/lock */
+.note-baccarat-bet-amount {
+    width: 100%;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    text-align: center;
+
+    font-size: 11px;
+    font-weight: 700;
+    line-height: 1.2;
+
+    margin: 0;
+    padding: 0;
+
+    position: relative;
+    z-index: 35;
+}
+
+/* Lock icon */
+.note-baccarat-lock {
+    display: flex;
+
+    align-items: center;
+    justify-content: center;
+
+    width: 100%;
+    min-height: 20px;
+
+    position: relative;
+    z-index: 25;
+}
+
+/* Lock image */
+.note-baccarat-lock .lock-img {
+    width: 20px;
+    height: 20px;
+
+    display: block;
+}
+
+/* Suspended Baccarat */
+.note-baccarat-odds.note-market-locked {
+    cursor: not-allowed;
+}
+
+/* Mobile */
+@media (max-width: 768px) {
+    .note-baccarat-odds {
+        min-height: 38px !important;
+        height: auto !important;
+
+        padding: 3px 2px !important;
+
+        gap: 2px !important;
+    }
+
+    .note-baccarat-lock {
+        min-height: 18px;
+    }
+
+    .note-baccarat-lock .lock-img {
+        width: 18px;
+        height: 18px;
+    }
+
+    .note-baccarat-bet-amount {
+        font-size: 10px;
+        line-height: 1.2;
+    }
+}
+
+/* Keep Baccarat 1 & 2 boxes equal height */
+.note-baccarat-odds {
+    height: 40px !important;
+    min-height: 40px !important;
+    max-height: 40px !important;
+
+    display: flex !important;
+    flex-direction: column !important;
+    justify-content: center !important;
+    align-items: center !important;
+
+    box-sizing: border-box !important;
+    overflow: hidden !important;
+}
+
+/* Center lock/odds and amount inside fixed height */
+.note-baccarat-lock,
+.note-baccarat-odd-value,
+.note-baccarat-bet-amount {
+    margin: 0 !important;
+    padding: 0 !important;
+    line-height: 12px !important;
+}
+
+/* Mobile */
+@media (max-width: 768px) {
+    .note-baccarat-odds {
+        height: 40px !important;
+        min-height: 40px !important;
+        max-height: 40px !important;
+    }
+}

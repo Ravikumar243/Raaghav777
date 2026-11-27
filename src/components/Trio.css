@@ -1,0 +1,920 @@
+/* =========================================================
+   TRIO MAIN CONTAINER
+   ========================================================= */
+
+.casino-table-trio {
+  width: 100%;
+  background-color: var(--app-casino-mogambo-bg);
+  color: var(--text-table);
+
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+
+  margin-top: 5px;
+
+  box-sizing: border-box;
+}
+
+
+/* =========================================================
+   COMMON ROW
+   ========================================================= */
+
+.casino-table-trio .com-casino-table-box {
+  width: 100%;
+
+  display: flex;
+  flex-wrap: nowrap;
+  justify-content: space-between;
+  align-items: flex-start;
+
+  box-sizing: border-box;
+}
+
+
+/* =========================================================
+   TOP ROW
+   Session + 3 Card Judgement
+   ========================================================= */
+
+.casino-table-trio .com-casino-table-box:first-child .casino-odd-box-container {
+
+  width: calc(33.333% - 10px);
+
+  margin-right: 10px;
+  margin-top: 10px;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+
+  box-sizing: border-box;
+}
+
+.text-black {
+  color: var(--announcement-text) !important;
+}
+
+
+/* Last top item */
+.casino-table-trio .com-casino-table-box:first-child .casino-odd-box-container:last-child {
+  margin-right: 0;
+}
+
+
+/* =========================================================
+   TOP ROW - TEAM NAME
+   ========================================================= */
+
+.casino-table-trio .com-casino-table-box:first-child .team-name {
+
+  min-height: 32px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  text-align: center;
+
+  font-size: 14px;
+  font-weight: 700;
+  color: var(--announcement-text);
+  line-height: 1.15;
+
+}
+
+
+/* =========================================================
+   BET BOX
+   ========================================================= */
+
+.casino-odds-box-trio {
+  width: 49% !important;
+
+  flex: unset !important;
+
+  min-width: 0 !important;
+
+  box-sizing: border-box;
+}
+
+
+/* =========================================================
+   ODDS TEXT
+   ========================================================= */
+
+.casino-odds-box-trio .casino-odds,
+.trioodds .casino-odds {
+
+  font-size: 13px;
+
+  font-weight: bold;
+
+  line-height: 1;
+}
+
+
+/* =========================================================
+   BOX
+   ========================================================= */
+
+.middle-cell {
+  width: 100%;
+
+  display: flex;
+
+  flex-direction: row;
+
+  gap: 5px;
+
+  text-align: center;
+}
+
+
+/* =========================================================
+   COMMON BET BOX
+   ========================================================= */
+
+.box {
+  padding: 10px;
+
+  text-align: center;
+
+  color: white;
+
+  flex: 1;
+
+  min-width: 0;
+
+  box-sizing: border-box;
+}
+
+
+.blue {
+  background: #72bbef40;
+  border: 2px solid #87cefa;
+}
+
+
+.pink {
+  background: #f994ba40;
+  border: 2px solid #f994ba;
+}
+
+
+/* =========================================================
+   MIDDLE ROW - 4 ITEMS
+   Two Red / Two Black / Two Odd / Two Even
+   ========================================================= */
+
+.casino-table-trio .com-casino-table-box.triocards .casino-odd-box-container {
+
+  width: calc(25% - 7.5px) !important;
+
+  margin-right: 10px;
+
+  display: flex;
+
+  flex-wrap: wrap;
+
+  justify-content: space-between;
+
+  box-sizing: border-box;
+}
+
+
+/* Last item */
+.casino-table-trio .com-casino-table-box.triocards .casino-odd-box-container:last-child {
+
+  margin-right: 0;
+}
+
+
+/* =========================================================
+   MIDDLE ROW TITLE
+   ========================================================= */
+
+.casino-table-trio .triocards .team-name {
+
+  width: 100%;
+
+  text-align: center;
+
+  font-size: 14px;
+
+  font-weight: 500;
+
+  line-height: 1.2;
+  color: var(--announcement-text);
+  margin-bottom: 8px;
+}
+
+
+/* =========================================================
+   BOTTOM ROW - 5 ITEMS
+   Pair / Flush / Straight / Trio / Straight Flush
+   ========================================================= */
+
+.casino-table-trio .com-casino-table-box.trioodds .casino-odd-box-container {
+
+  width: calc(20% - 8px) !important;
+
+  margin-right: 10px;
+
+  display: flex;
+
+  flex-wrap: wrap;
+
+  justify-content: space-between;
+
+  box-sizing: border-box;
+}
+
+
+/* Last item */
+.casino-table-trio .com-casino-table-box.trioodds .casino-odd-box-container:last-child {
+
+  margin-right: 0;
+}
+
+
+/* =========================================================
+   BOTTOM TITLE
+   ========================================================= */
+
+.casino-table-trio .trioodds .team-name {
+
+  width: 100%;
+
+  text-align: center;
+
+  font-size: 14px;
+
+  font-weight: 700;
+
+  line-height: 1.2;
+  color: var(--announcement-text);
+  margin-bottom: 8px;
+}
+
+
+/* =========================================================
+   BOTTOM ODDS
+   ========================================================= */
+
+.casino-table-trio .trioodds .middle-cell {
+
+  width: 100%;
+
+  display: flex;
+
+  flex-direction: row;
+
+  gap: 0;
+}
+
+
+.casino-table-trio .trioodds .middle-cell .box {
+
+  width: 100%;
+
+  min-width: 0;
+
+  flex: 1;
+
+  padding: 10px;
+
+  box-sizing: border-box;
+}
+
+
+/* =========================================================
+   MARKET BOOK
+   ========================================================= */
+
+.casino-table-trio .casino-nation-book {
+
+  width: 100%;
+
+  text-align: center;
+
+  margin-top: 7px;
+}
+
+
+/* =========================================================
+   REMOVE LAST MARGIN
+   ========================================================= */
+
+.casino-table-trio .casino-odd-box-container:last-child {
+
+  margin-right: 0;
+}
+
+/* =========================================================
+   TRIO TOP ROW - EXACT FIRST IMAGE LAYOUT
+   ========================================================= */
+
+.casino-table-trio .trio-top-row {
+  display: grid !important;
+
+  grid-template-columns:
+    1.5fr 1fr 1fr;
+
+  gap: 10px;
+
+  align-items: start;
+}
+
+
+/* Remove old width */
+.casino-table-trio .trio-top-row .casino-odd-box-container {
+  width: 100% !important;
+
+  margin-right: 0 !important;
+
+  box-sizing: border-box;
+}
+
+
+/* Session */
+.casino-table-trio .trio-top-row .session-container {
+  display: flex;
+
+  flex-wrap: wrap;
+
+  align-items: center;
+
+  justify-content: flex-end;
+}
+
+
+/* Session title */
+.casino-table-trio .trio-top-row .session-container .team-name {
+
+  width: 40% !important;
+
+  min-height: 30px;
+
+  display: flex;
+
+  align-items: center;
+
+  justify-content: flex-start;
+
+  background: var(--app-teenpatti-input-bg);
+  color: var(--announcement-text);
+  padding-left: 5px;
+
+  font-size: 14px;
+  margin-top: 40px;
+}
+
+
+/* Session odds */
+.casino-table-trio .trio-top-row .session-container .casino-odds-box-trio {
+
+  width: 29% !important;
+
+  min-height: 48px;
+
+  display: flex;
+
+  align-items: center;
+
+  justify-content: center;
+  margin-top: 45px;
+}
+
+
+/* Judgement titles */
+.casino-table-trio .trio-top-row .judgement-container .team-name {
+
+  min-height: 45px;
+
+  display: flex;
+
+  align-items: center;
+
+  justify-content: center;
+
+  text-align: center;
+  color: var(--announcement-text);
+  font-size: 14px;
+
+  line-height: 1.3;
+}
+
+
+/* Judgement back/lay */
+.casino-table-trio .trio-top-row .judgement-container .casino-odds-box-trio {
+
+  min-height: 48px;
+
+  display: flex;
+
+  align-items: center;
+
+  justify-content: center;
+}
+
+
+
+/* =========================================================
+   MOBILE TRIO LAYOUT
+   ========================================================= */
+
+@media (max-width: 576px) {
+
+
+  .casino-table-trio {
+    width: 100% !important;
+    margin-top: 3px;
+    padding: 0 4px !important;
+    box-sizing: border-box;
+  }
+
+  /* =======================================================
+     TOP ROW
+     ======================================================= */
+
+  .casino-table-trio .trio-top-row {
+    width: 100% !important;
+    display: grid !important;
+
+    grid-template-columns: 1fr 1fr !important;
+
+    gap: 6px !important;
+
+    align-items: start !important;
+    box-sizing: border-box !important;
+  }
+
+
+  .casino-table-trio .trio-top-row .session-container {
+
+    grid-column: 1 / 3 !important;
+
+    width: 100% !important;
+    max-width: 100% !important;
+    min-width: 0 !important;
+
+    margin: 0 !important;
+    padding: 0 !important;
+
+    display: flex !important;
+    flex-wrap: nowrap !important;
+
+    align-items: center !important;
+
+    justify-content: flex-start !important;
+
+    box-sizing: border-box !important;
+    gap: 4px !important;
+  }
+
+
+  /* Session title */
+
+  .casino-table-trio .trio-top-row .session-container .team-name {
+
+    width: 40% !important;
+    min-width: 40% !important;
+    max-width: 40% !important;
+
+    height: 25px !important;
+    min-height: 25px !important;
+
+    margin: 0 !important;
+    padding: 0 5px !important;
+
+    display: flex !important;
+
+    align-items: center !important;
+    justify-content: flex-start !important;
+
+    box-sizing: border-box !important;
+
+    font-size: 12px !important;
+  }
+
+
+
+  .casino-table-trio .trio-top-row .session-container .casino-odds-box-trio {
+
+    width: 30% !important;
+    min-width: 30% !important;
+    max-width: 30% !important;
+
+    height: 48px !important;
+    min-height: 48px !important;
+
+    margin: 0 !important;
+
+    display: flex !important;
+
+    align-items: center !important;
+    justify-content: center !important;
+
+    box-sizing: border-box !important;
+  }
+
+  .casino-table-trio .casino-odds-box-trio.blue {
+    margin-right: 4px !important;
+  }
+
+  .casino-table-trio .casino-odds-box-trio.pink {
+    margin-left: 4px !important;
+  }
+
+
+  /* Session odds */
+
+  .casino-table-trio .trio-top-row .session-container .casino-odds {
+
+    font-size: 12px !important;
+
+    line-height: 1 !important;
+  }
+
+
+  /* =======================================================
+     JUDGEMENT ITEMS
+     
+     2 judgement markets in one row
+     ======================================================= */
+
+  .casino-table-trio .trio-top-row .judgement-container {
+
+    width: 100% !important;
+
+    margin: 0 !important;
+
+    padding: 0 !important;
+
+    display: flex !important;
+
+    flex-wrap: wrap !important;
+
+    justify-content: space-between !important;
+
+    box-sizing: border-box;
+  }
+
+
+  /* Judgement title */
+
+  .casino-table-trio .trio-top-row .judgement-container .team-name {
+
+    min-height: 20px !important;
+
+    height: 20px !important;
+
+    margin: 0 !important;
+
+    padding: 0 !important;
+
+    font-size: 10px !important;
+
+    line-height: 1 !important;
+
+    display: flex !important;
+
+    align-items: center !important;
+
+    justify-content: center !important;
+  }
+
+
+  /* Judgement odds */
+
+  .casino-table-trio .trio-top-row .judgement-container .casino-odds-box-trio {
+
+    width: 49% !important;
+
+    min-height: 50px !important;
+
+    height: 50px !important;
+
+    margin: 0 !important;
+
+    display: flex !important;
+
+    align-items: center !important;
+
+    justify-content: center !important;
+
+    box-sizing: border-box;
+  }
+
+
+  /* =======================================================
+     MIDDLE ROW
+
+     Two Red
+     Two Black
+     Two Odd
+     Two Even
+
+     4 items in ONE ROW
+     ======================================================= */
+
+  .casino-table-trio .com-casino-table-box.triocards {
+
+    width: 100% !important;
+
+    display: grid !important;
+
+    grid-template-columns:
+      repeat(2, 1fr) !important;
+
+    gap: 5px !important;
+
+    margin-top: 8px !important;
+
+    align-items: start !important;
+  }
+
+
+  .casino-table-trio .com-casino-table-box.triocards .casino-odd-box-container {
+
+    width: 100% !important;
+
+    margin: 0 !important;
+
+    display: flex !important;
+
+    flex-wrap: wrap !important;
+
+    justify-content: space-between !important;
+
+    box-sizing: border-box;
+  }
+
+
+
+  .casino-table-trio .triocards .casino-odds-box-trio {
+
+    width: 49% !important;
+
+    min-height: 50px !important;
+
+    height: 50px !important;
+
+    margin: 0 !important;
+
+    display: flex !important;
+
+    align-items: center !important;
+
+    justify-content: center !important;
+
+    box-sizing: border-box;
+  }
+
+
+  /* Middle odds */
+
+  .casino-table-trio .triocards .casino-odds {
+
+    font-size: 10px !important;
+
+    line-height: 1 !important;
+  }
+
+
+  /* Hide middle market book if required */
+
+  /* .casino-table-trio .triocards .casino-nation-book {
+
+    display: none !important;
+  } */
+
+
+  /* =======================================================
+     BOTTOM ROW
+
+     Desktop:
+     Pair | Flush | Straight | Trio | Straight Flush
+
+     Mobile:
+     Pair | Flush | Straight
+     Trio | Straight Flush
+     ======================================================= */
+
+  .casino-table-trio .com-casino-table-box.trioodds {
+
+    width: 100% !important;
+
+    display: grid !important;
+
+    grid-template-columns:
+      repeat(3, 1fr) !important;
+
+    gap: 6px !important;
+
+    margin-top: 8px !important;
+
+    align-items: start !important;
+  }
+
+
+  .casino-table-trio .com-casino-table-box.trioodds .casino-odd-box-container {
+
+    width: 100% !important;
+
+    /* margin: 0 0 0 0 !important; */
+
+    display: flex !important;
+
+    flex-wrap: wrap !important;
+
+    justify-content: center !important;
+
+    box-sizing: border-box;
+  }
+
+
+  /* Bottom titles */
+
+  .casino-table-trio .trioodds .team-name {
+
+    width: 100% !important;
+
+    min-height: 18px !important;
+
+    height: 18px !important;
+
+    margin: 0 !important;
+
+    padding: 0 !important;
+
+    font-size: 11px !important;
+
+    line-height: 1 !important;
+
+    display: flex !important;
+
+    align-items: center !important;
+
+    justify-content: center !important;
+  }
+
+
+  /* Bottom odds */
+
+  .casino-table-trio .trioodds .middle-cell {
+
+    width: 100% !important;
+
+    height: 38px !important;
+
+    margin: 0 !important;
+
+    display: flex !important;
+
+    justify-content: center !important;
+
+  }
+
+
+  .casino-table-trio .trioodds .middle-cell .box {
+
+    width: 100% !important;
+
+    height: 48px !important;
+
+    min-height: 48px !important;
+
+    padding: 0 !important;
+
+    display: flex !important;
+
+    align-items: center !important;
+
+    justify-content: center !important;
+
+    box-sizing: border-box;
+  }
+
+
+  .casino-table-trio .trioodds .casino-odds {
+
+    font-size: 10px !important;
+
+    line-height: 1 !important;
+  }
+
+
+  /* Bottom market book */
+
+  /* .casino-table-trio .trioodds .casino-nation-book {
+
+    display: none !important;
+  } */
+
+
+  /* =======================================================
+     BOX / BORDER
+     ======================================================= */
+
+  .casino-table-trio .box {
+    padding: 0 !important;
+    box-sizing: border-box;
+  }
+
+
+  .casino-table-trio .blue,
+  .casino-table-trio .pink {
+
+    border-width: 2px !important;
+  }
+
+
+  /* =======================================================
+     LOCK
+     ======================================================= */
+
+  .casino-table-trio .trio-lock-overlay {
+    position: absolute !important;
+
+    inset: 0 !important;
+
+    display: flex !important;
+
+    align-items: center !important;
+
+    justify-content: center !important;
+
+    z-index: 20 !important;
+  }
+
+
+  .casino-table-trio .suspended-box::after {
+    z-index: 5 !important;
+  }
+
+}
+
+/* =========================================================
+   TRIO SUSPENDED BOX
+   ========================================================= */
+
+.casino-table-trio .trio-suspended {
+  position: relative !important;
+  overflow: hidden !important;
+  cursor: not-allowed !important;
+  opacity: 1 !important;
+}
+
+
+/* Overlay ONLY inside the box */
+.casino-table-trio .trio-suspended::before {
+  content: "";
+
+  position: absolute !important;
+  inset: 0 !important;
+
+  background-color: var(--app-lucky-suspended-box-bg) !important;
+
+  z-index: 5 !important;
+
+  pointer-events: none !important;
+}
+
+
+/* =========================================================
+   LOCK - EXACT CENTER OF BOX
+   ========================================================= */
+
+.casino-table-trio .trio-suspended .lock-img {
+  position: absolute !important;
+
+  top: 50% !important;
+  left: 50% !important;
+
+  transform: translate(-50%, -50%) !important;
+
+  width: 20px !important;
+  height: 20px !important;
+
+  display: block !important;
+
+  z-index: 10 !important;
+
+  pointer-events: none !important;
+
+  filter: var(--app-poison-lock-filter) !important;
+}
+
+.trio-session-title {
+  display: flex !important;
+  justify-content: space-between !important;
+}
+
+@media (max-width:768px) {
+  .casino-table-trio .trio-top-row .session-container .team-name.trio-session-title {
+    display: flex !important;
+    justify-content: space-between !important;
+  }
+}

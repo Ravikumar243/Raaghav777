@@ -1,0 +1,77 @@
+.casino-sidebar {
+  flex: 0 0 16.666667%;
+  max-width: 16.666667%;
+  width: 16.666667%;
+
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+
+  gap: 10px;
+  padding: 0 8px;
+
+  box-sizing: border-box;
+  min-width: 0;
+}
+
+
+/* CARD */
+
+.casino-sidebar-card {
+  width: 100%;
+  min-width: 0;
+  min-height: 56px;
+
+  background: var(--app-bg);
+  border: 1px solid var(--app-bg-text);
+
+  cursor: pointer;
+
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+
+  box-sizing: border-box;
+
+  transition: 0.2s;
+}
+
+
+.casino-sidebar-card:hover {
+  border-color: #d8aa28;
+}
+
+
+.casino-sidebar-card.active {
+  border: 2px solid #d8aa28;
+}
+
+
+.casino-sidebar-card img {
+  max-height: 25px;
+  max-width: 50px;
+
+  width: auto;
+  height: auto;
+
+  object-fit: contain;
+}
+
+
+.casino-sidebar-card span {
+  color: var(--app-primary-text);
+
+  margin-top: 2px;
+
+  font-size: 9px;
+  text-align: center;
+  font-weight: 600;
+
+  width: 100%;
+
+  white-space: normal;
+  line-height: 20px;
+
+  overflow-wrap: break-word;
+}
+

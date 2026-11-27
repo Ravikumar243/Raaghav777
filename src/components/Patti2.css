@@ -1,0 +1,729 @@
+
+
+.patti2-main-box {
+  width: 100%;
+
+  display: flex;
+
+  align-items: stretch;
+
+  background: var(--app-casino-mogambo-bg);
+
+  box-sizing: border-box;
+}
+
+
+/* =========================================================
+   LEFT / RIGHT SIDE
+========================================================= */
+
+.patti2-side {
+  width: calc(50% - 7px);
+
+  min-width: 0;
+
+  box-sizing: border-box;
+}
+
+
+/* =========================================================
+   MIDDLE DIVIDER
+========================================================= */
+
+.patti2-middle-divider {
+  width: 2px;
+
+  margin: 0 6px;
+
+  background: #777;
+
+  flex-shrink: 0;
+}
+
+
+/* =========================================================
+   PLAYER ROW
+========================================================= */
+
+.patti2-player-row {
+  width: 100%;
+
+  min-height: 58px;
+
+  display: grid;
+
+  grid-template-columns: 1fr 24% 24%;
+  justify-content: center;
+  align-items: center;
+
+  box-sizing: border-box;
+}
+
+
+.patti2-player-name {
+  min-width: 0;
+
+  background: var(--app-teenpatti-input-bg);
+
+  color: var(--announcement-text);
+
+  display: flex;
+
+  align-items: center;
+
+  justify-content: space-between;
+  height: 32px;
+  padding: 0 8px;
+
+  font-size: 14px;
+
+  font-weight: 700;
+
+  box-sizing: border-box;
+}
+
+
+
+.patti2-back-box,
+.patti2-lay-box {
+  min-width: 0;
+
+  display: flex;
+
+  align-items: center;
+
+  justify-content: center;
+
+  position: relative;
+
+  box-sizing: border-box;
+
+  font-size: 14px;
+  height: 48px;
+  font-weight: 700;
+
+  cursor: pointer;
+}
+
+
+/* BACK */
+
+.patti2-back-box {
+  background: color-mix(
+    in srgb,
+    var(--app-teenpatti-box-bg) 45%,
+    rgba(0, 0, 0, 0.5)
+  );
+  margin-left: 2p;
+  border: 2px solid #73c8ff;
+}
+
+
+/* LAY */
+
+.patti2-lay-box {
+  background: color-mix(
+    in srgb,
+    var(--app-teenpati-ley-box-bg) 45%,
+    rgba(0, 0, 0, 0.5)
+  );
+
+  border: 2px solid #ef9db9;
+}
+
+
+/* Gap between back and lay */
+
+.patti2-player-row .patti2-lay-box {
+  margin-left: 5px;
+}
+
+
+
+.patti2-mini-row {
+  width: 100%;
+
+  min-height: 58px;
+
+  display: grid;
+
+  grid-template-columns: 1fr 48%;
+
+  align-items: center;
+}
+
+
+.patti2-mini-name {
+  min-width: 0;
+
+  background: var(--app-teenpatti-input-bg);
+
+  color: var(--announcement-text);
+
+  display: flex;
+  height: 32px;
+  align-items: center;
+
+  justify-content: space-between;
+
+  padding: 0 8px;
+
+  font-size: 14px;
+
+  font-weight: 700;
+}
+
+
+.patti2-mini-box {
+  position: relative;
+
+  display: flex;
+
+  align-items: center;
+
+  justify-content: center;
+
+  font-size: 14px;
+  height: 48px;
+  font-weight: 700;
+
+  cursor: pointer;
+
+  background: color-mix(
+    in srgb,
+    var(--app-teenpatti-box-bg) 45%,
+    rgba(0, 0, 0, 0.5)
+  );
+
+  border: 2px solid #73c8ff;
+}
+
+
+
+
+.patti2-total-row {
+  width: 100%;
+
+  min-height: 58px;
+
+  display: grid;
+
+  grid-template-columns: 1fr 24% 24%;
+
+  align-items: center;
+}
+
+
+.patti2-total-name {
+  min-width: 0;
+
+  background: var(--app-teenpatti-input-bg);
+
+  color: var(--announcement-text);
+
+  display: flex;
+
+  align-items: center;
+
+  justify-content: space-between;
+
+  padding: 0 8px;
+  height: 32px;
+  font-size: 14px;
+
+  font-weight: 700;
+}
+
+
+.patti2-total-box {
+  min-width: 0;
+
+  position: relative;
+
+  display: flex;
+
+  align-items: center;
+
+  justify-content: center;
+
+  font-size: 14px;
+  height: 48px;
+  font-weight: 700;
+
+  cursor: pointer;
+}
+
+.patti2-total-back-box{
+    margin-left: 5px;
+}
+
+
+.patti2-total-small {
+  position: absolute;
+
+  top: 2px;
+
+  left: 0;
+
+  right: 0;
+
+  text-align: center;
+
+  font-size: 12px;
+
+  font-weight: 400;
+}
+
+.patti2-total-bhav{
+     position: absolute;
+
+  top: 18px;
+
+  left: 0;
+
+  right: 0;
+
+  text-align: center;
+
+  font-size: 18px;
+
+  font-weight: 700;
+}
+
+
+/* =========================================================
+   PROFIT / LOSS
+========================================================= */
+
+.patti2-profit-loss {
+  margin-left: 5px;
+
+  font-size: 13px;
+
+  white-space: nowrap;
+}
+
+
+/* =========================================================
+   LOCK
+========================================================= */
+
+.patti2-locked {
+  position: relative !important;
+
+  overflow: hidden !important;
+}
+
+
+.patti2-locked::before {
+  content: "";
+
+  position: absolute;
+
+  inset: 0;
+
+  background-color: var(--app-lucky-suspended-box-bg);
+
+  z-index: 5;
+
+  pointer-events: none;
+}
+
+
+.patti2-locked .lock-img {
+  position: absolute !important;
+
+  top: 50% !important;
+
+  left: 50% !important;
+
+  transform: translate(-50%, -50%) !important;
+
+  width: 20px !important;
+
+  height: 20px !important;
+
+  z-index: 20 !important;
+
+  display: block !important;
+
+  pointer-events: none;
+}
+
+
+/* =========================================================
+   COLOR PLUS
+========================================================= */
+
+.patti2-color-plus {
+  width: 100%;
+
+  min-height: 50px;
+
+  margin-top: 20px;
+
+  display: flex;
+
+  align-items: center;
+
+  justify-content: center;
+
+  position: relative;
+
+  box-sizing: border-box;
+
+  background: color-mix(
+    in srgb,
+    var(--app-teenpatti-box-bg) 45%,
+    rgba(0, 0, 0, 0.5)
+  );
+
+  border: 2px solid #73c8ff;
+
+  color: var(--app-teenpatti-header-text);
+
+  font-size: 16px;
+
+  font-weight: 700;
+
+  cursor: pointer;
+}
+
+/* =========================================================
+   PATTI 2 - MOBILE VIEW
+   DESKTOP CSS ABOVE REMAINS UNCHANGED
+========================================================= */
+
+@media (max-width: 767px) {
+
+  /* Main container becomes ONE column */
+  .patti2-main-box {
+    width: 100% !important;
+
+    display: flex !important;
+    flex-direction: column !important;
+
+    align-items: stretch !important;
+
+    gap: 0 !important;
+
+    background: var(--app-casino-mogambo-bg) !important;
+  }
+
+
+  /* =======================================================
+     EACH SIDE = FULL WIDTH
+  ======================================================= */
+
+  .patti2-side {
+    width: 100% !important;
+
+    min-width: 100% !important;
+
+    display: flex !important;
+
+    flex-direction: column !important;
+
+    box-sizing: border-box !important;
+  }
+
+
+  /* =======================================================
+     MIDDLE DIVIDER
+     
+     Since A and B are now vertical, make divider
+     horizontal between them.
+  ======================================================= */
+
+  .patti2-middle-divider {
+    width: 100% !important;
+
+    height: 1px !important;
+
+    margin: 8px 0 !important;
+
+    background: #777 !important;
+
+    flex-shrink: 0 !important;
+  }
+
+
+  /* =======================================================
+     PLAYER ROW
+     
+     NAME + BACK + LAY
+  ======================================================= */
+
+  .patti2-player-row {
+    width: 100% !important;
+
+    min-height: 42px !important;
+
+    display: grid !important;
+
+    grid-template-columns: 1fr 24% 24% !important;
+
+    align-items: center !important;
+
+    box-sizing: border-box !important;
+  }
+
+
+  .patti2-player-name {
+    width: 100% !important;
+
+    height: 32px !important;
+
+    min-width: 0 !important;
+
+    padding: 0 6px !important;
+
+    font-size: 13px !important;
+
+    box-sizing: border-box !important;
+  }
+
+
+  .patti2-back-box,
+  .patti2-lay-box {
+    width: 97% !important;
+
+    height: 40px !important;
+
+    min-width: 0 !important;
+
+    font-size: 13px !important;
+
+    box-sizing: border-box !important;
+
+    display: flex !important;
+
+    align-items: center !important;
+
+    justify-content: center !important;
+  }
+
+
+  .patti2-player-row .patti2-lay-box {
+    margin-left: 4px !important;
+  }
+
+
+  /* =======================================================
+     MINI BACCARAT
+     
+     LABEL LEFT + ODDS RIGHT
+  ======================================================= */
+
+  .patti2-mini-row {
+    width: 100% !important;
+
+    min-height: 48px !important;
+
+    display: grid !important;
+
+    grid-template-columns: 1fr 48% !important;
+
+    align-items: center !important;
+
+    margin-top: 5px !important;
+
+    box-sizing: border-box !important;
+  }
+
+
+  .patti2-mini-name {
+    width: 100% !important;
+
+    height: 32px !important;
+
+    min-width: 0 !important;
+
+    padding: 0 6px !important;
+
+    font-size: 13px !important;
+
+    box-sizing: border-box !important;
+  }
+
+
+  .patti2-mini-box {
+    width: 100% !important;
+
+    height: 40px !important;
+
+    min-width: 0 !important;
+
+    font-size: 13px !important;
+
+    box-sizing: border-box !important;
+
+    display: flex !important;
+
+    align-items: center !important;
+
+    justify-content: center !important;
+  }
+
+
+  /* =======================================================
+     TOTAL ROW
+  ======================================================= */
+
+  .patti2-total-row {
+    width: 100% !important;
+
+    min-height: 48px !important;
+
+    display: grid !important;
+
+    grid-template-columns: 1fr 24% 24% !important;
+
+    align-items: center !important;
+
+    margin-top: 5px !important;
+
+    box-sizing: border-box !important;
+  }
+
+
+  .patti2-total-name {
+    width: 100% !important;
+
+    height: 32px !important;
+
+    min-width: 0 !important;
+
+    padding: 0 6px !important;
+
+    font-size: 13px !important;
+
+    box-sizing: border-box !important;
+  }
+
+
+  .patti2-total-box {
+    width: 97% !important;
+
+    height: 40px !important;
+
+    min-width: 0 !important;
+
+    font-size: 13px !important;
+
+    box-sizing: border-box !important;
+
+    display: flex !important;
+
+    align-items: center !important;
+
+    justify-content: center !important;
+  }
+
+
+  .patti2-total-back-box {
+    margin-left: 4px !important;
+  }
+
+
+  /* =======================================================
+     TOTAL ODDS
+  ======================================================= */
+
+  .patti2-total-small {
+    top: 2px !important;
+
+    font-size: 9px !important;
+
+    line-height: 12px !important;
+  }
+
+
+  .patti2-total-bhav {
+    top: 16px !important;
+
+    font-size: 15px !important;
+
+    line-height: 18px !important;
+  }
+
+
+  /* =======================================================
+     PROFIT / LOSS
+  ======================================================= */
+
+  .patti2-profit-loss {
+    margin-left: 3px !important;
+
+    font-size: 10px !important;
+
+    white-space: nowrap !important;
+  }
+
+
+  /* =======================================================
+     LOCK
+  ======================================================= */
+
+  .patti2-locked .lock-img {
+    width: 18px !important;
+
+    height: 18px !important;
+
+    top: 50% !important;
+
+    left: 50% !important;
+
+    transform: translate(-50%, -50%) !important;
+  }
+
+
+  /* =======================================================
+     COLOR PLUS
+  ======================================================= */
+
+  .patti2-color-plus {
+    width: 100% !important;
+
+    min-height: 45px !important;
+
+    height: 45px !important;
+
+    margin-top: 10px !important;
+
+    font-size: 14px !important;
+
+    box-sizing: border-box !important;
+  }
+
+}
+/* MOBILE LAYOUT HIDDEN BY DEFAULT */
+.patti2-mobile-layout {
+  display: none;
+}
+
+
+/* =========================================
+   MOBILE ONLY
+   ========================================= */
+@media (max-width: 767px) {
+
+  /* Hide original desktop layout */
+  .patti2-main-box {
+    display: none !important;
+  }
+
+  /* Show mobile layout */
+  .patti2-mobile-layout {
+    display: block;
+    width: 100%;
+  }
+
+  /* Each row full width */
+  .patti2-mobile-layout .patti2-player-row,
+  .patti2-mobile-layout .patti2-mini-row,
+  .patti2-mobile-layout .patti2-total-row {
+    width: 100%;
+    margin: 0;
+  }
+}

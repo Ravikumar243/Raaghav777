@@ -1,0 +1,711 @@
+.baccarat-wrapper {
+  display: flex;
+  justify-content: space-between;
+  gap: 5px;
+  flex-wrap: wrap;
+  padding: 0 2px;
+}
+
+
+
+.baccarat-table {
+  width: 100%;
+  border-collapse: collapse;
+  text-align: center;
+}
+
+.baccarat-table th,
+.baccarat-table td {
+  /* padding: 10px; */
+  /* border: 1px solid #ccc; */
+  font-weight: bold;
+  width: 25% !important;
+}
+
+.cell.blue {
+  background-color: #a1ccea;
+  border: 2px solid #80caff;
+}
+
+.bottom-row {
+  display: flex;
+  justify-content: space-between;
+  padding: 8px 10px;
+  align-items: center;
+}
+
+.suits {
+  font-size: 18px;
+  font-weight: bold;
+}
+
+.baccarat-wrapper .casino-table-header {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  border-bottom: unset;
+}
+
+.teen-cursor-not-allowed {
+  cursor: not-allowed !important;
+  opacity: 0.6;
+}
+
+.baccarat-box {
+  width: 49%;
+}
+
+.player-header {
+  display: flex;
+  display: -webkit-flex;
+  flex-wrap: wrap;
+  padding: 2px 0;
+  align-items: center;
+  position: relative;
+  font-size: 14px;
+}
+
+.casino-bl-box {
+  width: 100%;
+  display: flex;
+  display: -webkit-flex;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 4px;
+}
+
+.baccarat-div-header.baccarat-div-title {
+  color: var(--text-table);
+  height: 24px !important;
+  font-size: var(--font-caption);
+  flex-direction: row;
+
+}
+
+.baccarat-div-title {
+  width: 78px;
+  margin-right: 4px;
+  border-radius: 0;
+  text-align: center;
+  height: 32px;
+  display: flex;
+  display: -webkit-flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  cursor: pointer;
+  flex-direction: column;
+  color: var(--app-game-bet-text);
+  font-weight: 500;
+}
+
+.baccarat-div-title span {
+  font-size: 14px;
+}
+
+
+.player-A .player-header {
+  color: #ff3b3b !important;
+}
+
+.player-B .player-header {
+  color: #ffd21c !important;
+}
+
+.casino-bl-box>span {
+  display: block;
+  width: 100%;
+  line-height: 14px;
+  font-size: 14px;
+  font-weight: bold;
+
+}
+
+.casino-bl-box-item {
+  width: calc(25% - 3px);
+  height: 40px;
+  text-transform: uppercase;
+  position: relative;
+}
+
+.casino-bl-box .back {
+  background-color: #72bbef40;
+  border: 2px solid var(--back);
+  color: #d7d7d7;
+  border: 2px solid #73c8ff !important;
+}
+
+.casino-rb-box-container {
+  display: flex;
+  display: -webkit-flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  margin-top: 5px;
+}
+
+.casino-rb-box {
+  width: calc(50% - 4px);
+  display: flex;
+  display: -webkit-flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 6px 0;
+  position: relative;
+  flex-direction: column;
+}
+
+.casino-rb-box-player {
+  width: 100%;
+  text-align: left;
+  display: flex;
+  display: -webkit-flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: var( --app-teenpatti-box-input-container-bg);
+  color: var(--app-teenpatti-box-input-container-text);
+  min-height: 46px;
+  cursor: pointer;
+  border-radius: 4px;
+}
+
+.casino-rb-box-player.back {
+  border: 2px solid #73c8ff !important;
+}
+
+.baccarat-center-box {
+  position: absolute;
+  top: 7px;
+  bottom: 7px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 2px;
+  background-color: #606060 !important;
+  z-index: 2;
+}
+
+.baccarat-wrapper .common-casino-nation-detail {
+  position: relative;
+  overflow: hidden;
+}
+
+Overlay
+.baccarat-wrapper .baccarat-locked::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background-color: var(--app-lucky-suspended-box-bg);
+  z-index: 5;
+  pointer-events: none;
+}
+
+/* White lock */
+.baccarat-wrapper .baccarat-locked .lock-img {
+  position: absolute !important;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+
+  width: 20px !important;
+  height: 20px !important;
+
+  z-index: 10 !important;
+  display: block !important;
+  pointer-events: none;
+
+  filter: var(--app-poison-lock-filter) !important;
+}
+
+.casino-rb-box-player.baccarat-locked {
+  position: relative !important;
+  overflow: hidden !important;
+  cursor: not-allowed !important;
+  opacity: 1 !important;
+}
+
+/* Overlay ONLY inside the individual box */
+.casino-rb-box-player.baccarat-locked::before {
+  content: "";
+
+  position: absolute;
+  inset: 0;
+
+  background-color: var(--app-lucky-suspended-box-bg);
+
+  z-index: 5;
+  pointer-events: none;
+}
+
+/* Lock ONLY inside the individual box */
+.casino-rb-box-player.baccarat-locked .lock-img {
+  position: absolute !important;
+
+  top: 50%;
+  left: 50%;
+
+  transform: translate(-50%, -50%);
+
+  width: 20px !important;
+  height: 20px !important;
+
+  display: block !important;
+
+  z-index: 10 !important;
+
+  pointer-events: none;
+
+  filter: var(--app-poison-lock-filter) !important;
+}
+
+.teen20-mobile {
+  display: none;
+}
+
+.red-black-img img {
+  width: 28px;
+  height: 28px;
+  object-fit: contain;
+}
+
+.baccarat-wrapper .baccarat-div-header {
+  width: 100% !important;
+  display: flex !important;
+  justify-content: space-between !important;
+  align-items: center !important;
+  gap: 4px !important;
+}
+
+.baccarat-wrapper .baccarat-div-header .baccarat-div-title {
+  width: calc(25% - 3px) !important;
+  margin-right: 0 !important;
+  height: 32px !important;
+
+  display: flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+
+  text-align: center !important;
+  box-sizing: border-box !important;
+  flex-shrink: 0 !important;
+}
+
+.baccarat-wrapper .baccarat-div-header .baccarat-div-title span {
+  width: 100% !important;
+  text-align: center !important;
+  font-size: 14px !important;
+  line-height: 1.1 !important;
+}
+
+
+
+
+.teen20c-cell-content {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  min-height: 30px;
+}
+
+.teen20c-lock {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  position: relative;
+  z-index: 2;
+}
+
+.teen20c-cell-values {
+  position: relative;
+  z-index: 3;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+}
+
+.teen20c-cell-values .casino-nation-book {
+  display: block;
+  visibility: visible;
+  opacity: 1;
+}
+
+
+/* Desktop suspended cell */
+.baccarat-wrapper .teen20c-desktop-suspended {
+  display: flex !important;
+  flex-direction: column !important;
+  align-items: center !important;
+  justify-content: center !important;
+  gap: 0 !important;
+  min-height: 36px;
+  overflow: hidden;
+}
+
+/* Keep lock above the amount */
+.baccarat-wrapper .teen20c-desktop-lock {
+  position: relative !important;
+  z-index: 10 !important;
+  display: flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  width: 100%;
+  height: 20px;
+  flex-shrink: 0;
+}
+
+.baccarat-wrapper .teen20c-desktop-lock .lock-img {
+  position: relative !important;
+  top: auto !important;
+  left: auto !important;
+  transform: none !important;
+  width: 20px !important;
+  height: 20px !important;
+  display: block !important;
+  filter: var(--app-poison-lock-filter) !important;
+}
+
+.baccarat-wrapper .teen20c-desktop-values {
+  position: relative !important;
+  z-index: 10 !important;
+  display: flex !important;
+  flex-direction: column !important;
+  align-items: center !important;
+  justify-content: center !important;
+  width: 100%;
+  line-height: 12px;
+}
+
+.baccarat-wrapper .teen20c-desktop-values .casino-nation-book {
+  display: block !important;
+  visibility: visible !important;
+  opacity: 1 !important;
+  margin: 0 auto !important;
+}
+
+
+
+/* Desktop suspended box with dark overlay */
+.baccarat-wrapper .teen20c-desktop-suspended {
+  position: relative !important;
+  display: flex !important;
+  flex-direction: column !important;
+  align-items: center !important;
+  justify-content: center !important;
+  gap: 0 !important;
+  min-height: 36px;
+  overflow: hidden !important;
+  isolation: isolate;
+}
+
+/* Dark overlay stays behind lock and amount */
+.baccarat-wrapper .teen20c-desktop-suspended::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background-color: var(--app-lucky-suspended-box-bg);
+  z-index: 0;
+  pointer-events: none;
+  height: 36px;
+}
+
+/* Lock stays above overlay */
+.baccarat-wrapper .teen20c-desktop-lock {
+  position: relative !important;
+  z-index: 2 !important;
+  display: flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  width: 100%;
+  height: 20px;
+  flex-shrink: 0;
+}
+
+.baccarat-wrapper .teen20c-desktop-lock .lock-img {
+  position: relative !important;
+  top: auto !important;
+  left: auto !important;
+  transform: none !important;
+  width: 20px !important;
+  height: 20px !important;
+  display: block !important;
+  filter: var(--app-poison-lock-filter) !important;
+}
+
+/* Profit/loss stays visible below lock */
+.baccarat-wrapper .teen20c-desktop-values {
+  position: relative !important;
+  z-index: 2 !important;
+  display: flex !important;
+  flex-direction: column !important;
+  align-items: center !important;
+  justify-content: center !important;
+  width: 100%;
+  line-height: 12px;
+  overflow: visible !important;
+}
+
+.baccarat-wrapper .teen20c-desktop-values .casino-nation-book {
+  display: block !important;
+  position: relative !important;
+  z-index: 3 !important;
+  visibility: visible !important;
+  opacity: 1 !important;
+  margin: 0 auto !important;
+}
+
+
+@media (max-width: 767px) {
+
+  /* Hide existing desktop UI */
+  .baccarat-wrapper {
+    display: none !important;
+  }
+
+  /* Show mobile UI */
+  .teen20-mobile {
+    display: block;
+    width: 100%;
+    background: var(--app-casino-mogambo-bg);
+    padding: 0 6px 8px;
+    box-sizing: border-box;
+  }
+
+
+  /* =====================================================
+     HEADER
+  ===================================================== */
+
+  .teen20-mobile-header {
+    width: 100%;
+    display: grid;
+    grid-template-columns: 34% 33% 33%;
+    align-items: center;
+    min-height: 28px;
+  }
+
+  .teen20-mobile-label {
+    font-size: 13px;
+    font-weight: 700;
+    color: var(--text-table);
+  }
+
+  .teen20-mobile-player {
+    text-align: center;
+    font-size: 13px;
+    font-weight: 700;
+  }
+
+  .player-a-title {
+    color: #ff3b3b !important;
+  }
+
+  .player-b-title {
+    color: #ffd21c !important;
+  }
+
+
+
+  /* =====================================================
+     ROW
+  ===================================================== */
+
+  .teen20-mobile-row {
+    width: 100%;
+    display: grid;
+    grid-template-columns: 34% 33% 33%;
+    align-items: center;
+    margin-bottom: 5px;
+    min-height: 44px;
+  }
+
+
+
+
+  .teen20-mobile-row>.teen20-mobile-label {
+    height: 42px;
+    display: flex;
+    align-items: center;
+    padding: 0 5px;
+    box-sizing: border-box;
+
+    background: var(--app-teenpatti-input-bg);
+
+    color: var(--announcement-text);
+    font-size: 13px;
+    font-weight: 700;
+  }
+
+
+  /* =====================================================
+     BET CELLS
+  ===================================================== */
+
+  .teen20-mobile-cell {
+    height: 44px;
+    margin-left: 3px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    position: relative;
+
+    background: #72bbef40 !important;
+
+    border: 2px solid #72bbef !important;
+
+    color: var(--app-teenpatti-header-text) !important;
+
+    font-size: 16px;
+    font-weight: 700;
+
+    box-sizing: border-box;
+
+    cursor: pointer;
+
+    overflow: hidden;
+  }
+
+
+
+
+
+
+  .teen20-mobile-suit-label {
+    height: 44px;
+
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+
+    gap: 8px;
+
+    padding-left: 12px;
+
+    box-sizing: border-box;
+    background-color: var(--app-teenpatti-input-bg);
+  }
+
+  .teen20-mobile-suit-label img {
+    width: 24px;
+    height: 24px;
+    object-fit: contain;
+  }
+
+
+/* Keep the existing suspended overlay */
+.teen20-mobile-cell.baccarat-locked::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background-color: var(--app-lucky-suspended-box-bg);
+  z-index: 1;
+  pointer-events: none;
+}
+
+/* Lock above, amount below */
+.teen20-mobile-cell .teen20-mobile-cell-content {
+  position: relative;
+  z-index: 2;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 2px;
+  width: 100%;
+  height: 100%;
+  overflow: visible;
+}
+
+.teen20-mobile-lock {
+  position: relative;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 20px;
+  flex-shrink: 0;
+}
+
+.teen20-mobile-bet-amount {
+  position: relative;
+  display: block;
+  z-index: 3;
+  font-size: 11px;
+  line-height: 12px;
+  font-weight: 600;
+  visibility: visible;
+  opacity: 1;
+}
+
+/* Preserve the lock's existing appearance and sizing */
+.teen20-mobile-lock .lock-img {
+  display: block;
+}
+
+}
+
+@media (max-width: 767px) {
+  .teen20-mobile-cell .teen20-mobile-cell-content {
+    position: relative;
+    z-index: 6;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 2px;
+    width: 100%;
+    height: 100%;
+  }
+
+  .teen20-mobile-lock {
+    position: relative;
+    z-index: 10;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    height: 20px;
+    flex-shrink: 0;
+  }
+
+  .teen20-mobile-lock .lock-img {
+    position: relative !important;
+    top: auto !important;
+    left: auto !important;
+    transform: none !important;
+    width: 20px !important;
+    height: 20px !important;
+    display: block !important;
+    visibility: visible !important;
+    opacity: 1 !important;
+    filter: var(--app-poison-lock-filter) !important;
+  }
+
+  .teen20-mobile-bet-amount {
+    position: relative;
+    z-index: 10;
+    display: block !important;
+    visibility: visible !important;
+    opacity: 1 !important;
+    font-size: 11px;
+    line-height: 12px;
+    font-weight: 600;
+  }
+}
+
+
+@media (max-width: 576px) {
+
+  /* All suspended boxes - Back, Lay, Odd, Even */
+  .teen-mobile-layout .mobile-bet-cell:has(.lock-img) {
+    background: #000 !important;
+    background-color: #000 !important;
+  }
+
+}
+
+

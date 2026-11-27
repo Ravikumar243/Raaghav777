@@ -1,0 +1,254 @@
+.casino-page-box {
+  display: flex;
+  flex-wrap: nowrap;
+  gap: 5px;
+  align-items: flex-start;
+  width: 100%;
+}
+
+.casino-page-box .center-container {
+  flex: 1 1 auto;
+  width: auto !important;
+  min-width: 0;
+  padding-bottom: 10px;
+  padding: 4px
+}
+
+.casino-page-box .right-sidebar {
+  flex: 0 0 350px;
+  width: 450px !important;
+  min-width: 350px;
+  max-width: 450px;
+
+  margin-left: 0;
+  padding: 0;
+  background-color: var(--app-sidebar-bg);
+
+  min-height: calc(100vh - 100px);
+  max-height: calc(100vh - 100px);
+
+  overflow-x: hidden;
+  overflow-y: auto;
+}
+
+.bet-table-wrapper tr td {
+  background-color: #72bbef !important;
+}
+
+.rules-section {
+  text-align: left;
+  margin-bottom: 10px;
+}
+
+.rules-section .rules-highlight {
+  color: var(--bg-primary) !important;
+  font-weight: bold;
+  font-size: 18px !important;
+}
+
+.video-header {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 250px;
+  z-index: 10;
+  /* 
+  background: rgba(45, 49, 54, 0.95); */
+  padding: 8px 12px;
+}
+
+.video-header .casino-name {
+  color: #fff;
+}
+
+.video-header .casino-rid {
+  color: #fff;
+}
+
+
+.casino-video-wrapper {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 16 / 6;
+  background: #000;
+  overflow: hidden;
+}
+
+.casino-main-iframe {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  border: 0;
+  z-index: 1;
+}
+
+.test-card-overlay {
+  position: absolute;
+  top: 100px;
+  left: 10px;
+
+  width: 260px;
+  padding: 10px;
+
+  background: rgba(0, 0, 0, 0.9);
+
+  z-index: 9999;
+
+  color: white;
+}
+
+.test-title {
+  font-size: 20px;
+  font-weight: 600;
+  margin-bottom: 6px;
+}
+
+.test-cards {
+  display: flex;
+  gap: 6px;
+  margin-bottom: 8px;
+}
+
+.test-card {
+  width: 48px;
+  height: 58px;
+
+  background: white;
+  color: red;
+
+  border: 2px solid yellow;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  font-size: 25px;
+  font-weight: bold;
+}
+
+.back-card {
+  background: repeating-linear-gradient(0deg,
+      #eee,
+      #eee 2px,
+      #4285c5 2px,
+      #4285c5 4px);
+}
+
+.test-toggle {
+  position: absolute;
+  right: -30px;
+  top: 50%;
+
+  width: 30px;
+  height: 60px;
+
+  background: #090410;
+  color: white;
+
+  border: none;
+
+  font-size: 25px;
+  font-weight: bold;
+}
+
+
+
+
+@media (max-width: 767px) {
+  .casino-video-wrapper {
+    aspect-ratio: 16 / 9;
+  }
+}
+
+@media (min-width:769px) {
+  .scorecard-iframe-wrapper {
+    display: none;
+  }
+}
+
+.floating-my-bets-btn {
+  display: none;
+}
+
+@media (max-width: 768px) {
+
+
+  .floating-my-bets-btn {
+    position: fixed;
+    right: 12px;
+    bottom: 20px;
+    z-index: 1050;
+    width: 50px;
+    height: 50px;
+    border: none;
+    border-radius: 50%;
+    background: #08b88a;
+    color: #fff;
+    font-size: 24px;
+    font-weight: 700;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    font-family: "Casino 3D Marquee Regular", Impact, sans-serif;
+    font-family: Timer;
+  }
+}
+
+
+.scorecard-iframe-wrapper {
+  width: 100%;
+  height: 90px;
+  margin: 0;
+  padding: 0;
+  overflow: hidden;
+  background: #222;
+  position: relative;
+}
+
+.scorecard-iframe-wrapper iframe {
+  display: block;
+  width: 100%;
+  height: 90px;
+  border: none;
+  margin: 0;
+  padding: 0;
+}
+
+/* Mobile */
+@media (max-width: 767px) {
+  .scorecard-iframe-wrapper {
+    width: 100%;
+    height: 120px;
+  }
+
+  .scorecard-iframe-wrapper iframe {
+    width: 100%;
+    height: 120px;
+  }
+}
+
+
+.superover-ball-img {
+  width: 40px;
+  height: 40px;
+  object-fit: contain;
+}
+
+/* Mobile */
+@media (max-width: 767px) {
+  .casino-game-superover3 .superover-ball-img {
+    width: 20px;
+    height: 20px;
+    object-fit: contain;
+  }
+}
+
+@media (max-width: 400px) {
+
+
+  .scorecard-iframe-wrapper iframe {
+    height: 125px;
+  }
+}

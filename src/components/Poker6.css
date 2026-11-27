@@ -1,0 +1,636 @@
+/* =========================================================
+   POKER 6
+   ========================================================= */
+
+.poker6-container {
+  width: 100%;
+  background: #292f33;
+  padding: 8px 12px 12px;
+  box-sizing: border-box;
+}
+
+
+/* =========================================================
+   SECTION TITLE
+   ========================================================= */
+
+.poker6-section-title {
+  color: var(--app-game-bet-text);
+  font-size: 16px;
+  font-weight: 700;
+  line-height: 1;
+
+  display: inline-block;
+
+  margin-bottom: 14px;
+
+  padding-bottom: 3px;
+
+  border-bottom: 2px solid #ffffff;
+}
+
+.poker6-pattern-title {
+  margin-top: 18px;
+  margin-bottom: 12px;
+}
+
+
+/* =========================================================
+   HANDS GRID
+   3 COLUMNS
+   ========================================================= */
+
+.poker6-hands-grid {
+  display: grid;
+
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+
+  column-gap: 18px;
+  row-gap: 22px;
+
+  width: 100%;
+}
+
+
+/* =========================================================
+   PLAYER WRAPPER
+   ========================================================= */
+
+.poker6-player-wrapper {
+  width: 100%;
+  min-width: 0;
+}
+
+
+/* =========================================================
+   PLAYER TITLE
+   ========================================================= */
+
+.poker6-player-title {
+  color: var(--app-game-bet-text);
+
+  font-size: 13px;
+  font-weight: 700;
+
+  line-height: 1;
+
+  margin-bottom: 16px;
+
+  white-space: nowrap;
+}
+
+
+/* =========================================================
+   PLAYER BOX
+   ========================================================= */
+
+.poker6-player-row {
+  width: 100%;
+  min-height: 44px;
+
+  background: var(--app-input-bg);
+
+  display: flex;
+
+  align-items: center;
+  justify-content: space-between;
+
+  padding: 6px 12px;
+
+  box-sizing: border-box;
+
+  position: relative;
+
+  cursor: pointer;
+
+  color: #ffffff;
+}
+
+.poker6-player-row:hover {
+  filter: brightness(1.08);
+}
+
+
+/* =========================================================
+   PLAYER INFO
+   ========================================================= */
+
+.poker6-player-info {
+  display: flex;
+
+  align-items: center;
+
+  min-width: 0;
+}
+
+
+/* =========================================================
+   CARDS
+   ========================================================= */
+
+.poker6-player-info {
+  display: flex;
+  align-items: center;
+  min-width: 0;
+}
+
+/* This layer must stay ABOVE suspended overlay */
+.poker6-card-layer {
+  position: relative;
+  z-index: 7;
+}
+
+.poker6-cards {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+
+  position: relative;
+  z-index: 7;
+}
+
+.poker6-card-wrapper {
+  display: inline-flex;
+  position: relative;
+
+  z-index: 7;
+}
+
+/* =========================================================
+   CARD
+   ========================================================= */
+
+.poker6-card {
+  width: 25px;
+  height: 35px;
+
+  background: #eeeeee;
+  color: #111111;
+
+  display: flex;
+  flex-direction: column;
+
+  align-items: center;
+  justify-content: space-between;
+
+  box-sizing: border-box;
+
+  padding: 2px 2px;
+
+  font-weight: 700;
+  line-height: 1;
+
+  position: relative;
+  z-index: 7;
+}
+
+.poker6-card-rank {
+  font-size: 16px;
+  line-height: 1;
+
+  display: block;
+}
+
+.poker6-card-suit {
+  font-size: 16px;
+  line-height: 1;
+
+  display: block;
+}
+
+.poker6-card-red {
+  color: #ed1c24;
+}
+
+/* =========================================================
+   CARD BACK
+   ========================================================= */
+
+.poker6-card-back {
+  width: 25px;
+  height: 35px;
+
+  object-fit: cover;
+
+  display: block;
+
+  position: relative;
+  z-index: 7;
+}
+
+/* =========================================================
+   VALUE
+   ========================================================= */
+
+.poker6-value-section {
+  display: flex;
+
+  align-items: center;
+
+  /* gap: 10px; */
+
+  margin-left: auto;
+
+  white-space: nowrap;
+  flex-direction: column;
+}
+
+
+.poker6-player-value {
+  font-size: 14px;
+
+  font-weight: 700;
+
+  color: var(--app-game-bet-text);
+}
+
+
+/* =========================================================
+   BOOK
+   ========================================================= */
+
+.poker6-container .casino-nation-book {
+  font-size: 13px;
+  font-weight: 700;
+}
+
+
+/* =========================================================
+   PATTERN GRID
+   3 COLUMNS
+   ========================================================= */
+
+.poker6-pattern-grid {
+  display: grid;
+
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+
+  column-gap: 12px;
+  row-gap: 12px;
+
+  width: 100%;
+}
+
+
+/* =========================================================
+   PATTERN WRAPPER
+   ========================================================= */
+
+.poker6-pattern-wrapper {
+  width: 100%;
+}
+
+
+/* =========================================================
+   PATTERN BOX
+   ========================================================= */
+
+.poker6-pattern-row {
+  min-height: 50px;
+
+  width: 100%;
+
+  background: var(--app-input-bg);
+
+  display: flex;
+
+  align-items: center;
+  justify-content: space-between;
+
+  padding: 0 12px;
+
+  box-sizing: border-box;
+
+  position: relative;
+
+  cursor: pointer;
+
+  color: #ffffff;
+}
+
+.poker6-pattern-row:hover {
+  filter: brightness(1.08);
+}
+
+
+/* =========================================================
+   PATTERN NAME
+   ========================================================= */
+
+.poker6-pattern-name {
+  font-size: 14px;
+
+  font-weight: 700;
+  white-space: nowrap;
+
+  overflow: hidden;
+  color: var(--app-game-bet-text);
+  text-overflow: ellipsis;
+}
+
+/* =========================================================
+   POKER 6 - SUSPENDED
+   ========================================================= */
+
+/* Individual player box */
+.poker6-player-row.poker6-locked {
+  position: relative !important;
+  overflow: hidden !important;
+
+  cursor: not-allowed !important;
+
+  opacity: 1 !important;
+}
+
+
+/* Individual pattern box */
+.poker6-pattern-row.poker6-locked {
+  position: relative !important;
+  overflow: hidden !important;
+
+  cursor: not-allowed !important;
+
+  opacity: 1 !important;
+}
+
+
+/* =========================================================
+   SUSPENDED OVERLAY
+   ========================================================= */
+
+/* Player */
+.poker6-player-row.poker6-locked::before,
+.poker6-pattern-row.poker6-locked::before {
+  content: "";
+
+  position: absolute;
+
+  inset: 0;
+
+  background-color: var(--app-lucky-suspended-box-bg);
+
+  z-index: 5;
+
+  pointer-events: none;
+}
+
+
+/* =========================================================
+   LOCK
+   ========================================================= */
+
+/* Player lock */
+.poker6-player-row.poker6-locked .lock-img,
+
+/* Pattern lock */
+.poker6-pattern-row.poker6-locked .lock-img {
+  position: absolute !important;
+
+  top: 50% !important;
+  left: 50% !important;
+
+  transform: translate(-50%, -50%) !important;
+
+  width: 20px !important;
+  height: 20px !important;
+
+  display: block !important;
+
+  z-index: 10 !important;
+
+  pointer-events: none !important;
+
+  filter: var(--app-poison-lock-filter) !important;
+}
+
+@media (max-width: 991px) {
+
+  .poker6-container {
+    padding: 7px 8px 10px;
+  }
+
+  .poker6-section-title {
+    font-size: 21px;
+  }
+
+  .poker6-hands-grid {
+    column-gap: 10px;
+    row-gap: 16px;
+  }
+
+  .poker6-player-title {
+    font-size: 17px;
+    margin-bottom: 10px;
+  }
+
+  .poker6-player-row {
+    min-height: 58px;
+    padding: 5px 8px;
+  }
+
+  .poker6-card {
+    width: 31px;
+    height: 46px;
+
+    font-size: 21px;
+  }
+
+  .poker6-player-value {
+    font-size: 17px;
+  }
+
+  .poker6-pattern-grid {
+    column-gap: 8px;
+    row-gap: 8px;
+  }
+
+  .poker6-pattern-row {
+    min-height: 54px;
+    padding: 0 8px;
+  }
+
+  .poker6-pattern-name {
+    font-size: 16px;
+  }
+}
+
+
+.poker6-mobile-tabs {
+  display: none;
+}
+
+@media (max-width: 575px) {
+
+  .poker6-container {
+    padding: 6px;
+  }
+
+
+  /* =======================================================
+     TABS
+     ======================================================= */
+
+  .poker6-mobile-tabs {
+    display: flex;
+
+    width: 26%;
+    gap: 10px;
+    margin-bottom: 12px;
+    font-weight: 400;
+  }
+
+  .poker6-mobile-tab {
+    flex: 1;
+
+    height: 38px;
+
+    border: none;
+
+    background: transparent;
+
+    color: #9d9d9d;
+
+    font-size: 14px;
+
+    font-weight: 600;
+
+    cursor: pointer;
+
+    position: relative;
+  }
+
+  .poker6-mobile-tab.active {
+    color: #ffffff;
+  }
+
+
+
+  .poker6-hands-section .poker6-section-title,
+  .poker6-pattern-section .poker6-section-title {
+    display: none;
+  }
+
+
+  /* =======================================================
+     TAB CONTENT
+     ======================================================= */
+
+  .poker6-hands-section,
+  .poker6-pattern-section {
+    display: none;
+  }
+
+  .poker6-hands-section.poker6-mobile-visible,
+  .poker6-pattern-section.poker6-mobile-visible {
+    display: block;
+  }
+
+
+  /* =======================================================
+     HANDS
+     2 COLUMNS
+     ======================================================= */
+
+  .poker6-hands-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+
+    column-gap: 8px;
+
+    row-gap: 14px;
+
+    width: 100%;
+  }
+
+
+  .poker6-player-wrapper {
+    width: 100%;
+  }
+
+
+  .poker6-player-title {
+    font-size: 12px;
+
+    margin-bottom: 7px;
+  }
+
+
+  .poker6-player-row {
+    min-height: 48px;
+
+    padding: 4px 6px;
+  }
+
+
+  /* =======================================================
+     CARDS
+     ======================================================= */
+
+  .poker6-cards {
+    gap: 3px;
+  }
+
+  .poker6-card {
+    width: 20px;
+    height: 30px;
+
+    padding: 2px 1px;
+  }
+
+  .poker6-card-rank,
+  .poker6-card-suit {
+    font-size: 13px;
+  }
+
+  .poker6-card-back {
+    width: 20px;
+    height: 28px;
+  }
+
+
+  /* =======================================================
+     VALUE
+     ======================================================= */
+
+  .poker6-value-section {
+    gap: 3px;
+  }
+
+  .poker6-player-value {
+    font-size: 13px;
+  }
+
+  .poker6-container .casino-nation-book {
+    font-size: 9px;
+    z-index: 1000;
+  }
+
+
+  /* =======================================================
+     PATTERN
+     3 COLUMNS
+     ======================================================= */
+
+  .poker6-pattern-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+
+    column-gap: 5px;
+
+    row-gap: 8px;
+
+    width: 100%;
+  }
+
+  .poker6-pattern-row {
+    min-height: 46px;
+
+    padding: 0 5px;
+  }
+
+  .poker6-pattern-name {
+    font-size: 11px;
+  }
+
+  .poker6-pattern-row .poker6-player-value {
+    font-size: 12px;
+  }
+}

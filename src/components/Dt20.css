@@ -1,0 +1,3767 @@
+/* =========================================================
+   DT20 MAIN
+========================================================= */
+
+.dt20 {
+  width: 100% !important;
+  color: var(--app-game-bet-text) !important;
+  box-sizing: border-box;
+  overflow: hidden !important;
+}
+
+.dt20 * {
+  box-sizing: border-box;
+}
+
+
+/* =========================================================
+   DT20 TOP AREA
+   DRAGON | TIE | TIGER | PAIR
+========================================================= */
+
+.dt20>.dt20-casino-table-box:first-child {
+  position: relative !important;
+
+  display: flex !important;
+  flex-direction: row !important;
+  flex-wrap: nowrap !important;
+
+  width: 100% !important;
+  height: 145px !important;
+
+  padding: 0 8px !important;
+  margin: 0 !important;
+
+  gap: 5px !important;
+
+  align-items: center !important;
+}
+
+
+/* =========================================================
+   COMMON TOP BOX
+========================================================= */
+
+.dt20>.dt20-casino-table-box:first-child .dt20-odd-box {
+  position: relative !important;
+
+  min-width: 0 !important;
+
+  height: 90px !important;
+
+  margin: 0 !important;
+
+  overflow: visible !important;
+
+  flex-shrink: 1 !important;
+}
+
+
+/* =========================================================
+   DRAGON
+========================================================= */
+
+.dt20>.dt20-casino-table-box:first-child .dt20dragon {
+  flex: 2.8 1 0 !important;
+  z-index: 1 !important;
+}
+
+
+/* =========================================================
+   TIGER
+========================================================= */
+
+.dt20>.dt20-casino-table-box:first-child .dt20tiger {
+  flex: 2.8 1 0 !important;
+  z-index: 1 !important;
+}
+
+
+/* =========================================================
+   PAIR
+========================================================= */
+
+.dt20>.dt20-casino-table-box:first-child .dt20pair {
+  flex: 1.4 1 0 !important;
+  z-index: 1 !important;
+}
+
+
+/* =========================================================
+   TIE
+   IMPORTANT:
+   Tie DOES NOT consume flex width.
+   It sits on top of Dragon/Tiger.
+========================================================= */
+
+.dt20>.dt20-casino-table-box:first-child .dt20tie {
+
+  position: absolute !important;
+
+  left: 50% !important;
+  top: 50% !important;
+
+  transform: translate(-50%, -50%) !important;
+
+  width: 100px !important;
+  height: 100px !important;
+
+  margin: 0 !important;
+  padding: 0 !important;
+
+  z-index: 100 !important;
+
+  flex: none !important;
+
+  overflow: visible !important;
+
+  pointer-events: auto !important;
+}
+
+
+/* =========================================================
+   DRAGON / TIGER / PAIR RECTANGLE
+========================================================= */
+
+.dt20>.dt20-casino-table-box:first-child .dt20dragon .casino-odds-box,
+
+.dt20>.dt20-casino-table-box:first-child .dt20tiger .casino-odds-box,
+
+.dt20>.dt20-casino-table-box:first-child .dt20pair .casino-odds-box {
+
+  position: absolute !important;
+
+  left: 0 !important;
+  right: 0 !important;
+
+  top: 15px !important;
+
+  width: 100% !important;
+  height: 60px !important;
+
+  margin: 0 !important;
+
+  padding: 0 !important;
+
+  display: flex !important;
+
+  align-items: center !important;
+
+  border-radius: 0 !important;
+
+  overflow: hidden !important;
+}
+
+
+/* =========================================================
+   DRAGON RED
+========================================================= */
+
+.dt20>.dt20-casino-table-box:first-child .dt20dragon .casino-odds-box {
+
+  justify-content: flex-start !important;
+
+  border: 3px solid #ff4545 !important;
+
+  background: rgba(255, 60, 60, 0.20) !important;
+}
+
+
+/* =========================================================
+   TIGER YELLOW
+========================================================= */
+
+.dt20>.dt20-casino-table-box:first-child .dt20tiger .casino-odds-box {
+
+  justify-content: flex-start !important;
+
+  border: 3px solid #ffd900 !important;
+
+  background: rgba(255, 215, 0, 0.18) !important;
+}
+
+
+/* =========================================================
+   PAIR BLUE
+========================================================= */
+
+.dt20>.dt20-casino-table-box:first-child .dt20pair .casino-odds-box {
+
+  justify-content: flex-start !important;
+
+  border: 3px solid #0878ff !important;
+
+  background: rgba(0, 105, 255, 0.18) !important;
+}
+
+
+/* =========================================================
+   DRAGON / TIGER / PAIR LABEL
+========================================================= */
+
+.dt20>.dt20-casino-table-box:first-child .dt20dragon .casino-odds-box>.casino-odds,
+
+.dt20>.dt20-casino-table-box:first-child .dt20tiger .casino-odds-box>.casino-odds,
+
+.dt20>.dt20-casino-table-box:first-child .dt20pair .casino-odds-box>.casino-odds {
+
+  position: absolute !important;
+
+  left: 15px !important;
+  top: 50% !important;
+
+  transform: translateY(-50%) !important;
+
+  margin: 0 !important;
+
+  font-size: 18px !important;
+
+  line-height: 1 !important;
+
+  font-weight: 700 !important;
+
+  color: var(--app-game-bet-text) !important;
+
+  white-space: nowrap !important;
+
+  z-index: 20 !important;
+}
+
+
+/* =========================================================
+   TOP BET VALUE
+   MOVE VALUE TO RIGHT
+========================================================= */
+
+.dt20>.dt20-casino-table-box:first-child .dt20dragon>.casino-odds:first-child,
+
+.dt20>.dt20-casino-table-box:first-child .dt20tiger>.casino-odds:first-child,
+
+.dt20>.dt20-casino-table-box:first-child .dt20pair>.casino-odds:first-child {
+
+  position: absolute !important;
+
+  left: auto !important;
+  right: 12px !important;
+  top: 40%;
+
+  height: auto !important;
+
+  margin: 0 !important;
+
+  font-size: 15px !important;
+
+  line-height: 1 !important;
+
+  font-weight: 700 !important;
+
+  color: var(--app-game-bet-text) !important;
+
+  z-index: 20 !important;
+}
+
+
+
+
+
+/* =========================================================
+   TIE CIRCLE
+========================================================= */
+
+.dt20>.dt20-casino-table-box:first-child .dt20tie .casino-odds-box {
+
+  position: absolute !important;
+
+  left: -5% !important;
+  top: 50% !important;
+
+  transform: translate(-50%, -50%) !important;
+
+  width: 100px !important;
+  height: 100px !important;
+
+  padding: 0 !important;
+
+  margin: 0 !important;
+
+  border: none !important;
+
+  border-radius: 50% !important;
+
+  background: #00ad82 !important;
+
+  display: flex !important;
+
+  align-items: center !important;
+  justify-content: center !important;
+
+  z-index: 101 !important;
+
+  overflow: visible !important;
+}
+
+
+/* =========================================================
+   TIE TEXT
+========================================================= */
+
+.dt20>.dt20-casino-table-box:first-child .dt20tie .casino-odds-box>.casino-odds {
+
+  position: absolute !important;
+
+  left: 50% !important;
+  top: 42% !important;
+
+  transform: translate(-50%, -50%) !important;
+
+  margin: 0 !important;
+
+  font-size: 25px !important;
+
+  line-height: 1 !important;
+
+  font-weight: 700 !important;
+
+  color: #eeeded !important;
+
+  white-space: nowrap !important;
+
+  z-index: 102 !important;
+}
+
+.dt20tie .casino-odds.text-center{
+  color: white;
+}
+
+
+
+
+/* =========================================================
+   TIE PROFIT / LOSS
+========================================================= */
+
+.dt20>.dt20-casino-table-box:first-child .dt20tie>.market-book {
+
+  position: absolute !important;
+
+  left: 50% !important;
+  top: calc(50% + 62px) !important;
+
+  transform: translateX(-50%) !important;
+
+  right: auto !important;
+  bottom: auto !important;
+
+  margin: 0 !important;
+
+  z-index: 105 !important;
+
+  font-size: 14px !important;
+}
+
+
+
+.dt20>.dt20-casino-table-box:first-child .dt20tie>.casino-odds:first-child {
+
+  position: absolute !important;
+
+  left: -5% !important;
+  top: calc(50% + 15px) !important;
+
+  transform: translateX(-50%) !important;
+
+  height: auto !important;
+
+  margin: 0 !important;
+
+  font-size: 14px !important;
+
+  line-height: 1 !important;
+
+  color: #dbd9d9 !important;
+
+  z-index: 105 !important;
+}
+
+
+/* Tie profit/loss */
+.dt20>.dt20-casino-table-box:first-child .dt20tie>.market-book {
+
+  position: absolute !important;
+
+  left: 50% !important;
+  top: calc(50% + 62px) !important;
+
+  transform: translateX(-50%) !important;
+
+  right: auto !important;
+  bottom: auto !important;
+
+  z-index: 105 !important;
+
+  font-size: 14px !important;
+}
+
+
+/* =========================================================
+   FIX TIGER TEXT GETTING CUT
+========================================================= */
+
+.dt20>.dt20-casino-table-box:first-child .dt20tiger .casino-odds-box>.casino-odds {
+
+  left: 38px !important;
+
+  z-index: 110 !important;
+}
+
+
+/* =========================================================
+   DRAGON / TIGER SECOND SECTION
+========================================================= */
+
+.dt20>.dt20-casino-table-box:nth-child(2) {
+
+  position: relative !important;
+
+  display: grid !important;
+
+  grid-template-columns:
+    minmax(0, 1fr) minmax(0, 1fr) !important;
+
+  gap: 18px !important;
+
+  width: 100% !important;
+
+  margin-top: 0 !important;
+
+  padding: 0 10px !important;
+}
+
+
+/* =========================================================
+   MIDDLE DIVIDER
+========================================================= */
+
+.dt20>.dt20-casino-table-box:nth-child(2)::after {
+
+  content: "";
+
+  position: absolute !important;
+
+  top: 0 !important;
+  bottom: 0 !important;
+
+  left: 50% !important;
+
+  width: 2px !important;
+
+  background: #8d8d8d !important;
+
+  transform: translateX(-50%) !important;
+
+  z-index: 5 !important;
+}
+
+
+/* =========================================================
+   DRAGON / TIGER PANEL
+========================================================= */
+
+.dt20>.dt20-casino-table-box:nth-child(2) .dt20-casino-table-left-box {
+
+  width: 100% !important;
+
+  min-width: 0 !important;
+
+  margin: 0 !important;
+
+  padding: 0 !important;
+
+  /* background: transparent !important; */
+
+  position: relative !important;
+
+  z-index: 10 !important;
+}
+
+
+/* =========================================================
+   DRAGON / TIGER TITLE
+========================================================= */
+
+.dt20>.dt20-casino-table-box:nth-child(2) .dt20-casino-table-left-box h4 {
+
+  width: max-content !important;
+
+  margin: 0 0 8px 0 !important;
+
+  padding: 0 !important;
+
+  text-align: left !important;
+
+  font-size: 12px !important;
+
+  line-height: 20px !important;
+
+  color: var(--app-game-bet-text) !important;
+}
+
+
+/* Dragon heading */
+.dt20>.dt20-casino-table-box:nth-child(2) .dt20-casino-table-left-box:first-child h4 {
+
+  color: #ff4545 !important;
+
+  border-bottom: 1px solid #ff4545 !important;
+}
+
+
+/* Tiger heading */
+.dt20>.dt20-casino-table-box:nth-child(2) .dt20-casino-table-left-box:nth-child(2) h4 {
+
+  color: #ffd900 !important;
+
+  border-bottom: 1px solid #ffd900 !important;
+}
+
+
+/* =========================================================
+   LOWER 4 BOXES
+========================================================= */
+
+.dt20>.dt20-casino-table-box:nth-child(2) .dt20-casino-table-left-box>.d-flex {
+
+  display: grid !important;
+
+  grid-template-columns:
+    repeat(4, minmax(0, 1fr)) !important;
+
+  gap: 6px !important;
+
+  width: 100% !important;
+
+  margin: 0 !important;
+}
+
+
+/* =========================================================
+   LOWER ODD BOX
+========================================================= */
+
+.dt20>.dt20-casino-table-box:nth-child(2) .dt20-casino-table-left-box .dt20-odd-box {
+
+  width: 100% !important;
+
+  min-width: 0 !important;
+
+  margin: 0 !important;
+
+  position: relative !important;
+}
+
+
+/* =========================================================
+   LOWER ODDS NUMBER
+========================================================= */
+
+.dt20>.dt20-casino-table-box:nth-child(2) .dt20-casino-table-left-box .dt20-odd-box>.casino-odds:first-child {
+
+  height: 28px !important;
+
+  display: flex !important;
+
+  align-items: center !important;
+
+  justify-content: center !important;
+
+  font-size: 13px !important;
+
+  line-height: 1 !important;
+
+  font-weight: 400 !important;
+
+  color: var(--app-game-bet-text) !important;
+
+  margin: 0 !important;
+}
+
+
+
+.dt20>.dt20-casino-table-box:nth-child(2) .dt20-casino-table-left-box .casino-odds-box {
+
+  position: relative !important;
+
+  width: 100% !important;
+
+  height: 50px !important;
+
+  display: flex !important;
+
+  align-items: center !important;
+
+  justify-content: center !important;
+
+  border: 2px solid #73c5ff !important;
+
+  background: rgba(70, 130, 170, 0.22) !important;
+
+  border-radius: 0 !important;
+
+  color: var(--app-game-bet-text) !important;
+
+  overflow: hidden !important;
+}
+
+
+/* =========================================================
+   LOWER BUTTON TEXT
+========================================================= */
+
+.dt20>.dt20-casino-table-box:nth-child(2) .dt20-casino-table-left-box .casino-odds-box>.casino-odds {
+
+  font-size: 14px !important;
+
+  font-weight: 700 !important;
+
+  line-height: 1 !important;
+
+  color: var(--app-game-bet-text) !important;
+
+  white-space: nowrap !important;
+
+  z-index: 2 !important;
+}
+
+
+/* =========================================================
+   CARD AREA
+========================================================= */
+
+.dt20>.dt20-casino-table-box:nth-child(3) {
+
+  display: grid !important;
+
+  grid-template-columns:
+    minmax(0, 1fr) minmax(0, 1fr) !important;
+
+  gap: 18px !important;
+
+  width: 100% !important;
+
+  margin-top: 18px !important;
+
+  padding: 0 10px !important;
+
+  position: relative !important;
+}
+
+
+/* =========================================================
+   CARD MIDDLE DIVIDER
+========================================================= */
+
+.dt20>.dt20-casino-table-box:nth-child(3)::after {
+
+  content: "";
+
+  position: absolute !important;
+
+  top: 0 !important;
+  bottom: 0 !important;
+
+  left: 50% !important;
+
+  width: 2px !important;
+
+  background: #8d8d8d !important;
+
+  transform: translateX(-50%) !important;
+}
+
+
+/* =========================================================
+   CARD PANEL
+========================================================= */
+
+.dt20>.dt20-casino-table-box:nth-child(3) .dt20-casino-table-left-box {
+
+  width: 100% !important;
+
+  min-width: 0 !important;
+
+  margin: 0 !important;
+
+  padding: 8px !important;
+
+  /* background: transparent !important; */
+
+  border: 1px solid #b8b8b8 !important;
+
+  position: relative !important;
+
+  z-index: 2 !important;
+}
+
+
+/* =========================================================
+   CARD HEADER
+========================================================= */
+
+.dt20cards h4 {
+
+  width: 100% !important;
+
+  margin: 0 0 10px 0 !important;
+
+  text-align: center !important;
+
+  font-size: 14px !important;
+
+  color: var(--app-game-bet-text) !important;
+}
+
+
+/* =========================================================
+   13 CARDS
+   5 + 5 + 3
+========================================================= */
+
+/* .dt20cards>.d-flex {
+
+  display: grid !important;
+
+  grid-template-columns:
+    repeat(5, minmax(0, 1fr)) !important;
+
+  gap: 8px !important;
+
+  width: 100% !important;
+
+  justify-items: center !important;
+
+  align-items: center !important;
+} */
+
+
+
+
+.dt20cards .card-odd-img-box {
+
+  width: 100% !important;
+
+  display: flex !important;
+
+  justify-content: center !important;
+
+  margin: 0 !important;
+}
+
+
+/* =========================================================
+   CARD
+========================================================= */
+
+.dt20cards .card-odd-box {
+
+
+  height: 58px !important;
+
+  display: flex !important;
+
+  align-items: center !important;
+
+  justify-content: center !important;
+
+  background: #ffffff !important;
+
+
+  overflow: hidden !important;
+
+  position: relative !important;
+}
+
+
+/* =========================================================
+   CARD IMAGE
+========================================================= */
+
+.dt20cards .card-odd-box-img {
+
+  width: 100% !important;
+
+  height: 100% !important;
+
+  object-fit: contain !important;
+
+  display: block !important;
+}
+
+
+/* =========================================================
+   J Q K
+========================================================= */
+
+/* .dt20cards .card-odd-img-box:nth-child(11) {
+  grid-column: 2 !important;
+}
+
+.dt20cards .card-odd-img-box:nth-child(12) {
+  grid-column: 3 !important;
+}
+
+.dt20cards .card-odd-img-box:nth-child(13) {
+  grid-column: 4 !important;
+} */
+
+
+/* =========================================================
+   PROFIT / LOSS
+========================================================= */
+
+.dt20 .market-book {
+
+  display: block !important;
+
+  /* text-align: center !important; */
+
+  font-size: 12px !important;
+
+  line-height: 16px !important;
+}
+
+
+/* =========================================================
+   LOCK
+========================================================= */
+
+.dt20 .position-relative {
+  position: relative !important;
+}
+
+
+/* Keep lock visible */
+.dt20 .lock-img {
+  position: relative !important;
+
+  z-index: 1000 !important;
+}
+
+
+/* =========================================================
+   REMARK
+========================================================= */
+
+.dt20 .casino-remark {
+
+  width: 100% !important;
+
+  margin-top: 5px !important;
+
+  padding: 4px 0 !important;
+
+  background: #33383d !important;
+
+  color: var(--app-game-bet-text) !important;
+
+  overflow: hidden !important;
+}
+
+
+
+
+
+/* =========================================================
+   DT20 DESKTOP / MOBILE VISIBILITY
+========================================================= */
+
+/* =========================================================
+   DESKTOP / MOBILE SWITCH
+========================================================= */
+
+.dt20-mobile-only {
+  display: none !important;
+}
+
+.dt20-desktop-only {
+  display: block !important;
+}
+
+
+
+
+
+.dt20-mobile-content {
+  display: none !important;
+}
+
+
+
+
+
+
+.dt20>.dt20-casino-table-box:first-child .dt20tiger .casino-odds-box>.casino-odds {
+  left: 70px !important;
+  right: auto !important;
+  top: 50% !important;
+  transform: translateY(-50%) !important;
+
+  white-space: nowrap !important;
+  overflow: visible !important;
+
+  z-index: 110 !important;
+}
+
+
+/* =========================================================
+   TIGER BOX CONTENT MUST ALLOW TEXT TO COME OUT
+========================================================= */
+
+.dt20>.dt20-casino-table-box:first-child .dt20tiger .casino-odds-box {
+  overflow: visible !important;
+}
+
+
+/* =========================================================
+   TIGER VALUE - RIGHT SIDE
+   Example: 2 / 0
+========================================================= */
+
+.dt20>.dt20-casino-table-box:first-child .dt20tiger>.casino-odds:first-child {
+  right: 12px !important;
+  left: auto !important;
+
+  bottom: 8px !important;
+
+  white-space: nowrap !important;
+  z-index: 110 !important;
+}
+
+/* =========================================================
+   DRAGON VALUE - POSITION ONLY INSIDE DRAGON BOX
+========================================================= */
+
+.dt20>.dt20-casino-table-box:first-child .dt20dragon>.casino-odds:first-child {
+  position: absolute !important;
+
+  right: 40px !important;
+
+  bottom: 8px !important;
+  top: 40% !important;
+
+  margin: 0 !important;
+  padding: 0 !important;
+
+  width: auto !important;
+  height: auto !important;
+
+  font-size: 14px !important;
+  line-height: 1 !important;
+  font-weight: 700 !important;
+
+  color: var(--app-game-bet-text) !important;
+
+  z-index: 110 !important;
+}
+
+/* =========================================================
+   DT20 SUSPENDED
+========================================================= */
+
+.dt20 .dt20-locked {
+  position: relative !important;
+  overflow: hidden !important;
+}
+
+
+
+.dt20 .dt20-locked::before {
+  content: "" !important;
+
+  position: absolute !important;
+  inset: 0 !important;
+
+  width: 100% !important;
+  height: 100% !important;
+
+  background: var(--app-lucky-suspended-box-bg) !important;
+
+  border-radius: inherit !important;
+
+  z-index: 5 !important;
+
+  pointer-events: none !important;
+}
+
+
+
+
+.dt20 .dt20-locked .dt20-bet-label {
+  position: relative !important;
+
+  z-index: 10 !important;
+
+  display: flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+
+  width: 100% !important;
+  height: 100% !important;
+
+  color: var(--app-game-bet-text) !important;
+}
+
+
+/* =========================================================
+   LOCK - ABOVE OVERLAY
+========================================================= */
+
+.dt20 .dt20-locked .lock-img {
+  position: absolute !important;
+
+  top: 50% !important;
+  left: 50% !important;
+
+  transform: translate(-50%, -50%) !important;
+
+  width: 20px !important;
+  height: 20px !important;
+
+  display: block !important;
+
+  visibility: visible !important;
+  opacity: 1 !important;
+
+  z-index: 20 !important;
+
+  pointer-events: none !important;
+}
+
+/* =========================================================
+   DT20 TOP BOX - SUSPENDED FIX
+   ONLY DRAGON / TIE / TIGER / PAIR
+========================================================= */
+
+
+/* ---------------------------------------------------------
+   TOP BET BOX
+--------------------------------------------------------- */
+
+.dt20>.dt20-casino-table-box:first-child .dt20-odd-box .casino-odds-box.dt20-locked {
+  position: relative !important;
+
+  overflow: hidden !important;
+}
+
+
+/* ---------------------------------------------------------
+   OVERLAY
+   It covers the box but does NOT move anything
+--------------------------------------------------------- */
+
+.dt20>.dt20-casino-table-box:first-child .dt20-odd-box .casino-odds-box.dt20-locked::before {
+  content: "" !important;
+
+  position: absolute !important;
+
+  inset: 0 !important;
+
+  width: 100% !important;
+  height: 100% !important;
+
+  background: var(--app-lucky-suspended-box-bg) !important;
+
+  opacity: 0.85 !important;
+
+  z-index: 5 !important;
+
+  pointer-events: none !important;
+}
+
+
+/* ---------------------------------------------------------
+   TOP LABEL
+   KEEP IT EXACTLY WHERE IT WAS
+   IMPORTANT: DO NOT LET LOCK AFFECT ITS POSITION
+--------------------------------------------------------- */
+
+.dt20>.dt20-casino-table-box:first-child .dt20-odd-box .casino-odds-box.dt20-locked>.dt20-bet-label {
+  position: absolute !important;
+
+  margin: 0 !important;
+  padding: 0 !important;
+
+  transform: none !important;
+
+  z-index: 2 !important;
+
+  pointer-events: none !important;
+}
+
+
+/* =========================================================
+   DRAGON LABEL
+========================================================= */
+
+.dt20>.dt20-casino-table-box:first-child .dt20dragon .casino-odds-box.dt20-locked>.dt20-bet-label {
+  left: 15px !important;
+  top: 50% !important;
+
+  transform: translateY(-50%) !important;
+
+  font-size: 13px !important;
+}
+
+
+/* =========================================================
+   TIGER LABEL
+========================================================= */
+
+.dt20>.dt20-casino-table-box:first-child .dt20tiger .casino-odds-box.dt20-locked>.dt20-bet-label {
+  left: 70px !important;
+  right: auto !important;
+
+  top: 50% !important;
+
+  transform: translateY(-50%) !important;
+
+  font-size: 18px !important;
+
+  white-space: nowrap !important;
+
+  overflow: visible !important;
+}
+
+
+/* =========================================================
+   PAIR LABEL
+========================================================= */
+
+.dt20>.dt20-casino-table-box:first-child .dt20pair .casino-odds-box.dt20-locked>.dt20-bet-label {
+  left: 15px !important;
+
+  top: 50% !important;
+
+  transform: translateY(-50%) !important;
+
+  font-size: 14px !important;
+}
+
+
+/* =========================================================
+   TIE LABEL
+========================================================= */
+
+.dt20>.dt20-casino-table-box:first-child .dt20tie .casino-odds-box.dt20-locked>.dt20-bet-label {
+  left: 50% !important;
+  top: 42% !important;
+
+  transform: translate(-50%, -50%) !important;
+
+  z-index: 2 !important;
+
+  font-size: 25px !important;
+}
+
+
+/* =========================================================
+   TOP BET VALUE
+   Dragon/Tiger/Pair 0/2 etc.
+   KEEP ORIGINAL POSITION
+========================================================= */
+
+.dt20>.dt20-casino-table-box:first-child .dt20dragon>.casino-odds:first-child,
+
+.dt20>.dt20-casino-table-box:first-child .dt20tiger>.casino-odds:first-child,
+
+.dt20>.dt20-casino-table-box:first-child .dt20pair>.casino-odds:first-child {
+  z-index: 2 !important;
+}
+
+
+/* =========================================================
+   LOCK LAYER
+   THIS TAKES ZERO LAYOUT SPACE
+========================================================= */
+
+.dt20>.dt20-casino-table-box:first-child .dt20-top-lock-layer {
+  position: absolute !important;
+
+  inset: 0 !important;
+
+  width: 100% !important;
+  height: 100% !important;
+
+  margin: 0 !important;
+  padding: 0 !important;
+
+  display: flex !important;
+
+  align-items: center !important;
+  justify-content: center !important;
+
+  z-index: 50 !important;
+
+  pointer-events: none !important;
+}
+
+
+.dt20-bet-label {
+  display: flex !important;
+  flex-direction: column !important;
+  align-items: flex-start !important;
+  justify-content: flex-start !important;
+  text-align: left !important;
+}
+
+
+
+/* .dt20-profit-loss {
+  display: block !important;
+  width: 100% !important;
+
+  margin: 2px 0 0 0 !important;
+  padding: 0 !important;
+
+  text-align: left !important;
+  align-self: flex-start !important;
+} */
+
+/* ---------------------------------------------------------
+   BETLOCK WRAPPER
+--------------------------------------------------------- */
+
+.dt20>.dt20-casino-table-box:first-child .dt20-top-lock-layer>* {
+  position: absolute !important;
+
+  inset: 0 !important;
+
+  width: 100% !important;
+  height: 100% !important;
+
+  margin: 0 !important;
+  padding: 0 !important;
+
+  display: flex !important;
+
+  align-items: center !important;
+  justify-content: center !important;
+
+  z-index: 51 !important;
+
+  pointer-events: none !important;
+}
+
+
+/* ---------------------------------------------------------
+   LOCK ICON
+--------------------------------------------------------- */
+
+.dt20>.dt20-casino-table-box:first-child .dt20-top-lock-layer .lock-img {
+  position: absolute !important;
+
+  top: 50% !important;
+  left: 50% !important;
+
+  transform: translate(-50%, -50%) !important;
+
+  width: 20px !important;
+  height: 20px !important;
+
+  margin: 0 !important;
+  padding: 0 !important;
+
+  display: block !important;
+
+  visibility: visible !important;
+  opacity: 1 !important;
+
+  z-index: 100 !important;
+
+  pointer-events: none !important;
+}
+
+.dt20-suit-icons {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+}
+
+.dt20-suit-icon {
+  width: 22px !important;
+  height: 28px !important;
+  object-fit: contain;
+  display: block;
+}
+
+
+/* =========================================================
+   FIX SUSPENDED DRAGON / TIGER LABEL POSITION
+   Keep exactly the same position as NON-SUSPENDED
+========================================================= */
+
+/* DRAGON */
+.dt20>.dt20-casino-table-box:first-child .dt20dragon .casino-odds-box.dt20-locked>.dt20-bet-label {
+  display: block !important;
+  width: auto !important;
+  height: auto !important;
+
+  left: 15px !important;
+  top: 50% !important;
+
+  transform: translateY(-50%) !important;
+
+  margin: 0 !important;
+  padding: 0 !important;
+
+  text-align: left !important;
+  justify-content: unset !important;
+  align-items: unset !important;
+
+  white-space: nowrap !important;
+}
+
+
+/* TIGER */
+.dt20>.dt20-casino-table-box:first-child .dt20tiger .casino-odds-box.dt20-locked>.dt20-bet-label {
+  display: block !important;
+  width: auto !important;
+  height: auto !important;
+
+  left: 70px !important;
+  right: auto !important;
+
+  top: 50% !important;
+
+  transform: translateY(-50%) !important;
+
+  margin: 0 !important;
+  padding: 0 !important;
+
+  text-align: left !important;
+  justify-content: unset !important;
+  align-items: unset !important;
+
+  white-space: nowrap !important;
+}
+
+/* =========================================================
+   FIX SUSPENDED PAIR LABEL POSITION
+   Keep Pair exactly at its normal position
+========================================================= */
+
+.dt20>.dt20-casino-table-box:first-child .dt20pair .casino-odds-box.dt20-locked>.dt20-bet-label {
+  display: block !important;
+
+  width: auto !important;
+  height: auto !important;
+
+  left: 15px !important;
+  right: auto !important;
+
+  top: 50% !important;
+
+  transform: translateY(-50%) !important;
+
+  margin: 0 !important;
+  padding: 0 !important;
+
+  text-align: left !important;
+
+  justify-content: unset !important;
+  align-items: unset !important;
+
+  white-space: nowrap !important;
+
+  z-index: 10 !important;
+}
+
+/* =========================================================
+   PAIR SUSPENDED OVERLAY
+   EXACTLY SAME AS DRAGON / TIGER
+========================================================= */
+
+.dt20>.dt20-casino-table-box:first-child .dt20pair .casino-odds-box.dt20-locked {
+  position: absolute !important;
+  overflow: hidden !important;
+}
+
+/* Pair overlay */
+.dt20>.dt20-casino-table-box:first-child .dt20pair .casino-odds-box.dt20-locked::before {
+  content: "" !important;
+
+  position: absolute !important;
+  inset: 0 !important;
+
+  width: 100% !important;
+  height: 100% !important;
+
+  background: var(--app-lucky-suspended-box-bg) !important;
+  opacity: 0.70 !important;
+
+  border-radius: inherit !important;
+
+  z-index: 5 !important;
+
+  pointer-events: none !important;
+}
+
+
+/* Pair text stays above overlay */
+.dt20>.dt20-casino-table-box:first-child .dt20pair .casino-odds-box.dt20-locked>.dt20-bet-label {
+  position: absolute !important;
+
+  left: 15px !important;
+  top: 50% !important;
+
+  transform: translateY(-50%) !important;
+
+  display: block !important;
+
+  width: auto !important;
+  height: auto !important;
+
+  margin: 0 !important;
+  padding: 0 !important;
+
+  text-align: left !important;
+
+  color: var(--app-game-bet-text) !important;
+
+  z-index: 10 !important;
+
+  pointer-events: none !important;
+}
+
+
+/* Pair lock stays exactly in center */
+.dt20>.dt20-casino-table-box:first-child .dt20pair .casino-odds-box.dt20-locked .lock-img {
+  position: absolute !important;
+
+  top: 50% !important;
+  left: 50% !important;
+
+  transform: translate(-50%, -50%) !important;
+
+  z-index: 100 !important;
+
+  width: 20px !important;
+  height: 20px !important;
+
+  display: block !important;
+  visibility: visible !important;
+  opacity: 1 !important;
+
+  pointer-events: none !important;
+}
+
+@media (min-width:1490px) {
+  .dt20>.dt20-casino-table-box:first-child .dt20tie .casino-odds-box {
+    left: -28% !important;
+  }
+
+  .dt20>.dt20-casino-table-box:first-child .dt20tie>.casino-odds:first-child {
+    left: -28% !important;
+  }
+}
+@media (min-width:1900px) {
+  .dt20>.dt20-casino-table-box:first-child .dt20tie .casino-odds-box {
+    left: -50% !important;
+  }
+
+  .dt20>.dt20-casino-table-box:first-child .dt20tie>.casino-odds:first-child {
+    left: -50% !important;
+  }
+}
+
+
+.dt20 > .dt20-casino-table-box:nth-child(3)
+.dt20cards > .d-flex {
+  display: grid !important;
+  grid-template-columns: repeat(5, minmax(0, 1fr)) !important;
+  gap: 8px !important;
+  width: 100% !important;
+  justify-items: center !important;
+  align-items: center !important;
+}
+
+.dt20 > .dt20-casino-table-box:nth-child(3)
+.dt20cards .card-odd-img-box {
+  grid-column: auto !important;
+  grid-row: auto !important;
+  transform: none !important;
+}
+
+/* 3rd row: J Q K */
+.dt20 > .dt20-casino-table-box:nth-child(3)
+.dt20cards .card-odd-img-box:nth-child(11) {
+  grid-column: 2 !important;
+}
+
+.dt20 > .dt20-casino-table-box:nth-child(3)
+.dt20cards .card-odd-img-box:nth-child(12) {
+  grid-column: 3 !important;
+}
+
+.dt20 > .dt20-casino-table-box:nth-child(3)
+.dt20cards .card-odd-img-box:nth-child(13) {
+  grid-column: 4 !important;
+}
+
+
+
+@media (min-width: 1200px) and (max-width: 1399px) {
+
+  .dt20 > .dt20-casino-table-box:nth-child(3)
+  .dt20cards > .d-flex {
+    grid-template-columns: repeat(6, minmax(0, 1fr)) !important;
+  }
+
+  .dt20 > .dt20-casino-table-box:nth-child(3)
+  .dt20cards .card-odd-img-box:nth-child(11),
+  .dt20 > .dt20-casino-table-box:nth-child(3)
+  .dt20cards .card-odd-img-box:nth-child(12) {
+    grid-column: auto !important;
+  }
+
+  /* K centered */
+  .dt20 > .dt20-casino-table-box:nth-child(3)
+  .dt20cards .card-odd-img-box:nth-child(13) {
+    grid-column: 3 / 5 !important;
+    justify-self: center !important;
+  }
+}
+
+
+
+
+@media (min-width: 768px) and (max-width: 1199px) {
+
+  .dt20 > .dt20-casino-table-box:nth-child(3)
+  .dt20cards > .d-flex {
+    grid-template-columns: repeat(7, minmax(0, 1fr)) !important;
+  }
+
+  /* Reset 5-column positions */
+  .dt20 > .dt20-casino-table-box:nth-child(3)
+  .dt20cards .card-odd-img-box {
+    grid-column: auto !important;
+    grid-row: auto !important;
+  }
+
+  /* First row */
+  .dt20 > .dt20-casino-table-box:nth-child(3)
+  .dt20cards .card-odd-img-box:nth-child(-n+7) {
+    grid-row: 1 !important;
+    transform: none !important;
+  }
+
+  /* Second row - half column shift */
+  .dt20 > .dt20-casino-table-box:nth-child(3)
+  .dt20cards .card-odd-img-box:nth-child(n+8) {
+    grid-row: 2 !important;
+    transform: translateX(50%) !important;
+  }
+}
+
+
+
+@media (min-width: 1400px) {
+
+  .dt20 > .dt20-casino-table-box:nth-child(3)
+  .dt20cards > .d-flex {
+    grid-template-columns: repeat(7, minmax(0, 1fr)) !important;
+    gap: 8px !important;
+  }
+
+  .dt20 > .dt20-casino-table-box:nth-child(3)
+  .dt20cards .card-odd-img-box {
+    grid-column: auto !important;
+    grid-row: auto !important;
+    transform: none !important;
+  }
+
+  /* First row */
+  .dt20 > .dt20-casino-table-box:nth-child(3)
+  .dt20cards .card-odd-img-box:nth-child(-n+7) {
+    grid-row: 1 !important;
+  }
+
+  /* Second row */
+  .dt20 > .dt20-casino-table-box:nth-child(3)
+  .dt20cards .card-odd-img-box:nth-child(n+8) {
+    grid-row: 2 !important;
+    transform: translateX(50%) !important;
+  }
+}
+
+
+/* =========================================================
+   1600px+
+   Slightly larger gap
+========================================================= */
+
+@media (min-width: 1600px) {
+
+  .dt20 > .dt20-casino-table-box:nth-child(3)
+  .dt20cards > .d-flex {
+    gap: 10px !important;
+  }
+}
+
+
+/* Keep cards aligned and add a small default gap */
+.dt20 .dt20cards .card-odd-img-box {
+  display: flex !important;
+  flex-direction: column !important;
+  align-items: center !important;
+  justify-content: flex-start !important;
+  height: auto !important;
+  margin-bottom: 4px !important;
+  overflow: visible !important;
+}
+
+/* Amount directly below the card */
+.dt20 .dt20cards .dt20-card-profit-loss {
+  display: block !important;
+  position: static !important;
+  width: 100% !important;
+  height: auto !important;
+  min-height: 0 !important;
+  margin: 2px 0 0 !important;
+  line-height: 12px !important;
+  text-align: center !important;
+  white-space: nowrap !important;
+}
+
+/* Keep all cards aligned within each row */
+.dt20 .dt20cards .d-flex.justify-content-center.flex-wrap {
+  align-items: flex-start !important;
+  row-gap: 4px !important;
+}
+
+
+/* =========================================================
+   LOWER BOXES (Even / Odd / Black / Red) – SUSPENDED
+   Make overlay sit ON TOP of the text / suit icons
+========================================================= */
+
+/* Label text goes under the overlay */
+.dt20 .dt20-casino-table-left-box .casino-odds-box.dt20-locked > .dt20-bet-label {
+  position: relative !important;
+  z-index: 2 !important;          /* below overlay */
+  pointer-events: none !important;
+}
+
+/* Suit icons also go under the overlay */
+.dt20 .dt20-casino-table-left-box .casino-odds-box.dt20-locked .dt20-suit-icons {
+  position: relative !important;
+  z-index: 2 !important;
+  pointer-events: none !important;
+}
+
+/* Overlay itself (already exists, but make sure opacity is good) */
+.dt20 .dt20-casino-table-left-box .casino-odds-box.dt20-locked::before {
+  content: "" !important;
+  position: absolute !important;
+  inset: 0 !important;
+  width: 100% !important;
+  height: 100% !important;
+  background: var(--app-lucky-suspended-box-bg) !important;
+  opacity: 0.75 !important;       /* adjust if you want more/less blur */
+  border-radius: inherit !important;
+  z-index: 5 !important;
+  pointer-events: none !important;
+}
+
+/* Lock stays on top of everything */
+.dt20 .dt20-casino-table-left-box .casino-odds-box.dt20-locked .lock-img {
+  z-index: 20 !important;
+}
+
+/* =========================================================
+   TIE – bet amount (0) centered under the odds
+========================================================= */
+
+/* Odds value (50) stays centered */
+.dt20 > .dt20-casino-table-box:first-child .dt20tie > .casino-odds:first-child {
+  position: absolute !important;
+  left: -8% !important;
+  top: 58% !important;               /* slightly lower than label */
+  transform: translate(-50%, -50%) !important;
+  right: auto !important;
+  bottom: auto !important;
+  font-size: 14px !important;
+  font-weight: 700 !important;
+  z-index: 105 !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  text-align: center !important;
+}
+
+.dt20 > .dt20-casino-table-box:first-child
+.dt20tie:has(.casino-odds-box.dt20-locked) > .casino-odds:first-child {
+  z-index: 100 !important;
+}
+
+
+/* Profit / loss (the 0) – also centered, under the odds */
+.dt20 > .dt20-casino-table-box:first-child .dt20tie .dt20-bet-label .dt20-profit-loss,
+.dt20 > .dt20-casino-table-box:first-child .dt20tie > .market-book {
+  position: absolute !important;
+  left: 50% !important;
+  top: calc(50% + 28px) !important;  /* below the odds value */
+  transform: translateX(-50%) !important;
+  right: auto !important;
+  bottom: auto !important;
+  font-size: 13px !important;
+  line-height: 1 !important;
+  z-index: 105 !important;
+  margin: 0 !important;
+  text-align: center !important;
+  white-space: nowrap !important;
+}
+
+/* Keep "Tie" label in the upper center of the circle */
+.dt20 > .dt20-casino-table-box:first-child .dt20tie .casino-odds-box > .casino-odds {
+  top: 38% !important;
+}
+
+
+
+
+/* Odds value stays on the right */
+.dt20 > .dt20-casino-table-box:first-child .dt20pair > .casino-odds:first-child {
+  position: absolute !important;
+  right: 12px !important;
+  left: auto !important;
+  top: 32% !important;
+  bottom: auto !important;
+  transform: none !important;
+  font-size: 15px !important;
+  font-weight: 700 !important;
+  z-index: 20 !important;
+}
+
+/* Profit / loss – sit right under the odds number */
+.dt20 > .dt20-casino-table-box:first-child .dt20pair .dt20-bet-label .dt20-profit-loss {
+  position: absolute !important;
+  right: -73px !important;          /* same right edge as the odds */
+  left: auto !important;
+  top: 65% !important;             /* directly below the 12 */
+  transform: none !important;
+  font-size: 13px !important;
+  line-height: 1 !important;
+  /* z-index: -5 !important; */
+  margin: 0 !important;
+  text-align: right !important;
+  white-space: nowrap !important;
+}
+
+/* Make sure the Pair label itself stays on the left */
+.dt20 > .dt20-casino-table-box:first-child .dt20pair .casino-odds-box > .casino-odds,
+.dt20 > .dt20-casino-table-box:first-child .dt20pair .dt20-bet-label {
+  left: 15px !important;
+  right: auto !important;
+  top: 50% !important;
+  transform: translateY(-50%) !important;
+}
+
+.dt20 .dt20-odd-box .casino-odds-box .dt20-color-profit-loss {
+  position: absolute !important;
+  bottom: 1px !important;
+  left: 0 !important;
+  right: 0 !important;
+  width: 100% !important;
+  margin: 0 !important;
+  text-align: center !important;
+  line-height: 12px !important;
+  z-index: 3 !important;
+  pointer-events: none !important;
+}
+
+/* =========================================================
+   PAIR – SUSPENDED OVERLAY (same strength as Dragon/Tiger)
+========================================================= */
+
+.dt20 > .dt20-casino-table-box:first-child
+.dt20pair .casino-odds-box.dt20-locked {
+  position: absolute !important;
+  overflow: hidden !important;
+}
+
+/* The actual overlay */
+.dt20 > .dt20-casino-table-box:first-child
+.dt20pair .casino-odds-box.dt20-locked::before {
+  content: "" !important;
+  position: absolute !important;
+  inset: 0 !important;
+  width: 100% !important;
+  height: 100% !important;
+  background: var(--app-lucky-suspended-box-bg) !important;
+  opacity: 0.75 !important;          /* same as other boxes */
+  border-radius: inherit !important;
+  z-index: 5 !important;
+  pointer-events: none !important;
+}
+
+/* Keep label under the overlay */
+.dt20 > .dt20-casino-table-box:first-child
+.dt20pair .casino-odds-box.dt20-locked > .dt20-bet-label {
+  position: absolute !important;
+  left: 15px !important;
+  top: 50% !important;
+  transform: translateY(-50%) !important;
+  z-index: 2 !important;             /* below overlay */
+  pointer-events: none !important;
+}
+
+/* Lock stays on top */
+.dt20 > .dt20-casino-table-box:first-child
+.dt20pair .casino-odds-box.dt20-locked .lock-img {
+  position: absolute !important;
+  top: 50% !important;
+  left: 50% !important;
+  transform: translate(-50%, -50%) !important;
+  width: 20px !important;
+  height: 20px !important;
+  z-index: 20 !important;
+  pointer-events: none !important;
+}
+
+/* =========================================================
+   MOBILE – same overlay for Pair
+========================================================= */
+@media (max-width: 767px) {
+  .dt20 > .dt20-casino-table-box:first-child
+  .dt20pair .casino-odds-box.dt20-locked::before {
+    opacity: 0.75 !important;
+  }
+}
+
+@media (max-width: 767px) {
+
+  .dt20>.dt20-casino-table-box:first-child {
+    height: 125px !important;
+  }
+
+  .dt20>.dt20-casino-table-box:first-child .dt20tie .casino-odds-box {
+
+    width: 115px !important;
+    height: 115px !important;
+  }
+
+  .dt20>.dt20-casino-table-box:first-child .dt20dragon .casino-odds-box>.casino-odds,
+
+  .dt20>.dt20-casino-table-box:first-child .dt20tiger .casino-odds-box>.casino-odds,
+
+  .dt20>.dt20-casino-table-box:first-child .dt20pair .casino-odds-box>.casino-odds {
+
+    font-size: 14px !important;
+  }
+
+  .dt20>.dt20-casino-table-box:nth-child(2) {
+    gap: 10px !important;
+  }
+
+  .dt20>.dt20-casino-table-box:nth-child(2) .dt20-casino-table-left-box>.d-flex {
+
+    gap: 3px !important;
+  }
+
+  .dt20>.dt20-casino-table-box:nth-child(2) .dt20-casino-table-left-box .casino-odds-box {
+
+    height: 60px !important;
+  }
+
+  .dt20>.dt20-casino-table-box:nth-child(2) .dt20-casino-table-left-box .casino-odds-box>.casino-odds {
+
+    font-size: 16px !important;
+  }
+
+  .dt20cards .card-odd-box {
+    width: 50px !important;
+    height: 58px !important;
+  }
+}
+
+@media (max-width: 767px) {
+
+  /* =======================================================
+     ROOT
+     Mobile becomes a single vertical column
+  ======================================================= */
+
+  .dt20 {
+    width: 100% !important;
+    overflow: hidden !important;
+  }
+
+
+  /* =======================================================
+     TOP AREA
+     
+     Dragon | Tiger
+          Tie
+        Pair
+  ======================================================= */
+
+  .dt20 > .dt20-casino-table-box:first-child {
+
+    position: relative !important;
+
+    display: flex !important;
+    flex-wrap: wrap !important;
+
+    width: 100% !important;
+
+    height: 115px !important;
+
+    padding: 3px !important;
+    margin: 15px 0 0 0 !important;
+
+    gap: 0 !important;
+
+    align-items: flex-start !important;
+  }
+
+
+  /* =======================================================
+     DRAGON + TIGER
+     One row
+  ======================================================= */
+
+  .dt20 > .dt20-casino-table-box:first-child .dt20dragon,
+  .dt20 > .dt20-casino-table-box:first-child .dt20tiger {
+
+    flex: 0 0 50% !important;
+
+    width: 50% !important;
+    min-width: 50% !important;
+
+    height: 50px !important;
+
+    margin: 0 !important;
+    padding: 0 2px !important;
+
+    position: relative !important;
+  }
+
+
+  /* =======================================================
+     DRAGON BOX
+     Keep existing RED color
+  ======================================================= */
+
+  .dt20 > .dt20-casino-table-box:first-child
+  .dt20dragon .casino-odds-box {
+
+    position: absolute !important;
+
+    left: 2px !important;
+    right: 2px !important;
+
+    top: 3px !important;
+
+    width: calc(100% - 4px) !important;
+
+    height: 45px !important;
+
+    border-radius: 0 !important;
+
+    overflow: hidden !important;
+  }
+
+
+  /* =======================================================
+     TIGER BOX
+     Keep existing YELLOW color
+  ======================================================= */
+
+  .dt20 > .dt20-casino-table-box:first-child
+  .dt20tiger .casino-odds-box {
+
+    position: absolute !important;
+
+    left: 2px !important;
+    right: 2px !important;
+
+    top: 3px !important;
+
+    width: calc(100% - 4px) !important;
+
+    height: 45px !important;
+
+    border-radius: 0 !important;
+
+    overflow: visible !important;
+  }
+
+
+  /* =======================================================
+     DRAGON TEXT
+  ======================================================= */
+
+  .dt20 > .dt20-casino-table-box:first-child
+  .dt20dragon .casino-odds-box > .casino-odds {
+
+    left: 8px !important;
+
+    top: 50% !important;
+
+    transform: translateY(-50%) !important;
+
+    font-size: 11px !important;
+
+    z-index: 20 !important;
+  }
+
+
+  /* =======================================================
+     TIGER TEXT
+  ======================================================= */
+
+  .dt20 > .dt20-casino-table-box:first-child
+  .dt20tiger .casino-odds-box > .casino-odds {
+
+    left: 38px !important;
+    right: auto !important;
+
+    top: 50% !important;
+
+    transform: translateY(-50%) !important;
+
+    font-size: 11px !important;
+
+    z-index: 20 !important;
+
+    white-space: nowrap !important;
+  }
+
+
+  /* =======================================================
+     DRAGON VALUE
+  ======================================================= */
+
+  .dt20 > .dt20-casino-table-box:first-child
+  .dt20dragon > .casino-odds:first-child {
+
+    left: auto !important;
+    right: 40px !important;
+
+    top: 50% !important;
+    bottom: auto !important;
+
+    transform: translateY(-50%) !important;
+
+    font-size: 12px !important;
+
+    z-index: 20 !important;
+  }
+
+
+  /* =======================================================
+     TIGER VALUE
+  ======================================================= */
+
+  .dt20 > .dt20-casino-table-box:first-child
+  .dt20tiger > .casino-odds:first-child {
+
+    left: auto !important;
+    right: 7px !important;
+
+    top: 50% !important;
+    bottom: auto !important;
+
+    transform: translateY(-50%) !important;
+
+    font-size: 13px !important;
+
+    z-index: 20 !important;
+  }
+
+
+  /* =======================================================
+     TIE CIRCLE
+  ======================================================= */
+
+  .dt20 > .dt20-casino-table-box:first-child .dt20tie {
+
+    position: absolute !important;
+
+    left: 50% !important;
+    top: 28px !important;
+
+    transform: translate(-50%, -50%) !important;
+
+    width: 58px !important;
+    height: 58px !important;
+
+    margin: 0 !important;
+    padding: 0 !important;
+
+    flex: none !important;
+
+    z-index: 200 !important;
+  }
+
+
+  .dt20 > .dt20-casino-table-box:first-child
+  .dt20tie .casino-odds-box {
+
+    position: absolute !important;
+
+    left: 50% !important;
+    top: 50% !important;
+
+    transform: translate(-50%, -50%) !important;
+
+    width: 58px !important;
+    height: 58px !important;
+
+    margin: 0 !important;
+    padding: 0 !important;
+
+    border: none !important;
+
+    border-radius: 50% !important;
+
+    background: #00ad82 !important;
+
+    display: flex !important;
+
+    align-items: center !important;
+    justify-content: center !important;
+
+    z-index: 201 !important;
+  }
+
+
+  /* Tie text */
+
+  .dt20 > .dt20-casino-table-box:first-child
+  .dt20tie .casino-odds-box > .casino-odds {
+
+    left: 50% !important;
+    top: 40% !important;
+
+    transform: translate(-50%, -50%) !important;
+
+    font-size: 12px !important;
+
+    z-index: 202 !important;
+  }
+
+
+  /* Tie value */
+
+  .dt20 > .dt20-casino-table-box:first-child
+  .dt20tie > .casino-odds:first-child {
+
+    left: 50% !important;
+
+    top: calc(50% + 14px) !important;
+
+    transform: translateX(-50%) !important;
+
+    font-size: 8px !important;
+
+    z-index: 205 !important;
+  }
+
+
+  /* =======================================================
+     PAIR
+     Full width below Dragon/Tiger
+  ======================================================= */
+
+  .dt20 > .dt20-casino-table-box:first-child .dt20pair {
+
+    flex: 0 0 100% !important;
+
+    width: 100% !important;
+    min-width: 100% !important;
+
+    height: 48px !important;
+
+    margin: 5px 0 0 0 !important;
+
+    padding: 0 2px !important;
+
+    position: relative !important;
+
+    z-index: 1 !important;
+  }
+
+
+  .dt20 > .dt20-casino-table-box:first-child
+  .dt20pair .casino-odds-box {
+
+    position: absolute !important;
+
+    left: 2px !important;
+    right: 2px !important;
+
+    top: 0 !important;
+
+    width: calc(100% - 4px) !important;
+
+    height: 43px !important;
+
+    border-radius: 0 !important;
+
+    overflow: hidden !important;
+  }
+
+
+  /* Pair label */
+
+  .dt20 > .dt20-casino-table-box:first-child
+  .dt20pair .casino-odds-box > .casino-odds {
+
+    left: 8px !important;
+
+    top: 50% !important;
+
+    transform: translateY(-50%) !important;
+
+    font-size: 11px !important;
+  }
+
+
+  /* Pair value */
+
+  .dt20 > .dt20-casino-table-box:first-child
+  .dt20pair > .casino-odds:first-child {
+
+    left: auto !important;
+    right: 7px !important;
+
+    top: 50% !important;
+
+    transform: translateY(-50%) !important;
+
+    font-size: 13px !important;
+  }
+
+
+  /* =======================================================
+     MOBILE CONTENT ORDER
+     
+     We use display: contents so we can get:
+
+     Dragon section
+     Dragon cards
+     Tiger section
+     Tiger cards
+  ======================================================= */
+
+  .dt20 > .dt20-casino-table-box:nth-child(2) {
+
+    display: contents !important;
+  }
+
+
+  .dt20 > .dt20-casino-table-box:nth-child(3) {
+
+    display: contents !important;
+  }
+
+
+  /* Remove desktop vertical divider */
+
+  .dt20 > .dt20-casino-table-box:nth-child(2)::after,
+  .dt20 > .dt20-casino-table-box:nth-child(3)::after {
+
+    display: none !important;
+  }
+
+
+  /* =======================================================
+     DRAGON SECTION
+  ======================================================= */
+
+  .dt20 > .dt20-casino-table-box:nth-child(2)
+  .dt20-casino-table-left-box:nth-child(1) {
+
+    width: 100% !important;
+
+    margin: 0 !important;
+
+    padding: 0 3px !important;
+
+    position: relative !important;
+
+    order: 2 !important;
+  }
+
+
+  /* =======================================================
+     DRAGON HEADING
+  ======================================================= */
+
+  .dt20 > .dt20-casino-table-box:nth-child(2)
+  .dt20-casino-table-left-box:nth-child(1) h4 {
+
+    width: max-content !important;
+
+    margin: 0 0 2px 3px !important;
+
+    padding: 0 !important;
+
+    font-size: 10px !important;
+
+    line-height: 18px !important;
+
+    text-align: left !important;
+  }
+
+
+  /* =======================================================
+     TIGER SECTION
+  ======================================================= */
+
+  .dt20 > .dt20-casino-table-box:nth-child(2)
+  .dt20-casino-table-left-box:nth-child(2) {
+
+    width: 100% !important;
+
+    margin: 0 !important;
+
+    padding: 0 3px !important;
+
+    position: relative !important;
+
+    order: 4 !important;
+  }
+
+
+  /* =======================================================
+     TIGER HEADING
+  ======================================================= */
+
+  .dt20 > .dt20-casino-table-box:nth-child(2)
+  .dt20-casino-table-left-box:nth-child(2) h4 {
+
+    width: max-content !important;
+
+    margin: 0 0 2px 3px !important;
+
+    padding: 0 !important;
+
+    font-size: 10px !important;
+
+    line-height: 18px !important;
+
+    text-align: left !important;
+  }
+
+
+  /* =======================================================
+     4 BET BOXES
+     
+     Even | Odd | Black | Red
+  ======================================================= */
+
+  .dt20 > .dt20-casino-table-box:nth-child(2)
+  .dt20-casino-table-left-box > .d-flex {
+
+    display: grid !important;
+
+    grid-template-columns: repeat(4, minmax(0, 1fr)) !important;
+
+    gap: 3px !important;
+
+    width: 100% !important;
+
+    margin: 0 !important;
+  }
+
+
+  /* =======================================================
+     ODD BOX
+  ======================================================= */
+
+  .dt20 > .dt20-casino-table-box:nth-child(2)
+  .dt20-casino-table-left-box .dt20-odd-box {
+
+    width: 100% !important;
+
+    min-width: 0 !important;
+
+    margin: 0 !important;
+
+    position: relative !important;
+  }
+
+
+  /* Odds number */
+
+  .dt20 > .dt20-casino-table-box:nth-child(2)
+  .dt20-casino-table-left-box
+  .dt20-odd-box > .casino-odds:first-child {
+
+    height: 24px !important;
+
+    display: flex !important;
+
+    align-items: center !important;
+    justify-content: center !important;
+
+    font-size: 9px !important;
+
+    margin: 0 !important;
+  }
+
+
+  /* =======================================================
+     BOX
+     
+     IMPORTANT:
+     We do NOT set background/border here.
+     Therefore your existing colors remain unchanged.
+  ======================================================= */
+
+  .dt20 > .dt20-casino-table-box:nth-child(2)
+  .dt20-casino-table-left-box .casino-odds-box {
+
+    width: 100% !important;
+
+    height: 36px !important;
+
+    min-height: 36px !important;
+
+    border-radius: 0 !important;
+
+    display: flex !important;
+
+    align-items: center !important;
+
+    justify-content: center !important;
+  }
+
+
+  /* Text */
+
+  .dt20 > .dt20-casino-table-box:nth-child(2)
+  .dt20-casino-table-left-box
+  .casino-odds-box > .casino-odds {
+
+    font-size: 10px !important;
+
+    line-height: 1 !important;
+  }
+
+
+  /* =======================================================
+     DRAGON CARD
+     
+     Must come immediately after Dragon boxes
+  ======================================================= */
+
+  .dt20 > .dt20-casino-table-box:nth-child(3)
+  .dt20-casino-table-left-box:nth-child(1) {
+
+    width: 100% !important;
+
+    margin: 6px 0 0 0 !important;
+
+    padding: 5px !important;
+
+    position: relative !important;
+
+    order: 3 !important;
+  }
+
+
+  /* =======================================================
+     TIGER CARD
+     
+     Must come after Tiger boxes
+  ======================================================= */
+
+  .dt20 > .dt20-casino-table-box:nth-child(3)
+  .dt20-casino-table-left-box:nth-child(2) {
+
+    width: 100% !important;
+
+    margin: 6px 0 0 0 !important;
+
+    padding: 5px !important;
+
+    position: relative !important;
+
+    order: 5 !important;
+  }
+
+
+  /* =======================================================
+     CARD HEADER
+  ======================================================= */
+
+  .dt20cards h4 {
+
+    width: 100% !important;
+
+    margin: 0 0 5px 0 !important;
+
+    text-align: center !important;
+
+    font-size: 10px !important;
+  }
+
+
+  /* =======================================================
+     CARD GRID
+     
+     5 + 5 + 3
+  ======================================================= */
+
+  .dt20 > .dt20-casino-table-box:nth-child(3)
+  .dt20cards > .d-flex {
+
+    display: grid !important;
+
+    grid-template-columns: repeat(5, minmax(0, 1fr)) !important;
+
+    gap: 4px !important;
+
+    width: 100% !important;
+
+    justify-items: center !important;
+
+    align-items: center !important;
+  }
+
+
+  /* Reset desktop card positioning */
+
+  .dt20 > .dt20-casino-table-box:nth-child(3)
+  .dt20cards .card-odd-img-box {
+
+    grid-column: auto !important;
+
+    grid-row: auto !important;
+
+    transform: none !important;
+
+    width: 100% !important;
+
+    margin: 0 !important;
+
+    display: flex !important;
+
+    justify-content: center !important;
+  }
+
+
+  /* =======================================================
+     J Q K
+     Center in row 3
+  ======================================================= */
+
+  .dt20 > .dt20-casino-table-box:nth-child(3)
+  .dt20cards .card-odd-img-box:nth-child(11) {
+
+    grid-column: 2 !important;
+  }
+
+
+  .dt20 > .dt20-casino-table-box:nth-child(3)
+  .dt20cards .card-odd-img-box:nth-child(12) {
+
+    grid-column: 3 !important;
+  }
+
+
+  .dt20 > .dt20-casino-table-box:nth-child(3)
+  .dt20cards .card-odd-img-box:nth-child(13) {
+
+    grid-column: 4 !important;
+  }
+
+
+  /* =======================================================
+     CARD SIZE
+  ======================================================= */
+
+  .dt20cards .card-odd-box {
+
+    width: 32px !important;
+
+    height: 44px !important;
+
+    display: flex !important;
+
+    align-items: center !important;
+
+    justify-content: center !important;
+
+    position: relative !important;
+
+    overflow: hidden !important;
+  }
+
+
+  .dt20cards .card-odd-box-img {
+
+    width: 100% !important;
+
+    height: 100% !important;
+
+    object-fit: contain !important;
+
+    display: block !important;
+  }
+
+
+
+
+  /* =======================================================
+     CARD PROFIT / LOSS
+  ======================================================= */
+
+  .dt20cards .market-book {
+
+    font-size: 8px !important;
+
+    line-height: 10px !important;
+
+    margin-top: 1px !important;
+  }
+
+
+  /* =======================================================
+     REMARK
+  ======================================================= */
+
+  .dt20 .casino-remark {
+
+    width: 100% !important;
+
+    margin-top: 4px !important;
+
+    padding: 3px 0 !important;
+
+    font-size: 10px !important;
+  }
+}
+
+@media (max-width: 767px) {
+
+  /* -------------------------------------------------------
+     SWITCH VIEW
+  ------------------------------------------------------- */
+
+  .dt20-desktop-only {
+    display: none !important;
+  }
+
+  .dt20-mobile-only {
+    display: block !important;
+    width: 100% !important;
+  }
+
+
+  /* =======================================================
+     TOP BETS
+     
+     Dragon | Tiger
+          Tie
+          Pair
+  ======================================================= */
+
+  .dt20-mobile-only
+  > .dt20-casino-table-box:first-child {
+
+    position: relative !important;
+
+    display: flex !important;
+
+    flex-wrap: wrap !important;
+
+    width: 100% !important;
+
+    height: 115px !important;
+
+    margin: 0 !important;
+
+    padding: 3px !important;
+
+    gap: 0 !important;
+  }
+
+
+  /* =======================================================
+     DRAGON + TIGER
+  ======================================================= */
+
+  .dt20-mobile-only
+  > .dt20-casino-table-box:first-child
+  .dt20dragon,
+
+  .dt20-mobile-only
+  > .dt20-casino-table-box:first-child
+  .dt20tiger {
+
+    flex: 0 0 50% !important;
+
+    width: 50% !important;
+
+    min-width: 50% !important;
+
+    height: 50px !important;
+
+    margin: 0 !important;
+
+    padding: 0 2px !important;
+
+    position: relative !important;
+  }
+
+
+  /* =======================================================
+     DON'T CHANGE EXISTING COLORS
+     
+     Only size/position is changed.
+  ======================================================= */
+
+  .dt20-mobile-only
+  > .dt20-casino-table-box:first-child
+  .dt20dragon
+  .casino-odds-box,
+
+  .dt20-mobile-only
+  > .dt20-casino-table-box:first-child
+  .dt20tiger
+  .casino-odds-box {
+
+    position: absolute !important;
+
+    left: 2px !important;
+
+    right: 2px !important;
+
+    top: 3px !important;
+
+    width: calc(100% - 4px) !important;
+
+    height: 45px !important;
+
+    border-radius: 0 !important;
+  }
+
+
+  /* =======================================================
+     DRAGON / TIGER LABEL
+  ======================================================= */
+
+  .dt20-mobile-only
+  .dt20dragon
+  .casino-odds-box
+  .casino-odds,
+
+  .dt20-mobile-only
+  .dt20tiger
+  .casino-odds-box
+  .casino-odds {
+
+    font-size: 11px !important;
+  }
+
+
+  /* =======================================================
+     TOP BET VALUE
+  ======================================================= */
+
+  .dt20-mobile-only
+  > .dt20-casino-table-box:first-child
+  .dt20dragon
+  > .casino-odds:first-child,
+
+  .dt20-mobile-only
+  > .dt20-casino-table-box:first-child
+  .dt20tiger
+  > .casino-odds:first-child {
+
+    right: 7px !important;
+
+    left: auto !important;
+
+    top: 50% !important;
+
+    bottom: auto !important;
+
+    transform: translateY(-50%) !important;
+
+    font-size: 9px !important;
+  }
+
+
+  /* =======================================================
+     TIE
+     
+     Only position/size.
+     EXISTING GREEN COLOR REMAINS.
+  ======================================================= */
+
+  .dt20-mobile-only
+  > .dt20-casino-table-box:first-child
+  .dt20tie {
+
+    position: absolute !important;
+
+    left: 50% !important;
+
+    top: 28px !important;
+
+    transform: translate(-50%, -50%) !important;
+
+    width: 58px !important;
+
+    height: 58px !important;
+
+    margin: 0 !important;
+
+    padding: 0 !important;
+
+    z-index: 100 !important;
+  }
+
+
+  .dt20-mobile-only
+  .dt20tie
+  .casino-odds-box {
+
+    width: 58px !important;
+
+    height: 58px !important;
+
+    border-radius: 50% !important;
+
+    display: flex !important;
+
+    align-items: center !important;
+
+    justify-content: center !important;
+
+    /* NO background */
+    /* NO border */
+    /* Existing CSS controls them */
+  }
+
+
+  /* =======================================================
+     PAIR
+  ======================================================= */
+
+  .dt20-mobile-only
+  > .dt20-casino-table-box:first-child
+  .dt20pair {
+
+    flex: 0 0 100% !important;
+
+    width: 100% !important;
+
+    min-width: 100% !important;
+
+    height: 48px !important;
+
+    margin: 5px 0 0 0 !important;
+
+    padding: 0 2px !important;
+
+    position: relative !important;
+  }
+
+
+  .dt20-mobile-only
+  .dt20pair
+  .casino-odds-box {
+
+    position: absolute !important;
+
+    left: 2px !important;
+
+    right: 2px !important;
+
+    top: 0 !important;
+
+    width: calc(100% - 4px) !important;
+
+    height: 43px !important;
+
+    border-radius: 0 !important;
+  }
+
+
+  /* =======================================================
+     DRAGON / TIGER MARKET AREA
+  ======================================================= */
+
+  .dt20-mobile-only
+  > .dt20-casino-table-box {
+
+    width: 100% !important;
+  }
+
+
+  .dt20-mobile-only
+  .dt20-casino-table-left-box {
+
+    width: 100% !important;
+
+    margin: 0 !important;
+
+    padding: 0 3px !important;
+  }
+
+
+  /* =======================================================
+     MARKET TITLE
+  ======================================================= */
+
+  .dt20-mobile-only
+  .dt20-casino-table-left-box
+  h4 {
+
+    width: 100% !important;
+
+    margin: 0 0 2px 0 !important;
+
+    padding: 0 !important;
+
+    font-size: 10px !important;
+
+    line-height: 18px !important;
+
+    text-align: left !important;
+  }
+
+
+  /* =======================================================
+     EVEN / ODD / BLACK / RED
+     
+     4 BOXES IN ONE ROW
+  ======================================================= */
+
+  .dt20-mobile-only
+  .dt20-casino-table-left-box
+  > .d-flex {
+
+    display: grid !important;
+
+    grid-template-columns:
+      repeat(4, minmax(0, 1fr)) !important;
+
+    gap: 3px !important;
+
+    width: 100% !important;
+
+    margin: 0 !important;
+  }
+
+
+  .dt20-mobile-only
+  .dt20-casino-table-left-box
+  .dt20-odd-box {
+
+    width: 100% !important;
+
+    min-width: 0 !important;
+
+    margin: 0 !important;
+  }
+
+
+  /* Odds number */
+
+  .dt20-mobile-only
+  .dt20-casino-table-left-box
+  .dt20-odd-box
+  > .casino-odds:first-child {
+
+    height: 24px !important;
+
+    display: flex !important;
+
+    align-items: center !important;
+
+    justify-content: center !important;
+
+    font-size: 9px !important;
+
+    margin: 0 !important;
+  }
+
+
+  /* =======================================================
+     BET BOX SIZE ONLY
+     
+     IMPORTANT:
+     NO background
+     NO border-color
+     NO color
+     
+     Existing CSS keeps the same colors.
+  ======================================================= */
+
+  .dt20-mobile-only
+  .dt20-casino-table-left-box
+  .casino-odds-box {
+
+    width: 100% !important;
+
+    height: 36px !important;
+
+    min-height: 36px !important;
+
+    border-radius: 0 !important;
+
+    display: flex !important;
+
+    align-items: center !important;
+
+    justify-content: center !important;
+  }
+
+
+  /* =======================================================
+     DRAGON / TIGER CARDS
+  ======================================================= */
+
+  .dt20-mobile-only
+  .dt20cards {
+
+    width: 100% !important;
+  }
+
+
+  .dt20-mobile-only
+  .dt20cards
+  h4 {
+
+    width: 100% !important;
+
+    margin: 0 0 5px 0 !important;
+
+    text-align: center !important;
+
+    font-size: 10px !important;
+  }
+
+
+  /* =======================================================
+     CARD GRID
+     
+     A 2 3 4 5
+     6 7 8 9 10
+       J Q K
+  ======================================================= */
+
+  .dt20-mobile-only
+  .dt20cards
+  > .d-flex {
+
+    display: grid !important;
+
+    grid-template-columns:
+      repeat(5, minmax(0, 1fr)) !important;
+
+    gap: 4px !important;
+
+    width: 100% !important;
+
+    justify-items: center !important;
+
+    align-items: center !important;
+  }
+
+
+  .dt20-mobile-only
+  .card-odd-img-box {
+
+    width: 100% !important;
+
+    margin: 0 !important;
+
+    display: flex !important;
+
+    justify-content: center !important;
+  }
+
+
+  /* -------------------------------------------------------
+     J Q K CENTER
+  ------------------------------------------------------- */
+
+  .dt20-mobile-only
+  .card-odd-img-box:nth-child(11) {
+
+    grid-column: 2 !important;
+  }
+
+  .dt20-mobile-only
+  .card-odd-img-box:nth-child(12) {
+
+    grid-column: 3 !important;
+  }
+
+  .dt20-mobile-only
+  .card-odd-img-box:nth-child(13) {
+
+    grid-column: 4 !important;
+  }
+
+
+  /* =======================================================
+     CARD SIZE ONLY
+  ======================================================= */
+
+  .dt20-mobile-only
+  .card-odd-box {
+
+    width: 32px !important;
+
+    height: 44px !important;
+
+    position: relative !important;
+
+    overflow: hidden !important;
+
+    display: flex !important;
+
+    align-items: center !important;
+
+    justify-content: center !important;
+  }
+
+
+  .dt20-mobile-only
+  .card-odd-box-img {
+
+    width: 100% !important;
+
+    height: 100% !important;
+
+    object-fit: contain !important;
+  }
+
+
+  .dt20-mobile-only
+  .casino-remark {
+
+    width: 100% !important;
+
+    margin-top: 4px !important;
+
+    padding: 3px 0 !important;
+
+    font-size: 10px !important;
+  }
+}
+
+@media (max-width: 767px) {
+
+  /* =========================================
+     TOP:
+     DRAGON | TIGER
+     PAIR
+     
+     TIE stays in center
+  ========================================= */
+
+  .dt20 > .dt20-casino-table-box:first-child {
+
+    display: grid !important;
+
+    grid-template-columns: 1fr 1fr !important;
+
+    grid-template-rows: 60px 60px !important;
+
+    column-gap: 5px !important;
+    row-gap: 5px !important;
+
+    width: 100% !important;
+
+    height: 130px !important;
+
+    padding: 5px !important;
+
+    position: relative !important;
+
+    align-items: center !important;
+  }
+
+
+  /* =========================================
+     DRAGON
+  ========================================= */
+
+  .dt20 > .dt20-casino-table-box:first-child .dt20dragon {
+
+    grid-column: 1 !important;
+    grid-row: 1 !important;
+
+    width: 100% !important;
+
+    height: 60px !important;
+
+    flex: none !important;
+
+    min-width: 0 !important;
+  }
+
+
+  /* =========================================
+     TIGER
+  ========================================= */
+
+  .dt20 > .dt20-casino-table-box:first-child .dt20tiger {
+
+    grid-column: 2 !important;
+    grid-row: 1 !important;
+
+    width: 100% !important;
+
+    height: 60px !important;
+
+    flex: none !important;
+
+    min-width: 0 !important;
+  }
+
+
+  /* =========================================
+     PAIR
+     FULL WIDTH SECOND ROW
+  ========================================= */
+
+  .dt20 > .dt20-casino-table-box:first-child .dt20pair {
+
+    grid-column: 1 / 3 !important;
+    grid-row: 2 !important;
+
+    width: 100% !important;
+
+    height: 60px !important;
+
+    flex: none !important;
+
+    min-width: 0 !important;
+  }
+
+
+  /* =========================================
+     DRAGON / TIGER / PAIR BOX
+  ========================================= */
+
+  .dt20 > .dt20-casino-table-box:first-child
+  .dt20dragon .casino-odds-box,
+
+  .dt20 > .dt20-casino-table-box:first-child
+  .dt20tiger .casino-odds-box,
+
+  .dt20 > .dt20-casino-table-box:first-child
+  .dt20pair .casino-odds-box {
+
+    position: absolute !important;
+
+    left: 0 !important;
+    right: 0 !important;
+    top: 0 !important;
+
+    width: 100% !important;
+    height: 60px !important;
+  }
+
+
+  /* =========================================
+     DRAGON TEXT
+  ========================================= */
+
+  .dt20 > .dt20-casino-table-box:first-child
+  .dt20dragon .casino-odds-box > .casino-odds {
+
+    left: 12px !important;
+
+    font-size: 13px !important;
+
+    white-space: nowrap !important;
+  }
+
+
+  /* =========================================
+     TIGER TEXT
+  ========================================= */
+
+  .dt20 > .dt20-casino-table-box:first-child
+  .dt20tiger .casino-odds-box > .casino-odds {
+
+    left: 38px !important;
+
+    font-size: 13px !important;
+
+    white-space: nowrap !important;
+  }
+
+
+  /* =========================================
+     PAIR TEXT
+  ========================================= */
+
+  .dt20 > .dt20-casino-table-box:first-child
+  .dt20pair .casino-odds-box > .casino-odds {
+
+    left: 12px !important;
+
+    font-size: 13px !important;
+  }
+
+
+  /* =========================================
+     TIE CIRCLE
+  ========================================= */
+
+  .dt20 > .dt20-casino-table-box:first-child
+  .dt20tie {
+
+    position: absolute !important;
+
+    left: 50% !important;
+    top: 30px !important;
+
+    transform: translate(-50%, -50%) !important;
+
+    width: 75px !important;
+    height: 75px !important;
+
+    z-index: 100 !important;
+
+    display: block !important;
+  }
+
+
+  .dt20 > .dt20-casino-table-box:first-child
+  .dt20tie .casino-odds-box {
+
+    left: 0 !important;
+    top: 0 !important;
+
+    width: 75px !important;
+    height: 75px !important;
+
+    border-radius: 50% !important;
+
+    transform: none !important;
+  }
+
+
+  .dt20 > .dt20-casino-table-box:first-child
+  .dt20tie .casino-odds-box > .casino-odds {
+
+    font-size: 18px !important;
+
+    left: 50% !important;
+    top: 38% !important;
+
+    transform: translate(-50%, -50%) !important;
+  }
+
+
+  /* =========================================
+     TIE VALUE
+  ========================================= */
+
+  .dt20 > .dt20-casino-table-box:first-child
+  .dt20tie > .casino-odds:first-child {
+
+    left: 50% !important;
+    top: 50px !important;
+
+    transform: translateX(-50%) !important;
+
+    font-size: 13px !important;
+
+    z-index: 250 !important;
+  }
+
+
+  /* =====================================================
+     HIDE ORIGINAL DESKTOP CONTENT
+  ===================================================== */
+
+  .dt20-desktop-content {
+    display: none !important;
+  }
+
+
+  /* =====================================================
+     SHOW MOBILE CONTENT
+  ===================================================== */
+
+  .dt20-mobile-content {
+
+    display: block !important;
+
+    width: 100% !important;
+
+    margin-top: 8px !important;
+
+    padding: 0 5px !important;
+  }
+
+
+
+
+  .dt20-mobile-side {
+
+    width: 100% !important;
+
+    margin: 0 0 10px 0 !important;
+
+    padding: 0 !important;
+  }
+
+
+  /* =====================================================
+     REMOVE DEFAULT DESKTOP GRID FROM SECTION
+  ===================================================== */
+
+  .dt20-mobile-side
+  .dt20-casino-table-left-box {
+
+    width: 100% !important;
+
+    margin: 0 !important;
+
+    padding: 0 !important;
+
+    position: relative !important;
+  }
+
+
+  /* =====================================================
+     DRAGON / TIGER TITLE
+  ===================================================== */
+
+  .dt20-mobile-side
+  .dt20-casino-table-left-box h4 {
+
+    width: 100% !important;
+
+    margin: 0 0 3px 0 !important;
+
+    padding: 0 !important;
+
+    text-align: left !important;
+
+    font-size: 12px !important;
+
+    line-height: 18px !important;
+
+    color: #fc4242;
+  }
+
+
+  /* =====================================================
+     4 ODDS IN ONE ROW
+  ===================================================== */
+
+  .dt20-mobile-side
+  .dt20-casino-table-left-box > .d-flex {
+
+    display: grid !important;
+
+    grid-template-columns:
+      repeat(4, minmax(0, 1fr)) !important;
+
+    gap: 3px !important;
+
+    width: 100% !important;
+
+    margin: 0 !important;
+  }
+
+
+  /* =====================================================
+     ODDS BOX
+  ===================================================== */
+
+  .dt20-mobile-side
+  .dt20-casino-table-left-box
+  .dt20-odd-box {
+
+    width: 100% !important;
+
+    min-width: 0 !important;
+
+    margin: 0 !important;
+  }
+
+
+  /* =====================================================
+     ODDS VALUE
+  ===================================================== */
+
+  .dt20-mobile-side
+  .dt20-casino-table-left-box
+  .dt20-odd-box > .casino-odds:first-child {
+
+    height: 24px !important;
+
+    display: flex !important;
+
+    align-items: center !important;
+
+    justify-content: center !important;
+
+    font-size: 12px !important;
+
+    margin: 0 !important;
+  }
+
+
+  /* =====================================================
+     EVEN / ODD / SUIT BUTTON
+  ===================================================== */
+
+  .dt20-mobile-side
+  .dt20-casino-table-left-box
+  .casino-odds-box {
+
+    width: 100% !important;
+
+    height: 48px !important;
+
+    min-height: 48px !important;
+
+    border: 2px solid #73c5ff !important;
+
+    display: flex !important;
+
+    align-items: center !important;
+
+    justify-content: center !important;
+
+    overflow: hidden !important;
+  }
+
+
+  .dt20-mobile-side
+  .dt20-casino-table-left-box
+  .casino-odds-box > .casino-odds {
+
+    font-size: 13px !important;
+
+    font-weight: 600 !important;
+
+    white-space: nowrap !important;
+  }
+
+
+  /* =====================================================
+     SUIT ICONS
+  ===================================================== */
+
+  .dt20-mobile-side
+  .dt20-suit-icons {
+
+    gap: 3px !important;
+  }
+
+
+  .dt20-mobile-side
+  .dt20-suit-icon {
+
+    width: 14px !important;
+
+    height: 18px !important;
+  }
+
+
+  /* =====================================================
+     CARDS
+     
+     This keeps cards BELOW their own odds
+  ===================================================== */
+
+  .dt20-mobile-side
+  .dt20-casino-table-left-box.bg-table {
+
+    margin-top: 8px !important;
+
+    padding: 5px !important;
+
+    border: 1px solid #888 !important;
+
+    background: #20262b !important;
+  }
+
+
+  /* =====================================================
+     CARD HEADER
+  ===================================================== */
+
+  .dt20-mobile-side
+  .dt20cards h4 {
+
+    margin: 0 0 5px 0 !important;
+
+    font-size: 11px !important;
+
+    text-align: center !important;
+  }
+
+
+  /* =====================================================
+     CARDS 5 + 5 + 3
+  ===================================================== */
+
+  .dt20-mobile-side
+  .dt20cards > .d-flex {
+
+    display: grid !important;
+
+    grid-template-columns:
+      repeat(5, minmax(0, 1fr)) !important;
+
+    gap: 3px !important;
+
+    width: 100% !important;
+
+    justify-items: center !important;
+
+    align-items: center !important;
+  }
+
+
+  /* =====================================================
+     CARD CONTAINER
+  ===================================================== */
+
+  .dt20-mobile-side
+  .dt20cards .card-odd-img-box {
+
+    width: 100% !important;
+
+    display: flex !important;
+
+    justify-content: center !important;
+
+    margin: 0 !important;
+  }
+
+
+  /* =====================================================
+     CARD
+  ===================================================== */
+
+  .dt20-mobile-side
+  .dt20cards .card-odd-box {
+
+    width: 35px !important;
+
+    height: 49px !important;
+
+    display: flex !important;
+
+    align-items: center !important;
+
+    justify-content: center !important;
+
+    background: #fff !important;
+
+    overflow: hidden !important;
+
+    position: relative !important;
+  }
+
+
+  /* =====================================================
+     CARD IMAGE
+  ===================================================== */
+
+  .dt20-mobile-side
+  .dt20cards .card-odd-box-img {
+
+    width: 100% !important;
+
+    height: 100% !important;
+
+    object-fit: contain !important;
+
+    display: block !important;
+  }
+
+
+  /* =====================================================
+     J Q K
+     
+     Center them under first 5 cards
+  ===================================================== */
+
+  .dt20-mobile-side
+  .dt20cards .card-odd-img-box:nth-child(11) {
+
+    grid-column: 2 !important;
+  }
+
+
+  .dt20-mobile-side
+  .dt20cards .card-odd-img-box:nth-child(12) {
+
+    grid-column: 3 !important;
+  }
+
+
+  .dt20-mobile-side
+  .dt20cards .card-odd-img-box:nth-child(13) {
+
+    grid-column: 4 !important;
+  }
+
+
+  /* =====================================================
+     PROFIT / LOSS
+  ===================================================== */
+
+  .dt20-mobile-side .market-book {
+
+    font-size: 10px !important;
+
+    line-height: 12px !important;
+  }
+
+  .dt20>.dt20-casino-table-box:first-child .dt20tiger .casino-odds-box.dt20-locked>.dt20-bet-label {
+    left : 36px !important
+  }
+
+}
+
+
+@media (max-width: 767px) {
+  .dt20 > .dt20-casino-table-box:nth-child(2).dt20-desktop-only {
+    display: none !important;
+  }
+
+  /* Hide desktop Dragon/Tiger cards section */
+  .dt20 > .dt20-casino-table-box:nth-child(3).dt20-desktop-only {
+    display: none !important;
+  }
+
+
+  .dt20 > .dt20-casino-table-box:first-child .dt20tie > .casino-odds:first-child {
+    top: 40px !important;
+  }
+.dt20 > .dt20-casino-table-box:first-child .dt20pair .dt20-bet-label .dt20-profit-loss{
+  right: 10px !important;
+  top: 15px !important;
+}
+
+
+}
+
+

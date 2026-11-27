@@ -1,0 +1,86 @@
+/* =========================================
+   CASINO BET BOX
+   Completely independent from other boxes
+========================================= */
+
+.casino-bet-box {
+  position: relative;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  height: 32px;
+  min-height: 32px;
+
+  box-sizing: border-box;
+
+  font-size: 17px;
+  font-weight: 700;
+
+  cursor: pointer;
+}
+
+
+/* =========================================
+   CASINO BACK
+========================================= */
+
+.casino-bet-box-back {
+  background: #3b4146;
+  border: 2px solid #73c8ff;
+  color: #eeeeee;
+}
+
+
+/* =========================================
+   CASINO LAY
+========================================= */
+
+.casino-bet-box-lay {
+  background: #3b4146;
+  border: 2px solid #ef9db9;
+  color: #eeeeee;
+}
+
+
+/* =========================================
+   HOVER
+========================================= */
+
+.casino-bet-box-back:hover {
+  background: #46545d;
+}
+
+.casino-bet-box-lay:hover {
+  background: #50464c;
+}
+
+
+/* =========================================
+   CASINO LOCK
+========================================= */
+
+.casino-bet-box .casino-bet-lock {
+  position: absolute !important;
+
+  top: 0;
+  left: 0;
+  right: 0;
+
+  width: 100% !important;
+  height: 100% !important;
+
+  z-index: 10;
+}
+
+.casino-lock-img {
+  width: 100%;
+  height: 100%;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  color: #fff;
+}

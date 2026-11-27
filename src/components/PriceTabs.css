@@ -1,0 +1,278 @@
+/* =========================================================
+   SET BUTTON VALUE MODAL ONLY
+   ========================================================= */
+
+.set-button-value-modal .modal-dialog {
+  max-width: 500px;
+  width: 100%;
+}
+
+.set-button-value-modal .modal-content {
+  background: var(--app-bg);
+  border: 0;
+  border-radius: 0;
+  overflow: hidden;
+}
+
+
+/* =========================================================
+   MODAL HEADER
+========================================================= */
+
+.set-button-value-modal .modal-header {
+  background: var(--app-primary) !important;
+  color: #fff;
+  border: 0;
+  border-radius: 0;
+  padding: 8px 12px;
+  min-height: 42px;
+}
+
+.set-button-value-modal .modal-title {
+  color: #fff;
+  font-size: 20px;
+  font-weight: 500;
+}
+
+.set-button-value-modal .modal-header .fa-xmark {
+  color: #fff;
+  cursor: pointer;
+}
+
+
+/* =========================================================
+   MODAL BODY
+========================================================= */
+
+.set-button-value-modal .modal-body {
+  background: var(--app-bg);
+  padding: 10px !important;
+  color: var(--text-body);
+}
+
+
+/* =========================================================
+   TABS
+========================================================= */
+
+.set-button-value-modal .price-tab {
+  display: flex;
+  padding: 0;
+  margin: 0 0 6px 0;
+  list-style: none;
+}
+
+.set-button-value-modal .price-tab li {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.set-button-value-modal .price-tab li button {
+  background: #444;
+  color: #d8d8d8;
+
+  border: 1px solid #555;
+  border-radius: 0;
+
+  font-size: 14px;
+  font-weight: 500;
+
+  padding: 8px 12px;
+
+  min-width: 140px;
+  height: 42px;
+
+  cursor: pointer;
+  white-space: nowrap;
+}
+
+.set-button-value-modal .price-tab li button.active {
+  background: #222;
+  color: #fff;
+}
+
+
+/* =========================================================
+   PRICE HEADER
+========================================================= */
+
+.set-button-value-modal .row.row-header {
+  width: 100%;
+
+  /* margin: 0 0 4px 8px; */
+  padding-left: 8px;
+
+  background: var(--app-primary);
+
+  color: #fff;
+
+  min-height: 36px;
+
+  display: flex;
+  align-items: center;
+}
+
+.set-button-value-modal .row.row-header > div {
+  padding: 0 10px;
+}
+
+.set-button-value-modal .row.row-header .form-label {
+  color: #fff;
+  font-size: 14px;
+  font-weight: 600;
+  /* padding: 0 8px; */
+}
+
+
+/* =========================================================
+   PRICE ROW
+========================================================= */
+
+.set-button-value-modal .row.row10 {
+  margin-left: 0;
+  margin-right: 0;
+}
+
+.set-button-value-modal .row.row10 > .col-6 {
+  padding-left: 0;
+  padding-right: 10px;
+}
+
+.set-button-value-modal .row.row10 > .col-6:last-child {
+  padding-left: 0;
+  padding-right: 0;
+}
+
+
+/* =========================================================
+   INPUTS
+========================================================= */
+
+.set-button-value-modal .form-control {
+  width: 100%;
+
+  height: 36px;
+
+  padding: 8px 10px;
+
+  border-radius: 0;
+
+  border: 1px solid #5a5a5a !important;
+
+  background: var(--app-input-bg) !important;
+
+  color: var(--app-input-text) !important;
+
+  font-size: 14px;
+
+  box-shadow: none !important;
+}
+
+.set-button-value-modal .form-control:focus {
+  background: #454545 !important;
+  color: #fff !important;
+
+  border-color: #777 !important;
+
+  box-shadow: none !important;
+}
+
+.set-button-value-modal .form-control:hover {
+  border-color: #777 !important;
+}
+
+
+/* =========================================================
+   FORM ROW SPACING
+========================================================= */
+
+.set-button-value-modal form .row.row10 {
+  margin-bottom: 10px;
+}
+
+.set-button-value-modal form .mb-3 {
+  margin-bottom: 0 !important;
+}
+
+
+/* =========================================================
+   UPDATE BUTTON
+========================================================= */
+
+.set-button-value-modal form > .row:last-child {
+  margin-top: 5px;
+}
+
+.set-button-value-modal .btn-primary {
+  background: var(--bg-primary);
+  color: var(--text-primary);
+
+  border: 0;
+  border-radius: 0;
+
+  height: 40px;
+
+  font-size: 16px;
+  font-weight: 500;
+}
+
+
+/* =========================================================
+   TAB CONTENT
+========================================================= */
+
+.set-button-value-modal .tab-content {
+  width: 100%;
+}
+
+
+/* =========================================================
+   MOBILE
+========================================================= */
+
+@media (max-width: 767px) {
+
+  .set-button-value-modal .modal-dialog {
+    width: 100%;
+    max-width: 100%;
+    margin: 0;
+  }
+
+  .set-button-value-modal .modal-content {
+    min-height: 100vh;
+  }
+
+  .set-button-value-modal .modal-body {
+    padding: 8px !important;
+  }
+
+  .set-button-value-modal .modal-title {
+    font-size: 18px;
+  }
+
+  .set-button-value-modal .price-tab li button {
+    min-width: 0;
+    padding: 8px 14px;
+    font-size: 15px;
+  }
+
+  .set-button-value-modal .row.row-header .form-label {
+    font-size: 16px;
+  }
+
+  .set-button-value-modal .form-control {
+    height: 48px;
+    font-size: 16px;
+    padding: 6px 12px;
+  }
+
+  .set-button-value-modal .row.row10 > .col-6 {
+    padding-right: 5px;
+  }
+
+  .set-button-value-modal .row.row10 > .col-6:last-child {
+    padding-left: 5px;
+    padding-right: 0;
+  }
+}

@@ -1,0 +1,594 @@
+/* =========================================================
+   TEEN 29 / LUCKY 9
+   DIV BASED LAYOUT
+========================================================= */
+
+.baccarat29 {
+  width: 100%;
+  box-sizing: border-box;
+}
+
+/* =========================================================
+   PLAYER A + PLAYER B WRAPPER
+========================================================= */
+
+.teen29-players-wrapper {
+  width: 100%;
+
+  display: flex;
+  align-items: stretch;
+
+  box-sizing: border-box;
+
+  background: var(--app-casino-mogambo-bg );
+}
+
+/* =========================================================
+   EACH PLAYER
+========================================================= */
+
+.teen29-player-section {
+  width: 50%;
+  min-width: 0;
+
+  box-sizing: border-box;
+
+  padding: 0 8px 8px;
+}
+
+/* =========================================================
+   PLAYER TITLE
+========================================================= */
+
+.teen29-player-title {
+  width: 100%;
+
+  min-height: 42px;
+
+  display: flex;
+  align-items: center;
+
+  font-size: 14px;
+  font-weight: 500;
+
+  line-height: 1;
+
+  box-sizing: border-box;
+}
+
+/* =========================================================
+   PLAYER DIVIDER
+========================================================= */
+
+.teen29-player-divider {
+  width: 3px;
+
+  flex-shrink: 0;
+
+  background: rgba(255, 255, 255, 0.35);
+
+  margin: 8px 0;
+}
+
+/* =========================================================
+   MARKET LABELS
+========================================================= */
+
+.teen29-market-label-row {
+  width: 100%;
+
+  display: grid;
+
+  grid-template-columns:
+    repeat(4, minmax(0, 1fr));
+
+  box-sizing: border-box;
+}
+
+.teen29-market-label {
+  min-width: 0;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  height: 32px;
+
+  padding: 0 4px;
+
+  box-sizing: border-box;
+
+  color: var(--announcement-text);
+
+  font-size: 12px;
+  font-weight: 700;
+
+  line-height: 1;
+
+  text-align: center;
+
+  white-space: nowrap;
+}
+
+/* =========================================================
+   ODDS ROW
+========================================================= */
+
+.teen29-player-odds-row {
+  width: 100%;
+
+  display: grid;
+
+  grid-template-columns:
+    repeat(4, minmax(0, 1fr));
+
+  gap: 7px;
+
+  box-sizing: border-box;
+}
+
+/* =========================================================
+   PLAYER ODDS BOX
+========================================================= */
+
+.teen29-bet-box {
+  width: 100%;
+  height: 40px;
+
+  min-width: 0;
+
+  position: relative;
+
+  display: flex;
+
+  align-items: center;
+  justify-content: center;
+
+  box-sizing: border-box;
+
+  border: 2px solid #72bbef;
+
+  background: #72bbef40;
+
+  cursor: pointer;
+
+  overflow: hidden;
+
+  color: var(--announcement-text);
+}
+
+/* =========================================================
+   ODDS
+========================================================= */
+
+.teen29-odds {
+  position: relative;
+
+  z-index: 4;
+
+  font-size: 13px;
+  font-weight: 700;
+
+  line-height: 1;
+}
+
+/* =========================================================
+   PROFIT LOSS
+========================================================= */
+
+.teen29-profit-loss {
+  position: absolute;
+
+  left: 50%;
+  bottom: -3px;
+
+  transform: translateX(-50%);
+
+  z-index: 800;
+
+  font-size: 10px;
+  font-weight: 700;
+}
+
+/* =========================================================
+   SUSPENDED PLAYER BOX
+========================================================= */
+
+.teen29-bet-locked {
+  cursor: not-allowed !important;
+
+  background: #3b3b3b !important;
+}
+
+/* Full overlay */
+.teen29-bet-locked::before,
+.teen29-lucky9-locked::before {
+  content: "";
+
+  position: absolute;
+
+  inset: 0;
+
+  width: 100%;
+  height: 100%;
+
+  background: var(
+    --app-lucky-suspended-box-bg
+  ) !important;
+
+  z-index: 5;
+
+  pointer-events: none;
+}
+
+/* =========================================================
+   LOCK OVERLAY
+========================================================= */
+
+.teen29-lock-overlay {
+  position: absolute;
+
+  inset: 0;
+
+  width: 100%;
+  height: 100%;
+
+  display: flex;
+
+  align-items: center;
+  justify-content: center;
+
+  z-index: 20;
+
+  pointer-events: none;
+}
+
+/* BetLock wrapper */
+.teen29-lock-overlay > * {
+  position: static !important;
+
+  width: 100% !important;
+  height: 100% !important;
+
+  display: flex !important;
+
+  align-items: center !important;
+  justify-content: center !important;
+
+  margin: 0 !important;
+  padding: 0 !important;
+
+  z-index: 20 !important;
+
+  pointer-events: none !important;
+}
+
+/* Actual lock */
+.teen29-lock-overlay .lock-img {
+  position: static !important;
+
+  width: 23px !important;
+  height: 23px !important;
+
+  margin: 0 !important;
+  padding: 0 !important;
+
+  display: block !important;
+
+  transform: none !important;
+
+  z-index: 30 !important;
+
+  filter: var(
+    --app-poison-lock-filter
+  ) !important;
+}
+
+/* =========================================================
+   LUCKY 9 MAIN
+========================================================= */
+
+.teen29-lucky9-wrapper {
+  width: 100%;
+
+  min-height: 125px;
+
+  display: flex;
+
+  align-items: center;
+  justify-content: center;
+
+  position: relative;
+
+  box-sizing: border-box;
+
+  padding: 10px 20px;
+
+  background: var(--app-casino-mogambo-bg);
+}
+
+/* =========================================================
+   LUCKY 9 LOGO
+========================================================= */
+
+.teen29-lucky9-logo {
+  width: 44%;
+
+  display: flex;
+
+  align-items: center;
+  justify-content: flex-end;
+
+  position: relative;
+
+  z-index: 10;
+
+  box-sizing: border-box;
+}
+
+.teen29-lucky9-logo img {
+  width: auto;
+
+  height: 70px;
+
+  max-width: 100%;
+
+  object-fit: contain;
+
+  display: block;
+}
+
+/* =========================================================
+   LUCKY 9 BACK / LAY WRAPPER
+========================================================= */
+
+.teen29-lucky9-boxes {
+  width: 50%;
+
+  min-width: 0;
+
+  display: flex;
+
+  align-items: center;
+
+  position: relative;
+
+  margin-left: -5px;
+
+  box-sizing: border-box;
+}
+
+/* =========================================================
+   LUCKY 9 BACK / LAY BOX
+========================================================= */
+
+.teen29-lucky9-box {
+  width: 50%;
+
+  height: 40px;
+
+  position: relative;
+
+  display: flex;
+
+  align-items: center;
+  justify-content: center;
+
+  box-sizing: border-box;
+
+  overflow: hidden;
+
+  cursor: pointer;
+}
+
+/* BACK */
+.teen29-lucky9-back {
+  border: 2px solid #72bbef;
+
+  background: #72bbef1f;
+}
+
+/* LAY */
+.teen29-lucky9-lay {
+  border: 2px solid #f994ba;
+
+  background: #f994ba1f;
+}
+
+/* =========================================================
+   LUCKY 9 ODDS
+========================================================= */
+
+.teen29-lucky9-odds {
+  position: relative;
+
+  z-index: 4;
+
+  font-size: 18px;
+  font-weight: 700;
+
+  line-height: 1;
+}
+
+/* =========================================================
+   LUCKY 9 SUSPENDED
+========================================================= */
+
+.teen29-lucky9-locked {
+  cursor: not-allowed !important;
+}
+
+/* =========================================================
+   LUCKY 9 PROFIT LOSS
+========================================================= */
+
+.teen29-lucky9-profit {
+  position: absolute;
+
+  left: 50%;
+  bottom: -18px;
+
+  transform: translateX(-50%);
+
+  width: 100%;
+
+  text-align: center;
+
+  font-size: 11px;
+  font-weight: 700;
+}
+
+
+/* =========================================================
+   DESKTOP
+   KEEP ORIGINAL DESIGN
+========================================================= */
+
+.teen29-desktop-markets {
+  display: block !important;
+}
+
+.teen29-mobile-markets {
+  display: none !important;
+}
+
+
+/* =========================================================
+   MOBILE ONLY
+========================================================= */
+
+@media (max-width: 768px) {
+
+  /* Hide desktop layout */
+  .teen29-desktop-markets {
+    display: none !important;
+  }
+  .teen29-profit-loss {
+    bottom: -4px;
+    font-size: 12px;
+  }
+
+  /* Show mobile layout */
+  .teen29-mobile-markets {
+    display: flex !important;
+
+    flex-direction: column !important;
+
+    width: 100% !important;
+
+    box-sizing: border-box !important;
+  }
+
+  /* =====================================================
+     EACH MARKET
+     
+     WINNER
+     [ BOX ]
+     
+     HIGH CARD
+     [ BOX ]
+  ===================================================== */
+
+  .teen29-mobile-market-item {
+    width: 100% !important;
+
+    display: flex !important;
+
+    flex-direction: column !important;
+
+    box-sizing: border-box !important;
+  }
+
+ .teen29-player-title{
+  justify-content: center !important;
+ }
+
+  .teen29-mobile-market-label {
+    width: 100% !important;
+
+    height: 25px !important;
+    min-height: 25px !important;
+
+    display: flex !important;
+
+    align-items: center !important;
+    justify-content: center !important;
+
+    padding: 0 !important;
+    margin: 0 !important;
+
+    color: var(--app-game-bet-text) !important;
+
+    font-size: 12px !important;
+    font-weight: 700 !important;
+
+    line-height: 1 !important;
+
+    text-align: center !important;
+
+    white-space: nowrap !important;
+
+    box-sizing: border-box !important;
+  }
+
+  /* =====================================================
+     MOBILE ODDS BOX
+  ===================================================== */
+
+  .teen29-mobile-market-item .teen29-bet-box {
+    width: 100% !important;
+
+    height: 40px !important;
+    min-height: 40px !important;
+
+    margin: 0 0 6px !important;
+
+    display: flex !important;
+
+    align-items: center !important;
+    justify-content: center !important;
+
+    box-sizing: border-box !important;
+  }
+
+  /* Odds */
+  .teen29-mobile-market-item .teen29-odds {
+    font-size: 13px !important;
+
+    font-weight: 700 !important;
+
+    line-height: 1 !important;
+  }
+
+  /* =====================================================
+     LOCK CENTER
+  ===================================================== */
+
+  .teen29-mobile-market-item .teen29-lock-overlay {
+    position: absolute !important;
+
+    inset: 0 !important;
+
+    width: 100% !important;
+    height: 100% !important;
+
+    display: flex !important;
+
+    align-items: center !important;
+    justify-content: center !important;
+
+    z-index: 20 !important;
+
+    pointer-events: none !important;
+  }
+
+  .teen29-mobile-market-item .teen29-lock-overlay .lock-img {
+    width: 16px !important;
+    height: 16px !important;
+
+    margin: 0 !important;
+
+    transform: none !important;
+  }
+
+}

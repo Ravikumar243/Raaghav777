@@ -1,0 +1,514 @@
+.sidebar-wrapper {
+  width: 280px;
+  max-width: 280px;
+  height: calc(100vh - 70px);
+
+  display: flex;
+  flex-direction: column;
+
+  padding: 0;
+  overflow: hidden;
+
+  background-color: var(--app-sidebar-login-bg);
+
+  box-sizing: border-box;
+}
+/* 
+.main-section {
+  margin-bottom: 5px;
+} */
+.main-header {
+  background: #126e51;
+  color: var(--text-primary);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 2px 8px;
+  font-size: 15px;
+  font-weight: 700;
+  cursor: pointer;
+  flex-shrink: 0;
+}
+
+.main-body {
+  /* background: var(--sidebar-menu-link-bg); */
+}
+
+.accordion-item {
+  /* background: var(--sidebar-menu-link-bg); */
+  color: var(--app-sidebar-text);
+  /* border-bottom: 1px solid var(--sidebar-menu-link-border); */
+  font-weight: 400;
+  font-size: 13px;
+}
+
+.accordion-section {
+  width: 100%;
+  max-width: 100%;
+  min-width: 0;
+
+  box-sizing: border-box;
+}
+
+
+/* Every nested level */
+.accordion-section.level-0,
+.accordion-section.level-1,
+.accordion-section.level-2,
+.accordion-section.level-3,
+.accordion-section.level-4,
+.accordion-section.level-5 {
+  width: 100%;
+  max-width: 100%;
+  min-width: 0;
+
+  box-sizing: border-box;
+}
+
+.accordion-header {
+  width: 100%;
+  max-width: 100%;
+  min-width: 0;
+
+  box-sizing: border-box;
+
+  color: var(--app-sidebar-text);
+
+  font-weight: 400;
+  font-size: 18px;
+
+  padding: 4px 15px;
+
+  display: flex;
+  align-items: center;
+
+  cursor: pointer;
+
+  overflow: hidden;
+}
+
+.accordion-header > a {
+  display: block;
+
+  width: 100%;
+  max-width: 100%;
+  min-width: 0;
+
+  overflow: hidden;
+
+  text-decoration: none;
+
+  box-sizing: border-box;
+}
+
+.level-1 .accordion-header a {
+  font-weight: 500;
+  color: var(--sidebar-menu-link-color);
+}
+
+.level-0 .accordion-header a {
+  font-weight: 500;
+  color: var(--app-sidebar-text);
+}
+
+/* .level-2 .accordion-header {
+  font-style: italic;
+} */
+.accordion-body .level-1 {
+  padding-left: 0px;
+}
+
+.accordion-body .level-1 .accordion-header {
+  border-bottom: unset;
+}
+
+.accordion-body .level-1 .accordion-body .accordion-item {
+  border-bottom: unset;
+  padding-left: 30px;
+}
+
+.accordion-item {
+  padding: 3px 0 3px 15px;
+}
+
+.accordion-item-normal {
+  padding: 8px 15px !important;
+  cursor: pointer;
+}
+
+
+.tree-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.tree-item {
+  position: relative;
+  list-style: none;
+}
+
+/* Branch vertical line */
+.tree-vertical-line {
+  position: absolute;
+  width: 1px;
+  left: -10px;
+  top: 0px;
+  background-color: var(--bg-primary);
+}
+
+/* Branch horizontal line */
+.tree-horizontal-line {
+  position: absolute;
+  height: 1px;
+  left: -10px;
+  width: 10px;
+  top: 17px;
+  background-color: var(--bg-primary);
+}
+
+/* Bridge line connecting parent to nested children */
+.tree-bridge-line {
+  position: absolute;
+  width: 1px;
+  z-index: 10;
+  left: 10px;
+  top: 17px;
+  bottom: 0px;
+  background-color: var(--bg-primary);
+}
+
+/* Node link or header container */
+.tree-node-wrapper {
+  display: flex;
+  align-items: center;
+  min-height: 34px;
+  cursor: pointer;
+  font-size: 14px;
+  color: var(--sidebar-menu-link-color, #74788d);
+  border-radius: 2px;
+  padding: 6px 12px 6px 6px;
+  user-select: none;
+  transition: all 0.2s ease-in-out;
+  text-decoration: none !important;
+}
+
+.tree-node-wrapper:hover {
+  background-color: rgba(56, 125, 190, 0.1);
+  color: var(--bg-primary) !important;
+}
+
+.tree-node-wrapper.active {
+  background-color: rgba(56, 125, 190, 0.15);
+  font-weight: 600;
+  color: var(--bg-primary) !important;
+}
+
+/* Blue dot next to label */
+.tree-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  margin-right: 12px;
+  flex-shrink: 0;
+  background-color: var(--bg-primary);
+}
+
+.tree-label {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  font-weight: 500;
+}
+
+.tree-toggle-icon {
+  margin-left: auto;
+  color: #74788d;
+  font-weight: bold;
+  font-size: 16px;
+}
+
+.main-section {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+}
+
+.sports-section {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  min-height: 0;
+  min-width: 0;
+}
+
+.sports-scroll {
+  flex: 1;
+  min-height: 0;
+  min-width: 0;
+
+  overflow-y: auto;
+  overflow-x: hidden;
+
+  width: 100%;
+  max-width: 100%;
+
+  box-sizing: border-box;
+}
+
+
+.sidebar-search {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 4px 0;
+}
+
+.sidebar-search .search-box {
+  position: relative;
+  width: 80%;
+  margin: 0 auto;
+}
+
+.sidebar-search .search-box input,
+.sidebar-search .search-box input.search-input-show {
+  width: 100% !important;
+  height: 36px;
+  padding: 0 42px 0 12px !important;
+  /* right padding for icon */
+  /* border: 1px solid #dcdcdc !important; */
+  box-shadow: none;
+}
+
+.sidebar-search .search-icon-btn {
+  position: absolute;
+  top: 50%;
+  right: 12px;
+  transform: translateY(-50%);
+  width: 20px;
+  height: 20px;
+  border: none;
+  background: transparent;
+  padding: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  cursor: pointer;
+  z-index: 2;
+}
+
+.sidebar-search .search-icon {
+  width: 16px;
+  height: 16px;
+  display: block;
+}
+
+.mobile-top-bar {
+  display: none;
+}
+
+.mobile-sidebar-header {
+  display: block;
+}
+
+.sidebar-logo {
+  display: block;
+}
+
+.sidebar-search {
+  display: block;
+}
+
+.sidebar-close-btn {
+  display: none;
+}
+
+.sidebar-search-wrapper {
+  flex: 1;
+  min-width: 0;
+}
+
+
+
+/* Desktop */
+.desktop-sidebar-header {
+  display: block;
+}
+
+.mobile-sidebar-header {
+  display: none;
+}
+
+/* Mobile */
+@media (max-width:1199px) {
+
+  .desktop-sidebar-header {
+    display: none;
+  }
+
+  .mobile-sidebar-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+    padding: 10px;
+    margin-bottom: 10px;
+  }
+
+  .mobile-search {
+    flex: 1;
+    min-width: 0;
+  }
+
+  .mobile-search .search-box-container {
+    display: flex;
+    align-items: center;
+    width: 100%;
+  }
+
+  .mobile-search .search-box {
+    flex: 1;
+    min-width: 0;
+    width: 100%;
+    position: relative;
+  }
+
+  .mobile-search .search-box input,
+  .mobile-search .search-box input.search-input-show {
+    width: 100% !important;
+    padding: 16px 0 16px 20px !important;
+    box-sizing: border-box;
+  }
+
+  .mobile-search .search-icon-btn {
+    position: absolute;
+    right: 10px;
+    top: 50%;
+    transform: translateY(-50%);
+    z-index: 2;
+  }
+
+
+
+
+
+  .sidebar-close-btn {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 30px;
+    height: 30px;
+    flex-shrink: 0;
+    border: none;
+  }
+
+}
+
+.sport-title {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.sport-icon {
+  width: 20px;
+  height: 20px;
+  object-fit: contain;
+  flex-shrink: 0;
+}
+
+.accordion-title {
+  justify-content: space-between;
+  width: 100%;
+  font-size: 13px;
+}
+
+.sport-left {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+   gap: 8px;
+
+  min-width: 0;
+  max-width: 100%;
+}
+
+.sport-left > span {
+  min-width: 0;
+
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+
+  display: block;
+}
+
+.accordion-arrow {
+  font-size: 16px;
+}
+
+
+
+.level0-body {
+  background: var(--app-sub-sidebar);
+  border-radius: 6px;
+  padding: 6px;
+}
+
+/* IPL children (Match Odds, Bookmaker) */
+.level1-body {
+  background: var(--app-sub-sub-sidebar);
+  border-radius: 6px;
+  padding: 6px;
+}
+
+
+.sidebar-fixture {
+  width: 100%;
+  margin-left: 5px;
+  height: auto;
+  border-radius: 0;
+  -webkit-border-radius: 0;
+}
+
+.fixture-title {
+  background: #0b6b4b;
+  color: #fff;
+  font-size: 12px;
+  font-weight: bold;
+  padding: 4px 2px;
+}
+
+.fixture-body {
+  background: var(--app-announcement-bg);
+  height: 48px;
+  overflow: hidden;
+  position: relative;
+  font-size: 10px;
+}
+
+@media (max-width : 760px) {
+  .sidebar-close-btn {
+    /* background: var(--app-sidebar-close-btn); */
+  }
+}
+
+.active-sport-header {
+  color: #fff !important;
+}
+
+.active-sport-header .sport-left {
+  color: #fff !important;
+}
+
+.active-sport-header .sport-left > span {
+  color: #fff !important;
+}
+
+.active-sport-header .accordion-arrow {
+  color: #fff !important;
+}
+
+.active-sport-header a {
+  color: #fff !important;
+}

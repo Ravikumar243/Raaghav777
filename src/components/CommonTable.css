@@ -1,0 +1,883 @@
+/* styles/CommonTable.css */
+
+
+.common-table-wrapper {
+  overflow-x: auto;
+  background-color: var(--app-bet-table-bg);
+}
+
+.common-table th {
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.common-table td {
+  white-space: nowrap;
+  vertical-align: middle;
+  font-size: 14px;
+}
+
+.common-table thead th {
+  background-color: unset;
+  padding-top: 5px !important;
+  padding-bottom: 5px !important;
+}
+
+.common-table thead th,
+.common-table tbody td {
+  border: 1px solid #2E3439;
+  border-left: unset;
+  border-right: unset;
+  padding: 0px 0px;
+  background-color: transparent;
+  font-size: 14px !important;
+  color: var(--app-table-text) !important;
+}
+
+.common-table thead th:first-child,
+.common-table tbody td:first-child {
+  text-align: left;
+  padding: 1px 5px;
+  max-width: 100px;
+  text-overflow: ellipsis;
+  overflow: hidden;
+  color: var(--app-table-text) !important;
+}
+
+
+
+/* =========================================
+   DOLI DANA RULES - ONLY
+========================================= */
+
+.dolidana-rules-section {
+  width: 100%;
+  margin-top: 8px;
+}
+
+/* RULES TITLE */
+.dolidana-rules-section .rules-title {
+  margin-bottom: 6px;
+}
+
+
+/* TABLE WRAPPER */
+.dolidana-rules-section .common-table-wrapper {
+  width: 100%;
+  margin: 0;
+  padding: 0;
+}
+
+
+/* TABLE */
+.dolidana-rules-section .common-table {
+  width: 100% !important;
+  margin: 0 !important;
+
+  table-layout: fixed !important;
+  border-collapse: collapse !important;
+
+  background: #363b42 !important;
+}
+
+
+/* =========================================
+   HEADER
+========================================= */
+
+.dolidana-rules-section .common-table thead th {
+  height: 32px !important;
+
+  padding: 0 !important;
+
+  background: #087a5d !important;
+  color: #ffffff !important;
+
+  border: 1px solid #087a5d !important;
+
+  font-size: 14px !important;
+  font-weight: 700 !important;
+
+  text-align: center !important;
+  vertical-align: middle !important;
+}
+
+
+/* =========================================
+   BODY
+========================================= */
+
+.dolidana-rules-section .common-table tbody td {
+  height: 36px !important;
+
+  padding: 0 !important;
+
+  background: var(--app-modal-bg) !important;
+
+  border: 1px solid var(--app-dolidana-border) !important;
+
+  text-align: center !important;
+  vertical-align: middle !important;
+
+  font-size: 14px !important;
+}
+
+
+/* Remove generic first-column styling */
+.dolidana-rules-section .common-table tbody td:first-child {
+  max-width: none !important;
+
+  padding: 0 !important;
+
+  overflow: visible !important;
+
+  text-align: center !important;
+}
+
+
+/* =========================================
+   DICE GROUP
+========================================= */
+
+.dolidana-rules-section .dolidana-dice-group {
+  width: 100%;
+  height: 100%;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  gap: 10px;
+
+  padding: 0;
+  margin: 0;
+
+  background: transparent;
+}
+
+
+/* =========================================
+   DICE IMAGE
+========================================= */
+
+.dolidana-rules-section .dolidana-dice-group img {
+  width: 30px !important;
+  height: 30px !important;
+
+  min-width: 30px;
+  min-height: 30px;
+
+  max-width: 30px;
+  max-height: 30px;
+
+  object-fit: contain;
+
+  display: block;
+}
+
+/* =========================================
+   COMMON TABLE
+========================================= */
+
+.common-table-wrapper {
+  width: 100%;
+}
+
+
+/* =========================================
+   TABLE TITLE
+========================================= */
+
+.common-table-wrapper .common-table-title {
+  width: 100%;
+
+  padding: 0 6px 8px;
+
+  font-size: 13px;
+  font-weight: 700;
+
+  color: var(--app-teenpatti-header-text);
+
+  text-align: left;
+}
+
+
+/* =========================================
+   ROULETTE RULES
+========================================= */
+
+.common-table-wrapper.roulette-rules {
+  width: 100%;
+}
+
+
+/* Title */
+
+.common-table-wrapper.roulette-rules .common-table-title {
+  color: var(--app-teenpatti-header-text);
+}
+
+
+/* Table */
+
+.common-table-wrapper.roulette-rules .common-table {
+  width: 100%;
+  margin: 0 !important;
+
+  table-layout: fixed;
+
+  border-collapse: collapse;
+
+  background: var(--app-casino-mogambo-bg);
+}
+
+
+/* =========================================
+   HEADER
+========================================= */
+
+.common-table-wrapper.roulette-rules .common-table thead th {
+  height: 26px;
+
+  /* padding: 8px 10px; */
+
+  background: #087a5d !important;
+
+  color: #ffffff !important;
+
+  border: 1px solid #ffffff !important;
+
+  font-size: 12px !important;
+
+  font-weight: 700;
+
+  text-align: center;
+
+  vertical-align: middle;
+  overflow: visible;
+}
+
+
+/* =========================================
+   BODY
+========================================= */
+
+.common-table-wrapper.roulette-rules .common-table tbody td {
+  height: 26px;
+
+  padding: 5px 0px;
+
+  background: var(--app-casino-mogambo-bg) !important;
+
+  color: #aeb7c5 !important;
+
+  border: 1px solid #d9d9d9 !important;
+
+  font-size: 32px;
+
+  font-weight: 700;
+
+  line-height: 1;
+
+  text-align: center;
+  overflow: visible;
+  vertical-align: middle;
+}
+
+
+/* =========================================
+   LOCKED
+========================================= */
+
+.common-table-wrapper.roulette-rules .common-table .td-locked {
+  padding: 0 !important;
+
+  background: transparent !important;
+
+  border: 1px solid #d9d9d9 !important;
+}
+
+
+
+
+.common-table-wrapper.super-over-rule {
+  width: 100%;
+  margin: 0;
+  padding: 0;
+  overflow-x: hidden;
+}
+
+/* Table */
+.common-table-wrapper.super-over-rule .common-table {
+  width: 100% !important;
+  margin: 0 !important;
+  table-layout: fixed !important;
+  border-collapse: collapse !important;
+  background: var(--app-modal-bg) !important;
+}
+
+/* =========================================================
+   HEADER
+========================================================= */
+
+.common-table-wrapper.super-over-rule .common-table thead th {
+  height: 40px !important;
+
+  padding: 0 8px !important;
+
+  background: #087a5d !important;
+  color: #ffffff !important;
+
+  border: 1px solid #087a5d !important;
+
+  font-size: 13px !important;
+  font-weight: 700 !important;
+
+  vertical-align: middle !important;
+}
+
+/* Cards header */
+.common-table-wrapper.super-over-rule .common-table thead th:nth-child(1) {
+  width: 40% !important;
+  text-align: left !important;
+}
+
+/* Count header */
+.common-table-wrapper.super-over-rule .common-table thead th:nth-child(2) {
+  width: 25% !important;
+  text-align: center !important;
+}
+
+/* Value header */
+.common-table-wrapper.super-over-rule .common-table thead th:nth-child(3) {
+  width: 35% !important;
+  text-align: right !important;
+}
+
+/* =========================================================
+   BODY ROW
+========================================================= */
+
+.common-table-wrapper.super-over-rule .common-table tbody td {
+  height: 58px !important;
+
+  padding: 4px 8px !important;
+
+  background: var(--app-modal-bg) !important;
+
+  /* border: 1px solid var(--app-dolidana-border) !important; */
+
+  color: var(--app-table-text) !important;
+
+  font-size: 13px !important;
+  font-weight: 600 !important;
+
+  vertical-align: middle !important;
+}
+
+/* =========================================================
+   CARDS COLUMN
+========================================================= */
+
+.common-table-wrapper.super-over-rule .common-table tbody td:nth-child(1) {
+  width: 40% !important;
+
+  padding: 4px 10px !important;
+
+  text-align: left !important;
+
+  white-space: nowrap !important;
+
+  overflow: visible !important;
+}
+
+/* Card image */
+.common-table-wrapper.super-over-rule .common-table tbody td:nth-child(1) img {
+  width: 42px !important;
+  height: 58px !important;
+
+  max-width: 42px !important;
+  max-height: 58px !important;
+
+  object-fit: contain !important;
+
+  display: inline-block !important;
+
+  vertical-align: middle !important;
+}
+
+/* X beside card */
+.common-table-wrapper.super-over-rule .common-table tbody td:nth-child(1) span {
+  display: inline-block !important;
+
+  margin-left: 12px !important;
+
+  font-size: 13px !important;
+  font-weight: 600 !important;
+
+  vertical-align: middle !important;
+}
+
+/* =========================================================
+   COUNT
+========================================================= */
+
+.common-table-wrapper.super-over-rule .common-table tbody td:nth-child(2) {
+  width: 25% !important;
+
+  text-align: center !important;
+
+  font-size: 13px !important;
+  font-weight: 600 !important;
+}
+
+/* =========================================================
+   VALUE
+========================================================= */
+
+.common-table-wrapper.super-over-rule .common-table tbody td:nth-child(3) {
+  width: 35% !important;
+
+  padding: 4px 10px !important;
+
+  text-align: right !important;
+
+  white-space: nowrap !important;
+}
+
+/* Ball images */
+.common-table-wrapper.super-over-rule .common-table tbody td:nth-child(3) img {
+  width: 40px !important;
+  height: 40px !important;
+
+  max-width: 40px !important;
+  max-height: 40px !important;
+
+  object-fit: contain !important;
+
+  display: inline-block !important;
+
+  vertical-align: middle !important;
+}
+
+/* Wicket text */
+.common-table-wrapper.super-over-rule .common-table tbody td:nth-child(3) span {
+  display: inline-block !important;
+
+  margin-right: 8px !important;
+
+  font-size: 13px !important;
+  font-weight: 600 !important;
+
+  vertical-align: middle !important;
+}
+
+/* =========================================================
+   DESKTOP ONLY
+   Do not affect mobile
+========================================================= */
+
+@media (min-width: 769px) {
+
+  .common-table-wrapper.super-over-rule .common-table thead th {
+    font-size: 13px !important;
+    height: 40px !important;
+  }
+
+  .common-table-wrapper.super-over-rule .common-table tbody td {
+    height: 46px !important;
+    font-size: 13px !important;
+  }
+
+  .common-table-wrapper.super-over-rule .common-table tbody td:nth-child(1) img {
+    width: 28px !important;
+    height: 40px !important;
+  }
+
+
+
+
+}
+
+
+/* =========================================================
+   DOLIDANA RULES - MOBILE ONLY
+   Desktop remains unchanged
+========================================================= */
+
+@media (max-width: 768px) {
+
+  /* Main rules wrapper */
+  .common-table-wrapper.doli-dana-rules {
+    width: 100% !important;
+    margin: 10px 0 0 0 !important;
+    padding: 0 !important;
+    overflow: hidden !important;
+  }
+
+
+  /* Table */
+  .common-table-wrapper.doli-dana-rules .common-table {
+    width: 100% !important;
+    max-width: 100% !important;
+    min-width: 0 !important;
+
+    margin: 0 !important;
+    padding: 0 !important;
+
+    table-layout: fixed !important;
+    border-collapse: collapse !important;
+
+    overflow: hidden !important;
+  }
+
+  /* =====================================================
+     HEADER
+  ===================================================== */
+
+  .common-table-wrapper.doli-dana-rules .common-table thead th {
+    width: 50% !important;
+
+    height: 30px !important;
+
+    padding: 0 !important;
+
+    text-align: center !important;
+    vertical-align: middle !important;
+
+    font-size: 12px !important;
+    font-weight: 700 !important;
+
+    white-space: nowrap !important;
+
+    background: #087a5d !important;
+    color: #ffffff !important;
+
+    border: 1px solid #087a5d !important;
+  }
+
+
+  /* =====================================================
+     BODY
+  ===================================================== */
+
+  .common-table-wrapper.doli-dana-rules .common-table tbody td {
+    width: 50% !important;
+
+    height: 32px !important;
+
+    padding: 0 !important;
+
+    text-align: center !important;
+    vertical-align: middle !important;
+
+    background: var(--app-modal-bg) !important;
+
+    border: 1px solid var(--app-dolidana-border) !important;
+
+    font-size: 10px !important;
+
+    white-space: nowrap !important;
+  }
+
+
+  /* =====================================================
+     DICE IMAGES
+  ===================================================== */
+
+  .common-table-wrapper.doli-dana-rules .common-table tbody td img {
+    width: 22px !important;
+    height: 22px !important;
+
+    min-width: 22px !important;
+    min-height: 22px !important;
+
+    max-width: 22px !important;
+    max-height: 22px !important;
+
+    object-fit: contain !important;
+
+    display: inline-block !important;
+
+    vertical-align: middle !important;
+
+    margin: 0 2px !important;
+  }
+
+
+  /* =====================================================
+     REMOVE GENERIC FIRST-COLUMN RULE
+  ===================================================== */
+
+  .common-table-wrapper.doli-dana-rules .common-table tbody td:first-child {
+    width: 50% !important;
+
+    max-width: none !important;
+
+    padding: 0 !important;
+
+    text-align: center !important;
+
+    overflow: visible !important;
+  }
+
+
+  /* =====================================================
+     REMOVE TABLE SCROLL
+  ===================================================== */
+
+  .common-table-wrapper.doli-dana-rules .table-responsive {
+    width: 100% !important;
+    max-width: 100% !important;
+
+    overflow-x: hidden !important;
+  }
+}
+
+/* =========================================================
+   OUR ROULETTE RULES - MOBILE ONLY
+   Only affects #ourroullete
+   Desktop remains unchanged
+========================================================= */
+
+@media (max-width: 768px) {
+
+  .common-table-wrapper.our-roulette-rules {
+    width: 100% !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    overflow: hidden !important;
+  }
+
+  .common-table-wrapper.our-roulette-rules .common-table {
+    width: 100% !important;
+    max-width: 100% !important;
+    min-width: 0 !important;
+
+    margin: 0 !important;
+    padding: 0 !important;
+
+    table-layout: fixed !important;
+    border-collapse: collapse !important;
+
+    overflow: hidden !important;
+  }
+
+  /* =========================
+     HEADER
+  ========================= */
+
+  .common-table-wrapper.our-roulette-rules .common-table thead th {
+    height: 27px !important;
+
+    padding: 0 !important;
+
+    font-size: 10px !important;
+    font-weight: 700 !important;
+
+    line-height: 1 !important;
+
+    text-align: center !important;
+    vertical-align: middle !important;
+
+    white-space: nowrap !important;
+
+    background: #087a5d !important;
+    color: #fff !important;
+
+    border: 1px solid #ffffff !important;
+  }
+
+  /* =========================
+     BODY
+  ========================= */
+
+  .common-table-wrapper.our-roulette-rules .common-table tbody td {
+    height: 25px !important;
+
+    padding: 0 !important;
+
+    font-size: 16px !important;
+    font-weight: 700 !important;
+
+    line-height: 1 !important;
+
+    text-align: center !important;
+    vertical-align: middle !important;
+
+    white-space: nowrap !important;
+
+    background: var(--app-casino-mogambo-bg) !important;
+    color: #aeb7c5 !important;
+
+    border: 1px solid #d9d9d9 !important;
+  }
+
+  /* Remove generic first-column styling */
+  .common-table-wrapper.our-roulette-rules .common-table tbody td:first-child {
+    max-width: none !important;
+
+    padding: 0 !important;
+
+    text-align: center !important;
+
+    overflow: visible !important;
+  }
+
+  /* =========================
+     TABLE RESPONSIVE WRAPPER
+  ========================= */
+
+  .common-table-wrapper.our-roulette-rules .table-responsive {
+    width: 100% !important;
+    max-width: 100% !important;
+
+    overflow-x: hidden !important;
+    overflow-y: hidden !important;
+  }
+
+  .common-table-wrapper.super-over-rule .common-table tbody td {
+    height: 48px !important;
+  }
+
+  .common-table-wrapper.super-over-rule .common-table tbody td:nth-child(1) img {
+    width: 27px !important;
+    height: 40px !important;
+  }
+
+  .common-table-wrapper.super-over-rule .common-table tbody td:nth-child(3) img {
+    width: 40px !important;
+    height: 40px !important;
+  }
+
+  .common-table-wrapper.roulette-rules .common-table tbody td {
+    font-size: 22px !important;
+  }
+}
+
+
+/* Casino My Bet table only */
+.casino-my-bets {
+  width: 100%;
+  overflow-x: hidden;
+  background: #2e3439;
+}
+
+.casino-my-bets .common-table-wrapper,
+.casino-my-bets .casino-my-bets-table {
+  width: 100%;
+  margin: 0;
+  padding: 0;
+}
+
+.casino-my-bets .common-table {
+  width: 100%;
+  margin: 0 !important;
+  table-layout: fixed;
+  border-collapse: collapse;
+  background: #2e3439;
+}
+
+/* Header */
+.casino-my-bets .common-table thead th {
+  height: 38px;
+  padding: 8px 12px !important;
+  background: #087455 !important;
+  color: #fff !important;
+  border: 1px solid #087455 !important;
+  font-size: 13px !important;
+  font-weight: 500 !important;
+  text-align: left;
+  vertical-align: middle;
+  white-space: nowrap;
+}
+
+/* Odds and Stake headers */
+.casino-my-bets .common-table thead th:nth-child(2),
+.casino-my-bets .common-table thead th:nth-child(3) {
+  text-align: right;
+}
+
+/* Bet row */
+.casino-my-bets .common-table tbody td {
+  height: 34px;
+  padding: 8px 12px !important;
+  background: #2e3439 !important;
+  color: #aebdce !important;
+  border: none !important;
+  border-bottom: 1px solid #454b50 !important;
+  font-size: 13px !important;
+  font-weight: 400;
+  vertical-align: middle;
+  white-space: nowrap;
+}
+
+/* Matched Bet column */
+.casino-my-bets .common-table tbody td:first-child {
+  width: 55%;
+  max-width: none;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  text-align: left;
+
+  /* padding-left: 10px !important; */
+}
+
+.casino-my-bets .common-table tbody td:first-child:has(.back) {
+  border-left: 2px solid #72bbef !important;
+}
+
+/* Lay bet: purple border on parent td */
+.casino-my-bets .common-table tbody td:first-child:has(.lay) {
+  border-left: 3px solid #f994ba !important;
+}
+
+/* Odds column */
+.casino-my-bets .common-table thead th:nth-child(2),
+.casino-my-bets .common-table tbody td:nth-child(2) {
+  width: 22%;
+  text-align: right;
+}
+
+/* Stake column */
+.casino-my-bets .common-table thead th:nth-child(3),
+.casino-my-bets .common-table tbody td:nth-child(3) {
+  width: 23%;
+  text-align: right;
+}
+
+/* Remove Bootstrap responsive table scrolling */
+.casino-my-bets .table-responsive {
+  overflow-x: hidden;
+}
+
+
+
+/* Casino My Bet: remove boxes around values */
+.casino-my-bets .common-table tbody td {
+  border-top: none !important;
+  border-right: none !important;
+  border-bottom: 1px solid #454b50 !important;
+  border-left: none !important;
+  outline: none !important;
+}
+
+
+/* Remove borders from inner back/lay elements */
+.casino-my-bets .common-table tbody td .back,
+.casino-my-bets .common-table tbody td .lay {
+  border: none !important;
+  outline: none !important;
+  box-shadow: none !important;
+  background: none;
+}
+
+/* Back bet: blue left indicator */
+.casino-my-bets .common-table tbody tr.casino-bet-back td:first-child {
+  border-left: 6px solid #78bce9 !important;
+}
+
+/* Lay bet: pink/red left indicator */
+.casino-my-bets .common-table tbody tr.casino-bet-lay td:first-child {
+  border-left: 6px solid #f5656a !important;
+}

@@ -1,0 +1,613 @@
+/* =========================================================
+   DTL20 DESKTOP GRID
+   DIV BASED
+========================================================= */
+
+.dtl20-desktop-container {
+  width: 100% !important;
+
+  display: flex !important;
+
+  gap: 10px !important;
+
+  padding: 0 5px !important;
+
+  box-sizing: border-box !important;
+}
+
+.dtl20-desktop-container::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  left: 50%;
+  width: 2px;
+  background: #6f767b;
+  transform: translateX(-50%);
+  pointer-events: none;
+}
+
+
+/* =========================================================
+   LEFT / RIGHT PANEL
+========================================================= */
+
+.dtl20-grid-panel {
+  width: calc(50% - 5px) !important;
+
+  min-width: 0 !important;
+
+  box-sizing: border-box !important;
+}
+
+
+/* =========================================================
+   ROW
+========================================================= */
+
+.dtl20-grid-row {
+  display: grid !important;
+
+  grid-template-columns:
+    minmax(110px, 24%)
+    minmax(0, 1fr)
+    minmax(0, 1fr)
+    minmax(0, 1fr) !important;
+
+  column-gap: 0px !important;
+
+  width: 100% !important;
+
+  min-height: 40px !important;
+
+  margin-bottom: 5px !important;
+
+  box-sizing: border-box !important;
+}
+
+.dtl20-grid-row > div:nth-child(3),
+.dtl20-grid-row > div:nth-child(4) {
+  margin-left: 5px !important;
+}
+
+
+/* Last row no unnecessary bottom space */
+.dtl20-grid-panel
+.dtl20-grid-row:last-child {
+  margin-bottom: 0 !important;
+}
+
+
+/* =========================================================
+   LABEL / STARTING BLOCK
+   Winner / Black / Red / Odd / Even / Card
+========================================================= */
+
+.dtl20-grid-label {
+  min-width: 0 !important;
+
+  height: 40px !important;
+
+  display: flex !important;
+
+  align-items: center !important;
+
+  justify-content: flex-start !important;
+
+  padding: 0 10px !important;
+
+  background: var(--app-teenpatti-input-bg) !important;
+
+  color: var(--app-game-bet-text) !important;
+
+  font-size: 11px !important;
+
+  font-weight: 700 !important;
+
+  box-sizing: border-box !important;
+
+  overflow: hidden !important;
+}
+
+
+/* =========================================================
+   HEADER
+========================================================= */
+
+.dtl20-grid-header {
+  min-height: 60px !important;
+
+  margin-bottom: 5px !important;
+}
+
+
+/* Empty first column */
+.dtl20-grid-header .dtl20-grid-label {
+  height: 60px !important;
+
+  background: transparent !important;
+}
+
+
+/* =========================================================
+   D / T / L HEADER
+========================================================= */
+
+.dtl20-grid-header-cell {
+  height: 60px !important;
+
+  display: flex !important;
+
+  align-items: center !important;
+
+  justify-content: center !important;
+
+  background: transparent !important;
+
+  color: var(--app-game-bet-text) !important;
+
+  font-size: 14px !important;
+
+  font-weight: 700 !important;
+
+  box-sizing: border-box !important;
+}
+
+
+/* =========================================================
+   BET BOX
+========================================================= */
+
+.dtl20-bet-cell {
+  position: relative !important;
+
+  width: 100% !important;
+
+  height: 40px !important;
+
+  display: flex !important;
+
+  align-items: center !important;
+
+  justify-content: center !important;
+
+  background: rgba(114, 187, 239, 0.25) !important;
+
+  border: 2px solid #72bbef !important;
+
+  color: #fff !important;
+
+  cursor: pointer !important;
+
+  box-sizing: border-box !important;
+
+  overflow: hidden !important;
+}
+
+
+/* =========================================================
+   ODDS
+========================================================= */
+
+.dtl20-bet-odds {
+  position: relative !important;
+
+  z-index: 2 !important;
+
+  font-size: 14px !important;
+
+  font-weight: 700 !important;
+
+  line-height: 1 !important;
+
+  color: var(--app-game-bet-text) !important;
+}
+
+
+/* =========================================================
+   PROFIT / LOSS
+========================================================= */
+
+.dtl20-bet-cell .market-book {
+  position: absolute !important;
+
+  bottom: 2px !important;
+
+  left: 50% !important;
+
+  transform: translateX(-50%) !important;
+
+  font-size: 11px !important;
+
+  line-height: 1 !important;
+
+  z-index: 3 !important;
+
+  white-space: nowrap !important;
+}
+
+
+/* =========================================================
+   CARD STARTING BLOCK
+========================================================= */
+
+.dtl20-card-label {
+  height: 40px !important;
+
+  display: flex !important;
+
+  align-items: center !important;
+
+  justify-content: flex-start !important;
+
+  padding: 3px 10px !important;
+
+  background: var(--app-teenpatti-input-bg) !important;
+}
+
+
+/* =========================================================
+   CARD IMAGE
+========================================================= */
+
+.dtl20-desktop-card {
+  width: 30px !important;
+
+  height: 35px !important;
+
+  object-fit: contain !important;
+
+  display: block !important;
+}
+
+
+/* =========================================================
+   SUSPENDED BET BOX
+   Same behavior as Baccarat
+========================================================= */
+
+.dtl20-bet-cell.dtl20-cell-suspended {
+  position: relative !important;
+
+  overflow: hidden !important;
+
+  cursor: not-allowed !important;
+
+  opacity: 1 !important;
+}
+
+
+/* =========================================================
+   SUSPENDED OVERLAY
+========================================================= */
+
+.dtl20-bet-cell.dtl20-cell-suspended::before {
+  content: "" !important;
+
+  position: absolute !important;
+
+  inset: 0 !important;
+
+  width: 100% !important;
+
+  height: 100% !important;
+
+  background-color: var(--app-lucky-suspended-box-bg) !important;
+
+  z-index: 5 !important;
+
+  pointer-events: none !important;
+}
+
+
+/* =========================================================
+   LOCK WRAPPER
+========================================================= */
+
+.dtl20-lock {
+  position: absolute !important;
+
+  inset: 0 !important;
+
+  width: 100% !important;
+
+  height: 100% !important;
+
+  display: flex !important;
+
+  align-items: center !important;
+
+  justify-content: center !important;
+
+  z-index: 10 !important;
+
+  pointer-events: none !important;
+}
+
+
+/* =========================================================
+   WHITE LOCK
+   Same as Baccarat
+========================================================= */
+
+.dtl20-lock .lock-img {
+  position: absolute !important;
+
+  top: 50% !important;
+
+  left: 50% !important;
+
+  transform: translate(-50%, -50%) !important;
+
+  width: 20px !important;
+
+  height: 20px !important;
+
+  z-index: 10 !important;
+
+  display: block !important;
+
+  pointer-events: none !important;
+
+  filter: var(--app-poison-lock-filter) !important;
+}
+
+.dtl20-suit-label {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.dtl20-suit-label img {
+  width: 20px;
+  height: 20px;
+  object-fit: contain;
+  display: block;
+}
+
+/* =========================================================
+   DTL20 MOBILE DIV LAYOUT
+========================================================= */
+
+@media (max-width: 991px) {
+
+  .dtl20-mobile-wrapper {
+    width: 100%;
+    padding: 5px;
+    background: #252a2e;
+    box-sizing: border-box;
+  }
+
+  .dtl20-mobile-tables {
+    display: flex;
+    gap: 5px;
+    width: 100%;
+  }
+
+  .dtl20-mobile-part {
+    width: 50%;
+    min-width: 0;
+  }
+
+  /* Header */
+  .dtl20-mobile-header {
+    display: grid;
+    grid-template-columns: 42% 58%;
+    height: 30px;
+    margin-bottom: 4px;
+  }
+
+  .dtl20-mobile-header > div {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #d6d6d6;
+    background: #252a2e;
+    font-size: 11px;
+    font-weight: 700;
+  }
+
+  .dtl20-mobile-header > div:last-child {
+    background: #72bbef;
+    color: #000;
+  }
+
+  /* Row */
+  .dtl20-mobile-row {
+    display: grid;
+    grid-template-columns: 42% 58%;
+    width: 100%;
+    height: 40px;
+    margin-bottom: 5px;
+  }
+
+  /* Left label */
+  .dtl20-mobile-label {
+    height: 40px;
+    display: flex;
+    align-items: center;
+    /* justify-content: center; */
+    padding: 0 4px;
+    background: #454545;
+    color: #fff;
+    font-size: 10px;
+    font-weight: 700;
+    box-sizing: border-box;
+    overflow: hidden;
+  }
+
+  /* Betting box */
+  .dtl20-mobile-bet {
+    position: relative;
+    width: 100%;
+    height: 40px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    background: rgba(114, 187, 239, 0.25);
+    border: 1px solid #72bbef;
+
+    color: #fff;
+    cursor: pointer;
+    box-sizing: border-box;
+    overflow: hidden;
+  }
+
+  /* Odds */
+  .dtl20-mobile-odds {
+    position: relative;
+    z-index: 2;
+    font-size: 13px;
+    font-weight: 700;
+    line-height: 1;
+  }
+
+  /* Profit/Loss */
+  .dtl20-mobile-book {
+    position: absolute;
+    bottom: 2px;
+    left: 50%;
+    transform: translateX(-50%);
+    z-index: 3;
+    font-size: 8px;
+    line-height: 1;
+    white-space: nowrap;
+  }
+
+  /* Card */
+  .dtl20-mobile-card {
+    justify-content: flex-start;
+    padding-left: 7px;
+  }
+
+  .dtl20-mobile-card img {
+    width: 22px;
+    height: 34px;
+    object-fit: contain;
+    display: block;
+  }
+
+  /* Suit images */
+  .dtl20-mobile-label .dtl20-suit-label {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 4px;
+  }
+
+  .dtl20-mobile-label .dtl20-suit-label img {
+    width: 17px;
+    height: 17px;
+    object-fit: contain;
+  }
+
+  /* Suspended */
+  .dtl20-mobile-suspended {
+    position: relative;
+    cursor: not-allowed;
+    opacity: 1 !important;
+  }
+
+  .dtl20-mobile-suspended::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background-color: var(--app-lucky-suspended-box-bg);
+    z-index: 5;
+    pointer-events: none;
+  }
+
+  .dtl20-mobile-lock {
+    position: absolute;
+    inset: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    z-index: 10;
+    pointer-events: none;
+  }
+
+  .dtl20-mobile-lock .lock-img {
+    position: absolute !important;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 20px !important;
+    height: 20px !important;
+    z-index: 10 !important;
+    display: block !important;
+    pointer-events: none;
+    filter: var(--app-poison-lock-filter) !important;
+  }
+
+  /* Tabs */
+  .dtl20-nav-pills {
+    margin-bottom: 0 !important;
+  }
+
+  .dtl20-nav-pills .nav-link {
+    font-size: 11px;
+    padding: 4px 12px;
+  }
+
+  .dtl20-nav-pills .nav-link.active {
+    background: #72bbef !important;
+    color: #000 !important;
+  }
+}
+
+@media (max-width: 991.98px) {
+  .dtl20-desktop-container {
+    display: none !important;
+  }
+}
+
+@media (max-width: 991px) {
+
+  .dtl20-nav-pills {
+    display: flex !important;
+    width: 100% !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    background: #252a2e !important;
+    border: 1px solid #454545 !important;
+  }
+
+  .dtl20-nav-pills .nav-item {
+    flex: 1 !important;
+    margin: 0 !important;
+  }
+
+  .dtl20-nav-pills .nav-link {
+    width: 100% !important;
+    height: 30px !important;
+    padding: 0 !important;
+
+    display: flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+
+    border: none !important;
+    border-radius: 0 !important;
+
+    background: #454545 !important;
+    color: #d6d6d6 !important;
+
+    font-size: 11px !important;
+    font-weight: 700 !important;
+  }
+
+  /* Active tab - same background */
+  .dtl20-nav-pills .nav-link.active {
+    background: #454545 !important;
+    color: #fff !important;
+    border: none !important;
+  }
+
+  /* Remove Bootstrap active underline/border */
+  .dtl20-nav-pills .nav-link.active::after {
+    display: none !important;
+  }
+
+}

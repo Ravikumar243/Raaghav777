@@ -1,0 +1,511 @@
+
+
+
+/* =========================================================
+   TRAP RESULT SLIDER - SAME AS RACE
+   ONLY CLASS CHANGED: race -> trap
+   ========================================================= */
+
+
+/* =========================================================
+   OUTER SLIDER AREA
+   ========================================================= */
+
+.casino-left-result:has(.Cards-result.trap) {
+  position: absolute !important;
+
+  left: 10px !important;
+  top: 104px !important;
+
+  width: 300px !important;
+  height: 235px !important;
+
+  overflow: visible !important;
+
+  z-index: 100 !important;
+
+  pointer-events: none !important;
+}
+
+
+/* =========================================================
+   SLIDER
+   ========================================================= */
+
+.casino-left-result-slider:has(.Cards-result.trap) {
+  position: absolute !important;
+
+  top: -8px !important;
+  left: -8px !important;
+
+  width: 130px !important;
+  height: 220px !important;
+
+  display: block !important;
+
+  overflow: visible !important;
+
+  pointer-events: none !important;
+
+  flex: 0 0 300px !important;
+}
+
+
+/* =========================================================
+   ACTUAL TRAP PANEL
+   ========================================================= */
+
+.casino-left-result-content:has(.Cards-result.trap) {
+  position: relative !important;
+
+  width: 130px !important;
+  min-width: 130px !important;
+  max-width: 130px !important;
+
+  height: 160px !important;
+  min-height: 160px !important;
+  max-height: 200px !important;
+
+  box-sizing: border-box !important;
+
+  flex: 0 0 130px !important;
+
+  padding: 8px !important;
+
+  margin: 0 !important;
+
+  background: rgba(9, 4, 16,0.65) !important;
+
+  overflow: visible !important;
+
+  z-index: 100 !important;
+
+  pointer-events: auto !important;
+}
+
+
+/* =========================================================
+   TRAP MAIN
+   ========================================================= */
+
+.Cards-result.trap {
+  position: relative !important;
+
+  width: 100% !important;
+  min-width: 0 !important;
+  max-width: none !important;
+
+  height: 100% !important;
+
+  margin: 0 !important;
+  padding: 0 !important;
+
+  box-sizing: border-box !important;
+
+  overflow: visible !important;
+
+  background: rgba(9, 4, 16,0.65) !important;
+}
+
+
+/* =========================================================
+   TRAP CARDS WRAPPER
+   ========================================================= */
+
+.Cards-result.trap .casino-video-cards {
+  width: max-content !important;
+  min-width: 0 !important;
+
+  height: auto !important;
+
+  display: flex !important;
+
+  flex-direction: column !important;
+
+  align-items: flex-start !important;
+  justify-content: flex-start !important;
+
+  gap: 2px !important;
+
+  margin: 0 !important;
+  padding: 0 !important;
+
+  overflow: visible !important;
+}
+
+
+/* =========================================================
+   TRAP ROW
+   ========================================================= */
+
+.Cards-result.trap .row {
+  width: max-content !important;
+
+  display: flex !important;
+
+  flex-direction: row !important;
+
+  align-items: flex-start !important;
+  justify-content: flex-start !important;
+
+  margin: 0 !important;
+  padding: 0 !important;
+
+  overflow: visible !important;
+}
+
+
+/* =========================================================
+   A / B COLUMN
+   ========================================================= */
+
+.Cards-result.trap .row > .col-6 {
+  width: 45px !important;
+  min-width: 45px !important;
+  max-width: 45px !important;
+
+  flex: 0 0 45px !important;
+
+  padding: 0 !important;
+  margin: 0 !important;
+
+  display: flex !important;
+
+  flex-direction: column !important;
+
+  align-items: flex-start !important;
+
+  overflow: visible !important;
+}
+
+
+/* =========================================================
+   A / B TITLE
+   ========================================================= */
+
+.Cards-result.trap .row > .col-6 > div:first-child {
+  width: max-content !important;
+
+  color: #fff !important;
+
+  margin: 0 0 0 5px !important;
+  padding: 0 !important;
+}
+
+
+/* A / B */
+.Cards-result.trap .row > .col-6 > div:first-child b {
+  display: block !important;
+
+  color: #fff !important;
+
+  font-size: 18px !important;
+  font-weight: 700 !important;
+
+  line-height: 27px !important;
+
+  margin: 0 !important;
+  padding: 0 !important;
+}
+
+
+/* =========================================================
+   TOTAL 10 / 5
+   ========================================================= */
+
+.Cards-result.trap .text-fancy {
+  color: #fff !important;
+
+  font-size: 18px !important;
+  font-weight: 700 !important;
+
+  line-height: 27px !important;
+
+  margin: 0 !important;
+  padding: 0 !important;
+
+  text-align: left !important;
+}
+
+
+/* =========================================================
+   TRAP V-SLIDER
+   ========================================================= */
+
+.Cards-result.trap .v-slider {
+  width: 42px !important;
+  height: 120px !important;
+
+  margin-top: 4px !important;
+
+  overflow: hidden !important;
+
+  padding: 0 !important;
+}
+
+
+/* Slick */
+.Cards-result.trap .v-slider .slick-slider {
+  width: 42px !important;
+  height: 120px !important;
+
+  margin: 0 !important;
+  padding: 0 !important;
+}
+
+
+/* Slick list */
+.Cards-result.trap .v-slider .slick-list {
+  width: 42px !important;
+  height: 120px !important;
+
+  overflow: hidden !important;
+
+  margin: 0 !important;
+  padding: 0 !important;
+}
+
+
+/* Slick track */
+.Cards-result.trap .v-slider .slick-track {
+  width: 42px !important;
+
+  margin: 0 !important;
+}
+
+
+/* Slick slide */
+.Cards-result.trap .v-slider .slick-slide {
+  width: 42px !important;
+  height: 60px !important;
+
+  margin: 0 !important;
+  padding: 0 !important;
+}
+
+
+/* Slide child */
+.Cards-result.trap .v-slider .slick-slide > div {
+  width: 27px !important;
+  height: 38px !important;
+
+  margin: 0 !important;
+  padding: 0 !important;
+}
+
+
+/* =========================================================
+   TRAP CARD IMAGE
+   ========================================================= */
+
+.Cards-result.trap .v-slider img {
+  width: 27px !important;
+  height: 38px !important;
+
+  min-width: 27px !important;
+  min-height: 38px !important;
+
+  max-width: 27px !important;
+  max-height: 38px !important;
+
+  display: block !important;
+
+  object-fit: cover !important;
+
+  margin: 0 !important;
+  padding: 0 !important;
+
+  visibility: visible !important;
+  opacity: 1 !important;
+}
+
+
+/* =========================================================
+   HIDE SLICK CONTROLS
+   ========================================================= */
+
+.Cards-result.trap .slick-arrow,
+.Cards-result.trap .slick-dots {
+  display: none !important;
+}
+
+
+/* =========================================================
+   TRAP SLIDER TOGGLE
+   SAME AS RACE
+   ========================================================= */
+
+.casino-left-result-slider:has(.Cards-result.trap)
+  .casino-card-toggle {
+
+  position: absolute !important;
+
+  top: 0 !important;
+
+  right: 22px !important;
+
+  width: 22px !important;
+  min-width: 22px !important;
+  max-width: 22px !important;
+
+  height: 160px !important;
+  min-height: 160px !important;
+  max-height: 200px !important;
+
+  margin: 0 !important;
+  padding: 0 !important;
+
+  border-radius: 0 12px 12px 0 !important;
+
+  background: #090410 !important;
+
+  z-index: 99999 !important;
+
+  display: flex !important;
+
+  align-items: center !important;
+  justify-content: center !important;
+
+  pointer-events: auto !important;
+}
+
+
+/* =========================================================
+   OPEN
+   ========================================================= */
+
+.casino-left-result-slider-open:has(.Cards-result.trap) {
+  transform: translateX(0) !important;
+}
+
+
+/* =========================================================
+   CLOSE
+   ========================================================= */
+
+.casino-left-result-slider-close:has(.Cards-result.trap) {
+  transform: translateX(
+    calc(-1 * (var(--content-width) - 10px))
+  ) !important;
+}
+
+
+/* =========================================================
+   MOBILE
+   ========================================================= */
+
+@media (max-width: 768px) {
+ .Cards-result.trap .v-slider .slick-track {
+  width: 35px !important;
+ }
+
+ .casino-left-result-slider:has(.Cards-result.trap)
+  .casino-card-toggle {
+    right: 48px !important;
+  }
+
+  .casino-left-result:has(.Cards-result.trap) {
+    width: 130px !important;
+    height: 200px !important;
+
+    left: 5px !important;
+   top:70px !important;
+  }
+
+
+  .casino-left-result-slider:has(.Cards-result.trap) {
+    width: 130px !important;
+    height: 190px !important;
+
+    top: -5px !important;
+    left: -5px !important;
+  }
+
+
+  .casino-left-result-content:has(.Cards-result.trap) {
+    width: 60px !important;
+    min-width: 60px !important;
+    max-width: 60px !important;
+
+    height: 185px !important;
+    min-height: 185px !important;
+    max-height: 185px !important;
+
+    flex: 0 0 235px !important;
+
+    padding: 6px !important;
+  }
+
+
+  /* .Cards-result.trap .row {
+    gap: 14px !important;
+  } */
+
+
+  .Cards-result.trap .row > .col-6 {
+    width: 25px !important;
+    min-width: 25px !important;
+    max-width: 25px !important;
+
+    flex: 0 0 25px !important;
+  }
+
+
+  .Cards-result.trap .v-slider {
+    width: 35px !important;
+    height: 120px !important;
+  }
+
+
+  .Cards-result.trap .v-slider .slick-slider,
+  .Cards-result.trap .v-slider .slick-list {
+    width: 35px !important;
+    height: 120px !important;
+  }
+
+
+  .Cards-result.trap .v-slider .slick-slide {
+    width: 35px important;
+    height: 30px !important;
+  }
+
+
+  .Cards-result.trap .v-slider .slick-slide > div {
+    width: 27px !important;
+    height: 38px !important;
+  }
+
+
+  .Cards-result.trap .v-slider img {
+    width: 17px !important;
+    height: 24px !important;
+
+    min-width: 17px !important;
+    min-height: 24px !important;
+
+    max-width: 17px !important;
+    max-height: 24px !important;
+  }
+
+  .Cards-result.trap .row > .col-6 > div:first-child b{
+    font-size: 10px !important;
+    line-height: 0;
+  }
+
+  .Cards-result.trap .text-fancy{
+    font-size: 10px !important;
+    line-height: 0 !important;
+  }
+
+  /* MOBILE TOGGLE */
+
+  .casino-left-result-slider:has(.Cards-result.trap)
+    .casino-card-toggle {
+
+    width: 22px !important;
+    min-width: 22px !important;
+
+    height: 185px !important;
+    min-height: 185px !important;
+  }
+}

@@ -1,0 +1,191 @@
+
+.slot-page {
+  display: flex;
+  width: 100%;
+  min-height: calc(100vh - 110px);
+  background: var(--app-bg);
+}
+
+
+.slot-sidebar {
+  width: 300px;
+  min-width: 300px;
+  background: var(--app-bg);
+  border-right: 1px solid #ddd;
+  padding: 15px;
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 10px;
+  align-content: flex-start;
+}
+
+.provider-btn {
+  height: 72px;
+  border: 1px solid var(--app-border-color);
+  background: var(--app-bg);
+  font-size: 15px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: .25s;
+}
+
+
+.slot-content {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+}
+
+
+.slot-tabs {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  padding: 10px 20px;
+  border-bottom: 1px solid #ddd;
+}
+
+.slot-tab {
+  border: none;
+  background: transparent;
+  cursor: pointer;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  color: #666;
+  padding: 6px 10px;
+  transition: .25s;
+}
+
+.slot-tab img {
+  width: 34px;
+  height: 34px;
+  background-color:var(--app-border-color);
+  color: black;
+  object-fit: contain;
+}
+
+.slot-tab span {
+  font-size: 14px;
+  font-weight: 500;
+}
+
+.slot-tab:hover {
+  color: #000;
+}
+
+.slot-tab.active {
+  color: #000;
+}
+
+.slot-tab.active img {
+  transform: scale(1.08);
+}
+
+
+
+
+.slot-grid {
+  padding: 10px;
+  display: grid;
+  grid-template-columns: repeat(6, 1fr);
+  gap: 12px;
+}
+
+.slot-card {
+  overflow: hidden;
+  background: #fff;
+  cursor: pointer;
+  transition: .25s;
+}
+
+.slot-card img {
+  width: 100%;
+  height: 100%;
+  display: block;
+}
+
+.slot-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 20px rgba(0,0,0,.15);
+}
+
+.slot-card h5 {
+  padding: 10px;
+  margin: 0;
+  text-align: center;
+  font-size: 15px;
+  font-weight: 600;
+}
+
+/* ==========================
+   RESPONSIVE
+========================== */
+
+@media (max-width:1200px){
+
+    .slot-sidebar{
+        width:250px;
+        min-width:250px;
+    }
+
+    .slot-grid{
+        grid-template-columns:repeat(auto-fill,minmax(200px,1fr));
+    }
+}
+
+@media (max-width:992px){
+
+    .slot-page{
+        flex-direction:column;
+    }
+
+    .slot-sidebar{
+        width:100%;
+        min-width:100%;
+        grid-template-columns:repeat(4,1fr);
+    }
+
+    .slot-tabs{
+        overflow:auto;
+        white-space:nowrap;
+    }
+
+    .slot-grid{
+        grid-template-columns:repeat(auto-fill,minmax(180px,1fr));
+    }
+}
+
+@media (max-width:768px){
+
+    .slot-sidebar{
+        grid-template-columns:repeat(2,1fr);
+    }
+
+    .slot-grid{
+        grid-template-columns:repeat(2,1fr);
+    }
+
+    .provider-btn{
+        height:60px;
+        font-size:14px;
+    }
+
+    .slot-tabs{
+        gap:18px;
+    }
+
+    .slot-tabs button{
+        font-size:16px;
+    }
+}
+
+@media (max-width:480px){
+
+    .slot-grid{
+        grid-template-columns:1fr;
+    }
+}

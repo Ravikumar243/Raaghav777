@@ -1,0 +1,4387 @@
+.fancy-min-max-box {
+  /* width: 80px; */
+  padding: 0 5px;
+  text-align: right;
+}
+
+.run-table-wrapper td:last-child {
+  width: 80px;
+}
+
+.row.row5 {
+  margin-left: -5px;
+  margin-right: -5px;
+  background-color: var(--app-modal-bg);
+  color: var(--app-modal-text);
+}
+
+.run-table-wrapper a {
+  color: var(--text-table);
+}
+
+.run-table-wrapper th:nth-child(2) {
+  background-color: #72bbef !important;
+  height: 24px !important;
+  width: 80px;
+}
+
+.odd-even-block {
+  width: 80px;
+  padding: 2px 0;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  cursor: pointer;
+  min-height: 34px;
+  background-color: #72bbef !important;
+  position: relative;
+}
+
+.suspended-box {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  pointer-events: none;
+  cursor: none;
+  background-color: #373636;
+  color: #fff;
+}
+
+.odd-even-value {
+  font-size: 18px;
+  font-weight: bold;
+  margin-bottom: 0;
+  line-height: 1;
+}
+
+.lucky15-table table .td-col-0 {
+  vertical-align: top;
+}
+
+
+
+
+.fancy-min-max-box {
+  /* width: 80px; */
+  padding: 0 5px;
+  text-align: right;
+}
+
+.fancy-min-max {
+  color: var(--app-game-details-table-text);
+}
+
+.run-table-wrapper td:last-child {
+  width: 80px;
+}
+
+.row.row5 {
+  margin-left: -5px;
+  margin-right: -5px;
+}
+
+.run-table-wrapper a {
+  color: var(--text-table);
+}
+
+.run-table-wrapper th:nth-child(2) {
+  background-color: #72bbef !important;
+  height: 24px !important;
+  width: 80px;
+}
+
+.odd-even-block {
+  width: 80px;
+  padding: 2px 0;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  cursor: pointer;
+  min-height: 34px;
+  background-color: #72bbef !important;
+  position: relative;
+}
+
+.suspended-box {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  pointer-events: none;
+  cursor: none;
+  background-color: #373636;
+  color: #fff;
+}
+
+.odd-even-value {
+  font-size: 18px;
+  font-weight: bold;
+  margin-bottom: 0;
+  line-height: 1;
+}
+
+.lucky15-table table .td-col-0 {
+  vertical-align: top;
+}
+
+
+
+
+
+
+
+.bookmaker-content {
+  width: 100%;
+  background: #2c3339;
+}
+
+
+
+.bookmaker-market-header {
+  width: 100%;
+  height: 40px;
+
+  display: flex;
+  align-items: center;
+  /* justify-content: flex-end; */
+
+  gap: 5px;
+
+  /* padding-right: 10px; */
+
+  box-sizing: border-box;
+
+  background: #2c3339;
+}
+
+.bookmaker-minmax {
+  display: flex;
+  align-items: center;
+}
+
+.bookmaker-back,
+.bookmaker-lay {
+  height: 24px;
+  min-width: 50px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  font-size: 14px;
+  font-weight: 500;
+
+  box-sizing: border-box;
+}
+
+.bookmaker-back {
+  background: #68b3df;
+  color: #fff;
+}
+
+.bookmaker-lay {
+  background: #d986aa;
+  color: #fff;
+}
+
+
+
+
+.bookmaker-rows {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+
+
+
+
+/* .bookmaker-name {
+  flex: 1 1 auto;
+  width: auto;
+  min-width: 0;
+
+  padding: 0 12px;
+
+  box-sizing: border-box;
+  font-size: 13px;
+
+  overflow: hidden;
+
+  position: relative;
+  z-index: 2;
+} */
+
+
+/* Game name text */
+
+.bookmaker-name>span:first-child {
+  display: block !important;
+
+  flex: 1 1 auto;
+
+  width: auto;
+  min-width: 0;
+
+  color: #b9c4d0 !important;
+
+  font-size: 13px;
+  font-weight: 400;
+
+  overflow: hidden;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+
+  visibility: visible !important;
+  opacity: 1 !important;
+}
+
+
+
+.bookmaker-content {
+  width: 100%;
+  /* background: #292f33; */
+  color: #bfc6ce;
+}
+
+
+
+.bookmaker-market-header {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  /* justify-content: flex-end; */
+  min-height: 40px;
+}
+
+.bookmaker-minmax {
+  flex: 1;
+  text-align: right;
+  padding-right: 8px;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.bookmaker-header-odds {
+  display: flex;
+  gap: 4px;
+}
+
+
+
+.bookmaker-header-empty {
+  width: 52px;
+  height: 32px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.bookmaker-back {
+  background: #72bbef80;
+}
+
+.bookmaker-lay {
+  background: #f994ba80;
+}
+
+
+/* =========================
+   ROW
+========================= */
+
+.bookmaker-row {
+  width: 100%;
+  /* min-height: 54px; */
+
+  display: flex;
+  align-items: stretch;
+}
+
+
+/* =========================
+   MARKET NAME
+========================= */
+
+.bookmaker-name {
+  flex: 1;
+  /* min-width: 0; */
+
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+
+  padding: 0 14px;
+
+  font-size: 17px;
+  color: #bfc6ce;
+
+  overflow: hidden;
+}
+
+.bookmaker-name>span {
+  overflow: hidden;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+  color: white;
+}
+
+.bookmaker-name .market-nation-book {
+  margin-left: 8px;
+  flex-shrink: 0;
+}
+
+
+/* =========================
+   ODDS AREA
+========================= */
+
+.bookmaker-odds-area {
+  display: flex;
+  flex-shrink: 0;
+
+  gap: 4px;
+
+}
+
+.bookmaker-suspended-wrapper {
+  grid-column: 1 / -1;
+  /* IMPORTANT */
+
+  width: 100%;
+  min-height: 52px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  position: relative;
+
+  background: #263039;
+}
+
+
+.market-empty-odd {
+  color: #AAAFB5;
+}
+
+/* .bookmaker-odd-cell {
+  width: 78px;
+  min-width: 78px;
+  height: 30px;
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+
+  cursor: pointer;
+
+  color: #000;
+
+  line-height: 1.1;
+} */
+
+/* ================================
+   BACK - 3 LEVEL COLORS
+   back3 = dark
+   back2 = medium
+   back1 = light
+================================ */
+
+.bookmaker-back-cell:nth-child(1) {
+  background: #72bbefa3;
+}
+
+.bookmaker-back-cell:nth-child(2) {
+  background: #72bbefcc;
+}
+
+.bookmaker-back-cell:nth-child(3) {
+  background: #72bbef;
+}
+
+
+/* ================================
+   LAY - REVERSE 3 LEVEL COLORS
+   lay1 = light
+   lay2 = medium
+   lay3 = dark
+================================ */
+
+.bookmaker-lay-cell:nth-child(4) {
+  background: #f994ba;
+}
+
+.bookmaker-lay-cell:nth-child(5) {
+  background: #f994bacc;
+}
+
+.bookmaker-lay-cell:nth-child(6) {
+  background: #f994baa3;
+}
+
+.bookmaker-odd-cell:hover {
+  filter: brightness(1.08);
+}
+
+
+/* =========================
+   ODDS TEXT
+========================= */
+
+.bookmaker-odd-cell .market-odd {
+  font-size: 20px;
+  font-weight: 700;
+}
+
+.bookmaker-odd-cell .market-volume {
+  font-size: 15px;
+  margin-top: 2px;
+}
+
+
+/* =========================
+   SUSPENDED
+========================= */
+
+/* .bookmaker-suspended-wrapper {
+  position: relative;
+
+  width: 100%;
+  min-width: 160px;
+  height: 54px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  background: #29343a;
+} */
+
+.bookmaker-suspended-overlay {
+  position: absolute;
+  inset: 0;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  background: rgba(70, 35, 45, 0.85);
+
+  color: #ff1f1f;
+  font-size: 18px;
+  font-weight: 700;
+}
+
+
+/* =========================
+   REMARK
+========================= */
+
+.bookmaker-item-remark,
+.bookmaker-remark {
+  width: 100%;
+  padding: 3px 8px;
+
+  color: #00a8cf;
+  font-size: 16px;
+}
+
+
+/* =========================
+   MOBILE
+========================= */
+
+@media (max-width: 768px) {
+
+  .bookmaker-market-header {
+    min-height: 36px;
+  }
+
+  .bookmaker-minmax {
+    font-size: 13px;
+    padding-right: 5px;
+  }
+
+  .bookmaker-header-odds {
+    width: 128px;
+    gap: 3px;
+  }
+
+  .bookmaker-back,
+  .bookmaker-lay {
+    width: 62px;
+    height: 32px;
+    font-size: 15px;
+  }
+
+  .bookmaker-name {
+    padding: 0 8px;
+    font-size: 14px;
+  }
+
+  .bookmaker-odd-cell {
+    width: 62px;
+    min-width: 62px;
+    height: 48px;
+  }
+
+  .bookmaker-odd-cell .market-odd {
+    font-size: 15px;
+  }
+
+  .bookmaker-odd-cell .market-volume {
+    font-size: 13px;
+  }
+
+  .bookmaker-suspended-wrapper {
+    min-width: 127px;
+    height: 48px;
+  }
+
+  .bookmaker-suspended-overlay {
+    font-size: 15px;
+  }
+}
+
+
+
+
+
+.bookmaker-name .market-nation-book {
+  display: flex;
+
+  align-items: center;
+  gap: 8px;
+
+  margin-left: 8px;
+
+  flex-shrink: 0;
+
+  position: relative;
+  z-index: 3;
+}
+
+.market-book,
+.market-live-book {
+  font-size: 13px;
+}
+
+.bookmaker-odd-cell {
+  width: 7%;
+
+  min-width: 50px;
+
+  display: flex;
+
+  flex-direction: column;
+
+  align-items: center;
+
+  justify-content: center;
+
+  cursor: pointer;
+
+  box-sizing: border-box;
+
+  font-size: 13px;
+
+  color: #000;
+
+  transition: opacity 0.15s ease;
+}
+
+.bookmaker-odd-cell:hover {
+  opacity: 0.9;
+}
+
+
+
+.bookmaker-back-cell {
+  background: #72bbef;
+}
+
+
+.bookmaker-lay-cell {
+  background: #d986aa;
+}
+
+
+
+.bookmaker-odd-cell .market-odd {
+  font-size: 13px;
+
+  font-weight: 600;
+
+  /* line-height: 18px; */
+}
+
+.bookmaker-odd-cell .market-volume {
+  font-size: 12px;
+
+  /* line-height: 14px; */
+}
+
+.bookmaker-suspended-wrapper {
+  position: relative;
+
+  flex: 0 0 14%;
+  width: 14%;
+  min-width: 106px;
+
+  display: flex;
+  height: 32px;
+
+  box-sizing: border-box;
+  gap: 4px;
+}
+
+
+/* Back + Lay remain visible underneath */
+
+.bookmaker-suspended-wrapper .bookmaker-back-cell,
+.bookmaker-suspended-wrapper .bookmaker-lay-cell {
+  flex: 1 1 15%;
+  width: 15%;
+  min-width: 0;
+
+  height: 54px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  opacity: 1;
+}
+
+
+/* Suspended text overlay */
+
+.bookmaker-suspended-overlay {
+  position: absolute;
+
+  inset: 0;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  background: rgba(55, 54, 54, 0.88);
+
+  color: #ff0000;
+
+  font-size: 13px;
+  font-weight: 500;
+
+  z-index: 5;
+
+  pointer-events: none;
+}
+
+.bookmaker-suspended {
+  flex: 0 0 15%;
+  width: 15%;
+  min-width: 115px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  background: #373636d6;
+
+  box-sizing: border-box;
+
+  position: relative;
+  z-index: 2;
+}
+
+.bookmaker-suspended-text {
+  width: 100%;
+  height: 30px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  color: #ff0000 !important;
+
+  font-size: 13px;
+  font-weight: 500;
+
+  white-space: nowrap;
+}
+
+
+/* =========================================
+   REMARK
+========================================= */
+
+.bookmaker-item-remark,
+.bookmaker-remark {
+  width: 100%;
+
+  padding: 3px 8px;
+
+  box-sizing: border-box;
+
+  color: #008ca8;
+
+  font-size: 16px;
+
+  white-space: nowrap;
+
+  overflow: hidden;
+}
+
+.bookmaker-item-remark marquee,
+.bookmaker-remark marquee {
+  display: block;
+}
+
+
+
+.bet-blink {
+  animation: bookmakerBlink 0.2s ease-in-out;
+}
+
+@keyframes bookmakerBlink {
+  0% {
+    opacity: 0.4;
+  }
+
+  100% {
+    opacity: 1;
+  }
+}
+
+
+
+@media (max-width: 768px) {
+
+  .bookmaker-title {
+    font-size: 16px;
+  }
+
+  .bookmaker-market-header {
+    height: 42px;
+  }
+
+  .bookmaker-back,
+  .bookmaker-lay {
+    min-width: 65px;
+    height: 32px;
+    font-size: 15px;
+  }
+
+  .bookmaker-name {
+    padding: 0 8px;
+    font-size: 15px;
+  }
+
+  .bookmaker-odd-cell {
+    min-width: 65px;
+    width: 15%;
+  }
+
+  .bookmaker-odd-cell .market-odd {
+    font-size: 15px;
+  }
+
+  .bookmaker-odd-cell .market-volume {
+    font-size: 10px;
+  }
+
+  .bookmaker-suspended {
+    min-width: 130px;
+  }
+
+  .bookmaker-suspended-text {
+    font-size: 14px;
+  }
+}
+
+
+/* =========================================
+   FIX MULTIPLE ODDS / INNINGS ROW
+========================================= */
+
+.bookmaker-row {
+  display: flex;
+  align-items: stretch;
+  width: 100%;
+  /* min-height: 30px; */
+  overflow: visible !important;
+}
+
+/* Market name */
+.bookmaker-row .bookmaker-name {
+  flex: 1 1 auto;
+  min-width: 0;
+  overflow: hidden;
+}
+
+/* Each odds box */
+.bookmaker-row .bookmaker-odd-cell {
+  flex: 0 0 7%;
+  /* min-width: 50px;
+  max-width: 80px;
+  box-sizing: border-box; */
+  text-align: center;
+  padding: 3px;
+}
+
+/* Keep odds and volume separated */
+.bookmaker-row .bookmaker-odd-cell>div {
+  width: 100%;
+  box-sizing: border-box;
+}
+
+/* Make the value itself stay inside its box */
+.bookmaker-row .bookmaker-odd-cell span {
+  white-space: nowrap;
+}
+
+.FancyBetsOneTableNew {
+  width: 100%;
+  background: var(--app-game-details-table-bg);
+  box-sizing: border-box;
+}
+
+
+/* =========================================================
+   TWO COLUMNS
+========================================================= */
+
+.fancy-columns {
+  width: 100%;
+  display: flex;
+  gap: 4px;
+  box-sizing: border-box;
+}
+
+.fancy-column {
+  width: 50%;
+  min-width: 0;
+  background: var(--app-game-details-table-bg);
+  box-sizing: border-box;
+}
+
+
+
+
+.fancy-header-row {
+  width: 100%;
+  height: 34px;
+
+  display: grid;
+
+  grid-template-columns:
+    minmax(0, 1fr) 52px 52px 100px;
+
+  align-items: stretch;
+  padding: 4px;
+  gap: 4px;
+  background: var(--app-game-details-table-bg);
+  box-sizing: border-box;
+}
+
+
+/* Empty name area */
+
+.fancy-header-name {
+  min-width: 0;
+}
+
+
+/* Back */
+
+.fancy-header-back {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  background: #72BBEF80;
+
+  color: #fff;
+
+  font-size: 13px;
+  /* font-weight: 600; */
+
+  box-sizing: border-box;
+}
+
+.fancy-header-no {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  background: #f994ba80;
+  /* background: #72BBEF80; */
+
+  color: #fff;
+
+  font-size: 13px;
+  font-weight: 600;
+
+  box-sizing: border-box;
+}
+
+
+/* Lay */
+
+.fancy-header-lay {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  background: #F994BA80;
+
+  color: #fff;
+
+  font-size: 13px;
+  font-weight: 600;
+
+  box-sizing: border-box;
+}
+
+.fancy-header-yes {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  background: #72bbefcc;
+
+  color: #fff;
+
+  font-size: 13px;
+  font-weight: 600;
+
+  box-sizing: border-box;
+}
+
+
+/* Min Max empty header */
+
+.fancy-header-minmax {
+  min-width: 0;
+}
+
+
+/* =========================================================
+   MARKET ROW
+========================================================= */
+
+.fancy-market-row {
+  width: 100%;
+  min-height: 41px;
+  display: grid;
+  grid-template-columns:
+    minmax(0, 1fr) 52px 52px 105px;
+
+  align-items: stretch;
+  gap: 4px;
+  background: var(--app-game-details-table-bg);
+  margin-bottom: 2px;
+  border-bottom: 1px solid var(--app-game-details-table-border);
+
+  box-sizing: border-box;
+}
+
+
+.fancy-market-name {
+  min-width: 0;
+
+  display: flex;
+  align-items: center;
+
+  padding: 4px 8px;
+
+  box-sizing: border-box;
+
+  overflow: hidden;
+}
+
+
+.fancy-market-name-text {
+  min-width: 0;
+  flex: 1;
+
+  color: var(--app-game-details-table-text);
+
+  font-size: 13px;
+  font-weight: 400;
+
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+
+.fancy-market-profit-loss {
+  flex-shrink: 0;
+
+  margin-left: 6px;
+
+  font-size: 13px;
+}
+
+
+/* =========================================================
+   BACK CELL
+========================================================= */
+
+.fancy-back-cell {
+  min-width: 0;
+  background-color: #65b3e6;
+  display: flex;
+  align-items: stretch;
+
+
+
+  box-sizing: border-box;
+}
+
+
+/* =========================================================
+   LAY CELL
+========================================================= */
+
+.fancy-lay-cell {
+  min-width: 0;
+
+  display: flex;
+  align-items: stretch;
+
+  background: #d986aa;
+
+  box-sizing: border-box;
+}
+
+
+/* =========================================================
+   MULTIPLE ODDS
+========================================================= */
+
+.fancy-odds-wrapper {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  /* IMPORTANT */
+  align-items: stretch;
+  box-sizing: border-box;
+  gap: 4px;
+  background-color: transparent;
+}
+
+/* Each odds box */
+
+.fancy-odds-box {
+  flex: 0 0 41px;
+  /* each odds gets its own row */
+  width: 100%;
+  min-width: 0;
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+
+  cursor: pointer;
+  box-sizing: border-box;
+  color: #000;
+}
+
+
+.fancy-odds-box:hover {
+  opacity: 0.9;
+}
+
+
+/* =========================================================
+   ODDS TEXT
+========================================================= */
+
+.fancy-odds-box .market-odd {
+  font-size: 16px;
+  font-weight: 600;
+
+  line-height: 19px;
+}
+
+
+.fancy-odds-box .market-volume {
+  font-size: 12px;
+
+  line-height: 14px;
+}
+
+
+/* =========================================================
+   MIN MAX
+========================================================= */
+
+.fancy-minmax-cell {
+  min-width: 0;
+
+  display: flex;
+
+  padding: 2px 5px;
+
+  box-sizing: border-box;
+
+  color: #d0d0d0;
+
+  font-size: 12px;
+}
+
+
+/* =========================================================
+   SUSPENDED
+========================================================= */
+
+.fancy-suspended {
+  grid-column: 2 / -2;
+
+  min-width: 0;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  background: #373636d6;
+
+  color: #ff0000;
+
+  font-size: 14px;
+
+  box-sizing: border-box;
+}
+
+
+/* =========================================================
+   REMARK
+========================================================= */
+
+.fancy-market-remark {
+  width: 100%;
+
+  padding: 3px 8px;
+
+  box-sizing: border-box;
+
+  background: #2c3339;
+
+  color: #008ca8;
+
+  font-size: 14px;
+
+  white-space: nowrap;
+
+  overflow: hidden;
+}
+
+
+/* =========================================================
+   BLINK
+========================================================= */
+
+.FancyBetsOneTableNew .bet-blink {
+  animation: bookmakerBlink 0.2s ease-in-out;
+}
+
+
+/* =========================================================
+   MOBILE
+========================================================= */
+
+@media (max-width: 767px) {
+
+  .fancy-columns {
+    display: block;
+  }
+
+  .fancy-column {
+    width: 100%;
+  }
+
+  .fancy-column+.fancy-column {
+    margin-top: 4px;
+  }
+
+
+  /* -----------------------------------------------
+     HEADER
+  ------------------------------------------------ */
+
+  .fancy-header-row {
+    height: 36px;
+
+    grid-template-columns:
+      minmax(0, 1fr) 70px 70px;
+  }
+
+
+  .fancy-header-back,
+  .fancy-header-lay {
+    font-size: 14px;
+  }
+
+
+  .fancy-header-minmax {
+    display: none;
+  }
+
+
+  /* -----------------------------------------------
+     ROW
+  ------------------------------------------------ */
+
+  .fancy-market-row {
+    min-height: 46px;
+
+    grid-template-columns:
+      minmax(0, 1fr) 70px 70px;
+  }
+
+
+  /* -----------------------------------------------
+     NAME
+  ------------------------------------------------ */
+
+  .fancy-market-name {
+    padding: 4px 7px;
+  }
+
+
+  .fancy-market-name-text {
+    font-size: 13px;
+  }
+
+
+  /* -----------------------------------------------
+     ODDS
+  ------------------------------------------------ */
+
+  .fancy-odds-box .market-odd {
+    font-size: 15px;
+    line-height: 17px;
+  }
+
+
+  .fancy-odds-box .market-volume {
+    font-size: 10px;
+    line-height: 12px;
+  }
+
+
+  /* -----------------------------------------------
+     SUSPENDED
+  ------------------------------------------------ */
+
+  .fancy-suspended {
+    grid-column: 2 / -1;
+
+    font-size: 13px;
+  }
+
+
+  /* -----------------------------------------------
+     REMARK
+  ------------------------------------------------ */
+
+  .fancy-market-remark {
+    font-size: 12px;
+  }
+}
+
+.OddEvenBetsTableNew .oddeven-market-row {
+  grid-template-columns:
+    minmax(0, 1fr) 52px 52px 105px;
+}
+
+.OddEvenBetsTableNew .oddeven-header-row {
+  grid-template-columns:
+    minmax(0, 1fr) 52px 52px 100px;
+}
+
+.OddEvenBetsTableNew .oddeven-odd-cell,
+.OddEvenBetsTableNew .oddeven-even-cell {
+  min-width: 0;
+}
+
+.OddEvenBetsTableNew .oddeven-back-box {
+  background: #72bbef;
+}
+
+.OddEvenBetsTableNew .oddeven-no-box {
+  background: #F994BA;
+}
+
+.OddEvenBetsTableNew .oddeven-lay-box {
+  background: #72bbef;
+}
+
+
+
+.mobile-oddeven-view {
+  display: none;
+}
+
+
+@media (max-width: 767px) {
+
+  /* Hide desktop completely */
+  .desktop-oddeven-view {
+    display: none !important;
+  }
+
+  /* Show mobile */
+  .mobile-oddeven-view {
+    display: block;
+    width: 100%;
+    background: var(--app-game-details-table-bg);
+    padding: 0 10px;
+  }
+
+
+  .mobile-oddeven-row {
+    width: 100%;
+    background: var(--app-game-details-table-bg);
+
+    padding: 0 4px 4px 4px;
+
+    box-sizing: border-box;
+
+    border-bottom: 1px solid #444b51;
+  }
+
+
+  /* =====================================================
+     MARKET NAME
+     ===================================================== */
+
+  .mobile-market-name {
+    width: 100%;
+
+    height: 24px;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    padding: 0 6px;
+
+    box-sizing: border-box;
+
+    color: var(--app-game-details-table-text);
+
+    font-size: 13px;
+    font-weight: 400;
+
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+  }
+
+
+  /* =====================================================
+     ODDS + MIN MAX ROW
+     ===================================================== */
+
+  .mobile-market-bottom {
+    width: 100%;
+
+    display: flex;
+    align-items: stretch;
+
+    gap: 4px;
+
+    box-sizing: border-box;
+  }
+
+
+  /* =====================================================
+     ODD BOX
+     ===================================================== */
+
+  .mobile-odd-box {
+    width: 143px;
+
+    min-height: 34px;
+
+    display: flex;
+    flex-direction: column;
+
+    align-items: center;
+    justify-content: center;
+
+    background: #f28ab5;
+
+    color: #000;
+
+    cursor: pointer;
+
+    box-sizing: border-box;
+  }
+
+
+  .mobile-odd-value {
+    font-size: 15px;
+    font-weight: 700;
+
+    line-height: 18px;
+  }
+
+
+  .mobile-odd-size {
+    font-size: 12px;
+
+    line-height: 14px;
+  }
+
+
+  /* =====================================================
+     EVEN BOX
+     ===================================================== */
+
+  .mobile-even-box {
+    width: 143px;
+
+    min-height: 34px;
+
+    display: flex;
+    flex-direction: column;
+
+    align-items: center;
+    justify-content: center;
+
+    background: #72bbef;
+
+    color: #000;
+
+    cursor: pointer;
+
+    box-sizing: border-box;
+  }
+
+
+  .mobile-even-value {
+    font-size: 15px;
+    font-weight: 700;
+
+    line-height: 18px;
+  }
+
+
+  .mobile-even-size {
+    font-size: 12px;
+
+    line-height: 14px;
+  }
+
+
+  /* =====================================================
+     MIN / MAX
+     ===================================================== */
+
+  .mobile-minmax {
+    flex: 1;
+
+    min-width: 0;
+
+    display: flex;
+    align-items: center;
+
+    justify-content: flex-end;
+
+    gap: 5px;
+
+    padding-left: 5px;
+
+    color: var(--app-game-details-table-text);
+
+    font-size: 12px;
+    font-weight: 600;
+
+    white-space: nowrap;
+
+    box-sizing: border-box;
+  }
+
+  .mobile-minmax span {
+    display: inline-block;
+  }
+
+}
+
+@media (max-width:426px) {
+  .mobile-minmax {
+    flex-direction: column;
+    justify-content: flex-end;
+  }
+}
+
+.mobile-bookmaker-view {
+  display: none;
+}
+
+
+/* =========================================================
+   MOBILE
+========================================================= */
+
+@media (max-width: 767px) {
+
+  /* Hide existing desktop bookmaker */
+  .BookmakerTableNew .bookmaker-content {
+    display: none !important;
+  }
+
+  /* Show mobile bookmaker */
+  .BookmakerTableNew .mobile-bookmaker-view {
+    display: block;
+    width: 100%;
+    background: #2c3339;
+    box-sizing: border-box;
+  }
+
+
+  /* =====================================================
+     ROW
+  ===================================================== */
+
+  .mobile-bookmaker-row {
+    width: 100%;
+    padding: 0 4px 3px 4px;
+    box-sizing: border-box;
+    background: #2c3339;
+  }
+
+
+  /* =====================================================
+     RUNNER NAME
+  ===================================================== */
+
+  .mobile-bookmaker-name {
+    width: 100%;
+    height: 24px;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    padding: 0 10px;
+
+    box-sizing: border-box;
+
+    color: #b9c4d0;
+
+    font-size: 12px;
+    font-weight: 400;
+
+    overflow: hidden;
+  }
+
+  .mobile-bookmaker-name>span {
+    min-width: 0;
+    flex: 1;
+
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+  }
+
+
+  /* =====================================================
+     PROFIT / LOSS
+  ===================================================== */
+
+  .mobile-bookmaker-profit {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+
+    margin-left: 5px;
+
+    flex-shrink: 0;
+
+    font-size: 10px;
+  }
+
+
+
+
+  .mobile-bookmaker-odds {
+    width: 100%;
+
+    display: flex;
+    align-items: stretch;
+
+    gap: 4px;
+
+    box-sizing: border-box;
+  }
+
+
+  /* =====================================================
+     COMMON ODDS BOX
+  ===================================================== */
+
+  .mobile-bookmaker-box {
+    position: relative;
+
+    width: 50%;
+    min-height: 40px;
+
+    display: flex;
+    flex-direction: column;
+
+    align-items: center;
+    justify-content: center;
+
+    box-sizing: border-box;
+
+    cursor: pointer;
+
+    color: #000;
+
+    transition: opacity 0.15s ease;
+  }
+
+  .mobile-bookmaker-box:hover {
+    opacity: 0.9;
+  }
+
+
+  /* =====================================================
+     BACK
+  ===================================================== */
+
+  .mobile-bookmaker-back {
+    background: #72bbef;
+  }
+
+
+  /* =====================================================
+     LAY
+  ===================================================== */
+
+  .mobile-bookmaker-lay {
+    background: #f994ba;
+  }
+
+
+  /* =====================================================
+     ODDS
+  ===================================================== */
+
+  .mobile-bookmaker-odd {
+    font-size: 14px;
+    font-weight: 700;
+
+    line-height: 16px;
+  }
+
+
+  /* =====================================================
+     VOLUME
+  ===================================================== */
+
+  .mobile-bookmaker-volume {
+    font-size: 10px;
+    font-weight: 400;
+
+    line-height: 12px;
+  }
+
+
+  /* =====================================================
+     SUSPENDED
+  ===================================================== */
+
+  .mobile-bookmaker-suspended {
+    position: absolute;
+
+    inset: 0;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    background: rgba(55, 54, 54, 0.88);
+
+    color: #ff0000;
+
+    font-size: 11px;
+    font-weight: 600;
+
+    z-index: 2;
+
+    pointer-events: none;
+  }
+
+
+  /* =====================================================
+     REMARK
+  ===================================================== */
+
+  .mobile-bookmaker-remark,
+  .mobile-bookmaker-main-remark {
+    width: 100%;
+
+    padding: 2px 5px;
+
+    box-sizing: border-box;
+
+    color: #008ca8;
+
+    font-size: 11px;
+
+    white-space: nowrap;
+    overflow: hidden;
+  }
+
+  .mobile-bookmaker-main-remark {
+    padding: 3px 5px;
+  }
+
+}
+
+
+
+.CricketCasinoTableNew {
+  width: 100%;
+  color: #aaa;
+}
+
+/* HEADER */
+
+.run-market-header {
+  display: flex;
+  width: 100%;
+  align-items: stretch;
+  margin-bottom: 5px;
+  /* margin-top: 5px; */
+}
+
+.run-market-header-limit {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  padding-right: 8px;
+  color: #bfc5cc;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.run-market-header-back {
+  width: 52px;
+  min-width: 52px;
+  height: 26px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  background: #527c99;
+  color: #fff;
+
+  font-size: 16px;
+  cursor: pointer;
+}
+
+
+/* ================================
+   BODY
+================================ */
+
+.run-market-body {
+  width: 100%;
+}
+
+
+/* ================================
+   EACH ROW
+================================ */
+
+.run-market-row {
+  width: 100%;
+  min-height: 36px;
+
+  display: flex;
+  align-items: stretch;
+
+  border-bottom: 1px solid #3c4247;
+}
+
+
+/* ================================
+   MARKET NAME
+================================ */
+
+.run-market-name {
+  flex: 1;
+  min-width: 0;
+
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+  padding: 0 8px 0 12px;
+
+  color: #bfc5cc;
+
+  font-size: 14px;
+}
+
+
+/* Name text */
+
+.run-market-name-text {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+
+/* ================================
+   BOOK
+================================ */
+
+.run-market-book {
+  margin-left: 5px;
+  white-space: nowrap;
+}
+
+
+/* ================================
+   ODDS BOX
+================================ */
+
+.run-market-odd-box {
+  width: 52px;
+  min-width: 52px;
+
+  min-height: 34px;
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+
+  background: #73b5e4;
+
+  color: #000;
+
+  cursor: pointer;
+
+  transition: background 0.15s ease;
+}
+
+
+/* Odds */
+
+.run-market-odd-box .market-odd {
+  font-size: 16px;
+  line-height: 21px;
+  font-weight: 700;
+}
+
+
+/* Volume */
+
+.run-market-odd-box .market-volume {
+  font-size: 12px;
+  line-height: 17px;
+}
+
+
+.run-market-lock {
+  width: 100%;
+  height: 100%;
+  min-height: 34px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.run-market-lock-icon {
+  width: 25px;
+  height: 25px;
+  background-image: url("/casino-games/lock.png");
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: contain;
+  display: block;
+  filter: brightness(0) invert(1);
+}
+
+
+/* ================================
+   REMARK
+================================ */
+
+.run-market-remark {
+  width: 100%;
+
+  padding: 3px 10px;
+
+  background: #343a40;
+
+  color: #fff;
+
+  font-size: 13px;
+}
+
+
+/* ================================
+   BLINK
+================================ */
+
+.bet-blink {
+  animation: oddsBlink 0.2s ease;
+}
+
+@keyframes oddsBlink {
+  0% {
+    opacity: 0.4;
+  }
+
+  100% {
+    opacity: 1;
+  }
+}
+
+
+/* =========================================================
+   CASINO RUN TABLE
+   Scoped only inside casino page
+========================================================= */
+
+.casino-page-container .run-table-wrapper {
+  width: 100%;
+  margin: 0;
+  padding: 0;
+  background-color: #2E3439;
+  box-sizing: border-box;
+}
+
+/* =========================================================
+   THREE TABLE COLUMNS
+========================================================= */
+
+.casino-page-container .run-table-wrapper .lucky15-table {
+  padding-left: 1px !important;
+  padding-right: 1px !important;
+  box-sizing: border-box;
+}
+
+/* =========================================================
+   COMMON TABLE
+========================================================= */
+
+.casino-page-container .run-table-wrapper .common-table-wrapper {
+  width: 100%;
+  margin: 0;
+  padding: 0;
+}
+
+.casino-page-container .run-table-wrapper .common-table {
+  width: 100% !important;
+  margin: 0 !important;
+  padding: 0 !important;
+
+  background-color: #2E3439;
+
+  table-layout: fixed;
+  border-collapse: collapse;
+}
+
+/* =========================================================
+   HEADER
+========================================================= */
+
+.casino-page-container .run-table-wrapper .common-table thead th {
+  padding: 0 !important;
+  height: 24px !important;
+
+  vertical-align: middle;
+  font-size: 14px !important;
+  font-weight: 500;
+
+  background-color: transparent;
+}
+
+
+
+.casino-page-container .run-table-wrapper .common-table th:first-child,
+.casino-page-container .run-table-wrapper .common-table td:first-child {
+  width: calc(100% - 160px) !important;
+
+  text-align: left !important;
+}
+
+
+/* =========================================================
+   RUN TABLE HEADER
+========================================================= */
+
+.casino-page-container .run-table-wrapper .common-table thead {
+  margin: 0 !important;
+  padding: 0 !important;
+}
+
+.casino-page-container .run-table-wrapper .common-table thead tr {
+  height: 24px !important;
+  margin: 0 !important;
+  padding: 0 !important;
+}
+
+.casino-page-container .run-table-wrapper .common-table thead th {
+  height: 24px !important;
+  min-height: 24px !important;
+
+  padding: 0 !important;
+  margin: 0 !important;
+
+  line-height: 24px !important;
+
+  vertical-align: middle !important;
+  background-color: transparent;
+}
+
+/* Back header */
+.casino-page-container .run-table-wrapper .common-table thead th:nth-child(2) {
+  width: 52px !important;
+  min-width: 52px !important;
+  max-width: 52px !important;
+
+  height: 24px !important;
+
+  padding: 0 !important;
+  margin: 0 !important;
+
+  line-height: 24px !important;
+
+  background-color: #72BBEF80 !important;
+  color: #fff !important;
+
+  text-align: center !important;
+  vertical-align: middle !important;
+}
+
+.casino-page-container .run-table-wrapper .common-table th:nth-child(2),
+.casino-page-container .run-table-wrapper .common-table td:nth-child(2) {
+  width: 80px !important;
+  min-width: 80px !important;
+  max-width: 80px !important;
+
+  padding: 3px 0 !important;
+
+  text-align: center !important;
+}
+
+/* =========================================================
+   MIN / MAX COLUMN
+========================================================= */
+
+.casino-page-container .run-table-wrapper .common-table th:nth-child(3),
+.casino-page-container .run-table-wrapper .common-table td:nth-child(3) {
+  width: 80px !important;
+  min-width: 80px !important;
+  max-width: 80px !important;
+
+  padding: 0 5px !important;
+
+  text-align: right !important;
+}
+
+/* =========================================================
+   ROW
+========================================================= */
+
+.casino-page-container .run-table-wrapper .common-table tbody tr {
+  height: 40px;
+}
+
+.casino-page-container .run-table-wrapper .common-table tbody td {
+  padding: 0 !important;
+  vertical-align: middle !important;
+}
+
+/* =========================================================
+   RUN NAME + PROFIT / LOSS
+========================================================= */
+
+.casino-page-container .run-table-wrapper .td-col-0 {
+  padding: 0 12px !important;
+  vertical-align: middle !important;
+}
+
+.casino-page-container .run-table-wrapper .table-text-details {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+  color: var(--app-game-bet-text);
+
+  font-size: 14px;
+  white-space: nowrap;
+}
+
+/* =========================================================
+   PROFIT / LOSS
+========================================================= */
+
+.casino-page-container .run-table-wrapper .table-text-details .market-nation-book {
+  margin-left: 5px;
+  flex-shrink: 0;
+}
+
+.casino-page-container .run-table-wrapper .market-book {
+  font-size: 13px;
+}
+
+/* =========================================================
+   BACK BOX
+========================================================= */
+
+.casino-page-container .run-table-wrapper .odd-even-block {
+  width: 52px !important;
+  min-width: 52px !important;
+  max-width: 52px !important;
+
+  min-height: 34px;
+
+  padding: 2px 0 !important;
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+
+  box-sizing: border-box;
+
+  background-color: #72BBEF !important;
+
+  position: relative;
+
+  cursor: pointer;
+}
+
+/* =========================================================
+   ODDS
+========================================================= */
+
+.casino-page-container .run-table-wrapper .odd-even-value {
+  font-size: 16px;
+  font-weight: 700;
+
+  line-height: 20px;
+
+  color: #000 !important;
+}
+
+.casino-page-container .run-table-wrapper .odd-even-stake {
+  font-size: 12px;
+
+  line-height: 16px;
+
+  color: #000 !important;
+}
+
+/* =========================================================
+   MIN / MAX
+========================================================= */
+
+.casino-page-container .run-table-wrapper .fancy-min-max-box {
+  width: 100%;
+
+  padding: 0 5px !important;
+
+  box-sizing: border-box;
+
+  text-align: right;
+
+  color: var(--app-game-bet-text);
+
+  font-size: 13px;
+  font-weight: 600;
+
+  line-height: 18px;
+
+  white-space: nowrap;
+}
+
+/* =========================================================
+   SUSPENDED
+========================================================= */
+
+.casino-page-container .run-table-wrapper .odd-even-block {
+  position: relative !important;
+  overflow: hidden !important;
+}
+
+.casino-page-container .run-table-wrapper .suspended-box {
+  position: absolute !important;
+  inset: 0 !important;
+
+  width: 100% !important;
+  height: 100% !important;
+
+  display: flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+
+  background-color: #3C4246 !important;
+
+  z-index: 5 !important;
+  pointer-events: none !important;
+}
+
+/* IMPORTANT:
+   Override any global .lock-img position */
+.casino-page-container .run-table-wrapper .suspended-box .lock-img {
+  position: static !important;
+
+  top: auto !important;
+  left: auto !important;
+  right: auto !important;
+  bottom: auto !important;
+
+  transform: none !important;
+
+  width: 20px !important;
+  height: 20px !important;
+
+  display: block !important;
+
+  flex-shrink: 0;
+
+  z-index: 10 !important;
+
+  pointer-events: none !important;
+
+  filter: var(--app-poison-lock-filter) !important;
+}
+
+
+.casino-page-container .run-table-wrapper .common-table thead th,
+.casino-page-container .run-table-wrapper .common-table tbody td {
+  border-color: var(--table-border) !important;
+}
+
+
+/* =========================================================
+   CASINO PAGE - FANCY 1
+   ONLY FOR .casino-page-box
+   DO NOT AFFECT OLD FANCY TABLE
+========================================================= */
+
+
+/* =========================================================
+   MAIN
+========================================================= */
+
+.casino-page-box .FancyBetsOneTableNew {
+  width: 100% !important;
+  margin: 0 !important;
+  padding: 0 !important;
+
+  background: #2e3439 !important;
+  color: #ffffff;
+
+  box-sizing: border-box;
+}
+
+
+/* =========================================================
+   DESKTOP VIEW
+   IMPORTANT:
+   Original CSS creates 2 columns.
+   Casino Fancy1 must show ONE full-width column.
+========================================================= */
+
+.casino-page-box .FancyBetsOneTableNew .desktop-oddeven-view {
+  display: block !important;
+
+  width: 100% !important;
+  margin: 0 !important;
+  padding: 0 !important;
+}
+
+
+/* =========================================================
+   FORCE ONE COLUMN
+========================================================= */
+
+.casino-page-box .FancyBetsOneTableNew .fancy-columns {
+  display: block !important;
+
+  width: 100% !important;
+
+  margin: 0 !important;
+  padding: 0 !important;
+
+  gap: 0 !important;
+
+  box-sizing: border-box;
+}
+
+
+/* =========================================================
+   EACH COLUMN
+   Both generated columns become full width and stack.
+========================================================= */
+
+.casino-page-box .FancyBetsOneTableNew .fancy-column {
+  display: block !important;
+
+  width: 100% !important;
+  min-width: 0 !important;
+
+  margin: 0 !important;
+  padding: 0 !important;
+
+  background: #2e3439 !important;
+
+  box-sizing: border-box;
+}
+
+
+/* =========================================================
+   HEADER
+========================================================= */
+/* =========================================================
+   CASINO FANCY HEADER
+========================================================= */
+/* =========================================================
+   FANCY HEADER - ALIGNED WITH BACK/LAY BOXES
+========================================================= */
+
+.casino-page-box .FancyBetsOneTableNew .fancy-header-row {
+  width: 100% !important;
+
+  height: 30px !important;
+  min-height: 30px !important;
+
+  display: grid !important;
+
+  /* NAME | BACK | LAY | MIN/MAX */
+  grid-template-columns:
+    minmax(0, 1fr) 60px 60px 90px !important;
+
+  align-items: center !important;
+
+  column-gap: 4px !important;
+  row-gap: 0 !important;
+
+  margin: 0 !important;
+  padding: 0 !important;
+
+  background: #2e3439 !important;
+
+  box-sizing: border-box !important;
+}
+
+
+/* =========================================================
+   BACK HEADER
+========================================================= */
+
+.casino-page-box .FancyBetsOneTableNew .fancy-header-back {
+  width: 58px !important;
+  min-width: 58px !important;
+  max-width: 58px !important;
+
+  height: 26px !important;
+
+  display: flex !important;
+
+  align-items: center !important;
+  justify-content: center !important;
+
+  margin: 0 !important;
+  padding: 0 !important;
+
+  background: #527d9d !important;
+
+  color: #ffffff !important;
+
+  font-size: 14px !important;
+  font-weight: 500 !important;
+
+  line-height: 1 !important;
+
+  box-sizing: border-box !important;
+}
+
+
+/* =========================================================
+   LAY HEADER
+========================================================= */
+
+.casino-page-box .FancyBetsOneTableNew .fancy-header-lay {
+  width: 58px !important;
+  min-width: 58px !important;
+  max-width: 58px !important;
+
+  height: 26px !important;
+
+
+  display: flex !important;
+
+  align-items: center !important;
+  justify-content: center !important;
+
+  margin: 0 !important;
+  padding: 0 !important;
+
+  background: #96677d !important;
+
+  color: #ffffff !important;
+
+  font-size: 14px !important;
+  font-weight: 500 !important;
+
+  line-height: 1 !important;
+
+  box-sizing: border-box !important;
+}
+
+
+.casino-page-box .FancyBetsOneTableNew .fancy-column+.fancy-column .fancy-header-row {
+  display: none !important;
+}
+
+
+
+
+.casino-page-box .FancyBetsOneTableNew .fancy-header-minmax {
+  width: 90px !important;
+  min-width: 90px !important;
+
+  height: 100% !important;
+
+  margin: 0 !important;
+  padding: 0 !important;
+
+  box-sizing: border-box;
+}
+
+/* =========================================================
+   FINAL COMPACT FANCY LAYOUT
+   Individual boxes + horizontal AND vertical spacing
+========================================================= */
+
+.casino-page-box .FancyBetsOneTableNew .fancy-market-row {
+  width: 100% !important;
+
+  height: 52px !important;
+  min-height: 52px !important;
+
+  display: grid !important;
+
+  /* NAME | BACK | LAY | MIN/MAX */
+  grid-template-columns:
+    minmax(0, 1fr) 60px 60px 90px !important;
+
+  align-items: center !important;
+
+  column-gap: 4px !important;
+  row-gap: 0 !important;
+
+  margin: 0 !important;
+
+  /* Gives vertical breathing space */
+  padding: 4px 0 !important;
+
+  background: #2e3439 !important;
+
+  border-bottom: 1px solid #454b50 !important;
+
+  box-sizing: border-box !important;
+}
+
+
+/* =========================================================
+   MARKET NAME
+========================================================= */
+
+.casino-page-box .FancyBetsOneTableNew .fancy-market-name {
+  width: 100% !important;
+
+  height: 44px !important;
+
+  display: flex !important;
+  align-items: center !important;
+
+  margin: 0 !important;
+
+  padding: 0 10px !important;
+
+  box-sizing: border-box !important;
+
+  overflow: hidden !important;
+}
+
+
+/* =========================================================
+   BACK CELL
+========================================================= */
+
+.casino-page-box .FancyBetsOneTableNew .fancy-back-cell {
+  width: 60px !important;
+  min-width: 60px !important;
+  max-width: 60px !important;
+
+  height: 44px !important;
+
+  display: flex !important;
+
+  align-items: center !important;
+  justify-content: center !important;
+
+  margin: 0 !important;
+  padding: 0 !important;
+
+  background: transparent !important;
+
+  box-sizing: border-box !important;
+}
+
+
+/* =========================================================
+   LAY CELL
+========================================================= */
+
+.casino-page-box .FancyBetsOneTableNew .fancy-lay-cell {
+  width: 60px !important;
+  min-width: 60px !important;
+  max-width: 60px !important;
+
+  height: 44px !important;
+
+  display: flex !important;
+
+  align-items: center !important;
+  justify-content: center !important;
+
+  margin: 0 !important;
+  padding: 0 !important;
+
+  background: transparent !important;
+
+  box-sizing: border-box !important;
+}
+
+
+/* =========================================================
+   ODDS WRAPPER
+========================================================= */
+
+.casino-page-box .FancyBetsOneTableNew .fancy-odds-wrapper {
+  width: 100% !important;
+  height: 44px !important;
+
+  display: flex !important;
+
+  flex-direction: column !important;
+
+  align-items: center !important;
+  justify-content: center !important;
+
+  margin: 0 !important;
+  padding: 0 !important;
+
+  background: transparent !important;
+
+  box-sizing: border-box !important;
+}
+
+
+/* =========================================================
+   ACTUAL COLORED BOX
+========================================================= */
+
+.casino-page-box .FancyBetsOneTableNew .fancy-odds-box {
+  width: 100% !important;
+
+  height: 38px !important;
+  min-height: 38px !important;
+  max-height: 38px !important;
+
+  flex: 0 0 38px !important;
+
+  display: flex !important;
+
+  flex-direction: column !important;
+
+  align-items: center !important;
+  justify-content: center !important;
+
+  margin: 0 !important;
+  padding: 0 !important;
+
+  box-sizing: border-box !important;
+
+  cursor: pointer;
+}
+
+
+/* =========================================================
+   BACK
+========================================================= */
+
+.casino-page-box .FancyBetsOneTableNew .fancy-back-cell .fancy-odds-box {
+  background: #6db2e5 !important;
+}
+
+
+/* =========================================================
+   LAY
+========================================================= */
+
+.casino-page-box .FancyBetsOneTableNew .fancy-lay-cell .fancy-odds-box {
+  background: #f28aaa !important;
+}
+
+
+/* =========================================================
+   ODDS
+========================================================= */
+
+.casino-page-box .FancyBetsOneTableNew .fancy-odds-box .market-odd {
+  width: 100% !important;
+
+  font-size: 14px !important;
+  font-weight: 700 !important;
+
+  line-height: 19px !important;
+
+  text-align: center !important;
+
+  margin: 0 !important;
+  padding: 0 !important;
+}
+
+
+/* =========================================================
+   VOLUME
+========================================================= */
+
+.casino-page-box .FancyBetsOneTableNew .fancy-odds-box .market-volume {
+  width: 100% !important;
+
+  font-size: 13px !important;
+  font-weight: 400 !important;
+
+  line-height: 15px !important;
+
+  text-align: center !important;
+
+  margin: 0 !important;
+  padding: 0 !important;
+}
+
+
+/* =========================================================
+   MIN / MAX
+========================================================= */
+
+.casino-page-box .FancyBetsOneTableNew .fancy-minmax-cell {
+  width: 90px !important;
+  min-width: 90px !important;
+  max-width: 90px !important;
+
+  height: 44px !important;
+
+  display: flex !important;
+
+  align-items: center !important;
+  justify-content: center !important;
+
+  margin: 0 !important;
+  padding: 0 4px !important;
+
+  box-sizing: border-box !important;
+}
+
+
+/* =========================================================
+   SUSPENDED
+========================================================= */
+
+.casino-page-box .FancyBetsOneTableNew .fancy-suspended {
+  grid-column: 2 / 4 !important;
+
+  width: 100% !important;
+
+  height: 44px !important;
+
+  display: flex !important;
+
+  align-items: center !important;
+  justify-content: center !important;
+
+  margin: 0 !important;
+  padding: 0 !important;
+
+  box-sizing: border-box !important;
+
+  z-index: 5 !important;
+}
+
+
+
+/* =========================================================
+   SUSPENDED OVERLAY
+   KEEP BACK + LAY BOX SIZE
+========================================================= */
+
+.casino-page-box .FancyBetsOneTableNew .fancy-suspended {
+  grid-column: 2 / 4 !important;
+
+  width: 124px !important;
+  /* 60 + 4 gap + 60 */
+  height: 44px !important;
+
+  position: relative !important;
+
+  display: flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+
+  margin: 0 !important;
+  padding: 0 !important;
+
+  background: transparent !important;
+
+  box-sizing: border-box !important;
+
+  z-index: 10 !important;
+}
+
+
+/* =========================================================
+   BLUE BACK OVERLAY
+========================================================= */
+
+.casino-page-box .FancyBetsOneTableNew .fancy-suspended::before {
+  content: "" !important;
+
+  position: absolute !important;
+
+  left: 0 !important;
+  top: 0 !important;
+
+  width: 60px !important;
+  height: 44px !important;
+
+  background: rgba(40, 58, 70, 0.88) !important;
+
+  pointer-events: none !important;
+
+  box-sizing: border-box !important;
+
+  z-index: 1 !important;
+}
+
+
+/* =========================================================
+   PINK LAY OVERLAY
+========================================================= */
+
+.casino-page-box .FancyBetsOneTableNew .fancy-suspended::after {
+  content: "" !important;
+
+  position: absolute !important;
+
+  left: 64px !important;
+  /* 60px + 4px gap */
+  top: 0 !important;
+
+  width: 60px !important;
+  height: 44px !important;
+
+  background: rgba(65, 38, 52, 0.88) !important;
+
+  pointer-events: none !important;
+
+  box-sizing: border-box !important;
+
+  z-index: 1 !important;
+}
+
+
+/* =========================================================
+   SUSPENDED TEXT
+========================================================= */
+
+.casino-page-box .FancyBetsOneTableNew .fancy-suspended b {
+  position: relative !important;
+
+  z-index: 5 !important;
+
+  color: #ff3b3b !important;
+
+  font-size: 14px !important;
+  font-weight: 600 !important;
+
+  line-height: 1 !important;
+
+  white-space: nowrap !important;
+
+  pointer-events: none !important;
+}
+
+/* =========================================================
+   REMARK
+========================================================= */
+
+.casino-page-box .FancyBetsOneTableNew .fancy-market-remark {
+  display: none !important;
+}
+
+
+
+
+/* =========================================================
+   MOBILE
+   Existing mobile JSX/CSS remains separate.
+========================================================= */
+
+.casino-page-box .FancyBetsTableNew.OddEvenBetsTableNew {
+  width: 100% !important;
+
+  margin: 0 !important;
+  padding: 0 !important;
+
+  background: #2e3439 !important;
+  color: #ffffff !important;
+
+  box-sizing: border-box;
+}
+
+
+/* =========================================================
+   DESKTOP
+========================================================= */
+
+.casino-page-box .FancyBetsTableNew.OddEvenBetsTableNew .desktop-oddeven-view {
+  display: block !important;
+
+  width: 100% !important;
+
+  margin: 0 !important;
+  padding: 0 !important;
+}
+
+
+/* =========================================================
+   ONE FULL WIDTH COLUMN
+========================================================= */
+
+.casino-page-box .FancyBetsTableNew.OddEvenBetsTableNew .fancy-columns {
+  display: block !important;
+
+  width: 100% !important;
+
+  margin: 0 !important;
+  padding: 0 !important;
+
+  gap: 0 !important;
+
+  box-sizing: border-box;
+}
+
+
+.casino-page-box .FancyBetsTableNew.OddEvenBetsTableNew .fancy-column {
+  display: block !important;
+
+  width: 100% !important;
+  min-width: 0 !important;
+
+  margin: 0 !important;
+  padding: 0 !important;
+
+  background: #2e3439 !important;
+
+  box-sizing: border-box;
+}
+
+
+/* =========================================================
+   HIDE SECOND HEADER
+========================================================= */
+
+.casino-page-box .FancyBetsTableNew.OddEvenBetsTableNew .fancy-column+.fancy-column .fancy-header-row {
+  display: none !important;
+}
+
+
+/* =========================================================
+   HEADER
+========================================================= */
+.casino-page-box .FancyBetsTableNew.OddEvenBetsTableNew .oddeven-header-row {
+  width: 100% !important;
+
+  height: 30px !important;
+  min-height: 30px !important;
+
+  display: grid !important;
+
+  /* NAME | YES | NO | MIN/MAX */
+  grid-template-columns:
+    minmax(0, 1fr) 60px 60px 90px !important;
+
+  align-items: center !important;
+
+  column-gap: 4px !important;
+  row-gap: 0 !important;
+
+  margin: 0 !important;
+  padding: 0 !important;
+
+  background: #2e3439 !important;
+
+  box-sizing: border-box !important;
+}
+
+
+/* =========================
+   BACK / YES HEADER
+========================= */
+
+.casino-page-box .FancyBetsTableNew.OddEvenBetsTableNew .fancy-header-back {
+  width: 58px !important;
+  min-width: 58px !important;
+  max-width: 58px !important;
+
+  height: 26px !important;
+
+  display: flex !important;
+
+  align-items: center !important;
+  justify-content: center !important;
+
+  margin: 0 !important;
+  padding: 0 !important;
+
+  background: #527d9d !important;
+
+  color: #ffffff !important;
+
+  font-size: 17px !important;
+  font-weight: 500 !important;
+
+  line-height: 1 !important;
+
+  box-sizing: border-box !important;
+}
+
+
+/* =========================
+   LAY / NO HEADER
+========================= */
+
+.casino-page-box .FancyBetsTableNew.OddEvenBetsTableNew .fancy-header-lay {
+  width: 58px !important;
+  min-width: 58px !important;
+  max-width: 58px !important;
+
+  height: 26px !important;
+
+  display: flex !important;
+
+  align-items: center !important;
+  justify-content: center !important;
+
+  margin: 0 !important;
+  padding: 0 !important;
+
+  background: #96677d !important;
+
+  color: #ffffff !important;
+
+  font-size: 17px !important;
+  font-weight: 500 !important;
+
+  line-height: 1 !important;
+
+  box-sizing: border-box !important;
+}
+
+
+/* =========================
+   MARKET ROW
+========================= */
+
+.casino-page-box .FancyBetsTableNew.OddEvenBetsTableNew .oddeven-market-row {
+  width: 100% !important;
+
+  height: 52px !important;
+  min-height: 52px !important;
+
+  display: grid !important;
+
+  /* NAME | YES | NO | MIN/MAX */
+  grid-template-columns:
+    minmax(0, 1fr) 60px 60px 90px !important;
+
+  align-items: center !important;
+
+  column-gap: 4px !important;
+  row-gap: 0 !important;
+
+  margin: 0 !important;
+
+  /* vertical space around boxes */
+  padding: 4px 0 !important;
+
+  background: #2e3439 !important;
+
+  border-bottom: 1px solid #454b50 !important;
+
+  box-sizing: border-box !important;
+}
+
+
+/* =========================
+   MARKET NAME
+========================= */
+
+.casino-page-box .FancyBetsTableNew.OddEvenBetsTableNew .fancy-market-name {
+  width: 100% !important;
+
+  height: 44px !important;
+
+  display: flex !important;
+  align-items: center !important;
+
+  margin: 0 !important;
+  padding: 0 10px !important;
+
+  box-sizing: border-box !important;
+
+  overflow: hidden !important;
+}
+
+
+/* =========================
+   YES / BACK CELL
+========================= */
+
+.casino-page-box .FancyBetsTableNew.OddEvenBetsTableNew .oddeven-odd-cell {
+  width: 60px !important;
+  min-width: 60px !important;
+  max-width: 60px !important;
+
+  height: 44px !important;
+
+  display: flex !important;
+
+  align-items: center !important;
+  justify-content: center !important;
+
+  margin: 0 !important;
+  padding: 0 !important;
+
+  background: transparent !important;
+
+  box-sizing: border-box !important;
+}
+
+
+/* =========================
+   NO / LAY CELL
+========================= */
+
+.casino-page-box .FancyBetsTableNew.OddEvenBetsTableNew .oddeven-even-cell {
+  width: 60px !important;
+  min-width: 60px !important;
+  max-width: 60px !important;
+
+  height: 44px !important;
+
+  display: flex !important;
+
+  align-items: center !important;
+  justify-content: center !important;
+
+  margin: 0 !important;
+  padding: 0 !important;
+
+  background: transparent !important;
+
+  box-sizing: border-box !important;
+}
+
+
+/* =========================
+   ODDS WRAPPER
+========================= */
+
+.casino-page-box .FancyBetsTableNew.OddEvenBetsTableNew .fancy-odds-wrapper {
+  width: 100% !important;
+  height: 44px !important;
+
+  display: flex !important;
+
+  flex-direction: column !important;
+
+  align-items: center !important;
+  justify-content: center !important;
+
+  margin: 0 !important;
+  padding: 0 !important;
+
+  background: transparent !important;
+
+  box-sizing: border-box !important;
+}
+
+
+/* =========================
+   ACTUAL COLORED BOX
+========================= */
+
+.casino-page-box .FancyBetsTableNew.OddEvenBetsTableNew .fancy-odds-box {
+  width: 100% !important;
+
+  height: 40px !important;
+  min-height: 40px !important;
+  max-height: 40px !important;
+
+  flex: 0 0 40px !important;
+
+  display: flex !important;
+
+  flex-direction: column !important;
+
+  align-items: center !important;
+  justify-content: center !important;
+
+  margin: 0 !important;
+  padding: 0 !important;
+
+  box-sizing: border-box !important;
+}
+
+
+/* =========================
+   YES / BLUE
+========================= */
+
+.casino-page-box .FancyBetsTableNew.OddEvenBetsTableNew .oddeven-odd-cell .fancy-odds-box {
+  background: #6db2e5 !important;
+}
+
+
+/* =========================
+   NO / PINK
+========================= */
+
+.casino-page-box .FancyBetsTableNew.OddEvenBetsTableNew .oddeven-even-cell .fancy-odds-box {
+  background: #f28aaa !important;
+}
+
+
+/* =========================
+   ODDS TEXT
+========================= */
+
+.casino-page-box .FancyBetsTableNew.OddEvenBetsTableNew .market-odd {
+  width: 100% !important;
+
+  font-size: 18px !important;
+  font-weight: 700 !important;
+
+  line-height: 19px !important;
+
+  text-align: center !important;
+
+  margin: 0 !important;
+  padding: 0 !important;
+}
+
+
+/* =========================
+   VOLUME
+========================= */
+
+.casino-page-box .FancyBetsTableNew.OddEvenBetsTableNew .market-volume {
+  width: 100% !important;
+
+  font-size: 14px !important;
+  font-weight: 400 !important;
+
+  line-height: 15px !important;
+
+  text-align: center !important;
+
+  margin: 0 !important;
+  padding: 0 !important;
+}
+
+
+/* =========================
+   MIN / MAX
+========================= */
+
+.casino-page-box .FancyBetsTableNew.OddEvenBetsTableNew .fancy-minmax-cell {
+  width: 90px !important;
+  min-width: 90px !important;
+  max-width: 90px !important;
+
+  height: 44px !important;
+
+  display: flex !important;
+
+  align-items: center !important;
+  justify-content: center !important;
+
+  margin: 0 !important;
+  padding: 0 4px !important;
+
+  box-sizing: border-box !important;
+}
+
+
+/* =========================================================
+   SUSPENDED TEXT
+========================================================= */
+
+.casino-page-box .FancyBetsTableNew.OddEvenBetsTableNew .fancy-suspended {
+  grid-column: 2 / 4 !important;
+
+  width: 124px !important;
+  height: 44px !important;
+
+  position: relative !important;
+
+  display: flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+
+  margin: 0 !important;
+  padding: 0 !important;
+
+  background: transparent !important;
+
+  box-sizing: border-box !important;
+
+  z-index: 10 !important;
+}
+
+
+.casino-page-box .FancyBetsTableNew.OddEvenBetsTableNew .fancy-suspended::before {
+  content: "" !important;
+
+  position: absolute !important;
+
+  left: 0 !important;
+  top: 2px !important;
+
+  width: 60px !important;
+  height: 40px !important;
+
+  background: rgba(109, 178, 229, 0.28) !important;
+
+  z-index: 1 !important;
+}
+
+
+.casino-page-box .FancyBetsTableNew.OddEvenBetsTableNew .fancy-suspended::after {
+  content: "" !important;
+
+  position: absolute !important;
+
+  left: 64px !important;
+  top: 2px !important;
+
+  width: 60px !important;
+  height: 40px !important;
+
+  background: rgba(242, 138, 170, 0.28) !important;
+
+  z-index: 1 !important;
+}
+
+
+.casino-page-box .FancyBetsTableNew.OddEvenBetsTableNew .fancy-suspended b {
+  position: relative !important;
+
+  z-index: 5 !important;
+
+  color: #ff3b3b !important;
+
+  font-size: 14px !important;
+  font-weight: 600 !important;
+
+  line-height: 1 !important;
+
+  white-space: nowrap !important;
+}
+
+
+
+.mobile-suspended-box {
+  flex: 0 0 calc(100% - 80px);
+  min-width: 0;
+  min-height: 34px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  background: #373636d6;
+  color: #ff0000;
+
+  font-size: 13px;
+  font-weight: 600;
+
+  box-sizing: border-box;
+}
+
+
+
+
+/* =========================================================
+   REMARK
+========================================================= */
+
+.casino-page-box .FancyBetsTableNew.OddEvenBetsTableNew .fancy-market-remark {
+  display: none !important;
+}
+
+
+/* =========================================================
+   MOBILE
+   Don't disturb existing mobile logic
+========================================================= */
+
+@media (max-width: 767px) {
+
+  .casino-page-box .FancyBetsTableNew.OddEvenBetsTableNew .desktop-oddeven-view {
+    display: none !important;
+  }
+
+  .casino-page-box .FancyBetsTableNew.OddEvenBetsTableNew .mobile-oddeven-view {
+    display: block !important;
+
+    width: 100% !important;
+  }
+
+}
+
+/* =========================================================
+   LUCKY15 MOBILE
+   2 ITEMS IN EACH ROW
+   ========================================================= */
+
+.lucky15-mobile-wrapper {
+  display: none;
+}
+
+
+@media (max-width: 767px) {
+
+  .casino-page-box .FancyBetsOneTableNew .desktop-oddeven-view {
+    display: none !important;
+  }
+
+  .casino-page-box .FancyBetsOneTableNew .mobile-market-bottom {
+    position: relative !important;
+  }
+
+  .casino-page-box .FancyBetsOneTableNew .mobile-oddeven-view {
+    display: block !important;
+    width: 100% !important;
+  }
+
+}
+
+/* =========================================================
+   CASINO FANCY1 - MOBILE SUSPENDED OVERLAY
+   ONLY INSIDE .casino-page-box
+========================================================= */
+
+@media (max-width: 767px) {
+
+  .casino-page-box .FancyBetsOneTableNew .casino-mobile-suspended-overlay {
+    position: absolute !important;
+    top: 0 !important;
+    left: 0 !important;
+
+    /* Back 143px + gap 4px + Lay 143px */
+    width: calc(143px + 4px + 143px) !important;
+    height: 100% !important;
+
+    display: flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+
+
+    background: rgba(55, 54, 54, 0.60) !important;
+
+    color: #ff0000 !important;
+
+    font-size: 13px !important;
+    font-weight: 700 !important;
+
+    z-index: 20 !important;
+
+    pointer-events: none !important;
+
+    box-sizing: border-box !important;
+  }
+
+  .casino-page-box .FancyBetsOneTableNew .casino-mobile-suspended-overlay b {
+    position: relative !important;
+    z-index: 21 !important;
+
+    color: #ff0000 !important;
+
+    font-size: 13px !important;
+    font-weight: 700 !important;
+
+    white-space: nowrap !important;
+  }
+
+  /* Suspended bar that replaces Back + Lay – same height as normal odds boxes */
+  .mobile-suspended-odds {
+    flex: 1 1 0;
+    min-width: 0;
+    height: 34px;
+    /* was 42px */
+    min-height: 34px;
+    /* was 42/48px */
+    max-height: 34px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-sizing: border-box;
+    background: #373636d6;
+    color: #fc4242;
+    font-size: 16px;
+    /* slightly smaller so it fits cleanly */
+    font-weight: 700;
+    text-align: center;
+    line-height: 1;
+  }
+
+  .mobile-suspended-odds b {
+    color: #fc4242;
+    font-weight: 700;
+    white-space: nowrap;
+    line-height: 1;
+  }
+
+  /* Keep the bottom row from stretching the suspended cell */
+  .mobile-market-bottom {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 4px;
+    width: 100%;
+  }
+
+  .mobile-odd-box,
+  .mobile-even-box {
+    flex: 0 0 auto;
+  }
+
+  .mobile-minmax {
+    margin-left: auto;
+    flex: 0 0 auto;
+    text-align: right;
+  }
+
+  .mobile-suspended-odds {
+    width: 28px !important;
+  }
+}
+
+
+@media (max-width: 767px) {
+
+  /* Hide desktop */
+  .casino-page-container .run-table-wrapper {
+    display: none !important;
+  }
+
+  /* ==============================
+     MAIN MOBILE WRAPPER
+     ============================== */
+
+  .lucky15-mobile-wrapper {
+    display: block !important;
+    width: 100%;
+    margin: 0;
+    padding: 0;
+    background: #2e3439;
+  }
+
+  /* ==============================
+     TWO ITEMS PER ROW
+     ============================== */
+
+  .lucky15-mobile-row {
+    display: flex;
+    width: 100%;
+    gap: 2px;
+    margin: 0;
+    padding: 0;
+  }
+
+  .lucky15-mobile-table {
+    width: 50%;
+    flex: 0 0 50%;
+    min-width: 0;
+    box-sizing: border-box;
+    padding: 0 2px;
+  }
+
+  /* ==============================
+     RUN NAME
+     ============================== */
+
+  .lucky15-mobile-name {
+    width: 100%;
+    height: 22px;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    padding: 0 5px;
+
+    box-sizing: border-box;
+
+    color: #bfc5cc;
+
+    font-size: 11px;
+    font-weight: 400;
+
+    white-space: nowrap;
+    overflow: hidden;
+  }
+
+  .lucky15-mobile-name>span:first-child {
+    overflow: hidden;
+    text-overflow: ellipsis;
+  }
+
+  .lucky15-mobile-name .market-book {
+    font-size: 10px;
+    margin-left: 3px;
+  }
+
+  /* ==============================
+     BOX + MIN MAX
+     ============================== */
+
+  .lucky15-mobile-bottom {
+    width: 100%;
+
+    display: flex;
+    align-items: stretch;
+
+    gap: 4px;
+
+    box-sizing: border-box;
+  }
+
+  /* ==============================
+     BACK BOX
+     ============================== */
+
+  .lucky15-mobile-back {
+    position: relative;
+
+    width: 52px;
+    min-width: 52px;
+    height: 34px;
+
+    display: flex;
+    flex-direction: column;
+
+    align-items: center;
+    justify-content: center;
+
+    background: #72bbef;
+
+    color: #000;
+
+    cursor: pointer;
+
+    box-sizing: border-box;
+  }
+
+  .lucky15-mobile-odd {
+    font-size: 14px;
+    font-weight: 700;
+    line-height: 16px;
+  }
+
+  .lucky15-mobile-stake {
+    font-size: 10px;
+    line-height: 12px;
+  }
+
+  /* ==============================
+     MIN MAX
+     ============================== */
+
+  .lucky15-mobile-minmax {
+    flex: 1;
+    min-width: 0;
+
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+
+    gap: 4px;
+
+    color: var(--app-game-bet-text);
+
+    font-size: 10px;
+    font-weight: 600;
+
+    white-space: nowrap;
+  }
+
+  /* ==============================
+     SUSPENDED
+     ============================== */
+
+  .lucky15-mobile-suspended {
+    position: absolute;
+    inset: 0;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    background: #3c4246;
+
+    z-index: 5;
+
+    pointer-events: none;
+  }
+
+  .lucky15-mobile-suspended .lock-img {
+    position: static !important;
+
+    width: 20px !important;
+    height: 20px !important;
+
+    display: block !important;
+
+    flex-shrink: 0;
+
+    transform: none !important;
+  }
+
+  .mobile-suspended {
+    width: 90%;
+    min-height: 48px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-sizing: border-box;
+    background: #333333;
+    color: #fc4242;
+    font-size: 16px;
+    font-weight: 700;
+    text-align: center;
+    padding: 8px;
+  }
+
+  .mobile-suspended-odds {
+    flex: 1;
+    min-width: 0;
+    height: 42px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-sizing: border-box;
+    background: #333;
+    color: #fc4242;
+    font-size: 14px;
+    font-weight: 700;
+    text-align: center;
+    width: 240px !important;
+  }
+
+  .mobile-market-bottom {
+    display: flex;
+    align-items: center;
+    gap: 4px;
+    width: 100%;
+  }
+
+  .mobile-suspended-odds {
+    flex: 1 1 0;
+    min-width: 0;
+    height: 42px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-sizing: border-box;
+    background: #333;
+    color: #fc4242;
+    font-size: 16px;
+    font-weight: 700;
+    text-align: center;
+  }
+
+  .mobile-minmax {
+    flex: 0 0 auto;
+    white-space: nowrap;
+  }
+}
+
+
+/* Mobile layout only — Cricket Casino Run Table */
+@media (max-width: 767px) {
+  .CricketCasinoTableNew .run-market-header {
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+    margin-bottom: 5px;
+  }
+
+  /* Hide Back header on mobile */
+  .CricketCasinoTableNew .run-market-header-back {
+    display: none;
+  }
+
+  /* Each row stacks title above odds */
+  .CricketCasinoTableNew .run-market-row {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    min-height: unset;
+    padding: 0 4px 4px;
+    box-sizing: border-box;
+    gap: 2px;
+  }
+
+  /* Section title on the left, above the box */
+  .CricketCasinoTableNew .run-market-name {
+    width: 100%;
+    min-height: 22px;
+    flex: none;
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    padding: 0 2px;
+    box-sizing: border-box;
+    font-size: 13px;
+  }
+
+  .CricketCasinoTableNew .run-market-name-text {
+    width: 100%;
+    text-align: left;
+    white-space: normal;
+    overflow-wrap: anywhere;
+  }
+
+  .CricketCasinoTableNew .run-market-book {
+    margin-left: 6px;
+    flex-shrink: 0;
+  }
+
+  /* Full-width odds box */
+  .CricketCasinoTableNew .run-market-odd-box {
+    position: relative;
+    width: 100%;
+    min-width: 0;
+    min-height: 40px;
+    height: 40px;
+    box-sizing: border-box;
+  }
+
+  .CricketCasinoTableNew .run-market-odd-box .market-odd {
+    font-size: 16px;
+    line-height: 18px;
+  }
+
+  .CricketCasinoTableNew .run-market-odd-box .market-volume {
+    font-size: 12px;
+    line-height: 14px;
+  }
+
+  /* Suspended box fills the row; lock remains centered */
+  .CricketCasinoTableNew .run-market-suspended {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: not-allowed !important;
+  }
+
+  .CricketCasinoTableNew .run-market-lock {
+    width: 100%;
+    height: 100%;
+    min-height: 40px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+
+  .CricketCasinoTableNew .run-market-lock-icon {
+    width: 24px;
+    height: 24px;
+    margin: 0;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: contain;
+  }
+
+  .CricketCasinoTableNew .run-market-remark {
+    padding: 3px 5px;
+    font-size: 12px;
+  }
+}
+
+/* Suspended overlay - Cricket Casino Run Table */
+.CricketCasinoTableNew .run-market-odd-box {
+  position: relative;
+  overflow: hidden;
+}
+
+.CricketCasinoTableNew .run-market-suspended {
+  position: relative;
+  /* background: #72bbef40 !important; */
+  cursor: not-allowed !important;
+  overflow: hidden;
+}
+
+/* Dark overlay covering only the odds box */
+.CricketCasinoTableNew .run-market-lock-overlay {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--app-lucky-suspended-box-bg);
+  z-index: 5;
+  pointer-events: none;
+}
+
+/* Centered white lock, matching Teen20 */
+.CricketCasinoTableNew .run-market-lock-overlay .lock-img {
+  position: absolute !important;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 20px !important;
+  height: 20px !important;
+  display: block !important;
+  z-index: 10 !important;
+  pointer-events: none;
+  filter: var(--app-poison-lock-filter) !important;
+}
+
+@media (max-width: 767px) {
+  .CricketCasinoTableNew .run-market-lock-overlay {
+    width: 100%;
+    height: 100%;
+  }
+
+  .CricketCasinoTableNew .run-market-lock-overlay .lock-img {
+    width: 20px !important;
+    height: 20px !important;
+  }
+}
+
+
+.bookmaker-odds-area {
+  position: relative;
+  /* required for overlay */
+}
+
+.bookmaker-odds-area.is-suspended .bookmaker-odd-cell {
+  opacity: 0.55;
+  pointer-events: none;
+}
+
+.bookmaker-odds-area .bookmaker-suspended-overlay {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: rgba(55, 54, 54, 0.72);
+  color: #ff0000;
+  font-size: 14px;
+  font-weight: 600;
+  z-index: 5;
+  pointer-events: none;
+}
+
+/* ===== Desktop – fixed height always ===== */
+.bookmaker-odds-area {
+  display: flex;
+  flex-shrink: 0;
+  align-items: stretch;
+  gap: 4px;
+  position: relative;
+  min-height: 34px;
+}
+
+.bookmaker-odd-cell {
+  width: 7%;
+  min-width: 52px;
+  height: 34px !important;
+  min-height: 34px !important;
+  max-height: 34px !important;
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+
+  cursor: pointer;
+  box-sizing: border-box;
+  font-size: 13px;
+  color: #000;
+}
+
+/* Suspended only dims – never shrinks */
+.bookmaker-odds-area.is-suspended .bookmaker-odd-cell {
+  opacity: 0.55;
+  cursor: default;
+  pointer-events: none;
+  height: 34px !important;
+  min-height: 34px !important;
+  max-height: 34px !important;
+}
+
+.bookmaker-odds-area .bookmaker-suspended-overlay {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: rgba(55, 54, 54, 0.72);
+  color: #ff0000;
+}
+
+
+
+@media (max-width: 767px) {
+  .BookmakerTableNew .mobile-bookmaker-odds {
+    position: relative;
+    display: flex;
+    flex-wrap: nowrap;
+    align-items: stretch;
+    width: 100%;
+    gap: 10px;
+    box-sizing: border-box;
+    padding: 0 10px;
+  }
+
+  .BookmakerTableNew .mobile-bookmaker-box {
+    flex: 1 1 0;
+    width: 0;
+    min-width: 0;
+    height: 34px;
+    min-height: 34px;
+    padding: 2px 0;
+    box-sizing: border-box;
+  }
+
+  .BookmakerTableNew .mobile-bookmaker-odd {
+    font-size: 13px;
+    line-height: 15px;
+  }
+
+  .BookmakerTableNew .mobile-bookmaker-volume {
+    font-size: 9px;
+    line-height: 11px;
+  }
+
+  /* One overlay spanning all six boxes */
+  .BookmakerTableNew .mobile-bookmaker-suspended {
+    position: absolute;
+    inset: 0;
+    z-index: 5;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    width: auto;
+    height: auto;
+    min-width: 0;
+
+    background: rgba(55, 54, 54, 0.88);
+    color: #fc4242;
+    font-size: 16px;
+    font-weight: 700;
+    white-space: nowrap;
+
+    pointer-events: none;
+  }
+}
+
+.bookmaker-market-header {
+  width: 100%;
+  min-height: 40px;
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 8px;
+  padding: 0 4px;
+  box-sizing: border-box;
+  /* margin-left: 374px; */
+}
+
+/* Min Max sits right next to Back/Lay */
+.bookmaker-minmax {
+  flex: 0 0 auto;
+  /* don't stretch */
+  text-align: right;
+  padding-right: 0;
+  font-weight: 600;
+  white-space: nowrap;
+  font-size: 13px;
+  color: #bfc6ce;
+}
+
+.bookmaker-header-odds {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  flex-shrink: 0;
+}
+
+.bookmaker-back,
+.bookmaker-lay {
+  height: 24px;
+  min-width: 52px;
+  padding: 0 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 14px;
+  font-weight: 500;
+  color: #fff;
+}
+
+.bookmaker-back {
+  background: #72bbef80;
+}
+
+.bookmaker-lay {
+  background: #f994ba80;
+}
+
+/* hide unused empty headers */
+.bookmaker-header-empty {
+  display: none !important;
+}
+
+
+@media (max-width: 767px) {
+
+  /* Back boxes: dark to light blue */
+  .BookmakerTableNew .mobile-back-3 {
+    background: #72bbefa3;
+  }
+
+  .BookmakerTableNew .mobile-back-2 {
+    background: #65a6d0;
+  }
+
+  .BookmakerTableNew .mobile-back-1 {
+    background: #72bbef;
+  }
+
+  /* Lay boxes: light to dark pink */
+  .BookmakerTableNew .mobile-lay-1 {
+    background: #f994ba;
+  }
+
+  .BookmakerTableNew .mobile-lay-2 {
+    background: #d986aa;
+  }
+
+  .BookmakerTableNew .mobile-lay-3 {
+    background: #b66f91;
+  }
+
+  /* All 6 boxes visible in one row */
+  .BookmakerTableNew .mobile-bookmaker-odds {
+    position: relative;
+    display: flex;
+    flex-wrap: nowrap;
+    width: 100%;
+    gap: 10px;
+  }
+
+  .BookmakerTableNew .mobile-bookmaker-box {
+    flex: 1 1 0;
+    width: 0;
+    min-width: 0;
+    height: 40px;
+    min-height: 40px;
+  }
+
+  /* Single overlay across all 6 boxes */
+  .BookmakerTableNew .mobile-bookmaker-suspended {
+    position: absolute;
+    inset: 0;
+    z-index: 5;
+    width: auto;
+    min-width: 0;
+    height: auto;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: rgba(55, 54, 54, 0.88);
+    color: #fc4242;
+    font-size: 16px;
+    font-weight: 700;
+    pointer-events: none;
+  }
+
+  .CricketCasinoTableNew {
+    padding: 0 10px;
+  }
+}
+
+
+@media (max-width: 767px) {
+
+  .OddEvenBetsTableNew .mobile-multi-odds {
+    display: flex;
+    align-items: stretch;
+    gap: 6px;
+    width: 100%;
+  }
+
+  .OddEvenBetsTableNew .mobile-odds-pairs {
+    display: flex;
+    flex-direction: column;
+    gap: 3px;
+    flex: 1;
+    min-width: 0;
+  }
+
+  .OddEvenBetsTableNew .mobile-odds-pair {
+    display: flex;
+    gap: 3px;
+    width: 100%;
+  }
+
+  .OddEvenBetsTableNew .mobile-odds-pair .mobile-even-box,
+  .OddEvenBetsTableNew .mobile-odds-pair .mobile-odd-box {
+    flex: 1;
+    height: 36px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    color: #000;
+  }
+
+  .OddEvenBetsTableNew .mobile-odds-pair .mobile-even-box {
+    background: #f28aaa;
+  }
+
+  .OddEvenBetsTableNew .mobile-odds-pair .mobile-odd-box {
+    background: #6db2e5;
+  }
+
+  .OddEvenBetsTableNew .mobile-multi-odds .mobile-minmax {
+    display: flex;
+    justify-content: center;
+    gap: 2px;
+    font-size: 11px;
+    font-weight: 600;
+    white-space: nowrap;
+    color: #bfc5cc;
+  }
+
+  .OddEvenBetsTableNew .mobile-market-suspended-row {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    width: 100%;
+  }
+
+  .OddEvenBetsTableNew .mobile-suspended-odds {
+    flex: 1;
+    height: 36px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #373636d6;
+    color: #fc4242;
+    font-size: 16px;
+    font-weight: 700;
+    width: 240px !important;
+  }
+}
+
+
+@media (max-width: 767px) {
+
+
+  /* each box = 70px (old size) */
+  .OddEvenBetsTableNew .mobile-odds-pair .mobile-even-box,
+  .OddEvenBetsTableNew .mobile-odds-pair .mobile-odd-box {
+    flex: 0 0 142px !important;
+    width: 142px !important;
+    min-width: 142px !important;
+    max-width: 142px !important;
+    height: 34px !important;
+    min-height: 34px !important;
+    max-height: 34px !important;
+    padding: 0 !important;
+
+    display: flex !important;
+    flex-direction: column !important;
+    align-items: center !important;
+    justify-content: center !important;
+    color: #000;
+  }
+
+   .OddEvenBetsTableNew .mobile-suspended-odds {
+    flex: 0 0 286px !important;
+    width: 286px !important;
+    min-width: 286px !important;
+    max-width: 286px !important;
+
+    box-sizing: border-box !important;
+  }
+
+   .mobile-suspended-odds {
+    flex: 0 0 296px !important;
+    width: 286px !important;
+    min-width: 286px !important;
+    max-width: 286px !important;
+
+    box-sizing: border-box !important;
+  }
+
+
+}
+
+
+ 
+
+
+@media (max-width: 400px) {
+
+  .OddEvenBetsTableNew .mobile-suspended-odds {
+    flex: 0 0 240px !important;
+    width: 240px !important;
+    min-width: 240px !important;
+    max-width: 240px !important;
+
+    box-sizing: border-box !important;
+  }
+
+   .mobile-suspended-odds {
+    flex: 0 0 240px !important;
+    width: 240px !important;
+    min-width: 240px !important;
+    max-width: 240px !important;
+
+    box-sizing: border-box !important;
+  }
+
+}
+
+@media (max-width: 400px) {
+  .mobile-odd-box {
+    width: 120px;
+  }
+
+  .mobile-even-box {
+    width: 120px;
+  }
+
+  /* each box = 70px (old size) */
+  .OddEvenBetsTableNew .mobile-odds-pair .mobile-even-box,
+  .OddEvenBetsTableNew .mobile-odds-pair .mobile-odd-box {
+    flex: 0 0 120px !important;
+    width: 120px !important;
+    min-width: 120px !important;
+    max-width: 120px !important;
+    height: 34px !important;
+    min-height: 34px !important;
+    max-height: 34px !important;
+    padding: 0 !important;
+
+    display: flex !important;
+    flex-direction: column !important;
+    align-items: center !important;
+    justify-content: center !important;
+    color: #000;
+  }
+
+
+}
+
+
+/* =========================================
+   CASINO BOOKMAKER - MOBILE ONLY
+   ========================================= */
+
+@media (max-width: 767px) {
+
+  .casino-bookmaker-table .mobile-bookmaker-odds {
+    display: grid !important;
+    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+    width: 100% !important;
+    gap: 6px !important;
+  }
+
+  .casino-bookmaker-table .mobile-bookmaker-box {
+    width: 100% !important;
+    min-width: 0 !important;
+    min-height: 34px !important;
+    box-sizing: border-box !important;
+  }
+
+  .casino-bookmaker-table .mobile-bookmaker-suspended {
+    position: absolute !important;
+    inset: 0 !important;
+    width: 100% !important;
+    display: flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    z-index: 5 !important;
+    font-size: 16px;
+    font-weight: 600;
+  }
+
+}

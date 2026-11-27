@@ -1,0 +1,197 @@
+.game-top-strip {
+
+    box-sizing: border-box;
+    margin-bottom: -10px;
+}
+
+
+.game-top-scroll {
+    display: flex;
+    gap: 4px;
+    overflow-x: auto;
+    overflow-y: hidden;
+    scrollbar-width: none;
+    -ms-overflow-style: none;
+
+    -webkit-overflow-scrolling: touch;
+}
+
+.game-top-scroll::-webkit-scrollbar {
+    display: none;
+}
+
+
+.game-top-card {
+    max-width: 100%;
+    min-width: calc(20% - 10px);
+    position: relative;
+    display: flex;
+    align-items: center;
+    min-height: 50px;
+    height: 50px;
+
+    padding: 2px 3px;
+
+    box-sizing: border-box;
+
+    color: #fff;
+
+    cursor: pointer;
+
+    overflow: hidden;
+
+    transition: transform 0.2s ease;
+}
+
+
+
+.game-top-card:hover {
+    transform: translateY(-2px);
+}
+
+
+
+.game-top-card::before,
+.game-top-card::after {
+    content: "";
+
+    position: absolute;
+
+    width: 80px;
+    height: 35px;
+
+    border-radius: 50%;
+
+    background: rgba(255, 255, 255, 0.08);
+
+    pointer-events: none;
+}
+
+.game-top-card::before {
+    top: -18px;
+    left: 15px;
+}
+
+.game-top-card::after {
+    bottom: -18px;
+    right: 15px;
+}
+
+
+/* =========================
+   CARD COLORS
+========================= */
+
+.game-top-card.cricket {
+    background: linear-gradient(135deg,
+            #394d91,
+            #263c82);
+}
+
+.game-top-card.football {
+    background: linear-gradient(135deg,
+            #12c994,
+            #0daf82);
+}
+
+.game-top-card.table {
+    background: linear-gradient(135deg,
+            #e93662,
+            #d92e58);
+}
+
+
+/* =========================
+   ICON
+========================= */
+
+.game-top-icon {
+    position: relative;
+    z-index: 2;
+
+    flex: 0 0 38px;
+
+    width: 38px;
+    height: 38px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    font-size: 16px;
+
+    color: #fff;
+}
+
+
+
+.game-top-name {
+    position: relative;
+    z-index: 2;
+
+    margin-left: 10px;
+
+    font-size: 13px;
+    line-height: 1.35;
+
+    font-weight: 400;
+
+    display: -webkit-box;
+    -webkit-line-clamp: 2;
+    -webkit-box-orient: vertical;
+
+    overflow: hidden;
+}
+
+
+/* =========================
+   MOBILE
+========================= */
+
+@media (max-width: 768px) {
+
+    .game-top-strip {
+        padding: 5px;
+    }
+
+    .game-top-scroll {
+        gap: 4px;
+    }
+
+    .game-top-card {
+        flex: 0 0 220px;
+
+        min-width: 220px;
+        height: 50px;
+
+    }
+
+    .game-top-icon {
+        width: 34px;
+        flex-basis: 34px;
+        font-size: 24px;
+    }
+
+    .game-top-name {
+        font-size: 17px;
+        margin-left: 8px;
+    }
+}
+
+
+/* =========================
+   SMALL MOBILE
+========================= */
+
+@media (max-width: 480px) {
+
+    .game-top-card {
+        flex: 0 0 180px;
+        min-width: 180px;
+        height: 50px;
+    }
+
+    .game-top-name {
+        font-size: 16px;
+    }
+}

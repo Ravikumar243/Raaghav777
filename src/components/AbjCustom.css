@@ -1,0 +1,1619 @@
+  /* =========================================================
+    ABJ CUSTOM TABLE
+    ========================================================= */
+
+  .abj-custom {
+    width: 100%;
+    background: transparent;
+    box-sizing: border-box;
+    color: #fff;
+    overflow: hidden;
+  }
+
+  /* =========================================================
+    MAIN TOP AREA
+    A | A BETS | B | B BETS
+    ========================================================= */
+
+  .abj-custom .abj-custom-bg-box {
+    width: 100%;
+    background: #2d353b;
+    border: 0;
+    padding: 12px 12px 14px;
+    box-sizing: border-box;
+  }
+
+
+  .abj-custom .playera-bets {
+    width: 100%;
+    min-height: 88px;
+
+    display: flex;
+    align-items: center;
+    gap: 6px;
+
+    box-sizing: border-box;
+  }
+
+  /* A / B label */
+
+  .abj-custom .playera-title {
+    width: 5%;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    color: #e5e5e5;
+    font-size: 13px;
+    font-weight: 300;
+  }
+
+
+  .abj-custom .player-sa {
+    width: 20%;
+    text-align: center;
+  }
+
+  .abj-custom .player-sa-box {
+    width: 65px;
+    height: 60px;
+
+    background: #707070;
+    border: 1px solid #888;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+
+    box-sizing: border-box;
+  }
+
+  .abj-custom .player-sa-box .casino-odds,
+  .abj-custom .player-sa-box .casino-volume {
+    color: var(--app-game-bet-text);
+  }
+
+  .abj-custom .player-sa-box .casino-odds {
+    font-size: 14px;
+    font-weight: 300;
+  }
+
+  .abj-custom .player-sa-box .casino-volume {
+    margin-top: 4px;
+    font-size: 17px;
+  }
+
+  /* =========================================================
+    FIRST / SECOND BET
+    ========================================================= */
+
+  .abj-custom .player-bet {
+    width: 30%;
+    text-align: center;
+  }
+
+  .abj-custom .player-bet-box {
+    width: 95px;
+    height: 60px;
+
+    background: #454545;
+    border: 1px solid #686868;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    box-sizing: border-box;
+  }
+
+  .abj-custom .player-bet-box .casino-odds {
+    color: #e9e9e9;
+    font-size: 14px;
+    font-weight: 500;
+  }
+
+  .abj-custom .player-bet-box .casino-volume {
+    color: #dcdcdc;
+    font-size: 17px;
+  }
+
+  /* =========================================================
+    DIVIDER BETWEEN A AND B
+    ========================================================= */
+  .abj-custom .playera-bets {
+    width: 49%;
+  }
+
+  .abj-custom .playera-bets:first-child {
+    border-right: 3px solid #7a7a7a;
+  }
+
+  .abj-custom .playera-bets:nth-child(2) {
+    padding-left: 8px;
+  }
+
+  /* =========================================================
+    PROFIT / LOSS
+    ========================================================= */
+
+  .abj-custom .casino-nation-book {
+    margin-top: 3px;
+  }
+
+  .abj-custom .market-book {
+    font-size: 12px;
+    font-weight: 600;
+  }
+
+  /* =========================================================
+    ODD / EVEN + SUITS
+    ========================================================= */
+
+  .abj-custom .com-casino-table-box.mt-3 {
+    margin-top: 14px !important;
+    background: #2d353b;
+    box-sizing: border-box;
+  }
+
+  /* Remove bootstrap-ish spacing from child boxes */
+
+  .abj-custom .com-casino-table-child-box {
+    background: transparent;
+    border: 0;
+    padding: 0;
+  }
+
+  /* Left Odd/Even */
+
+  .abj-custom .com-casino-table-child-box:first-child {
+    width: 50%;
+    padding-right: 10px;
+
+    border-right: 2px solid #777;
+    box-sizing: border-box;
+  }
+
+  /* Right suits */
+
+  .abj-custom .casino-table-right-box {
+    width: 50%;
+    padding-left: 10px;
+    box-sizing: border-box;
+  }
+
+  /* =========================================================
+    ODD / EVEN BOX
+    ========================================================= */
+
+  .abj-custom .ab2-box {
+    box-sizing: border-box;
+  }
+
+  .abj-custom .com-casino-table-child-box:first-child {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 12px;
+  }
+
+  /* ODD / EVEN headings */
+
+  .abj-custom .casino-odds-top {
+    height: 42px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    color: #bdbdbd;
+    font-size: 13px;
+    font-weight: 500;
+  }
+
+  /* Odd/even betting box */
+
+  .abj-custom .com-casino-table-child-box:first-child .ab2-box .abj-custom-odd-even {
+    width: 100%;
+    height: 46px;
+
+    border: 2px solid #70b9ed;
+    background: #455f73;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    color: #eee;
+    box-sizing: border-box;
+  }
+
+  /* =========================================================
+    SUITS
+    ========================================================= */
+
+  .abj-custom .casino-table-right-box {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 6px;
+  }
+
+  .abj-custom .casino-table-right-box .ab2-box {
+    width: 100%;
+    min-width: 0;
+  }
+
+  .abj-custom .casino-table-right-box .casino-odds {
+    height: 42px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+
+  .abj-custom .casino-table-right-box .casino-odds img {
+    width: 32px;
+    height: 32px;
+
+    object-fit: contain;
+  }
+
+  /* Suit betting boxes */
+
+  .abj-custom .casino-table-right-box .abj-custom-odd-even {
+    width: 100%;
+    height: 48px;
+
+    border: 2px solid #70b9ed;
+    background: #455f73;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    box-sizing: border-box;
+  }
+
+  /* =========================================================
+    LOCK
+    ========================================================= */
+
+  .abj-custom .abj-custom-odd-even {
+    position: relative;
+    cursor: pointer;
+    overflow: hidden;
+  }
+
+  .abj-custom .abj-custom-odd-even .lock-img {
+    width: 30px;
+    height: 30px;
+  }
+
+  /* =========================================================
+    CARD SECTION
+    ========================================================= */
+
+  .abj-custom .ab2cards {
+    width: 100%;
+
+    margin-top: 14px !important;
+    padding: 10px 8px 14px;
+
+    background: #2d353b;
+
+    display: grid;
+    grid-template-columns: repeat(12, minmax(0, 1fr));
+
+    gap: 8px;
+
+    box-sizing: border-box;
+  }
+
+  .abj-custom .ab2cards>div:last-child {
+    grid-column: 6 / span 2;
+    justify-self: center;
+
+    width: calc((100% - 8px) / 2);
+  }
+
+  /* Individual card wrapper */
+
+  .abj-custom .ab2cards>div {
+    min-width: 0;
+  }
+
+  /* Card */
+
+  .abj-custom .ab2cards .card-odd-box-ab {
+    width: 46px;
+    height: 64px;
+
+    background: #fff;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    box-sizing: border-box;
+
+    overflow: hidden;
+  }
+
+  /* Card image */
+
+  .abj-custom .ab2cards .main-card-face {
+    width: 100%;
+    height: 100%;
+
+    object-fit: cover;
+    display: block;
+  }
+
+  /* =========================================================
+    CARD PROFIT / LOSS
+    ========================================================= */
+
+  .abj-custom .ab2cards .casino-nation-book {
+    width: 100%;
+    text-align: center;
+    margin-top: 3px;
+  }
+
+  /* =========================================================
+    RESPONSIVE
+    ========================================================= */
+
+  @media (max-width: 1200px) {
+
+    .abj-custom .player-bet {
+      width: 130px;
+      min-width: 130px;
+    }
+
+    .abj-custom .player-sa {
+      width: 88px;
+      min-width: 88px;
+    }
+
+    .abj-custom .player-sa-box {
+      width: 88px;
+    }
+
+    .abj-custom .ab2cards {
+      gap: 5px;
+    }
+
+    .abj-custom .ab2cards .card-odd-box-ab {
+      height: 75px;
+    }
+  }
+
+
+  /* =========================================================
+    TABLET
+    ========================================================= */
+
+  @media (max-width: 992px) {
+
+    .abj-custom .playera-bets {
+      gap: 6px;
+    }
+
+    .abj-custom .player-bet {
+      width: 115px;
+      min-width: 115px;
+    }
+
+    .abj-custom .player-sa {
+      width: 80px;
+      min-width: 80px;
+    }
+
+    .abj-custom .player-sa-box {
+      width: 80px;
+    }
+
+    .abj-custom .ab2cards {
+      grid-template-columns: repeat(7, minmax(0, 1fr));
+    }
+
+  }
+
+
+  /* =========================================================
+    ABJ MOBILE - FINAL LAYOUT
+    ========================================================= */
+
+  @media (max-width: 768px) {
+
+    .abj-custom {
+      width: 100% !important;
+      max-width: 100% !important;
+      overflow: hidden !important;
+      box-sizing: border-box !important;
+    }
+
+    .abj-custom .abj-custom-bg-box {
+      flex-direction: column !important;
+      width: 100% !important;
+      padding: 8px 5px !important;
+      margin: 0 !important;
+      overflow: hidden !important;
+      box-sizing: border-box !important;
+    }
+
+
+
+    .abj-custom .playera-bets {
+      width: 100% !important;
+      min-width: 0 !important;
+      max-width: 100% !important;
+
+      height: 58px !important;
+      min-height: 58px !important;
+
+      display: flex !important;
+      flex-direction: row !important;
+      flex-wrap: nowrap !important;
+
+      align-items: center !important;
+
+      gap: 4px !important;
+
+      padding: 0 !important;
+      margin: 0 0 5px 0 !important;
+
+      border: 0 !important;
+
+      overflow: hidden !important;
+
+      box-sizing: border-box !important;
+    }
+
+    .abj-custom .playera-bets:last-child {
+      margin-bottom: 0 !important;
+    }
+
+
+    /* =======================================================
+      A / B LABEL
+      ======================================================= */
+
+    .abj-custom .playera-title {
+      width: 18px !important;
+      min-width: 18px !important;
+      max-width: 18px !important;
+
+      flex: 0 0 18px !important;
+
+      padding: 0 !important;
+      margin: 0 !important;
+
+      display: flex !important;
+      align-items: center !important;
+      justify-content: center !important;
+
+      font-size: 10px !important;
+      font-weight: 400 !important;
+
+      color: #e5e5e5 !important;
+    }
+
+
+    /* =======================================================
+      SA / SB
+      ======================================================= */
+
+    .abj-custom .player-sa {
+      width: 66px !important;
+      min-width: 66px !important;
+      max-width: 66px !important;
+
+      flex: 0 0 66px !important;
+
+      padding: 0 !important;
+      margin: 0 !important;
+    }
+
+    .abj-custom .player-sa-box {
+      width: 66px !important;
+      min-width: 66px !important;
+      max-width: 66px !important;
+
+      height: 46px !important;
+
+      padding: 0 !important;
+      margin: 0 !important;
+
+      position: relative !important;
+      overflow: hidden !important;
+
+      display: flex !important;
+      align-items: center !important;
+      justify-content: center !important;
+
+      box-sizing: border-box !important;
+    }
+
+    .abj-custom .player-sa-box .casino-odds {
+      font-size: 10px !important;
+    }
+
+    .abj-custom .player-sa-box .casino-volume {
+      font-size: 10px !important;
+      margin-top: 1px !important;
+    }
+
+
+    /* =======================================================
+      FIRST / SECOND BET
+      ======================================================= */
+
+    .abj-custom .player-bet {
+      width: auto !important;
+      min-width: 0 !important;
+      max-width: none !important;
+
+      flex: 1 1 0 !important;
+
+      padding: 0 !important;
+      margin: 0 !important;
+
+      text-align: center !important;
+    }
+
+    .abj-custom .player-bet-box {
+      width: 100% !important;
+      height: 46px !important;
+
+      min-width: 0 !important;
+      max-width: none !important;
+
+      padding: 0 !important;
+      margin: 0 !important;
+
+      position: relative !important;
+      overflow: hidden !important;
+
+      box-sizing: border-box !important;
+    }
+
+    /*
+      Make First Bet / Second Bet actual
+      full boxes.
+    */
+
+    .abj-custom .player-bet-box>.abj-custom-odd-even {
+      position: absolute !important;
+
+      inset: 0 !important;
+
+      width: 100% !important;
+      height: 100% !important;
+
+      margin: 0 !important;
+      padding: 0 !important;
+
+      display: flex !important;
+      align-items: center !important;
+      justify-content: center !important;
+
+      box-sizing: border-box !important;
+    }
+
+    .abj-custom .player-bet-box .casino-odds {
+      font-size: 10px !important;
+    }
+
+    .abj-custom .player-bet-box .casino-volume {
+      font-size: 10px !important;
+    }
+
+
+    /* =======================================================
+      TOP LOCK
+      ======================================================= */
+
+    .abj-custom .player-bet-box>.abj-custom-odd-even.abj-locked .lock-img,
+
+    .abj-custom .player-sa-box>.abj-custom-odd-even.abj-locked .lock-img {
+
+      position: absolute !important;
+
+      top: 50% !important;
+      left: 50% !important;
+
+      transform: translate(-50%, -50%) !important;
+
+      width: 16px !important;
+      height: 16px !important;
+
+      z-index: 10 !important;
+    }
+
+
+
+
+    .abj-custom .com-casino-table-box.mt-3 {
+      width: 100% !important;
+      max-width: 100% !important;
+
+      display: flex !important;
+      flex-direction: column !important;
+
+      padding: 5px !important;
+      margin-top: 5px !important;
+
+      gap: 5px !important;
+
+      overflow: hidden !important;
+
+      box-sizing: border-box !important;
+    }
+
+
+
+
+    /* =======================================================
+      ODD / EVEN ROW
+      ======================================================= */
+
+    .abj-custom .com-casino-table-child-box:first-child {
+      width: 100% !important;
+      min-width: 0 !important;
+      max-width: 100% !important;
+
+      display: grid !important;
+
+      grid-template-columns: 1fr 1fr !important;
+
+      gap: 4px !important;
+
+      padding: 0 !important;
+
+      border: 0 !important;
+
+      box-sizing: border-box !important;
+
+      overflow: hidden !important;
+    }
+
+
+    /* =======================================================
+      ODD / EVEN TITLE
+      ======================================================= */
+
+    .abj-custom .casino-odds-top {
+      width: 100% !important;
+
+      height: 26px !important;
+
+      display: flex !important;
+      align-items: center !important;
+      justify-content: center !important;
+
+      font-size: 9px !important;
+      font-weight: 600 !important;
+
+      white-space: nowrap !important;
+    }
+
+
+    /* =======================================================
+      ODD / EVEN BET BOX
+      ======================================================= */
+
+    .abj-custom .com-casino-table-child-box:first-child .ab2-box .abj-custom-odd-even {
+
+      width: 100% !important;
+      height: 46px !important;
+
+      border: 2px solid #70b9ed !important;
+
+      box-sizing: border-box !important;
+    }
+
+
+    /* =======================================================
+      SUITS ROW
+      
+      4 boxes in ONE ROW
+      ======================================================= */
+
+    .abj-custom .casino-table-right-box {
+      width: 100% !important;
+      min-width: 0 !important;
+      max-width: 100% !important;
+
+      padding: 0 !important;
+
+      display: grid !important;
+
+      grid-template-columns:
+        repeat(4, minmax(0, 1fr)) !important;
+
+      gap: 4px !important;
+
+      box-sizing: border-box !important;
+
+      overflow: hidden !important;
+    }
+
+    .abj-custom .casino-table-right-box .ab2-box {
+      width: 100% !important;
+      min-width: 0 !important;
+      max-width: 100% !important;
+    }
+
+
+    /* =======================================================
+      SUIT ICON
+      ======================================================= */
+
+    .abj-custom .casino-table-right-box .casino-odds {
+      width: 100% !important;
+
+      height: 26px !important;
+
+      display: flex !important;
+      align-items: center !important;
+      justify-content: center !important;
+    }
+
+    .abj-custom .casino-table-right-box .casino-odds img {
+      width: 20px !important;
+      height: 20px !important;
+
+      object-fit: contain !important;
+    }
+
+
+    /* =======================================================
+      SUIT BOX
+      ======================================================= */
+
+    .abj-custom .casino-table-right-box .abj-custom-odd-even {
+
+      width: 100% !important;
+      height: 46px !important;
+
+      border: 2px solid #70b9ed !important;
+
+      box-sizing: border-box !important;
+    }
+
+
+    /* =======================================================
+      SUIT LOCK
+      ======================================================= */
+
+    .abj-custom .casino-table-right-box .abj-custom-odd-even.abj-locked .lock-img {
+
+      width: 15px !important;
+      height: 15px !important;
+
+      top: 50% !important;
+      left: 50% !important;
+
+      transform: translate(-50%, -50%) !important;
+    }
+
+
+    /* =======================================================
+      CARDS
+      
+      5 CARDS PER ROW
+      ======================================================= */
+
+    .abj-custom .ab2cards {
+      width: 100% !important;
+      max-width: 100% !important;
+
+      margin-top: 5px !important;
+
+      padding: 6px 7px 8px !important;
+
+      background: #2d353b !important;
+
+      display: grid !important;
+
+      grid-template-columns:
+        repeat(5, minmax(0, 1fr)) !important;
+
+      column-gap: 4px !important;
+      row-gap: 4px !important;
+
+      box-sizing: border-box !important;
+
+      overflow: hidden !important;
+    }
+
+
+    /* =======================================================
+      CARD ITEM
+      ======================================================= */
+
+    .abj-custom .ab2cards>div {
+      width: 100% !important;
+      min-width: 0 !important;
+
+      display: flex !important;
+      justify-content: center !important;
+
+      box-sizing: border-box !important;
+    }
+
+
+    /* =======================================================
+      CARD SIZE
+      ======================================================= */
+
+    .abj-custom .ab2cards .card-odd-box-ab {
+      width: 46px !important;
+      height: 65px !important;
+
+      max-width: 100% !important;
+
+      margin: 0 auto !important;
+
+      position: relative !important;
+
+      border: 1px solid #f5df00 !important;
+
+      overflow: hidden !important;
+
+      box-sizing: border-box !important;
+    }
+
+    .abj-custom .ab2cards .main-card-face {
+      width: 100% !important;
+      height: 100% !important;
+
+      object-fit: cover !important;
+
+      display: block !important;
+    }
+
+
+    /* =======================================================
+      13 CARDS
+      
+      1  2  3  4  5
+      6  7  8  9  10
+          J  Q  K
+      
+      Last 3 CENTERED
+      ======================================================= */
+
+    .abj-custom .ab2cards>div:nth-last-child(3) {
+      grid-column: 2 !important;
+    }
+
+    .abj-custom .ab2cards>div:nth-last-child(2) {
+      grid-column: 3 !important;
+    }
+
+    .abj-custom .ab2cards>div:last-child {
+      grid-column: 4 !important;
+    }
+
+
+    /* =======================================================
+      CARD LOCK
+      ======================================================= */
+
+    .abj-custom .abj-card-locked {
+      position: relative !important;
+      overflow: hidden !important;
+      cursor: not-allowed !important;
+    }
+
+    .abj-custom .abj-card-locked::before {
+      content: "";
+
+      position: absolute !important;
+      inset: 0 !important;
+
+      width: 100% !important;
+      height: 100% !important;
+
+      background-color:
+        var(--app-lucky-suspended-box-bg) !important;
+
+      z-index: 5 !important;
+
+      pointer-events: none !important;
+    }
+
+    .abj-custom .abj-card-locked .lock-img {
+      position: absolute !important;
+
+      top: 50% !important;
+      left: 50% !important;
+
+      transform: translate(-50%, -50%) !important;
+
+      width: 15px !important;
+      height: 15px !important;
+
+      z-index: 10 !important;
+
+      display: block !important;
+
+      pointer-events: none !important;
+
+      filter: var(--app-poison-lock-filter) !important;
+    }
+
+    /* =========================================================
+    CENTER the volume / odds inside every odd-even box
+    (especially when locked)
+    ========================================================= */
+  .abj-custom .abj-custom-odd-even {
+    position: relative !important;
+    display: flex !important;
+    flex-direction: column !important;
+    align-items: center !important;
+    justify-content: center !important;
+    text-align: center !important;
+  }
+
+  /* Make sure the volume itself is always centered */
+  .abj-custom .abj-custom-odd-even .casino-volume {
+    width: 100% !important;
+    text-align: center !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    line-height: 1.2 !important;
+  }
+
+  /* Empty <b> (when label="") should not take any space */
+  .abj-custom .abj-custom-odd-even > b.casino-odds:empty {
+    display: none !important;
+  }
+
+  /* Ensure BetLock / lock does not push content */
+  .abj-custom .abj-custom-odd-even > *:not(.casino-odds):not(.casino-volume) {
+    position: absolute !important;
+    inset: 0 !important;
+    width: 100% !important;
+    height: 100% !important;
+    pointer-events: none !important;
+    z-index: 6;
+  }
+  }
+
+
+
+
+
+  .abj-custom .abj-locked {
+    position: relative !important;
+    overflow: hidden !important;
+    cursor: not-allowed !important;
+    opacity: 1 !important;
+  }
+
+  /* Dark overlay ONLY inside the locked box */
+  .abj-custom .abj-locked::before {
+    content: "";
+
+    position: absolute;
+    inset: 0;
+
+    background-color: var(--app-lucky-suspended-box-bg);
+
+    z-index: 5;
+
+    pointer-events: none;
+  }
+
+  /* Lock icon */
+  .abj-custom .abj-locked .lock-img {
+    position: absolute !important;
+
+    top: 50% !important;
+    left: 50% !important;
+
+    transform: translate(-50%, -50%) !important;
+
+    width: 20px !important;
+    height: 20px !important;
+
+    display: block !important;
+
+    z-index: 10 !important;
+
+    pointer-events: none;
+
+    filter: var(--app-poison-lock-filter) !important;
+  }
+
+
+  /* =========================================================
+    ABJ CARD SUSPENDED
+    ========================================================= */
+
+  .abj-custom .abj-card-locked {
+    position: relative !important;
+    overflow: hidden !important;
+    cursor: not-allowed !important;
+  }
+
+  /* Overlay */
+  .abj-custom .abj-card-locked::before {
+    content: "";
+
+    position: absolute;
+    inset: 0;
+
+    background-color: var(--app-lucky-suspended-box-bg);
+
+    z-index: 5;
+
+    pointer-events: none;
+  }
+
+  /* Lock */
+  .abj-custom .abj-card-locked .lock-img {
+    position: absolute !important;
+
+    top: 50% !important;
+    left: 50% !important;
+
+    transform: translate(-50%, -50%) !important;
+
+    width: 20px !important;
+    height: 20px !important;
+
+    z-index: 10 !important;
+
+    display: block !important;
+    pointer-events: none;
+
+    filter: var(--app-poison-lock-filter) !important;
+  }
+
+  /* =========================================================
+    ABJ - LOCK OVER ENTIRE FIRST / SECOND BET BOX
+    ========================================================= */
+
+  /* First Bet / Second Bet */
+  .abj-custom .player-bet-box {
+    position: relative !important;
+    overflow: hidden !important;
+  }
+
+  /* Make renderBetBox fill the complete parent box */
+  .abj-custom .player-bet-box>.abj-custom-odd-even {
+    position: absolute !important;
+    inset: 0 !important;
+
+    width: 100% !important;
+    height: 100% !important;
+
+    margin: 0 !important;
+    padding: 0 !important;
+
+    box-sizing: border-box !important;
+  }
+
+  /* Suspended overlay */
+  .abj-custom .player-bet-box>.abj-custom-odd-even.abj-locked::before {
+    content: "";
+
+    position: absolute !important;
+    inset: 0 !important;
+
+    width: 100% !important;
+    height: 100% !important;
+
+    background-color: var(--app-lucky-suspended-box-bg) !important;
+
+    z-index: 5 !important;
+
+    pointer-events: none;
+  }
+
+  /* Lock stays in the center of complete box */
+  .abj-custom .player-bet-box>.abj-custom-odd-even.abj-locked .lock-img {
+    position: absolute !important;
+
+    top: 50% !important;
+    left: 50% !important;
+
+    transform: translate(-50%, -50%) !important;
+
+    width: 20px !important;
+    height: 20px !important;
+
+    z-index: 10 !important;
+
+    display: block !important;
+
+    pointer-events: none;
+
+    filter: var(--app-poison-lock-filter) !important;
+  }
+
+  /* =========================================================
+    ABJ - SA / SB FULL LOCK
+    ========================================================= */
+
+  .abj-custom .player-sa-box {
+    position: relative !important;
+    overflow: hidden !important;
+  }
+
+  .abj-custom .player-sa-box>.abj-custom-odd-even {
+    position: absolute !important;
+    inset: 0 !important;
+
+    width: 100% !important;
+    height: 100% !important;
+
+    margin: 0 !important;
+    padding: 0 !important;
+
+    box-sizing: border-box !important;
+  }
+
+  .abj-custom .player-sa-box>.abj-custom-odd-even.abj-locked::before {
+    content: "";
+
+    position: absolute !important;
+    inset: 0 !important;
+
+    width: 100% !important;
+    height: 100% !important;
+
+    background-color: var(--app-lucky-suspended-box-bg) !important;
+
+    z-index: 5 !important;
+
+    pointer-events: none;
+  }
+
+  .abj-custom .player-sa-box>.abj-custom-odd-even.abj-locked .lock-img {
+    position: absolute !important;
+
+    top: 50% !important;
+    left: 50% !important;
+
+    transform: translate(-50%, -50%) !important;
+
+    width: 20px !important;
+    height: 20px !important;
+
+    z-index: 10 !important;
+
+    display: block !important;
+
+    pointer-events: none;
+
+    filter: var(--app-poison-lock-filter) !important;
+  }
+
+  @media (min-width: 1400px) {
+    .abj-custom .ab2cards {
+      width: 100% !important;
+      display: grid !important;
+      grid-template-columns: repeat(13, minmax(0, 1fr)) !important;
+      column-gap: 8px !important;
+      row-gap: 8px !important;
+    }
+
+    .abj-custom .ab2cards>div:nth-last-child(3),
+    .abj-custom .ab2cards>div:nth-last-child(2),
+    .abj-custom .ab2cards>div:last-child {
+      grid-column: auto !important;
+    }
+
+    .abj-custom .ab2cards>div {
+      width: 100% !important;
+      min-width: 0 !important;
+      max-width: none !important;
+    }
+  }
+
+  /* =========================================================
+    ABJ MOBILE OPENED CARD SLIDER
+    ONLY MOBILE
+  ========================================================= */
+
+  .abj-mobile-result-slider {
+    display: none;
+  }
+
+
+  .abj .Cards-result.ab2 {
+    display: none;
+  }
+
+  @media (max-width: 768px) {
+
+    .abj .Cards-result.ab2 {
+      display: block;
+      background-color: #666666
+    }
+
+    .abj .Cards-result .ab-video-history {
+      margin-left: 50px;
+    }
+
+    .abj .Cards-result .ab-video-history .ab-video-row-arrow-top,
+    .abj .Cards-result .ab-video-history .ab-video-row-arrow-bottom {
+      background-color: #151515;
+    }
+
+
+    .abj-custom .abj-mobile-result-slider {
+
+      display: flex !important;
+
+      width: 100% !important;
+
+      height: 58px !important;
+
+      background: #2d353b !important;
+
+      padding: 4px 5px !important;
+
+      margin: 0 !important;
+
+      box-sizing: border-box !important;
+
+      align-items: center !important;
+
+      overflow: hidden !important;
+    }
+
+
+    /* =======================================================
+      SLIDER BOX
+    ======================================================= */
+
+    .abj-custom .abj-mobile-slider-box {
+
+      flex: 1 1 auto !important;
+
+      width: calc(100% - 44px) !important;
+
+      min-width: 0 !important;
+
+      height: 50px !important;
+
+      overflow: hidden !important;
+
+      box-sizing: border-box !important;
+    }
+
+
+    /* =======================================================
+      SLICK ROOT
+    ======================================================= */
+
+    .abj-custom .abj-mobile-slider-box .slick-slider {
+
+      width: 100% !important;
+
+      height: 50px !important;
+    }
+
+
+    /* =======================================================
+      SLICK LIST
+    ======================================================= */
+
+    .abj-custom .abj-mobile-slider-box .slick-list {
+
+      width: 100% !important;
+
+      height: 50px !important;
+
+      overflow: hidden !important;
+
+      margin: 0 !important;
+
+      padding: 0 !important;
+    }
+
+
+    /* =======================================================
+      TRACK
+    ======================================================= */
+
+    .abj-custom .abj-mobile-slider-box .slick-track {
+
+      height: 50px !important;
+
+      display: flex !important;
+
+      align-items: center !important;
+    }
+
+
+    /* =======================================================
+      SLIDE
+    ======================================================= */
+
+    .abj-custom .abj-mobile-slider-box .slick-slide {
+
+      height: 50px !important;
+
+      display: flex !important;
+
+      align-items: center !important;
+
+      justify-content: center !important;
+
+      box-sizing: border-box !important;
+    }
+
+
+    .abj-custom .abj-mobile-slider-box .slick-slide>div {
+
+      width: 100% !important;
+
+      height: 50px !important;
+
+      display: flex !important;
+
+      align-items: center !important;
+
+      justify-content: center !important;
+
+      box-sizing: border-box !important;
+    }
+
+
+    /* =======================================================
+      CARD SLIDE
+    ======================================================= */
+
+    .abj-custom .abj-mobile-card-slide {
+
+      width: 100% !important;
+
+      height: 50px !important;
+
+      display: flex !important;
+
+      align-items: center !important;
+
+      justify-content: center !important;
+
+      box-sizing: border-box !important;
+    }
+
+
+    /* =======================================================
+      OPENED CARD
+    ======================================================= */
+
+    .abj-custom .abj-mobile-result-card {
+
+      width: 30px !important;
+
+      height: 42px !important;
+
+      min-width: 30px !important;
+
+      min-height: 42px !important;
+
+      max-width: 30px !important;
+
+      max-height: 42px !important;
+
+      display: block !important;
+
+      object-fit: cover !important;
+
+      margin: 0 !important;
+
+      padding: 0 !important;
+
+      box-sizing: border-box !important;
+    }
+
+
+    /* =======================================================
+      LEFT / RIGHT ARROWS
+    ======================================================= */
+
+    .abj-custom .abj-mobile-slider-arrow {
+
+      flex: 0 0 22px !important;
+
+      width: 22px !important;
+
+      min-width: 22px !important;
+
+      max-width: 22px !important;
+
+      height: 50px !important;
+
+      min-height: 50px !important;
+
+      padding: 0 !important;
+
+      margin: 0 !important;
+
+      border: 0 !important;
+
+      outline: none !important;
+
+      background: transparent !important;
+
+      color: #777 !important;
+
+      font-family: Arial, sans-serif !important;
+
+      font-size: 28px !important;
+
+      font-weight: 400 !important;
+
+      line-height: 1 !important;
+
+      display: flex !important;
+
+      align-items: center !important;
+
+      justify-content: center !important;
+
+      cursor: pointer !important;
+
+      z-index: 20 !important;
+
+      box-sizing: border-box !important;
+    }
+
+
+    .abj-custom .abj-mobile-slider-arrow:hover {
+
+      color: #fff !important;
+    }
+
+
+    .abj-custom .abj-mobile-slider-arrow:active {
+
+      transform: scale(0.9);
+    }
+
+
+    /* =======================================================
+      EXISTING ABJ CONTENT
+      
+      Keep your existing mobile layout.
+      Slider simply sits ABOVE it.
+    ======================================================= */
+
+    .abj-custom .abj-custom-bg-box {
+
+      width: 100% !important;
+
+      box-sizing: border-box !important;
+    }
+
+
+    /* =======================================================
+      DON'T LET OLD MOBILE CSS HIDE SLIDER
+    ======================================================= */
+
+    .abj-custom .abj-mobile-result-slider .slick-slide {
+
+      float: none !important;
+    }
+
+  }
+
+
+  /* ABJ MOBILE: MOVE THE COMPLETE ROW UP WHEN ANY CARD HAS P/L */
+
+  @media (max-width: 768px) {
+    .abj-custom .ab2cards {
+      align-items: start !important;
+      row-gap: 4px !important;
+    }
+
+    /* Keep all cards in the same row aligned */
+    .abj-custom .ab2cards > div {
+      align-self: start !important;
+      display: flex;
+      flex-direction: column;
+      min-height: 65px !important;
+      position: relative !important;
+    }
+
+    /* Reserve equal space under every card in a row
+      if any card in that row has a profit/loss value */
+    .abj-custom .ab2cards > div:has(.casino-nation-book) {
+      margin-bottom: 0 !important;
+    }
+
+    /* Make each card wrapper reserve space for its amount */
+    .abj-custom .ab2cards > div:has(.casino-nation-book) {
+      min-height: 82px !important;
+    }
+
+    /* Keep the card and amount together */
+    .abj-custom .ab2cards .casino-nation-book {
+      width: 100% !important;
+      min-height: 14px !important;
+      margin-top: 3px !important;
+      line-height: 14px !important;
+      text-align: center !important;
+    }
+
+    .abj-custom .ab2cards .market-book {
+      display: inline-block !important;
+      white-space: nowrap !important;
+      font-size: 11px !important;
+      line-height: 14px !important;
+    }
+  }
+
+
+/* @media (max-width: 768px) { */
+  /* Keep A/B row at a fixed height */
+  .abj-custom .playera-bets {
+    height: 82px !important;
+    min-height: 82px !important;
+    max-height: 82px !important;
+
+    align-items: flex-start !important;
+    overflow: visible !important;
+  }
+
+  /* Reserve equal space for P/L below every box */
+  .abj-custom .playera-bets > .player-sa,
+  .abj-custom .playera-bets > .player-bet {
+    height: 72px !important;
+    min-height: 72px !important;
+    max-height: 72px !important;
+
+    display: flex !important;
+    flex-direction: column !important;
+    align-items: stretch !important;
+    justify-content: flex-start !important;
+
+    flex-shrink: 0 !important;
+    margin: 0 !important;
+    padding: 0 !important;
+  }
+
+  /* Keep all betting boxes at the same vertical position */
+  .abj-custom .player-sa-box,
+  .abj-custom .player-bet-box {
+    height: 46px !important;
+    min-height: 46px !important;
+    max-height: 46px !important;
+    flex: 0 0 46px !important;
+
+    margin: 0 !important;
+  }
+
+  /* P/L must not increase the row height */
+  .abj-custom .playera-bets .casino-nation-book {
+    height: 14px !important;
+    min-height: 14px !important;
+    max-height: 14px !important;
+    flex: 0 0 14px !important;
+
+    margin-top: 3px !important;
+    line-height: 14px !important;
+    overflow: visible !important;
+  }
+
+  .abj-custom .playera-bets .market-book {
+    line-height: 14px !important;
+    white-space: nowrap !important;
+  }
+
+  /* Keep A/B labels centered vertically with the boxes */
+  .abj-custom .playera-bets > .playera-title {
+    height: 46px !important;
+    min-height: 46px !important;
+    flex: 0 0 18px !important;
+  }
+/* } */

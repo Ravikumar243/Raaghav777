@@ -1,0 +1,145 @@
+.casino-header {
+    background: var(--app-table-bg);
+    color: var(--app-teenpatti-header-text);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 100%;
+    padding: 8px;
+}
+
+
+.casino-header .ms-auto {
+    margin-left: auto !important;
+}
+
+.casino-name {
+    color: #fff;
+    font-size: 22px;
+    font-weight: 700;
+    text-transform: uppercase;
+}
+
+.casino-name span {
+    margin-left: 4px;
+    font-size: 13px;
+    color: #fff;
+    text-decoration: underline;
+}
+
+.casino-rid {
+    font-size: 16px;
+    font-weight: 400;
+}
+
+.casino-rid small {
+    font-size: 18px !important;
+}
+
+.game-name-font{
+    font-size: 13px;
+    font-weight: 400;
+}
+
+
+@media (max-width: 768px) {
+
+    .casino-header {
+        display: flex;
+        flex-direction: column;
+
+        align-items: flex-start;
+        justify-content: center;
+
+        gap: 0;
+
+        width: 100%;
+        /* margin-top: 25px; */
+        padding: 4px 5px !important;
+
+        box-sizing: border-box;
+    }
+
+
+    /* ===============================
+       TITLE
+    =============================== */
+
+    .casino-header > div:first-child {
+        width: 100%;
+
+        min-width: 0;
+
+        display: flex;
+        align-items: center;
+
+        height: 18px;
+    }
+
+
+    .casino-name {
+        width: 100%;
+
+        min-width: 0;
+
+        display: block;
+
+        font-size: 13px !important;
+        font-weight: 400;
+
+        line-height: 16px;
+
+        white-space: nowrap;
+        overflow: hidden;
+        text-overflow: ellipsis;
+
+        text-transform: uppercase;
+    }
+
+
+    /* ===============================
+       DATE / ROUND ID
+    =============================== */
+
+    .casino-header .ms-auto {
+        width: auto;
+
+        margin-left: 0 !important;
+
+        display: flex;
+        align-items: center;
+
+        height: 17px;
+    }
+
+
+    .casino-rid {
+        margin-left: 0 !important;
+
+        font-size: 11px !important;
+
+        line-height: 15px;
+    }
+
+
+    .casino-rid small {
+        font-size: 11px !important;
+
+        line-height: 15px;
+
+        white-space: nowrap;
+    }
+
+
+    .game-name-font {
+        font-size: 11px;
+        font-weight: 400;
+    }
+
+
+    /* Search/right content if present */
+    .report-search-box {
+        width: 100%;
+        margin-left: 0;
+    }
+}

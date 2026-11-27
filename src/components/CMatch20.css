@@ -1,0 +1,151 @@
+.cricket20-container {
+  display: flex;
+  display: -webkit-flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+    background: var(--app-casino-mogambo-bg);
+  width: 100%;
+}
+.cricket20-left,
+.cricket20-right {
+  width: calc(50% - 4px);
+  padding: 5px;
+
+  /* box-shadow: 0 0 3px #aaa; */
+}
+.cricket20 .score-box {
+  position: relative;
+  height: 64px;
+  margin-top: 30px;
+  padding: 0;
+  background-image: url("/v91/static/front/img/score-bg.png");
+  background-size: 100% 100%;
+  background-repeat: no-repeat;
+  background-position: center;
+  margin-bottom: 45px;
+}
+.casino-odds-box-c-match.back {
+  background-color: #72bbef;
+}
+.casino-odds-box-c-match.cricketlay {
+  background-color: #f994ba;
+  border: none;
+}
+.cricket20 .team-score {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 20px;
+  color: #fff;
+  font-size: 14px;
+}
+.cricket20 .ball-icon {
+  position: absolute;
+  left: 50%;
+  top: -25px;
+  height: 50px;
+  transform: translateX(-50%);
+}
+.cricket20 .ball-icon img {
+  height: 50px;
+}
+.cricket20 .blbox {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  position: absolute;
+  left: 50%;
+  width: 215px;
+  height: 35px;
+  transform: translateX(-50%);
+  bottom: -15px;
+}
+.cricket20 .blbox .casino-odds-box-c-match {
+  width: 35%;
+  text-align: center;
+  color: #000;
+  height: 40px;
+  line-height: 40px;
+  border: 0;
+
+  border-radius: 0px !important;
+}
+.casino-odds-box-c-match {
+  display: flex;
+  flex-wrap: wrap;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 5px 0;
+  font-weight: bold;
+  border-left: 1px solid var(--table-border);
+  cursor: pointer;
+  min-height: 46px;
+}
+
+
+/* =========================================================
+   C-MATCH 20 - SUSPENDED BOX
+   Same pattern as Baccarat
+========================================================= */
+
+.cricket20 .casino-odds-box-c-match.c-match-locked {
+    position: relative !important;
+    overflow: hidden !important;
+    cursor: not-allowed !important;
+    opacity: 1 !important;
+}
+
+
+/* Overlay ONLY inside individual odds box */
+.cricket20 .casino-odds-box-c-match.c-match-locked::before {
+    content: "";
+
+    position: absolute;
+    inset: 0;
+
+    background-color: var(--app-lucky-suspended-box-bg);
+
+    z-index: 5;
+    border: none;
+    pointer-events: none;
+}
+
+
+/* White lock ONLY inside individual odds box */
+.cricket20 .casino-odds-box-c-match.c-match-locked .lock-img {
+    position: absolute !important;
+
+    top: 50% !important;
+    left: 50% !important;
+
+    transform: translate(-50%, -50%) !important;
+
+    width: 20px !important;
+    height: 20px !important;
+
+    z-index: 10 !important;
+
+    display: block !important;
+
+    pointer-events: none;
+
+    filter: var(--app-poison-lock-filter) !important;
+}
+
+@media (max-width:400px){
+  .cricket20 .team-score{
+    font-size: 12px;
+  }
+
+  .cricket20 .blbox .casino-odds-box-c-match {
+    width: 24%;
+  }
+  .cricket20 .ball-icon{
+    height: 40px;
+    top: -18px;
+  }
+  .cricket20 .ball-icon img{
+    height: 40px;
+  }
+}

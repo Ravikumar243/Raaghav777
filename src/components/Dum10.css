@@ -1,0 +1,464 @@
+/* =========================================================
+   DUM10 CUSTOM RESULT / BET LAYOUT
+   ========================================================= */
+
+.dum10-container {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 6px 10px 10px;
+  background-color: var(--app-casino-mogambo-bg);
+}
+
+
+/* =========================================================
+   TOP MATCH
+   TITLE | BACK | LAY
+   ========================================================= */
+
+.dum10-match-row {
+  width: 70%;
+  margin-left: auto;
+  margin-right: auto;
+
+  display: grid;
+
+  grid-template-columns:
+    minmax(260px, 1fr)
+    90px
+    90px;
+
+  align-items: stretch;
+
+  box-sizing: border-box;
+}
+
+
+/* TITLE */
+
+.dum10-match-title {
+  min-height: 52px;
+
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+  padding: 0 8px;
+
+  background: var(--app-teenpatti-input-bg);
+
+  color: var(--announcement-text);
+
+  font-size: 14px;
+  font-weight: 700;
+
+  box-sizing: border-box;
+}
+
+
+/* TOP ODDS */
+
+.dum10-match-odd {
+  min-height: 52px;
+
+  display: flex;
+
+  align-items: center;
+  justify-content: center;
+
+  position: relative;
+
+  font-size: 14px;
+  font-weight: 700;
+
+  cursor: pointer;
+
+  box-sizing: border-box;
+}
+
+
+/* BACK */
+
+.dum10-match-odd.dum10-back {
+  background: #72bbef40;
+  margin-right: 5px;
+  border: 2px solid #73c8ff;
+}
+
+
+/* LAY */
+
+.dum10-match-odd.dum10-lay {
+  background: #f994ba40;
+
+  border: 3px solid #ff9cc7;
+}
+
+
+/* =========================================================
+   SEPARATOR
+   ========================================================= */
+
+.dum10-separator {
+  width: 70%;
+
+  height: 1px;
+
+  background: #606060;
+
+  margin: 32px auto 32px;
+}
+
+
+/* =========================================================
+   BOTTOM FOUR BOXES
+   ========================================================= */
+
+.dum10-fancy-grid {
+  width: 100%;
+
+  display: grid;
+
+  grid-template-columns:
+    repeat(4, minmax(0, 1fr));
+
+  gap: 7px;
+
+  box-sizing: border-box;
+}
+
+
+/* =========================================================
+   INDIVIDUAL FANCY ITEM
+   ========================================================= */
+
+.dum10-fancy-item {
+  min-width: 0;
+
+  display: flex;
+
+  flex-direction: column;
+
+  align-items: stretch;
+
+  box-sizing: border-box;
+}
+
+
+/* =========================================================
+   ODDS ABOVE BOX
+   ========================================================= */
+
+.dum10-fancy-odds {
+  height: 28px;
+
+  display: flex;
+
+  align-items: center;
+  justify-content: center;
+
+  color: var(--app-game-bet-text);
+
+  font-size: 14px;
+  font-weight: 700;
+
+  box-sizing: border-box;
+}
+
+
+/* =========================================================
+   FANCY BOX
+   ========================================================= */
+
+.dum10-fancy-box {
+  width: 100%;
+  height: 52px;
+
+  display: flex;
+
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  position: relative;
+
+  background: #72bbef40;
+
+  border: 3px solid #73c8ff;
+
+  color: #eeeeee;
+
+  cursor: pointer;
+
+  box-sizing: border-box;
+
+  overflow: hidden;
+}
+
+
+/* =========================================================
+   EVEN / ODD TEXT
+   ========================================================= */
+
+.dum10-fancy-label {
+  font-size: 14px;
+
+  font-weight: 700;
+
+  color: var(--announcement-text);
+
+  text-align: center;
+}
+
+
+/* =========================================================
+   CARD SYMBOLS
+   ========================================================= */
+
+.dum10-card-symbol {
+  font-size: 34px;
+
+  font-weight: 400;
+
+  letter-spacing: 8px;
+
+  line-height: 1;
+
+  white-space: nowrap;
+}
+
+
+/* RED */
+
+.dum10-red-symbol {
+  color: #ff4545;
+
+  text-shadow:
+    0 0 2px rgba(255, 255, 255, 0.8);
+}
+
+
+/* BLACK */
+
+.dum10-black-symbol {
+  color: #111;
+
+  text-shadow:
+    0 0 2px rgba(255, 255, 255, 0.8);
+}
+
+
+/* =========================================================
+   LOCK
+   ========================================================= */
+
+.dum10-container .lock-img {
+  position: absolute !important;
+
+  top: 50% !important;
+  left: 50% !important;
+
+  transform: translate(-50%, -50%) !important;
+
+  width: 22px !important;
+  height: 22px !important;
+
+  z-index: 20 !important;
+
+  pointer-events: none;
+}
+
+
+/* =========================================================
+   HOVER
+   ========================================================= */
+
+.dum10-match-odd:hover,
+.dum10-fancy-box:hover {
+  filter: brightness(1.08);
+}
+
+
+.dum10-book {
+  z-index: 1000;
+}
+
+@media (max-width: 1000px) {
+
+  .dum10-match-row {
+    width: 85%;
+
+    grid-template-columns:
+      minmax(200px, 1fr)
+      110px
+      110px;
+  }
+
+  .dum10-match-title,
+  .dum10-match-odd {
+    min-height: 65px;
+  }
+
+  .dum10-fancy-box {
+    height: 65px;
+  }
+
+  .dum10-fancy-label {
+    font-size: 17px;
+  }
+
+  .dum10-card-symbol {
+    font-size: 28px;
+  }
+}
+
+
+/* =========================================================
+   MOBILE
+   ========================================================= */
+
+@media (max-width: 600px) {
+
+  .dum10-container {
+    padding: 5px;
+  }
+
+  .dum10-match-row {
+    width: 100%;
+
+    grid-template-columns:
+      minmax(0, 1fr)
+      85px
+      85px;
+  }
+
+  .dum10-match-title {
+    min-height: 55px;
+
+    font-size: 14px;
+
+    padding: 0 6px;
+  }
+
+  .dum10-match-odd {
+    min-height: 55px;
+
+    font-size: 16px;
+  }
+
+  .dum10-separator {
+    width: 100%;
+
+    margin: 20px auto;
+  }
+
+  .dum10-fancy-grid {
+    gap: 4px;
+  }
+
+  .dum10-fancy-odds {
+    height: 24px;
+
+    font-size: 14px;
+  }
+
+  .dum10-fancy-box {
+    height: 52px;
+
+    border-width: 2px;
+  }
+
+  .dum10-fancy-label {
+    font-size: 14px;
+  }
+
+  .dum10-card-symbol {
+    font-size: 22px;
+
+    letter-spacing: 4px;
+  }
+}
+
+
+.dum10-suspended {
+  position: relative !important;
+  overflow: hidden !important;
+  cursor: not-allowed !important;
+}
+
+.dum10-suspended::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: var(--app-lucky-suspended-box-bg);
+  z-index: 5;
+  pointer-events: none;
+}
+
+.dum10-suspended .lock-img {
+  position: absolute !important;
+  top: 50% !important;
+  left: 50% !important;
+  transform: translate(-50%, -50%) !important;
+
+  width: 22px !important;
+  height: 22px !important;
+
+  display: block !important;
+  z-index: 20 !important;
+
+  pointer-events: none;
+
+  filter: var(--app-poison-lock-filter) !important;
+}
+
+.dum10-symbol-image {
+  width: 34px;
+  height: 34px;
+  object-fit: contain;
+  display: inline-block;
+  vertical-align: middle;
+  margin: 0 4px;
+}
+
+.dum10-card-symbol {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  line-height: 1;
+}
+
+.dum10-red-symbol,
+.dum10-black-symbol {
+  color: inherit;
+  text-shadow: none;
+}
+
+@media (max-width: 600px) {
+  .dum10-symbol-image {
+    width: 24px;
+    height: 24px;
+  }
+
+  .dum10-card-symbol {
+    gap: 4px;
+  }
+}
+
+
+/* Move lock upward in suspended fancy boxes */
+.dum10-fancy-box.dum10-suspended .lock-img {
+  top: 35% !important;
+  transform: translate(-50%, -50%) !important;
+}
+
+/* Keep profit/loss visible above the suspended overlay */
+.dum10-fancy-box.dum10-suspended .dum10-book {
+  position: absolute;
+  bottom: 2px;
+  left: 0;
+  width: 100%;
+  z-index: 30;
+  line-height: 12px;
+  text-align: center;
+  pointer-events: none;
+}

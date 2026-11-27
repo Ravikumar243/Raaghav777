@@ -1,0 +1,219 @@
+.nav.com-tab {
+  display: flex;
+  overflow-x: auto;
+  white-space: nowrap;
+  scroll-behavior: smooth;
+}
+
+.nav.com-tab::-webkit-scrollbar {
+  display: none;
+}
+
+.nav.com-tab .nav-item {
+  width: auto;
+}
+
+.tab-content {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.nav-pills .nav-link {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 30px;
+  padding: 0 22px;
+  background-color: var(--app-tab-wrapper-bg);
+  color: var(--app-footer-text);
+  border-right: 1px solid var(--app-table-border);
+  border-radius: 0;
+  font-size: 13px;
+  font-weight: 500;
+  cursor: pointer;
+}
+
+.nav-pills .nav-link.active,
+.nav-pills .show>.nav-link {
+  background: #24367d;
+  color: #fff;
+}
+
+.nav-link.active.cricket {
+  background: #27357d;
+  color: #fff;
+}
+
+.nav-link.active.virtual-cricket {
+  background: #581AB4;
+  color: #fff;
+}
+
+.nav-link.active.football {
+  background: #11b67a;
+  color: #fff;
+}
+
+.nav-link.active.tennis {
+  background: #ff8b17;
+  color: #fff;
+}
+
+.nav-link.active.table-tennis {
+  background: #1d1d1d;
+  color: #fff;
+}
+
+.nav-link.active.horse-racing {
+  background: #7d5529;
+  color: #fff;
+}
+
+.nav-link.active.greyhound-racing {
+  background: #5f5f5f;
+  color: #fff;
+}
+
+.nav-link.active.politics {
+  background: #6d3fc7;
+  color: #fff;
+}
+
+.nav-pills .nav-link.active i {
+  color: #fff;
+}
+
+.tabs-wrapper {
+  display: flex;
+  align-items: center;
+  width: 100%;
+  background: var(--app-tab-wrapper-bg);
+}
+
+.tab-arrow {
+  width: 42px;
+  min-width: 42px;
+  height: 30px;
+  border: none;
+  background: var(--app-tab-wrapper-bg);
+  color: #888;
+  cursor: pointer;
+  justify-content: center;
+  align-items: center;
+  /* border-right: 1px solid var(--app-table-border); */
+}
+
+.tab-arrow.right {
+  /* border-left: 1px solid var(--app-table-border); */
+  border-right: none;
+}
+
+.tab-arrow:hover {
+  background: #3D3c3c;
+  color: #222;
+}
+
+.nav.com-tab {
+  flex: 1;
+  overflow-x: auto;
+  overflow-y: hidden;
+  scrollbar-width: none;
+  display: flex;
+  flex-wrap: nowrap;
+}
+
+.nav.com-tab::-webkit-scrollbar {
+  display: none;
+}
+
+.nav.com-tab .nav-item {
+  flex-shrink: 0;
+}
+
+
+/* DESKTOP DEFAULT */
+.tab-content {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.tab-icon {
+  display: flex;
+  align-items: center;
+  gap: 3px;
+}
+
+/* MOBILE VIEW */
+@media (max-width: 767px) {
+
+  .nav.com-tab {
+    display: flex;
+    flex-wrap: nowrap;
+    align-items: stretch;
+    width: 100%;
+  }
+
+  .nav.com-tab .nav-item {
+    flex: 0 0 auto;
+    width: auto;
+  }
+
+  .nav.com-tab .nav-link {
+    width: auto !important;
+    min-width: unset !important;
+    height: auto !important;
+
+    padding: 5px 8px !important;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+
+  .nav.com-tab .tab-content {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+
+    gap: 3px;
+    width: max-content;
+    height: auto;
+  }
+
+  .nav.com-tab .tab-icon {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    gap: 3px;
+    height: auto;
+  }
+
+  .nav.com-tab .tab-icon i {
+    font-size: 14px;
+    line-height: 1;
+  }
+
+  .nav.com-tab .tab-content > span {
+    font-size: 11px;
+    line-height: 13px;
+    text-align: center;
+    white-space: nowrap;
+  }
+}
+
+@media (max-width: 767px) {
+  .nav.com-tab .nav-link {
+    width: auto !important;
+    min-width: 60px !important;
+    height: auto !important;
+    padding: 5px 8px !important;
+  }
+
+  .nav.com-tab .tab-content {
+    width: max-content;
+  }
+}

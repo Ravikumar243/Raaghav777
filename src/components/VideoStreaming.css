@@ -1,0 +1,5050 @@
+@font-face {
+  font-family: "timer";
+  src: url("../assets/fonts/timer.woff") format("woff");
+  font-weight: normal;
+  font-style: normal;
+  font-display: swap;
+}
+
+@import url('https://fonts.googleapis.com/css2?family=Antonio:wght@400;500;600;700&display=swap');
+
+
+.video-stream-overlay {
+  position: absolute;
+  inset: 0;
+
+  width: 100%;
+  height: 100%;
+
+  z-index: 20;
+
+  pointer-events: none;
+}
+
+
+/* =========================================
+   OUTER AREA
+========================================= */
+
+.casino-left-result {
+  position: absolute;
+  bottom: 0;
+  left: 10px;
+
+  width: 287px;
+  height: 235px;
+
+  z-index: 100;
+  pointer-events: none;
+  overflow: visible;
+}
+
+.casino-left-result.casino-game-cricketv3 {
+
+  left: 135px !important;
+
+}
+
+.casino-left-result.casino-game-superover3 {
+
+  left: 135px !important;
+
+}
+
+.casino-left-result.casino-game-superover {
+
+  left: 135px !important;
+
+}
+
+
+.casino-left-result-slider {
+  position: absolute;
+
+  /* top: -8px; */
+  top: -24px;
+  left: -8px;
+
+  /* width: 287px; */
+  width: max-content;
+  height: 220px;
+
+  display: flex;
+  align-items: center;
+
+  pointer-events: none;
+
+  /* This moves card + button together */
+  transition: transform 2.5s cubic-bezier(.25, 1, .30, 1);
+}
+
+
+.casino-left-result-content {
+  position: relative;
+
+  width: max-content;
+  min-width: 0;
+
+  height: max-content;
+  min-height: 0;
+
+  flex: 0 0 auto;
+
+  background: rgba(9, 4, 16, 0.75);
+
+  overflow: visible;
+
+  pointer-events: auto;
+  gap: 6px;
+  z-index: 100;
+  padding: 6px;
+}
+
+
+.casino-left-result-content.single-card-result {
+  width: max-content;
+  min-width: 0;
+  padding: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.casino-card-toggle {
+  position: relative;
+  width: 10px;
+  min-width: 10px;
+
+  height: var(--content-height);
+  min-height: var(--content-height);
+
+  padding: 0;
+  margin: 0;
+
+  border-radius: 0 12px 12px 0;
+
+  border: none;
+  outline: none;
+
+  background: rgba(9, 4, 16, 0.8);
+  color: #ddd;
+
+  font-size: 28px;
+  font-weight: 700;
+
+  cursor: pointer;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  flex: 0 0 20px;
+
+  pointer-events: auto;
+
+  z-index: 9999;
+
+  position: relative;
+}
+
+.casino-card-toggle::before,
+.casino-card-toggle::after {
+  content: "";
+  position: absolute;
+  top: 50%;
+  width: 3px;
+  height: 30px;
+  background: #b3b3b3;
+  transform: translateY(-50%);
+}
+
+.casino-card-toggle::before {
+  left: 4px;
+}
+
+.casino-card-toggle::after {
+  right: 7px;
+}
+
+
+
+.casino-left-result-slider-open {
+  transform: translateX(0);
+}
+
+
+.casino-left-result-slider-close {
+  transform: translateX(calc(-1 * (var(--content-width) - 10px)));
+}
+
+
+@keyframes wipe-in-right {
+  from {
+    clip-path: inset(0 100% 0 0);
+  }
+
+  to {
+    clip-path: inset(0 0 0 0);
+  }
+}
+
+
+@keyframes wipe-out-left {
+  from {
+    clip-path: inset(0 0 0 0);
+  }
+
+  to {
+    clip-path: inset(0 100% 0 0);
+  }
+}
+
+
+
+.casino-left-result-slider-open .casino-left-result-content {
+  animation: wipe-in-right 2.5s cubic-bezier(.25, 1, .30, 1) both;
+}
+
+
+
+.casino-left-result-slider-close .casino-left-result-content {
+  animation: wipe-out-left 2.5s cubic-bezier(.25, 1, .30, 1) both;
+}
+
+
+
+.ball-container {
+  position: absolute;
+  left: 0;
+  right: 0;
+  top: 50%;
+  transform: translateY(-50%);
+  margin: auto;
+  z-index: 999;
+}
+
+.ball-container img {
+  margin: auto;
+  display: block;
+  transform: rotate(45deg);
+}
+
+.ball-container h1 {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  left: 0;
+  right: 0;
+  text-align: center;
+  font-weight: 700;
+  color: #fff;
+  text-transform: capitalize;
+}
+
+.goal-container {
+  position: absolute;
+  left: 0;
+  right: 0;
+  top: 50%;
+  transform: translateY(-50%);
+  margin: auto;
+  z-index: 999;
+}
+
+.goal-container img {
+  margin: auto;
+  display: block;
+}
+
+.goal-container h1 {
+  position: absolute;
+  bottom: 5px;
+  right: 0;
+  left: 25px;
+  margin: auto;
+  text-align: center;
+  z-index: 999;
+  max-width: 110px;
+  font-size: 16px;
+  font-weight: 900;
+}
+
+.roulette-container {
+  position: absolute;
+  left: 0;
+  right: 0;
+  top: 50%;
+  transform: translateY(-50%);
+  margin: auto;
+  z-index: 999;
+}
+
+.roulette-container img {
+  margin: auto;
+  display: block;
+}
+
+
+.teenpatti-player-row {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  width: 100%;
+  margin-top: 4px;
+}
+
+
+
+.teenpatti-card {
+  width: 42px !important;
+  height: 58px !important;
+  object-fit: cover;
+  display: block;
+  flex: 0 0 42px;
+  box-sizing: border-box;
+  /* background-color: #eeeeee;
+  mix-blend-mode: multiply; */
+}
+
+
+
+.teenpatti-player-1 {
+  justify-content: flex-start;
+}
+
+
+
+.teenpatti-player-2 {
+  justify-content: flex-start;
+}
+
+
+.video-streaming-wrapper {
+  position: relative;
+}
+
+.video-header-overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  z-index: 999;
+  background: rgba(20, 20, 20, 0.75);
+  padding: 4px 10px 6px;
+  min-width: 200px;
+  color: #fff;
+}
+
+/* =========================================================
+   RACE 20 HEADER
+   ========================================================= */
+
+.race20-header {
+  width: 200px !important;
+  min-width: 200px !important;
+
+  box-sizing: border-box !important;
+
+  padding: 5px 8px 8px !important;
+}
+
+
+/* =========================================================
+   RACE 20 HEADER TOTAL WRAPPER
+   ========================================================= */
+
+.race20-header-total-point {
+  width: 100% !important;
+
+  display: flex !important;
+
+  flex-direction: row !important;
+
+  align-items: stretch !important;
+  justify-content: space-between !important;
+
+  gap: 5px !important;
+
+  margin-top: 8px !important;
+
+  box-sizing: border-box !important;
+}
+
+
+/* =========================================================
+   RACE 20 TOTAL BOX
+   ========================================================= */
+
+.race20-header-total-box {
+  width: calc(50% - 3px) !important;
+
+  height: 45px !important;
+
+  min-width: 0 !important;
+
+  border: 1px solid #ffffff !important;
+
+  background: rgba(70, 65, 75, 0.65) !important;
+
+  box-sizing: border-box !important;
+
+  display: flex !important;
+
+  flex-direction: column !important;
+
+  align-items: center !important;
+
+  justify-content: center !important;
+
+  padding: 2px !important;
+}
+
+
+/* =========================================================
+   TOTAL TITLE
+   ========================================================= */
+
+.race20-header-total-title {
+  width: 100% !important;
+
+  color: #ffffff !important;
+
+  font-size: 13px !important;
+
+  font-weight: 500 !important;
+
+  line-height: 21px !important;
+
+  text-align: center !important;
+
+  white-space: nowrap !important;
+}
+
+
+/* =========================================================
+   TOTAL VALUE
+   ========================================================= */
+
+.race20-header-total-value {
+  width: 100% !important;
+
+  color: #ffffff !important;
+
+  font-size: 14px !important;
+
+  font-weight: 400 !important;
+
+  line-height: 21px !important;
+
+  text-align: center !important;
+}
+
+
+/* =========================================================
+   MOBILE
+   ========================================================= */
+
+@media (max-width: 480px) {
+
+  .casino-left-result.casino-game-queen {
+    top: 70px !important;
+  }
+
+  .casino-left-result.casino-game-poker6 {
+    top: 10px !important;
+  }
+
+  .casino-left-result.casino-game-3cardj {
+    top: 10px !important;
+  }
+
+  .casino-left-result.casino-game-war {
+    top: 10px !important;
+  }
+
+  .casino-left-result.casino-game-worli {
+    top: 10px !important;
+  }
+
+  .casino-left-result.casino-game-lucky7 {
+    top: 20px !important;
+  }
+
+  .casino-left-result.casino-game-poker {
+    top: 20px !important;
+  }
+
+  .casino-left-result.casino-game-ab20 {
+    top: 10px !important;
+  }
+
+  .casino-left-result.casino-game-race17 {
+    top: 38px !important;
+  }
+
+  .casino-left-result.casino-game-race2 {
+    top: 35px !important;
+  }
+
+  .casino-left-result.casino-game-mogambo {
+    top: 18px !important;
+  }
+
+  .casino-game-mogambo .casino-left-result-content {
+    width: 110px;
+  }
+
+  .casino-game-mogambo .casino-left-result-content .mogambo .mt-1 .m-0 {
+    white-space: nowrap !important;
+    font-size: 14px;
+    font-weight: 700;
+  }
+
+  .casino-game-mogambo .casino-left-result-content .mogambo .m-0 {
+    font-size: 14px;
+    font-weight: 700;
+  }
+
+  .race20-header {
+    width: 200px !important;
+    min-width: 200px !important;
+
+    padding: 4px 7px 7px !important;
+  }
+
+  .race20-header-total-point {
+    gap: 5px !important;
+
+    margin-top: 7px !important;
+  }
+
+  .race20-header-total-box {
+    height: 40px !important;
+
+    width: calc(50% - 2.5px) !important;
+  }
+
+  .race20-header-total-title {
+    font-size: 13px !important;
+    line-height: 19px !important;
+  }
+
+  .race20-header-total-value {
+    font-size: 14px !important;
+    line-height: 20px !important;
+  }
+}
+
+
+@media (max-width: 480px) {
+
+  .casino-left-result.casino-game-mogambo {
+    top: 18px !important;
+  }
+
+  .casino-game-mogambo .casino-left-result-content {
+    width: 73px !important;
+    min-width: 73px !important;
+    max-width: 73px !important;
+    overflow: visible !important;
+  }
+
+  /* DAGA / TEJA cards - keep one row */
+  .casino-game-mogambo .casino-left-result-content .mogambo .flip-card-container {
+    display: flex !important;
+    flex-direction: row !important;
+    flex-wrap: nowrap !important;
+
+    align-items: center !important;
+    justify-content: flex-start !important;
+
+    width: 100% !important;
+
+    gap: 2px !important;
+    overflow: visible !important;
+  }
+
+  .casino-game-mogambo .casino-left-result-content .mogambo .flip-card-container>* {
+    flex: 0 0 auto !important;
+    flex-shrink: 0 !important;
+  }
+
+  /* DAGA / TEJA title */
+  .casino-game-mogambo .casino-left-result-content .mogambo .mt-1 .m-0 {
+    white-space: nowrap !important;
+    font-size: 14px !important;
+  }
+
+  .casino-game-mogambo .casino-left-result-content .mogambo>div:nth-child(2) {
+    display: flex !important;
+    flex-direction: column !important;
+    align-items: center !important;
+    justify-content: flex-start !important;
+
+    width: 100% !important;
+  }
+
+  /* MOGAMBO title */
+  .casino-game-mogambo .casino-left-result-content .mogambo>div:nth-child(2) .m-0 {
+    width: 100% !important;
+
+    margin: 0 !important;
+
+    text-align: center !important;
+    white-space: nowrap !important;
+  }
+
+  /* Bottom Mogambo card */
+  .casino-game-mogambo .casino-left-result-content .mogambo>div:nth-child(2) .flip-card-container {
+    display: flex !important;
+
+    flex-direction: row !important;
+    flex-wrap: nowrap !important;
+
+    align-items: center !important;
+    justify-content: center !important;
+
+    width: 100% !important;
+
+    margin-top: 2px !important;
+  }
+
+  .casino-game-mogambo .casino-left-result-content .mogambo .mt-1 .flip-card-container {
+    position: relative !important;
+  }
+
+  .casino-game-mogambo .casino-left-result-content .mogambo .mt-1 .flip-card-container::after {
+    content: "" !important;
+
+    position: absolute !important;
+
+    top: 0 !important;
+    bottom: 0 !important;
+
+    left: 50% !important;
+
+    width: 1px !important;
+
+    background: rgb(255, 255, 255) !important;
+
+    transform: translateX(-50%) !important;
+
+    pointer-events: none !important;
+  }
+
+  .mt-5 {
+    margin-top: 140px !important;
+
+  }
+}
+
+
+
+.video-header-title {
+  color: #fdcf13;
+  font-size: 13px;
+  font-weight: 700;
+  line-height: 18px;
+  text-transform: uppercase;
+
+  text-align: center;
+  white-space: nowrap;
+}
+
+
+.video-header-round {
+  color: #d0d0d0;
+  font-size: 13px;
+  font-weight: 600;
+  line-height: 17px;
+
+  text-align: center;
+  white-space: nowrap;
+}
+
+
+
+.video-countdown-wrapper {
+  position: absolute;
+
+  right: 8px;
+  bottom: 8px;
+
+  width: 70px;
+  height: 70px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  z-index: 9999;
+
+  pointer-events: none;
+}
+
+.roulette-countdown-wrapper {
+  position: absolute;
+  top: 50px !important;
+}
+
+.video-countdown {
+  position: relative;
+
+  width: 70px;
+  height: 70px;
+
+  border-radius: 50%;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  box-sizing: border-box;
+
+  /*
+    IMPORTANT:
+    No background here.
+    Center will remain transparent.
+  */
+
+  background: transparent;
+
+  z-index: 1;
+}
+
+
+
+.video-countdown::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border-radius: 50%;
+
+  /* Always visible grey ring */
+  background: #777;
+
+  -webkit-mask: radial-gradient(farthest-side,
+      transparent calc(100% - 5px),
+      #000 calc(100% - 5px));
+
+  mask: radial-gradient(farthest-side,
+      transparent calc(100% - 5px),
+      #000 calc(100% - 5px));
+
+  z-index: 1;
+}
+
+
+/* ================================
+   COLORED COUNTDOWN PROGRESS
+================================ */
+
+.video-countdown::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border-radius: 50%;
+
+  /* Colored portion */
+  background: conic-gradient(var(--timer-color) var(--timer-progress),
+      transparent var(--timer-progress));
+
+  -webkit-mask: radial-gradient(farthest-side,
+      transparent calc(100% - 5px),
+      #000 calc(100% - 5px));
+
+  mask: radial-gradient(farthest-side,
+      transparent calc(100% - 5px),
+      #000 calc(100% - 5px));
+
+  transition:
+    background 0.8s linear,
+    opacity 0.3s ease;
+
+  z-index: 2;
+}
+
+
+/* .video-countdown-number {
+  position: relative;
+
+  z-index: 2;
+
+  color: var(--timer-color);
+  font-family: "timer";
+  font-size: 32px;
+
+  font-weight: 700;
+
+  line-height: 1;
+
+  text-align: center;
+
+  transition:
+    color 0.3s ease,
+    transform 0.2s ease;
+
+  text-shadow: 0 0 4px rgba(0, 0, 0, 0.25);
+} */
+
+.video-countdown-number {
+  position: relative;
+  z-index: 3;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  color: var(--timer-color);
+  font-family: "timer";
+  font-size: 34px;
+  line-height: 1;
+  font-weight: normal;
+
+  text-shadow: 0 0 4px rgba(0, 0, 0, 0.25);
+}
+
+/* ONE DIGIT BOX */
+.flip-digit {
+  width: 18px;
+  height: 34px;
+  overflow: hidden;
+  position: relative;
+}
+
+/* STACK OF TWO NUMBERS */
+.flip-track {
+  position: absolute;
+  inset: 0;
+
+  display: flex;
+  flex-direction: column;
+
+  transform: translateY(0);
+}
+
+.flip-track.animate {
+  animation: digitSlide 280ms ease-in-out forwards;
+}
+
+.flip-number {
+  width: 100%;
+  height: 34px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  color: var(--timer-color);
+  font-family: "timer";
+  font-size: 34px;
+  line-height: 34px;
+  font-weight: normal;
+}
+
+@keyframes digitSlide {
+  from {
+    transform: translateY(-34px);
+  }
+
+  to {
+    transform: translateY(0);
+  }
+}
+
+.poison-result {
+  width: max-content;
+  min-width: 0;
+
+  min-height: 155px;
+  display: flex;
+  flex-direction: column;
+
+  align-items: flex-start;
+  justify-content: flex-start;
+
+  box-sizing: border-box;
+
+  padding-left: 6px;
+
+  overflow: visible;
+}
+
+
+.poison-result-title {
+  width: 100%;
+
+  color: #fdcf13;
+  font-family: "Antonio", sans-serif !important;
+  font-size: 20px;
+  font-weight: 700;
+
+  text-align: left;
+
+  line-height: 16px;
+
+  margin-bottom: 4px;
+}
+
+
+.poison-main-card {
+  width: 30px;
+  height: 42px;
+
+  min-width: 30px;
+  min-height: 42px;
+
+  flex: 0 0 36px;
+
+  overflow: hidden;
+
+  box-sizing: border-box;
+
+  margin: 0 0 10px 0;
+}
+
+
+/* FIRST CARD IMAGE */
+
+.poison-main-card img {
+  width: 100%;
+  height: 100%;
+
+  display: block;
+
+  object-fit: cover;
+}
+
+
+/* =========================================
+   REMAINING POISON CARDS
+========================================= */
+
+.poison-result-cards {
+  width: 114px;
+
+  display: grid;
+
+  grid-template-columns: repeat(3, 36px);
+
+  gap: 3px;
+
+  justify-content: start;
+  align-items: start;
+
+  overflow: visible;
+
+  box-sizing: border-box;
+}
+
+
+/* =========================================
+   SINGLE POISON CARD
+========================================= */
+
+.poison-result-card {
+  width: 30px;
+  height: 42px;
+
+  min-width: 30px;
+  min-height: 42px;
+
+  overflow: hidden;
+
+  box-sizing: border-box;
+}
+
+
+/* CARD IMAGE */
+
+.poison-result-card img {
+  width: 100%;
+  height: 100%;
+
+  display: block;
+
+  object-fit: cover;
+}
+
+
+.joker120-player-row {
+  margin-top: 5px;
+}
+
+.joker120-player-row .joker120-card {
+  width: 30px;
+  height: 42px !important;
+  display: inline-block;
+  vertical-align: top;
+  margin-right: 4px;
+}
+
+.joker120-selected-joker {
+  position: absolute;
+  top: 43px;
+  left: 2px;
+}
+
+.joker120-selected-joker-title {
+  color: #d4b900;
+  font-weight: 800;
+  font-size: 18px;
+}
+
+/* =========================================================
+   TEEN9 RESULT
+   Only applies to Teen9
+========================================================= */
+
+.teen9-result {
+  width: max-content;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  box-sizing: border-box;
+  /* padding: 0 4px; */
+}
+
+
+/* =========================================================
+   PLAYER ROW
+========================================================= */
+
+.teen9-result-player {
+  width: max-content;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  box-sizing: border-box;
+}
+
+
+/* =========================================================
+   PLAYER TITLE
+========================================================= */
+
+.teen9-result-title {
+  width: 100%;
+  color: #ffffff;
+  font-size: 12px;
+  font-weight: 400;
+  text-align: center;
+  text-transform: uppercase;
+}
+
+
+/* =========================================================
+   CARDS ROW
+========================================================= */
+
+.teen9-result-cards {
+  display: flex;
+  align-items: flex-start;
+  justify-content: flex-start;
+  gap: 4px;
+  width: max-content;
+}
+
+
+/* =========================================================
+   TEEN9 CARD
+========================================================= */
+
+.teen9-result-card {
+  width: 40px !important;
+  height: 55px !important;
+
+  object-fit: contain !important;
+  object-position: center;
+
+  display: block;
+  flex: 0 0 40px;
+
+  box-sizing: border-box;
+}
+
+
+@media (max-width: 767px) {
+
+  .poison-result {
+    width: 76px !important;
+  }
+
+  .casino-card-toggle::before,
+  .casino-card-toggle::after {
+    height: 22px;
+  }
+
+  .race20-header-total-point {
+    display: none !important;
+  }
+
+  .teen9-result-card {
+    width: 25px !important;
+    height: 35px !important;
+
+    object-fit: contain !important;
+    object-position: center !important;
+
+    flex: 0 0 25px !important;
+
+    display: block !important;
+
+    box-sizing: border-box !important;
+  }
+
+  .teen9-result-cards {
+    gap: 3px !important;
+  }
+
+  .casino-game-poker .casino-left-result-content .player-text {
+    margin-left: 6px;
+  }
+}
+
+
+
+
+
+.card32-full-result {
+  position: relative !important;
+
+  width: max-content !important;
+  min-width: 100px !important;
+
+  height: 210px !important;
+  min-height: 0 !important;
+
+  background: #090410 !important;
+
+  padding: 4px 8px 8px !important;
+
+  box-sizing: border-box !important;
+
+  overflow: visible !important;
+
+  z-index: 99999 !important;
+}
+
+
+.card32-full-result .casino-video-cards {
+  width: max-content !important;
+  min-width: 210px !important;
+
+  display: flex !important;
+  flex-direction: column !important;
+
+  align-items: flex-start !important;
+  justify-content: flex-start !important;
+
+  gap: 2px !important;
+
+  margin: 0 !important;
+  padding: 0 !important;
+
+  height: auto !important;
+
+  overflow: visible !important;
+}
+
+
+/* =========================================================
+   PLAYER ROW
+   ========================================================= */
+
+.card32-full-result .casino-video-cards>div {
+  position: relative !important;
+
+  width: max-content !important;
+  min-width: 210px !important;
+
+  height: auto !important;
+  min-height: 0 !important;
+
+  display: flex !important;
+  flex-direction: column !important;
+
+  align-items: flex-start !important;
+  justify-content: flex-start !important;
+
+  margin: 0 !important;
+  padding: 0 !important;
+
+  overflow: visible !important;
+
+  flex: 0 0 auto !important;
+}
+
+
+/* =========================================================
+   PLAYER TITLE
+   ========================================================= */
+
+.card32-full-result .casino-video-cards h5 {
+  position: relative !important;
+
+  width: max-content !important;
+
+  height: 17px !important;
+  min-height: 17px !important;
+
+  margin: 0 0 1px 0 !important;
+  padding: 0 !important;
+
+  color: #ffffff !important;
+
+  font-size: 14px !important;
+  font-weight: 700 !important;
+
+  line-height: 17px !important;
+
+  white-space: nowrap !important;
+
+  overflow: visible !important;
+}
+
+
+
+.card32-full-result .casino-video-cards h5 .text-warning {
+  color: #ffc107 !important;
+}
+
+
+
+.card32-full-result .casino-video-cards h5.text-success {
+  color: #00ff22 !important;
+}
+
+
+.card32-full-result .flip-card-container {
+  position: relative !important;
+
+  width: max-content !important;
+
+  height: 35px !important;
+  min-height: 35px !important;
+
+  display: flex !important;
+
+  flex-direction: row !important;
+
+  align-items: flex-start !important;
+  justify-content: flex-start !important;
+
+  gap: 2px !important;
+
+  margin: 0 !important;
+  padding: 0 !important;
+
+  overflow: visible !important;
+
+  flex: 0 0 35px !important;
+}
+
+
+
+.card32-full-result .flip-card {
+  position: relative !important;
+
+  width: 25px !important;
+  height: 35px !important;
+
+  min-width: 25px !important;
+  min-height: 35px !important;
+
+  max-width: 25px !important;
+  max-height: 35px !important;
+
+  display: block !important;
+
+  flex: 0 0 25px !important;
+
+  margin: 0 !important;
+  padding: 0 !important;
+
+  overflow: visible !important;
+
+  box-sizing: border-box !important;
+}
+
+
+/* =========================================================
+   CARD INNER
+   ========================================================= */
+
+.card32-full-result .flip-card-inner {
+  position: relative !important;
+
+  width: 25px !important;
+  height: 35px !important;
+
+  min-width: 25px !important;
+  min-height: 35px !important;
+
+  display: block !important;
+
+  transform: none !important;
+
+  overflow: visible !important;
+}
+
+
+/* =========================================================
+   CARD FRONT
+   ========================================================= */
+
+.card32-full-result .flip-card-front {
+  position: relative !important;
+
+  top: auto !important;
+  left: auto !important;
+
+  width: 25px !important;
+  height: 35px !important;
+
+  min-width: 25px !important;
+  min-height: 35px !important;
+
+  display: block !important;
+
+  overflow: visible !important;
+
+  transform: none !important;
+}
+
+
+.card32-full-result .flip-card-front img {
+  position: relative !important;
+
+  top: auto !important;
+  left: auto !important;
+
+  width: 25px !important;
+  height: 35px !important;
+
+  min-width: 25px !important;
+  min-height: 35px !important;
+
+  max-width: 25px !important;
+  max-height: 35px !important;
+
+  display: block !important;
+
+  object-fit: cover !important;
+
+  margin: 0 !important;
+  padding: 0 !important;
+
+  visibility: visible !important;
+  opacity: 1 !important;
+
+  transform: none !important;
+}
+
+
+
+
+.casino-left-result:has(.card32-full-result) {
+  height: 235px !important;
+  overflow: visible !important;
+}
+
+
+.casino-left-result-slider:has(.card32-full-result) {
+  height: 220px !important;
+
+  top: -8px !important;
+  left: -8px !important;
+
+  overflow: visible !important;
+
+  /*
+     IMPORTANT:
+     content starts from TOP.
+     Extra height remains at BOTTOM.
+  */
+  align-items: flex-start !important;
+}
+
+
+.casino-left-result-content:has(.card32-full-result) {
+  width: max-content !important;
+  max-width: none !important;
+
+  height: auto !important;
+  min-height: 0 !important;
+  max-height: none !important;
+
+  overflow: visible !important;
+  z-index: 1001;
+  flex: 0 0 auto !important;
+}
+
+
+
+@media (max-width: 480px) {
+
+  .casino-left-result.casino-game-joker1 {
+    top: 75px !important;
+  }
+
+  .casino-left-result.casino-game-joker120 {
+    top: 75px !important;
+  }
+
+  .card32-full-result {
+    min-width: 205px !important;
+
+    height: 185px !important;
+
+    padding: 3px 7px 7px !important;
+  }
+
+  .card32-full-result .casino-video-cards {
+    min-width: 205px !important;
+
+    gap: 2px !important;
+  }
+
+  .card32-full-result .casino-video-cards>div {
+    min-width: 205px !important;
+  }
+
+  .card32-full-result .casino-video-cards h5 {
+    font-size: 13px !important;
+
+    height: 17px !important;
+    min-height: 17px !important;
+
+    line-height: 17px !important;
+
+    margin-bottom: 1px !important;
+  }
+
+  .card32-full-result .flip-card-container {
+    height: 35px !important;
+    min-height: 35px !important;
+  }
+
+  .card32-full-result .flip-card {
+    width: 25px !important;
+    height: 35px !important;
+
+    min-width: 25px !important;
+    min-height: 35px !important;
+
+    max-width: 25px !important;
+    max-height: 35px !important;
+  }
+
+  .card32-full-result .flip-card-inner {
+    width: 25px !important;
+    height: 35px !important;
+  }
+
+  .card32-full-result .flip-card-front {
+    width: 25px !important;
+    height: 35px !important;
+  }
+
+  .card32-full-result .flip-card-front img {
+    width: 25px !important;
+    height: 35px !important;
+
+    min-width: 25px !important;
+    min-height: 35px !important;
+
+    max-width: 25px !important;
+    max-height: 35px !important;
+  }
+}
+
+/* =========================================================
+   KEEP SHARED SLIDER POSITION
+   DO NOT CHANGE OTHER GAMES
+   ========================================================= */
+
+.casino-left-result:has(.card32-full-result) {
+  height: 235px !important;
+  overflow: visible !important;
+}
+
+
+.casino-left-result-slider:has(.card32-full-result) {
+  height: 220px !important;
+
+  top: -8px !important;
+  left: -8px !important;
+
+  overflow: visible !important;
+
+  align-items: center !important;
+}
+
+
+/* =========================================================
+   CARD32 CONTENT CAN GROW
+   ========================================================= */
+
+.casino-left-result-content:has(.card32-full-result) {
+  width: max-content !important;
+  max-width: none !important;
+
+  height: auto !important;
+  min-height: 0 !important;
+  max-height: none !important;
+
+  overflow: visible !important;
+
+  flex: 0 0 auto !important;
+}
+
+
+/* =========================================================
+   MOBILE
+   ========================================================= */
+
+@media (max-width: 480px) {
+
+  .card32-full-result {
+    min-width: 205px !important;
+
+    padding: 3px 7px 7px !important;
+  }
+
+  .card32-full-result .casino-video-cards {
+    min-width: 205px !important;
+
+    gap: 5px !important;
+  }
+
+  .card32-full-result .casino-video-cards>div {
+    min-width: 205px !important;
+  }
+
+  .card32-full-result .casino-video-cards h5 {
+    font-size: 13px !important;
+    line-height: 17px !important;
+    height: 17px !important;
+    min-height: 17px !important;
+  }
+
+  .card32-full-result .flip-card-container {
+    height: 58px !important;
+    min-height: 58px !important;
+  }
+
+  .card32-full-result .flip-card {
+    width: 42px !important;
+    height: 58px !important;
+
+    min-width: 42px !important;
+    min-height: 58px !important;
+  }
+
+  .card32-full-result .flip-card-inner {
+    width: 42px !important;
+    height: 58px !important;
+  }
+
+  .card32-full-result .flip-card-front {
+    width: 42px !important;
+    height: 58px !important;
+  }
+
+  .card32-full-result .flip-card-front img {
+    width: 42px !important;
+    height: 58px !important;
+  }
+}
+
+
+/* =========================================
+   CMETER1 CARD SIZE
+========================================= */
+
+.casino-game-cmeter1 .flip-card-container {
+  height: 60px !important;
+  min-height: 60px !important;
+  flex: 0 0 60px !important;
+}
+
+.casino-game-cmeter1 .flip-card {
+  width: 42px !important;
+  height: 60px !important;
+
+  min-width: 42px !important;
+  min-height: 60px !important;
+
+  max-width: 42px !important;
+  max-height: 60px !important;
+}
+
+.casino-game-cmeter1 .flip-card-inner {
+  width: 42px !important;
+  height: 60px !important;
+
+  min-width: 42px !important;
+  min-height: 60px !important;
+}
+
+.casino-game-cmeter1 .flip-card-front {
+  width: 42px !important;
+  height: 60px !important;
+
+  min-width: 42px !important;
+  min-height: 60px !important;
+}
+
+.casino-game-cmeter1 .flip-card-front img {
+  width: 42px !important;
+  height: 60px !important;
+
+  min-width: 42px !important;
+  min-height: 60px !important;
+
+  max-width: 42px !important;
+  max-height: 60px !important;
+
+  object-fit: cover !important;
+}
+
+.casino-game-lucky7eu2 .flip-card-container {
+  height: 60px !important;
+  min-height: 60px !important;
+  flex: 0 0 60px !important;
+}
+
+.casino-game-lucky7eu2 .flip-card {
+  width: 42px !important;
+  height: 60px !important;
+
+  min-width: 42px !important;
+  min-height: 60px !important;
+
+  max-width: 42px !important;
+  max-height: 60px !important;
+}
+
+.casino-game-lucky7eu2 .flip-card-inner {
+  width: 42px !important;
+  height: 60px !important;
+
+  min-width: 42px !important;
+  min-height: 60px !important;
+}
+
+.casino-game-lucky7eu2 .flip-card-front {
+  width: 42px !important;
+  height: 60px !important;
+
+  min-width: 42px !important;
+  min-height: 60px !important;
+}
+
+.casino-game-lucky7eu2 .flip-card-front img {
+  width: 42px !important;
+  height: 60px !important;
+
+  min-width: 42px !important;
+  min-height: 60px !important;
+
+  max-width: 42px !important;
+  max-height: 60px !important;
+
+  object-fit: cover !important;
+}
+
+.casino-game-btable2 .flip-card {
+  width: 42px !important;
+  height: 60px !important;
+
+  min-width: 42px !important;
+  min-height: 60px !important;
+
+  max-width: 42px !important;
+  max-height: 60px !important;
+}
+
+.casino-game-dt20 .flip-card {
+  width: 42px !important;
+  height: 60px !important;
+
+  min-width: 42px !important;
+  min-height: 60px !important;
+
+  max-width: 42px !important;
+  max-height: 60px !important;
+}
+
+.casino-game-dt20 .flip-card-front img {
+  width: 42px !important;
+  height: 60px !important;
+
+  min-width: 42px !important;
+  min-height: 60px !important;
+}
+
+.casino-game-dt6 .flip-card {
+  width: 42px !important;
+  height: 60px !important;
+
+  min-width: 42px !important;
+  min-height: 60px !important;
+
+  max-width: 42px !important;
+  max-height: 60px !important;
+}
+
+.casino-game-dt6 .flip-card-front img {
+  width: 42px !important;
+  height: 60px !important;
+
+  min-width: 42px !important;
+  min-height: 60px !important;
+}
+
+.casino-game-dtl20 .flip-card {
+  width: 42px !important;
+  height: 60px !important;
+
+  min-width: 42px !important;
+  min-height: 60px !important;
+
+  max-width: 42px !important;
+  max-height: 60px !important;
+}
+
+.casino-game-dtl20 .flip-card-front img {
+  width: 42px !important;
+  height: 60px !important;
+
+  min-width: 42px !important;
+  min-height: 60px !important;
+}
+
+.casino-game-dt202 .flip-card {
+  width: 42px !important;
+  height: 60px !important;
+
+  min-width: 42px !important;
+  min-height: 60px !important;
+
+  max-width: 42px !important;
+  max-height: 60px !important;
+}
+
+.casino-game-dt202 .flip-card-front img {
+  width: 42px !important;
+  height: 60px !important;
+
+  min-width: 42px !important;
+  min-height: 60px !important;
+}
+
+.casino-game-lucky7 .flip-card {
+  width: 42px !important;
+  height: 60px !important;
+
+  min-width: 42px !important;
+  min-height: 60px !important;
+
+  max-width: 42px !important;
+  max-height: 60px !important;
+}
+
+.casino-game-lucky7 .flip-card-front img {
+  width: 42px !important;
+  height: 60px !important;
+
+  min-width: 42px !important;
+  min-height: 60px !important;
+}
+
+.casino-game-lucky7eu .flip-card {
+  width: 42px !important;
+  height: 60px !important;
+
+  min-width: 42px !important;
+  min-height: 60px !important;
+
+  max-width: 42px !important;
+  max-height: 60px !important;
+}
+
+.casino-game-lucky7eu .flip-card-front img {
+  width: 42px !important;
+  height: 60px !important;
+
+  min-width: 42px !important;
+  min-height: 60px !important;
+}
+
+.casino-game-worli .flip-card {
+  width: 42px !important;
+  height: 60px !important;
+
+  min-width: 42px !important;
+  min-height: 60px !important;
+
+  max-width: 42px !important;
+  max-height: 60px !important;
+}
+
+.casino-game-worli .flip-card-front img {
+  width: 42px !important;
+  height: 60px !important;
+
+  min-width: 42px !important;
+  min-height: 60px !important;
+}
+
+.casino-game-worli2 .flip-card {
+  width: 42px !important;
+  height: 60px !important;
+
+  min-width: 42px !important;
+  min-height: 60px !important;
+
+  max-width: 42px !important;
+  max-height: 60px !important;
+}
+
+.casino-game-worli2 .flip-card-front img {
+  width: 42px !important;
+  height: 60px !important;
+
+  min-width: 42px !important;
+  min-height: 60px !important;
+}
+
+.casino-game-aaa .flip-card {
+  width: 42px !important;
+  height: 60px !important;
+
+  min-width: 42px !important;
+  min-height: 60px !important;
+
+  max-width: 42px !important;
+  max-height: 60px !important;
+}
+
+.casino-game-aaa .flip-card-front img {
+  width: 42px !important;
+  height: 60px !important;
+
+  min-width: 42px !important;
+  min-height: 60px !important;
+}
+
+.casino-game-aaa2 .flip-card {
+  width: 42px !important;
+  height: 60px !important;
+
+  min-width: 42px !important;
+  min-height: 60px !important;
+
+  max-width: 42px !important;
+  max-height: 60px !important;
+}
+
+.casino-game-aaa2 .flip-card-front img {
+  width: 42px !important;
+  height: 60px !important;
+
+  min-width: 42px !important;
+  min-height: 60px !important;
+}
+
+.casino-game-notenum .flip-card {
+  width: 28px !important;
+  height: 42px !important;
+
+  min-width: 28px !important;
+  min-height: 42px !important;
+
+  max-width: 28px !important;
+  max-height: 42px !important;
+}
+
+.casino-game-notenum .flip-card-front img {
+  width: 28px !important;
+  height: 42px !important;
+
+  min-width: 28px !important;
+  min-height: 42px !important;
+}
+
+.casino-game-btable .flip-card {
+  width: 42px !important;
+  height: 60px !important;
+
+  min-width: 42px !important;
+  min-height: 60px !important;
+
+  max-width: 42px !important;
+  max-height: 60px !important;
+}
+
+.casino-game-btable .flip-card-inner {
+  width: 42px !important;
+  height: 60px !important;
+
+  min-width: 42px !important;
+  min-height: 60px !important;
+}
+
+.casino-game-btable .flip-card-front {
+  width: 42px !important;
+  height: 60px !important;
+
+  min-width: 42px !important;
+  min-height: 60px !important;
+}
+
+.casino-game-btable .flip-card {
+  width: 42px !important;
+  height: 60px !important;
+
+  min-width: 42px !important;
+  min-height: 60px !important;
+
+  max-width: 42px !important;
+  max-height: 60px !important;
+}
+
+.casino-game-poker .flip-card {
+  width: 30px !important;
+  height: 38px !important;
+
+  min-width: 30px !important;
+  min-height: 38px !important;
+
+  max-width: 30px !important;
+  max-height: 38px !important;
+}
+
+.casino-game-poker .flip-card-inner {
+  width: 30px !important;
+  height: 38px !important;
+
+  min-width: 30px !important;
+  min-height: 38px !important;
+}
+
+.casino-game-poker .flip-card-front {
+  width: 30px !important;
+  height: 38px !important;
+
+  min-width: 30px !important;
+  min-height: 38px !important;
+}
+
+.casino-game-poker .flip-card-front img {
+  width: 30px !important;
+  height: 38px !important;
+
+  min-width: 30px !important;
+  min-height: 38px !important;
+}
+
+.casino-game-poker20 .flip-card {
+  width: 30px !important;
+  height: 38px !important;
+
+  min-width: 30px !important;
+  min-height: 38px !important;
+
+  max-width: 30px !important;
+  max-height: 38px !important;
+}
+
+.casino-game-poker20 .flip-card-inner {
+  width: 30px !important;
+  height: 38px !important;
+
+  min-width: 30px !important;
+  min-height: 38px !important;
+}
+
+.casino-game-poker20 .flip-card-front {
+  width: 30px !important;
+  height: 38px !important;
+
+  min-width: 30px !important;
+  min-height: 38px !important;
+}
+
+.casino-game-poker20 .flip-card-front img {
+  width: 30px !important;
+  height: 38px !important;
+
+  min-width: 30px !important;
+  min-height: 38px !important;
+}
+
+
+.casino-game-lucky5 .flip-card {
+  width: 42px !important;
+  height: 60px !important;
+
+  min-width: 42px !important;
+  min-height: 60px !important;
+
+  max-width: 42px !important;
+  max-height: 60px !important;
+}
+
+.casino-left-result.casino-game-mogambo {
+  top: 50px;
+}
+
+.casino-left-result.casino-game-joker1 {
+  top: 100px;
+}
+
+.casino-left-result.casino-game-joker120 {
+  top: 100px;
+}
+
+.casino-game-mogambo .flip-card-front img {
+  width: 42px !important;
+  height: 60px !important;
+
+  min-width: 42px !important;
+  min-height: 60px !important;
+
+  max-width: 42px !important;
+  max-height: 60px !important;
+
+  object-fit: cover !important;
+}
+
+.casino-game-mogambo .flip-card-inner {
+  width: 42px !important;
+  height: 60px !important;
+
+  min-width: 42px !important;
+  min-height: 60px !important;
+}
+
+
+.casino-game-mogambo .flip-card-front {
+  width: 42px !important;
+  height: 60px !important;
+
+  min-width: 42px !important;
+  min-height: 60px !important;
+}
+
+.casino-game-mogambo .flip-card {
+  width: 42px !important;
+  height: 60px !important;
+
+  min-width: 42px !important;
+  min-height: 60px !important;
+
+  max-width: 42px !important;
+  max-height: 60px !important;
+}
+
+/* .casino-game-mogambo .casino-left-result-content{
+  height: 20px;
+} */
+
+
+.casino-game-3cardj .flip-card {
+  width: 42px !important;
+  height: 60px !important;
+
+  min-width: 42px !important;
+  min-height: 60px !important;
+
+  max-width: 42px !important;
+  max-height: 60px !important;
+}
+
+.casino-game-3cardj .flip-card-inner {
+  width: 42px !important;
+  height: 60px !important;
+
+  min-width: 42px !important;
+  min-height: 60px !important;
+}
+
+.casino-game-3cardj .flip-card-front {
+  width: 42px !important;
+  height: 60px !important;
+
+  min-width: 42px !important;
+  min-height: 60px !important;
+}
+
+.casino-game-3cardj .flip-card-front img {
+  width: 42px !important;
+  height: 60px !important;
+
+  min-width: 42px !important;
+  min-height: 60px !important;
+
+  max-width: 42px !important;
+  max-height: 60px !important;
+
+  object-fit: cover !important;
+}
+
+.casino-game-war .flip-card {
+  width: 42px !important;
+  height: 60px !important;
+
+  min-width: 42px !important;
+  min-height: 60px !important;
+
+  max-width: 42px !important;
+  max-height: 60px !important;
+}
+
+.casino-game-cmatch20 .flip-card {
+  width: 42px !important;
+  height: 60px !important;
+
+  min-width: 42px !important;
+  min-height: 60px !important;
+
+  max-width: 42px !important;
+  max-height: 60px !important;
+}
+
+.casino-game-mogambo .casino-left-result-slider {
+  top: 14px;
+}
+
+
+
+
+
+
+
+.casino-game-trio .flip-card-container {
+  height: 60px !important;
+  min-height: 60px !important;
+  flex: 0 0 60px !important;
+}
+
+.casino-game-trio .flip-card {
+  width: 42px !important;
+  height: 60px !important;
+
+  min-width: 42px !important;
+  min-height: 60px !important;
+
+  max-width: 42px !important;
+  max-height: 60px !important;
+}
+
+.casino-game-trio .flip-card-inner {
+  width: 42px !important;
+  height: 60px !important;
+
+  min-width: 42px !important;
+  min-height: 60px !important;
+}
+
+.casino-game-trio .flip-card-front {
+  width: 42px !important;
+  height: 60px !important;
+
+  min-width: 42px !important;
+  min-height: 60px !important;
+}
+
+.casino-game-trio .flip-card-front img {
+  width: 42px !important;
+  height: 60px !important;
+
+  min-width: 42px !important;
+  min-height: 60px !important;
+
+  max-width: 42px !important;
+  max-height: 60px !important;
+
+  object-fit: cover !important;
+}
+
+
+.casino-game-race17 .flip-card-container {
+  height: 35px !important;
+  min-height: 35px !important;
+  flex: 0 0 35px !important;
+}
+
+.casino-game-race17 .flip-card {
+  width: 25px !important;
+  height: 35px !important;
+
+  min-width: 25px !important;
+  min-height: 35px !important;
+
+  max-width: 25px !important;
+  max-height: 35px !important;
+}
+
+.casino-game-race17 .flip-card-inner {
+  width: 25px !important;
+  height: 35px !important;
+
+  min-width: 25px !important;
+  min-height: 35px !important;
+}
+
+.casino-game-race17 .flip-card-front {
+  width: 25px !important;
+  height: 35px !important;
+
+  min-width: 25px !important;
+  min-height: 35px !important;
+}
+
+.casino-game-race17 .flip-card-front img {
+  width: 25px !important;
+  height: 35px !important;
+
+  min-width: 25px !important;
+  min-height: 35px !important;
+
+  max-width: 25px !important;
+  max-height: 35px !important;
+
+  object-fit: cover !important;
+}
+
+.casino-game-ab20 .casino-left-result-content {
+  width: 160px;
+}
+
+.race17-total-count {
+  color: #fdcf13;
+  font-size: 14px;
+  margin-left: 2px;
+}
+
+@media (max-width: 768px) {
+
+  .casino-game-ab3,
+  .casino-game-ab4,
+  .casino-game-abj {
+    display: none;
+  }
+
+  .casino-game-ab20 .casino-left-result-content {
+    width: 130px;
+  }
+
+  .casino-left-result {
+    height: 200px;
+    left: 0;
+  }
+
+  .casino-game-lucky5 {
+    left: 10px;
+  }
+
+  .casino-game-plucky7 {
+    left: 10px;
+  }
+
+  .teenpatti-card {
+    width: 22px !important;
+    height: 30px !important;
+    object-fit: cover;
+    display: block;
+    flex: 0 0 22px;
+    box-sizing: border-box;
+  }
+
+  .video-countdown-wrapper {
+    width: 40px;
+    height: 40px;
+  }
+
+  .video-countdown {
+    width: 40px;
+    height: 40px;
+  }
+
+  .video-countdown-number {
+    font-size: 7px;
+  }
+
+  .flip-number {
+    font-size: 24px;
+  }
+
+  .casino-left-result.casino-game-card32 {
+    top: 50px;
+  }
+
+  .casino-left-result.casino-game-notenum {
+    top: 40px;
+  }
+
+  .casino-left-result.casino-game-card32eu {
+    top: 40px;
+  }
+
+  .casino-game-dt20 .flip-card {
+    width: 22px !important;
+    height: 30px !important;
+
+    min-width: 22px !important;
+    min-height: 30px !important;
+
+    max-width: 22px !important;
+    max-height: 30px !important;
+  }
+
+  .casino-game-dt20 .flip-card-front img {
+    width: 22px !important;
+    height: 30px !important;
+
+    min-width: 22px !important;
+    min-height: 30px !important;
+  }
+
+  .casino-game-dt202 .flip-card {
+    width: 22px !important;
+    height: 30px !important;
+
+    min-width: 22px !important;
+    min-height: 30px !important;
+
+    max-width: 22px !important;
+    max-height: 30px !important;
+  }
+
+  .casino-game-dt202 .flip-card-front img {
+    width: 22px !important;
+    height: 30px !important;
+
+    min-width: 22px !important;
+    min-height: 30px !important;
+  }
+
+  .casino-game-dt6 .flip-card {
+    width: 22px !important;
+    height: 30px !important;
+
+    min-width: 22px !important;
+    min-height: 30px !important;
+
+    max-width: 22px !important;
+    max-height: 30px !important;
+  }
+
+  .casino-game-dt6 .flip-card-front img {
+    width: 22px !important;
+    height: 30px !important;
+
+    min-width: 22px !important;
+    min-height: 30px !important;
+  }
+
+  .casino-game-dtl20 .flip-card {
+    width: 35px !important;
+    height: 49px !important;
+
+    min-width: 35px !important;
+    min-height: 49px !important;
+
+    max-width: 35px !important;
+    max-height: 49px !important;
+  }
+
+  .casino-game-dtl20 .flip-card-front img {
+    width: 35px !important;
+    height: 49px !important;
+
+    min-width: 35px !important;
+    min-height: 49px !important;
+  }
+
+  .casino-game-3cardj .flip-card {
+    width: 22px !important;
+    height: 30px !important;
+
+    min-width: 22px !important;
+    min-height: 30px !important;
+
+    max-width: 22px !important;
+    max-height: 30px !important;
+  }
+
+  .casino-game-3cardj .flip-card-front img {
+    width: 22px !important;
+    height: 30px !important;
+
+    min-width: 22px !important;
+    min-height: 30px !important;
+  }
+
+  .casino-game-worli2 .flip-card {
+    width: 22px !important;
+    height: 30px !important;
+
+    min-width: 22px !important;
+    min-height: 30px !important;
+
+    max-width: 22px !important;
+    max-height: 30px !important;
+  }
+
+  .casino-game-worli2 .flip-card-front img {
+    width: 22px !important;
+    height: 30px !important;
+
+    min-width: 22px !important;
+    min-height: 30px !important;
+  }
+
+  .casino-game-worli .flip-card {
+    width: 22px !important;
+    height: 30px !important;
+
+    min-width: 22px !important;
+    min-height: 30px !important;
+
+    max-width: 22px !important;
+    max-height: 30px !important;
+  }
+
+
+  .casino-game-mogambo .flip-card-front img {
+    width: 22px !important;
+    height: 30px !important;
+
+    min-width: 22px !important;
+    min-height: 30px !important;
+
+    max-width: 42px !important;
+    max-height: 60px !important;
+
+    object-fit: cover !important;
+  }
+
+  .casino-game-mogambo .flip-card-inner {
+    width: 22px !important;
+    height: 30px !important;
+
+    min-width: 22px !important;
+    min-height: 30px !important;
+  }
+
+
+  .casino-game-mogambo .flip-card-front {
+    width: 22px !important;
+    height: 30px !important;
+
+    min-width: 22px !important;
+    min-height: 30px !important;
+  }
+
+
+  .casino-game-mogambo .flip-card {
+    width: 22px !important;
+    height: 30px !important;
+
+    min-width: 22px !important;
+    min-height: 30px !important;
+
+    max-width: 22px !important;
+    max-height: 30px !important;
+  }
+
+  .casino-game-worli .flip-card-front img {
+    width: 22px !important;
+    height: 30px !important;
+
+    min-width: 22px !important;
+    min-height: 30px !important;
+  }
+
+
+  .casino-game-poker20 .flip-card {
+    width: 22px !important;
+    height: 30px !important;
+
+    min-width: 22px !important;
+    min-height: 30px !important;
+
+    max-width: 22px !important;
+    max-height: 30px !important;
+  }
+
+  .casino-game-poker20 .flip-card-inner {
+    width: 22px !important;
+    height: 30px !important;
+
+    min-width: 22px !important;
+    min-height: 30px !important;
+  }
+
+  .casino-game-poker20 .flip-card-front {
+    width: 22px !important;
+    height: 30px !important;
+
+    min-width: 22px !important;
+    min-height: 30px !important;
+  }
+
+  .casino-game-poker20 .flip-card-front img {
+    width: 22px !important;
+    height: 30px !important;
+
+    min-width: 22px !important;
+    min-height: 30px !important;
+  }
+
+
+
+  .casino-game-btable2 .flip-card {
+    width: 22px !important;
+    height: 30px !important;
+
+    min-width: 22px !important;
+    min-height: 30px !important;
+
+    max-width: 22px !important;
+    max-height: 30px !important;
+  }
+
+  .casino-game-btable2 .flip-card-front img {
+    width: 22px !important;
+    height: 30px !important;
+
+    min-width: 22px !important;
+    min-height: 30px !important;
+  }
+
+  .casino-game-btable .flip-card {
+    width: 22px !important;
+    height: 30px !important;
+
+    min-width: 22px !important;
+    min-height: 30px !important;
+
+    max-width: 22px !important;
+    max-height: 30px !important;
+  }
+
+  .casino-game-btable .flip-card-front img {
+    width: 22px !important;
+    height: 30px !important;
+
+    min-width: 22px !important;
+    min-height: 30px !important;
+  }
+
+  .casino-game-aaa .flip-card {
+    width: 22px !important;
+    height: 30px !important;
+
+    min-width: 22px !important;
+    min-height: 30px !important;
+
+    max-width: 22px !important;
+    max-height: 30px !important;
+  }
+
+  .casino-game-aaa .flip-card-front img {
+    width: 22px !important;
+    height: 30px !important;
+
+    min-width: 22px !important;
+    min-height: 30px !important;
+  }
+
+  .casino-game-aaa2 .flip-card {
+    width: 22px !important;
+    height: 30px !important;
+
+    min-width: 22px !important;
+    min-height: 30px !important;
+
+    max-width: 22px !important;
+    max-height: 30px !important;
+  }
+
+  .casino-game-aaa2 .flip-card-front img {
+    width: 22px !important;
+    height: 30px !important;
+
+    min-width: 22px !important;
+    min-height: 30px !important;
+  }
+
+  .casino-game-lucky5 .flip-card {
+    width: 22px !important;
+    height: 30px !important;
+
+    min-width: 22px !important;
+    min-height: 30px !important;
+
+    max-width: 22px !important;
+    max-height: 30px !important;
+  }
+
+  .casino-game-lucky5 .flip-card-front img {
+    width: 22px !important;
+    height: 30px !important;
+
+    min-width: 22px !important;
+    min-height: 30px !important;
+  }
+
+
+
+  .casino-game-lucky7eu .flip-card-container {
+    height: 40px !important;
+    min-height: 40px !important;
+    flex: 0 0 40px !important;
+  }
+
+  .casino-game-lucky7eu .flip-card {
+    width: 20px !important;
+    height: 30px !important;
+
+    min-width: 20px !important;
+    min-height: 30px !important;
+
+    max-width: 20px !important;
+    max-height: 30px !important;
+  }
+
+  .casino-game-lucky7eu .flip-card-inner {
+    width: 20px !important;
+    height: 30px !important;
+
+    min-width: 20px !important;
+    min-height: 30px !important;
+  }
+
+  .casino-game-lucky7eu .flip-card-front {
+    width: 20px !important;
+    height: 30px !important;
+
+    min-width: 20px !important;
+    min-height: 30px !important;
+  }
+
+  .casino-game-lucky7eu .flip-card-front img {
+    width: 20px !important;
+    height: 30px !important;
+
+    min-width: 20px !important;
+    min-height: 30px !important;
+
+    max-width: 20px !important;
+    max-height: 30px !important;
+
+    object-fit: cover !important;
+  }
+
+  .casino-game-lucky7eu2 .flip-card-container {
+    height: 40px !important;
+    min-height: 40px !important;
+    flex: 0 0 40px !important;
+  }
+
+  .casino-game-lucky7eu2 .flip-card {
+    width: 20px !important;
+    height: 30px !important;
+
+    min-width: 20px !important;
+    min-height: 30px !important;
+
+    max-width: 20px !important;
+    max-height: 30px !important;
+  }
+
+  .casino-game-lucky7eu2 .flip-card-inner {
+    width: 20px !important;
+    height: 30px !important;
+
+    min-width: 20px !important;
+    min-height: 30px !important;
+  }
+
+  .casino-game-lucky7eu2 .flip-card-front {
+    width: 20px !important;
+    height: 30px !important;
+
+    min-width: 20px !important;
+    min-height: 30px !important;
+  }
+
+  .casino-game-lucky7eu2 .flip-card-front img {
+    width: 20px !important;
+    height: 30px !important;
+
+    min-width: 20px !important;
+    min-height: 30px !important;
+
+    max-width: 20px !important;
+    max-height: 30px !important;
+
+    object-fit: cover !important;
+  }
+
+  .casino-game-lucky7 .flip-card-container {
+    height: 40px !important;
+    min-height: 40px !important;
+    flex: 0 0 40px !important;
+  }
+
+  .casino-game-lucky7 .flip-card {
+    width: 26px !important;
+    height: 30px !important;
+
+    min-width: 26px !important;
+    min-height: 30px !important;
+
+    max-width: 26px !important;
+    max-height: 30px !important;
+  }
+
+  .casino-game-lucky7 .flip-card-inner {
+    width: 22px !important;
+    height: 30px !important;
+
+    min-width: 22px !important;
+    min-height: 30px !important;
+  }
+
+  .casino-game-lucky7 .flip-card-front {
+    width: 22px !important;
+    height: 30px !important;
+
+    min-width: 22px !important;
+    min-height: 30px !important;
+  }
+
+  .casino-game-lucky7 .flip-card-front img {
+    width: 22px !important;
+    height: 30px !important;
+
+    min-width: 22px !important;
+    min-height: 30px !important;
+
+    max-width: 22px !important;
+    max-height: 30px !important;
+
+    object-fit: cover !important;
+  }
+
+  .casino-game-war .flip-card-container {
+    height: 40px !important;
+    min-height: 40px !important;
+    flex: 0 0 40px !important;
+  }
+
+  .casino-game-war .flip-card {
+    width: 26px !important;
+    height: 30px !important;
+
+    min-width: 26px !important;
+    min-height: 30px !important;
+
+    max-width: 26px !important;
+    max-height: 30px !important;
+  }
+
+  .casino-game-war .flip-card-inner {
+    width: 22px !important;
+    height: 30px !important;
+
+    min-width: 22px !important;
+    min-height: 30px !important;
+  }
+
+  .casino-game-war .flip-card-front {
+    width: 22px !important;
+    height: 30px !important;
+
+    min-width: 22px !important;
+    min-height: 30px !important;
+  }
+
+  .casino-game-war .flip-card-front img {
+    width: 22px !important;
+    height: 30px !important;
+
+    min-width: 22px !important;
+    min-height: 30px !important;
+
+    max-width: 22px !important;
+    max-height: 30px !important;
+
+    object-fit: cover !important;
+  }
+
+
+
+
+  .casino-game-race17 .flip-card-container {
+    height: 32px !important;
+    min-height: 32px !important;
+    flex: 0 0 32px !important;
+  }
+
+  .casino-game-race17 .flip-card {
+    width: 22px !important;
+    height: 28px !important;
+
+    min-width: 22px !important;
+    min-height: 28px !important;
+
+    max-width: 22px !important;
+    max-height: 28px !important;
+  }
+
+  .casino-game-race17 .flip-card-inner {
+    width: 22px !important;
+    height: 28px !important;
+
+    min-width: 22px !important;
+    min-height: 28px !important;
+  }
+
+  .casino-game-race17 .flip-card-front {
+    width: 22px !important;
+    height: 28px !important;
+
+    min-width: 22px !important;
+    min-height: 28px !important;
+  }
+
+  .casino-game-race17 .flip-card-front img {
+    width: 22px !important;
+    height: 28px !important;
+
+    min-width: 22px !important;
+    min-height: 28px !important;
+
+    max-width: 22px !important;
+    max-height: 28px !important;
+
+    object-fit: cover !important;
+  }
+
+  .casino-game-trio .flip-card-container {
+    height: 25px !important;
+    min-height: 25px !important;
+    flex: 0 0 25px !important;
+  }
+
+  .casino-game-trio .flip-card {
+    width: 22px !important;
+    height: 30px !important;
+
+    min-width: 22px !important;
+    min-height: 30px !important;
+
+    max-width: 22px !important;
+    max-height: 30px !important;
+  }
+
+  .casino-game-trio .flip-card-inner {
+    width: 22px !important;
+    height: 30px !important;
+
+    min-width: 22px !important;
+    min-height: 30px !important;
+  }
+
+  .casino-game-trio .flip-card-front {
+    width: 22px !important;
+    height: 30px !important;
+
+    min-width: 22px !important;
+    min-height: 30px !important;
+  }
+
+  .casino-game-trio .flip-card-front img {
+    width: 22px !important;
+    height: 30px !important;
+
+    min-width: 22px !important;
+    min-height: 30px !important;
+
+    max-width: 22px !important;
+    max-height: 30px !important;
+
+    object-fit: cover !important;
+  }
+
+  .casino-game-notenum .flip-card-container {
+    height: 25px !important;
+    min-height: 25px !important;
+    flex: 0 0 25px !important;
+  }
+
+  .casino-game-notenum .flip-card {
+    width: 16px !important;
+    height: 22px !important;
+
+    min-width: 16px !important;
+    min-height: 22px !important;
+
+    max-width: 16px !important;
+    max-height: 22px !important;
+  }
+
+  .casino-game-notenum .flip-card-inner {
+    width: 16px !important;
+    height: 22px !important;
+
+    min-width: 16px !important;
+    min-height: 22px !important;
+  }
+
+  .casino-game-notenum .flip-card-front {
+    width: 16px !important;
+    height: 22px !important;
+
+    min-width: 16px !important;
+    min-height: 22px !important;
+  }
+
+  .casino-game-notenum .flip-card-front img {
+    width: 16px !important;
+    height: 22px !important;
+
+    min-width: 16px !important;
+    min-height: 22px !important;
+
+    max-width: 16px !important;
+    max-height: 22px !important;
+
+    object-fit: cover !important;
+  }
+
+}
+
+@media (max-width: 768px) {
+  .video-countdown-number {
+    font-size: 24px;
+    gap: 0;
+  }
+
+  .flip-digit {
+    width: 13px;
+    height: 26px;
+    flex: 0 0 13px;
+  }
+
+  .flip-number {
+    width: 13px;
+    height: 26px;
+    font-size: 24px;
+    line-height: 26px;
+  }
+}
+
+@media (min-width : 1400px) {
+  .casino-left-result {
+    bottom: 30px;
+  }
+}
+
+@media (min-width : 1700px) {
+  .casino-left-result {
+    bottom: 55px;
+  }
+}
+
+@media (min-width : 1900px) {
+  .casino-left-result {
+    bottom: 75px;
+  }
+}
+
+
+/* =========================================================
+   TEEN1 ONLY
+   Label ABOVE card
+   DO NOT AFFECT OTHER TEENPATTI GAMES
+========================================================= */
+
+.casino-game-teen1 .teenpatti-player-row {
+  display: flex !important;
+  flex-direction: column !important;
+
+  align-items: flex-start !important;
+  justify-content: flex-start !important;
+
+  width: max-content !important;
+
+  gap: 2px !important;
+  margin-top: 4px !important;
+}
+
+
+/* PLAYER / DEALER LABEL */
+
+.casino-game-teen1 .teenpatti-player-row h5 {
+  display: block !important;
+
+  width: max-content !important;
+
+  margin: 0 !important;
+  padding: 0 !important;
+
+  color: #ffffff !important;
+
+  font-size: 14px !important;
+  font-weight: 700 !important;
+
+  line-height: 18px !important;
+
+  text-align: left !important;
+
+  white-space: nowrap !important;
+  text-transform: uppercase;
+}
+
+
+/* CARD BELOW LABEL */
+
+.casino-game-teen1 .teenpatti-card {
+  display: block !important;
+
+  width: 42px !important;
+  height: 58px !important;
+
+  flex: 0 0 42px !important;
+
+  object-fit: cover !important;
+
+  margin: 0 !important;
+}
+
+
+/* PLAYER ROW */
+
+.casino-game-teen1 .teenpatti-player-1 {
+  align-items: flex-start !important;
+}
+
+
+/* DEALER ROW */
+
+.casino-game-teen1 .teenpatti-player-2 {
+  align-items: flex-start !important;
+}
+
+
+/* =========================================================
+   TEEN1 MOBILE
+========================================================= */
+
+@media (max-width: 768px) {
+
+  .casino-game-teen1 .teenpatti-card {
+    width: 22px;
+    height: 30px;
+  }
+
+  .casino-game-teen1 .teenpatti-player-row h5 {
+    font-size: 12px;
+  }
+
+  .casino-game-teen1 .teenpatti-player-row {
+    flex-direction: column !important;
+
+    align-items: flex-start !important;
+    justify-content: flex-start !important;
+
+    gap: 2px !important;
+
+    margin-top: 3px !important;
+    margin-left: 6px;
+  }
+
+  .casino-game-teen1 .teenpatti-player-row h5 {
+    font-size: 13px !important;
+
+    line-height: 16px !important;
+
+    margin: 0 !important;
+    padding: 0 !important;
+  }
+
+  .casino-game-teen1 .teenpatti-card {
+    width: 22px !important;
+    height: 30px !important;
+
+    flex: 0 0 22px !important;
+  }
+}
+
+
+
+.casino-left-result:has(.race2-result) {
+  height: 235px !important;
+  overflow: visible !important;
+}
+
+.casino-left-result-slider:has(.race2-result) {
+  height: 220px !important;
+
+  overflow: visible !important;
+
+  /* IMPORTANT:
+     Keep Race2 vertically centered */
+  display: flex !important;
+  align-items: center !important;
+  justify-content: flex-start !important;
+
+  box-sizing: border-box !important;
+}
+
+/* Race2 content */
+.casino-left-result-content:has(.race2-result) {
+  width: max-content !important;
+  min-width: 0 !important;
+
+  height: auto !important;
+  min-height: 0 !important;
+  max-height: none !important;
+
+  padding: 0 !important;
+
+  overflow: visible !important;
+
+  flex: 0 0 auto !important;
+
+  display: flex !important;
+  align-items: center !important;
+}
+
+
+
+.race2-result {
+  position: relative !important;
+
+  width: 100px !important;
+  min-width: 100px !important;
+
+  height: auto !important;
+  min-height: 0 !important;
+
+  display: flex !important;
+  flex-direction: column !important;
+
+  align-items: flex-start !important;
+  justify-content: flex-start !important;
+
+  padding: 0 0 5px 0 !important;
+  margin: 0 !important;
+
+  box-sizing: border-box !important;
+
+  background: #090410 !important;
+
+  overflow: visible !important;
+
+  z-index: 99999 !important;
+}
+
+
+/* =========================================================
+   EACH PLAYER
+   ========================================================= */
+
+.race2-player {
+  position: relative !important;
+
+  width: 100% !important;
+  min-width: 100% !important;
+
+  min-height: 28px !important;
+
+  display: flex !important;
+  flex-direction: column !important;
+
+  align-items: flex-start !important;
+  justify-content: flex-start !important;
+
+  margin: 0 !important;
+  padding: 0 !important;
+
+  box-sizing: border-box !important;
+
+  overflow: visible !important;
+}
+
+
+/* =========================================================
+   PLAYER TITLE
+   ========================================================= */
+
+.race2-player-title {
+  width: 100% !important;
+
+  height: 20px !important;
+  min-height: 20px !important;
+
+  margin: 0 !important;
+  padding: 0 !important;
+
+  color: #ffffff !important;
+
+  font-size: 12px !important;
+  font-weight: 500 !important;
+
+  line-height: 20px !important;
+
+  text-align: center !important;
+
+  text-transform: uppercase !important;
+
+  white-space: nowrap !important;
+
+  box-sizing: border-box !important;
+}
+
+
+/* =========================================================
+   PLAYER CARDS
+   ========================================================= */
+
+.race2-player-cards {
+  width: 100% !important;
+
+  min-height: 0 !important;
+
+  display: flex !important;
+
+  flex-direction: row !important;
+
+  align-items: flex-start !important;
+  justify-content: flex-start !important;
+
+  gap: 3px !important;
+
+  margin: 0 !important;
+  padding: 0 0 0 7px !important;
+
+  box-sizing: border-box !important;
+
+  overflow: visible !important;
+}
+
+
+/* =========================================================
+   RACE 2 CARD
+   ========================================================= */
+
+.race2-card {
+  position: relative !important;
+
+  width: 28px !important;
+  height: 38px !important;
+
+  min-width: 28px !important;
+  min-height: 38px !important;
+
+  max-width: 28px !important;
+  max-height: 38px !important;
+
+  display: block !important;
+
+  flex: 0 0 28px !important;
+
+  margin: 0 !important;
+  padding: 0 !important;
+
+  object-fit: cover !important;
+  object-position: center !important;
+
+  box-sizing: border-box !important;
+
+  transform: none !important;
+
+  visibility: visible !important;
+  opacity: 1 !important;
+}
+
+
+
+
+
+
+/* =========================================================
+   IMPORTANT:
+   OVERRIDE PARENT CARD / FLIP CARD CSS
+   ========================================================= */
+
+.race2-result .flip-card,
+.race2-result .flip-card-inner,
+.race2-result .flip-card-front,
+.race2-result .flip-card-front img,
+.race2-result .flip-card-back,
+.race2-result .flip-card-back img {
+  width: auto !important;
+  height: auto !important;
+
+  min-width: 0 !important;
+  min-height: 0 !important;
+
+  max-width: none !important;
+  max-height: none !important;
+
+  transform: none !important;
+}
+
+
+/* =========================================================
+   OVERRIDE COMMON CASINO RESULT CONTAINERS
+   ========================================================= */
+
+.casino-left-result:has(.race2-result) {
+  overflow: visible !important;
+}
+
+
+
+
+.casino-left-result-content:has(.race2-result) {
+  width: max-content !important;
+  min-width: 0 !important;
+
+  height: auto !important;
+  min-height: 0 !important;
+  max-height: none !important;
+
+  padding: 0 !important;
+
+  overflow: visible !important;
+
+  flex: 0 0 auto !important;
+}
+
+
+@media (max-width : 768px) {
+  .video-header-overlay {
+    width: 147px;
+    min-width: 147px !important;
+    height: 37px;
+  }
+
+  .video-header-title {
+    font-size: 12px;
+  }
+
+  .video-header-round {
+    font-size: 10px;
+    line-height: 6px;
+  }
+
+  .casino-left-result.casino-game-joker1 {
+    top: 75px;
+  }
+
+  .casino-left-result.casino-game-joker120 {
+    top: 75px;
+  }
+
+  .joker120-selected-joker img {
+    width: 40px;
+    height: 56px;
+  }
+
+  .joker120-player-row .joker120-card {
+    width: 22px;
+    height: 30px !important;
+  }
+
+  .casino-game-poison {
+    width: 220px;
+  }
+
+  .casino-game-poison .casino-left-result-content,
+  .casino-game-poison20 .casino-left-result-content .casino-game-joker20 .casino-left-result-content {
+    width: 88px;
+  }
+
+  .poison-result-cards {
+    grid-template-columns: repeat(3, 24px);
+  }
+
+  .poison-main-card {
+    width: 22px;
+    height: 30px;
+    min-width: 22px;
+    min-height: 30px;
+  }
+
+  .poison-result-card {
+    width: 22px;
+    height: 30px;
+    min-width: 22px;
+    min-height: 30px;
+  }
+
+  .race2-result {
+    width: 100px !important;
+    min-width: 100px !important;
+  }
+
+  .race2-player-title {
+    height: 20px !important;
+    min-height: 20px !important;
+
+    font-size: 12px !important;
+    line-height: 20px !important;
+  }
+
+  .race2-card {
+    width: 13px !important;
+    height: 20px !important;
+
+    min-width: 13px !important;
+    min-height: 20px !important;
+
+    max-width: 13px !important;
+    max-height: 20px !important;
+  }
+
+
+}
+
+@media (max-width: 480px) {
+
+
+
+
+
+
+  .race2-player-cards {
+    padding-left: 7px !important;
+  }
+
+  /* .race2-player-1 {
+    margin-bottom: 0px !important;
+  } */
+
+  .race2-player-2 {
+    margin-bottom: 5px !important;
+  }
+
+  .race2-player-3 {
+    margin-bottom: 5px !important;
+  }
+
+  .race2-player-4 {
+    margin-bottom: 0 !important;
+  }
+}
+
+
+
+@media (max-width: 768px) {
+
+
+  .casino-game-cmeter1 .flip-card-container {
+    height: 32px !important;
+    min-height: 32px !important;
+    flex: 0 0 32px !important;
+  }
+
+  .casino-game-cmeter1 .flip-card {
+    width: 22px !important;
+    height: 30px !important;
+
+    min-width: 22px !important;
+    min-height: 30px !important;
+
+    max-width: 22px !important;
+    max-height: 30px !important;
+  }
+
+  .casino-game-cmeter1 .flip-card-inner {
+    width: 22px !important;
+    height: 30px !important;
+
+    min-width: 22px !important;
+    min-height: 30px !important;
+  }
+
+  .casino-game-cmeter1 .flip-card-front {
+    width: 22px !important;
+    height: 30px !important;
+
+    min-width: 22px !important;
+    min-height: 30px !important;
+  }
+
+  .casino-game-cmeter1 .flip-card-front img {
+    width: 22px !important;
+    height: 30px !important;
+
+    min-width: 22px !important;
+    min-height: 30px !important;
+
+    max-width: 22px !important;
+    max-height: 30px !important;
+
+    object-fit: cover !important;
+  }
+
+  /* Lucky 7 */
+  .casino-game-lucky7 .casino-left-result-content {
+
+    padding-left: 5px !important;
+    box-sizing: border-box !important;
+
+    display: flex !important;
+    align-items: center !important;
+    justify-content: flex-start !important;
+
+    overflow: visible !important;
+  }
+
+
+  /* Lucky 7 EU */
+  .casino-game-lucky7eu .casino-left-result-content {
+
+    padding-left: 5px !important;
+    box-sizing: border-box !important;
+
+    display: flex !important;
+    align-items: center !important;
+    justify-content: flex-start !important;
+
+    overflow: visible !important;
+  }
+
+
+  /* Lucky 7 card */
+  /* .casino-game-lucky7 .flip-card {
+    margin-left: 0 !important;
+    overflow: visible !important;
+  }
+
+
+  .casino-game-lucky7 .flip-card-inner,
+  .casino-game-lucky7 .flip-card-front {
+    overflow: visible !important;
+  } */
+
+
+
+
+  /* Lucky 7 EU card */
+  .casino-game-lucky7eu .flip-card {
+    margin-left: 0 !important;
+    overflow: visible !important;
+  }
+
+
+  .casino-game-lucky7eu .flip-card-inner,
+  .casino-game-lucky7eu .flip-card-front {
+    overflow: visible !important;
+  }
+
+
+  .casino-game-lucky7eu .flip-card-front img {
+    display: block !important;
+
+    width: 20px !important;
+    height: 30px !important;
+
+    min-width: 20px !important;
+    min-height: 30px !important;
+
+    max-width: 20px !important;
+    max-height: 30px !important;
+
+    object-fit: cover !important;
+  }
+}
+
+
+@media (max-width: 480px) {
+
+  /* =====================================================
+     MAIN BOX
+     ===================================================== */
+
+  .card32-full-result {
+    width: 80px !important;
+    min-width: 80px !important;
+    max-width: 80px !important;
+
+    height: 155px !important;
+    min-height: 155px !important;
+    max-height: 155px !important;
+
+    padding: 3px 5px !important;
+
+    box-sizing: border-box !important;
+
+    overflow: visible !important;
+  }
+
+
+  /* =====================================================
+     MAIN ROW CONTAINER
+     ===================================================== */
+
+  .card32-full-result .casino-video-cards {
+    width: max-content !important;
+    min-width: 0 !important;
+
+    display: flex !important;
+    flex-direction: column !important;
+
+    align-items: flex-start !important;
+    justify-content: flex-start !important;
+
+    /* IMPORTANT */
+    gap: 0 !important;
+
+    margin: 0 !important;
+    padding: 0 0 0 2px !important;
+
+    overflow: visible !important;
+  }
+
+
+  /* =====================================================
+     EACH PLAYER / TOTAL ROW
+     ===================================================== */
+
+  .card32-full-result .casino-video-cards>div {
+    width: max-content !important;
+    min-width: 0 !important;
+
+    height: auto !important;
+    min-height: 0 !important;
+
+    margin: 0 !important;
+    padding: 0 !important;
+
+    overflow: visible !important;
+
+    flex: 0 0 auto !important;
+  }
+
+
+  /* =====================================================
+     TOTAL TEXT
+     ===================================================== */
+
+  .card32-full-result .casino-video-cards h5 {
+    width: max-content !important;
+
+    height: 12px !important;
+    min-height: 12px !important;
+
+    margin: 0 !important;
+    padding: 0 !important;
+
+    font-size: 10px !important;
+
+    line-height: 12px !important;
+
+    white-space: nowrap !important;
+
+    overflow: visible !important;
+  }
+
+
+  /* =====================================================
+     CARD CONTAINER
+     ===================================================== */
+
+  .card32-full-result .flip-card-container {
+    width: max-content !important;
+
+    height: 18px !important;
+    min-height: 18px !important;
+
+    display: flex !important;
+
+    flex-direction: row !important;
+
+    align-items: flex-start !important;
+    justify-content: flex-start !important;
+
+    gap: 2px !important;
+
+    margin: 0 !important;
+    padding: 0 !important;
+
+    /* FIX */
+    flex: 0 0 18px !important;
+
+    overflow: visible !important;
+  }
+
+
+  /* =====================================================
+     CARD
+     ===================================================== */
+
+  .card32-full-result .flip-card {
+    width: 13px !important;
+    height: 18px !important;
+
+    min-width: 13px !important;
+    min-height: 18px !important;
+
+    max-width: 13px !important;
+    max-height: 18px !important;
+
+    flex: 0 0 13px !important;
+
+    margin: 0 !important;
+    padding: 0 !important;
+
+    overflow: visible !important;
+  }
+
+
+  /* =====================================================
+     CARD INNER
+     ===================================================== */
+
+  .card32-full-result .flip-card-inner {
+    width: 13px !important;
+    height: 18px !important;
+
+    min-width: 13px !important;
+    min-height: 18px !important;
+
+    margin: 0 !important;
+    padding: 0 !important;
+
+    overflow: visible !important;
+  }
+
+
+  /* =====================================================
+     CARD FRONT
+     ===================================================== */
+
+  .card32-full-result .flip-card-front {
+    width: 13px !important;
+    height: 18px !important;
+
+    min-width: 13px !important;
+    min-height: 18px !important;
+
+    margin: 0 !important;
+    padding: 0 !important;
+
+    overflow: visible !important;
+  }
+
+
+  /* =====================================================
+     CARD IMAGE
+     ===================================================== */
+
+  .card32-full-result .flip-card-front img {
+    width: 13px !important;
+    height: 18px !important;
+
+    min-width: 13px !important;
+    min-height: 18px !important;
+
+    max-width: 13px !important;
+    max-height: 18px !important;
+
+    margin: 0 !important;
+    padding: 0 !important;
+
+    display: block !important;
+
+    object-fit: cover !important;
+  }
+
+
+  /* =====================================================
+     OUTER CONTAINERS
+     ===================================================== */
+
+  .casino-left-result:has(.card32-full-result),
+  .casino-left-result-slider:has(.card32-full-result),
+  .casino-left-result-content:has(.card32-full-result) {
+    overflow: visible !important;
+  }
+
+
+
+}
+
+
+
+
+/* =========================================================
+   CASINO VIDEO ACTION BUTTONS
+========================================================= */
+
+.casino-video-container {
+  position: relative;
+  overflow: hidden;
+}
+
+/* Two buttons over video */
+.casino-video-action-buttons {
+  position: absolute;
+  top: 8px;
+  right: 12px;
+
+  display: flex;
+  align-items: center;
+  gap: 8px;
+
+  z-index: 1000;
+}
+
+
+.casino-video-action-btn {
+  width: 40px;
+  height: 40px;
+
+  padding: 0;
+  margin: 0;
+
+  border-radius: 50%;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  cursor: pointer;
+
+  color: #ffffff;
+
+  background: rgba(0, 0, 0, 0.75);
+
+  border: 1px solid rgba(255, 255, 255, 0.75);
+
+  box-sizing: border-box;
+
+  transition: all 0.2s ease;
+}
+
+
+.casino-video-home-btn {
+  background: rgba(70, 70, 70, 0.9);
+}
+
+/* Info */
+.casino-video-info-btn {
+  background: rgba(0, 0, 0, 0.85);
+}
+
+/* Icons */
+.casino-video-action-btn i {
+  font-size: 23px;
+  line-height: 1;
+}
+
+/* Info icon slightly smaller */
+.casino-video-info-btn i {
+  font-size: 21px;
+}
+
+/* Hover */
+.casino-video-action-btn:hover {
+  transform: scale(1.05);
+}
+
+/* INFO BUTTON */
+.casino-video-info-btn {
+  border: 1px solid #fff;
+  border-radius: 50%;
+  background: #000;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  padding: 3px;
+  box-sizing: border-box;
+}
+
+/* INNER WHITE CIRCLE */
+.casino-info-inner {
+  width: 100%;
+  height: 100%;
+
+  border-radius: 50%;
+  background: #fff;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* BLACK CIRCLE WITH WHITE ICON */
+.casino-info-inner i {
+  width: 75%;
+  height: 75%;
+
+  border-radius: 50%;
+  background: #ffffff;
+  color: #000000 !important;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  font-size: 14px;
+  line-height: 1;
+}
+
+.casino-game-dolidana .casino-card-toggle {
+  display: none;
+}
+
+.casino-game-lottcard .casino-card-toggle {
+  display: none;
+}
+
+
+@media (max-width: 768px) {
+
+
+
+  .casino-video-action-buttons {
+    top: 6px;
+    right: 6px;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+    gap: 5px;
+  }
+
+  .casino-video-action-btn {
+    width: 25px;
+    height: 25px;
+
+    min-width: 25px;
+    min-height: 25px;
+
+    border-radius: 50%;
+    border: 1px solid #ffffff;
+
+    background: rgb(0, 0, 0);
+  }
+
+  .casino-video-home-btn {
+    background: #111;
+  }
+
+  .casino-video-action-btn i {
+    font-size: 12px;
+    line-height: 1;
+  }
+
+  .casino-video-info-btn i {
+    font-size: 10px;
+    color: rgb(249, 249, 249);
+
+  }
+
+  .casino-video-info-btn {
+    width: 25px;
+    height: 25px;
+
+    min-width: 25px;
+    min-height: 25px;
+
+    padding: 3px;
+    border: 1px solid #fff;
+    background: #000;
+  }
+
+  .casino-info-inner i {
+    font-size: 10px;
+    color: black;
+  }
+}
+
+
+/* =========================================================
+   LUCKY5 - MOBILE ONLY
+   ========================================================= */
+
+@media (max-width: 768px) {
+
+  /* Remove the 10px space from the left */
+  .casino-left-result.casino-game-lucky5 {
+    left: 0 !important;
+    width: auto !important;
+    margin: 0 !important;
+    padding: 0 !important;
+  }
+
+  /* Slider must start exactly from x = 0 */
+  .casino-left-result.casino-game-lucky5 .casino-left-result-slider {
+    left: 0 !important;
+    margin: 0 !important;
+    padding: 0 !important;
+
+    width: max-content !important;
+    display: flex !important;
+    align-items: center !important;
+
+    overflow: visible !important;
+  }
+
+  /* Card container - NO extra left/right space */
+  .casino-left-result.casino-game-lucky5 .casino-left-result-content {
+    margin: 0 !important;
+    padding: 0 !important;
+
+    width: max-content !important;
+    min-width: 0 !important;
+
+    flex: 0 0 auto !important;
+
+    display: flex !important;
+    align-items: center !important;
+    justify-content: flex-start !important;
+
+    gap: 0 !important;
+  }
+
+  /* The mt-2 wrapper is otherwise able to affect positioning */
+  .casino-left-result.casino-game-lucky5 .casino-left-result-content>div {
+    margin-left: 0 !important;
+    margin-right: 0 !important;
+
+    padding-left: 0 !important;
+    padding-right: 0 !important;
+  }
+
+  /* =======================================================
+     CLOSED
+     
+     Structure:
+     [ CARD ][ TOGGLE ]
+
+     Move CARD exactly its own width to the left.
+     Result:
+     [ TOGGLE ]
+     ======================================================= */
+  .casino-left-result.casino-game-lucky5 .casino-left-result-slider-close {
+    transform: translateX(calc(-1 * var(--content-width))) !important;
+  }
+
+  /* =======================================================
+     OPEN
+
+     Result:
+     [ CARD ][ TOGGLE ]
+     ======================================================= */
+  .casino-left-result.casino-game-lucky5 .casino-left-result-slider-open {
+    transform: translateX(0) !important;
+  }
+
+  /* =======================================================
+     TOGGLE
+     ======================================================= */
+
+  .casino-left-result.casino-game-lucky5 .casino-card-toggle {
+    position: relative !important;
+
+    width: 22px !important;
+    min-width: 22px !important;
+    max-width: 22px !important;
+
+    height: var(--content-height) !important;
+    min-height: var(--content-height) !important;
+
+    margin: 0 !important;
+    padding: 0 !important;
+
+    border: 0 !important;
+    border-radius: 0 10px 10px 0 !important;
+
+    background: #090410 !important;
+    color: #fff !important;
+
+    display: flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+
+    flex: 0 0 32px !important;
+
+    pointer-events: auto !important;
+    z-index: 99999 !important;
+  }
+}
+
+@media (max-width: 768px) {
+
+  /* Remove the 10px space from the left */
+  .casino-left-result.casino-game-btable2 {
+    left: 0 !important;
+    width: auto !important;
+    margin: 0 !important;
+    padding: 0 !important;
+  }
+
+  /* Slider must start exactly from x = 0 */
+  .casino-left-result.casino-game-btable2 .casino-left-result-slider {
+    left: 0 !important;
+    margin: 0 !important;
+    padding: 0 !important;
+
+    width: max-content !important;
+    display: flex !important;
+    align-items: center !important;
+
+    overflow: visible !important;
+  }
+
+  .casino-left-result.casino-game-btable2 .casino-left-result-content {
+    margin: 0 !important;
+    padding: 0 !important;
+
+    width: max-content !important;
+    min-width: 0 !important;
+
+    flex: 0 0 auto !important;
+
+    display: flex !important;
+    align-items: center !important;
+    justify-content: flex-start !important;
+
+    gap: 0 !important;
+  }
+
+  /* The mt-2 wrapper is otherwise able to affect positioning */
+  .casino-left-result.casino-game-btable2 .casino-left-result-content>div {
+    margin-left: 0 !important;
+    margin-right: 0 !important;
+
+    padding-left: 0 !important;
+    padding-right: 0 !important;
+  }
+
+  .casino-left-result.casino-game-btable2 .casino-left-result-slider-close {
+    transform: translateX(calc(-1 * var(--content-width))) !important;
+  }
+
+
+  .casino-left-result.casino-game-lucky5 .casino-left-result-slider-open {
+    transform: translateX(0) !important;
+  }
+
+
+  .casino-left-result.casino-game-btable2 .casino-card-toggle {
+    position: relative !important;
+
+    width: 22px !important;
+    min-width: 22px !important;
+    max-width: 22px !important;
+
+    height: var(--content-height) !important;
+    min-height: var(--content-height) !important;
+
+    margin: 0 !important;
+    padding: 0 !important;
+
+    border: 0 !important;
+    border-radius: 0 10px 10px 0 !important;
+
+    background: #090410 !important;
+    color: #fff !important;
+
+    display: flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+
+    flex: 0 0 32px !important;
+
+    pointer-events: auto !important;
+    z-index: 99999 !important;
+  }
+}
+
+@media (max-width: 768px) {
+
+  /* Remove the 10px space from the left */
+  .casino-left-result.casino-game-aaa {
+    left: 0 !important;
+    width: auto !important;
+    margin: 0 !important;
+    padding: 0 !important;
+  }
+
+  /* Slider must start exactly from x = 0 */
+  .casino-left-result.casino-game-aaa .casino-left-result-slider {
+    left: 0 !important;
+    margin: 0 !important;
+    padding: 0 !important;
+
+    width: max-content !important;
+    display: flex !important;
+    align-items: center !important;
+
+    overflow: visible !important;
+  }
+
+  .casino-left-result.casino-game-aaa .casino-left-result-content {
+    margin: 0 !important;
+    padding: 0 !important;
+
+    width: max-content !important;
+    min-width: 0 !important;
+
+    flex: 0 0 auto !important;
+
+    display: flex !important;
+    align-items: center !important;
+    justify-content: flex-start !important;
+
+    gap: 0 !important;
+  }
+
+  /* The mt-2 wrapper is otherwise able to affect positioning */
+  .casino-left-result.casino-game-aaa .casino-left-result-content>div {
+    margin-left: 0 !important;
+    margin-right: 0 !important;
+
+    padding-left: 0 !important;
+    padding-right: 0 !important;
+  }
+
+  .casino-left-result.casino-game-aaa .casino-left-result-slider-close {
+    transform: translateX(calc(-1 * var(--content-width))) !important;
+  }
+
+
+  .casino-left-result.casino-game-aaa .casino-left-result-slider-open {
+    transform: translateX(0) !important;
+  }
+
+
+  .casino-left-result.casino-game-aaa .casino-card-toggle {
+    position: relative !important;
+
+    width: 22px !important;
+    min-width: 22px !important;
+    max-width: 22px !important;
+
+    height: var(--content-height) !important;
+    min-height: var(--content-height) !important;
+
+    margin: 0 !important;
+    padding: 0 !important;
+
+    border: 0 !important;
+    border-radius: 0 10px 10px 0 !important;
+
+    background: #090410 !important;
+    color: #fff !important;
+
+    display: flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+
+    flex: 0 0 32px !important;
+
+    pointer-events: auto !important;
+    z-index: 99999 !important;
+  }
+
+  .casino-left-result.casino-game-cricketv3 {
+    left: 0 !important;
+    bottom: -16px !important;
+  }
+}
+
+@media (max-width: 768px) {
+
+  /* Remove the 10px space from the left */
+  .casino-left-result.casino-game-aaa2 {
+    left: 0 !important;
+    width: auto !important;
+    margin: 0 !important;
+    padding: 0 !important;
+  }
+
+  /* Slider must start exactly from x = 0 */
+  .casino-left-result.casino-game-aaa2 .casino-left-result-slider {
+    left: 0 !important;
+    margin: 0 !important;
+    padding: 0 !important;
+
+    width: max-content !important;
+    display: flex !important;
+    align-items: center !important;
+
+    overflow: visible !important;
+  }
+
+  .casino-left-result.casino-game-aaa2 .casino-left-result-content {
+    margin: 0 !important;
+    padding: 0 !important;
+
+    width: max-content !important;
+    min-width: 0 !important;
+
+    flex: 0 0 auto !important;
+
+    display: flex !important;
+    align-items: center !important;
+    justify-content: flex-start !important;
+
+    gap: 0 !important;
+  }
+
+  /* The mt-2 wrapper is otherwise able to affect positioning */
+  .casino-left-result.casino-game-aaa2 .casino-left-result-content>div {
+    margin-left: 0 !important;
+    margin-right: 0 !important;
+
+    padding-left: 0 !important;
+    padding-right: 0 !important;
+  }
+
+  .casino-left-result.casino-game-aaa2 .casino-left-result-slider-close {
+    transform: translateX(calc(-1 * var(--content-width))) !important;
+  }
+
+
+  .casino-left-result.casino-game-aaa2 .casino-left-result-slider-open {
+    transform: translateX(0) !important;
+  }
+
+
+  .casino-left-result.casino-game-aaa2 .casino-card-toggle {
+    position: relative !important;
+
+    width: 22px !important;
+    min-width: 22px !important;
+    max-width: 22px !important;
+
+    height: var(--content-height) !important;
+    min-height: var(--content-height) !important;
+
+    margin: 0 !important;
+    padding: 0 !important;
+
+    border: 0 !important;
+    border-radius: 0 10px 10px 0 !important;
+
+    background: #090410 !important;
+    color: #fff !important;
+
+    display: flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+
+    flex: 0 0 32px !important;
+
+    pointer-events: auto !important;
+    z-index: 99999 !important;
+  }
+}
+
+@media (max-width: 768px) {
+
+  /* Remove the 10px space from the left */
+  .casino-left-result.casino-game-lucky7eu2 {
+    left: 0 !important;
+    width: auto !important;
+    margin: 0 !important;
+    padding: 0 !important;
+  }
+
+  /* Slider must start exactly from x = 0 */
+  .casino-left-result.casino-game-lucky7eu2 .casino-left-result-slider {
+    left: 0 !important;
+    margin: 0 !important;
+    padding: 0 !important;
+
+    width: max-content !important;
+    display: flex !important;
+    align-items: center !important;
+
+    overflow: visible !important;
+  }
+
+  .casino-left-result.casino-game-lucky7eu2 .casino-left-result-content {
+    margin: 0 !important;
+    padding: 0 !important;
+
+    width: max-content !important;
+    min-width: 0 !important;
+
+    flex: 0 0 auto !important;
+
+    display: flex !important;
+    align-items: center !important;
+    justify-content: flex-start !important;
+
+    gap: 0 !important;
+  }
+
+  /* The mt-2 wrapper is otherwise able to affect positioning */
+  .casino-left-result.casino-game-lucky7eu2 .casino-left-result-content>div {
+    margin-left: 0 !important;
+    margin-right: 0 !important;
+
+    padding-left: 0 !important;
+    padding-right: 0 !important;
+  }
+
+  .casino-left-result.casino-game-lucky7eu2 .casino-left-result-slider-close {
+    transform: translateX(calc(-1 * var(--content-width))) !important;
+  }
+
+
+  .casino-left-result.casino-game-lucky7eu2 .casino-left-result-slider-open {
+    transform: translateX(0) !important;
+  }
+
+
+  .casino-left-result.casino-game-lucky7eu2 .casino-card-toggle {
+    position: relative !important;
+
+    width: 22px !important;
+    min-width: 22px !important;
+    max-width: 22px !important;
+
+    height: var(--content-height) !important;
+    min-height: var(--content-height) !important;
+
+    margin: 0 !important;
+    padding: 0 !important;
+
+    border: 0 !important;
+    border-radius: 0 10px 10px 0 !important;
+
+    background: #090410 !important;
+    color: #fff !important;
+
+    display: flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+
+    flex: 0 0 32px !important;
+
+    pointer-events: auto !important;
+    z-index: 99999 !important;
+  }
+}
+
+@media (max-width: 768px) {
+
+  /* Remove the 10px space from the left */
+  .casino-left-result.casino-game-lucky7eu {
+    left: 0 !important;
+    width: auto !important;
+    margin: 0 !important;
+    padding: 0 !important;
+  }
+
+  /* Slider must start exactly from x = 0 */
+  .casino-left-result.casino-game-lucky7eu .casino-left-result-slider {
+    left: 0 !important;
+    margin: 0 !important;
+    padding: 0 !important;
+
+    width: max-content !important;
+    display: flex !important;
+    align-items: center !important;
+
+    overflow: visible !important;
+  }
+
+  .casino-left-result.casino-game-lucky7eu .casino-left-result-content {
+    margin: 0 !important;
+    padding: 0 !important;
+
+    width: max-content !important;
+    min-width: 0 !important;
+
+    flex: 0 0 auto !important;
+
+    display: flex !important;
+    align-items: center !important;
+    justify-content: flex-start !important;
+
+    gap: 0 !important;
+  }
+
+  /* The mt-2 wrapper is otherwise able to affect positioning */
+  .casino-left-result.casino-game-lucky7eu .casino-left-result-content>div {
+    margin-left: 0 !important;
+    margin-right: 0 !important;
+
+    padding-left: 0 !important;
+    padding-right: 0 !important;
+  }
+
+  .casino-left-result.casino-game-lucky7eu .casino-left-result-slider-close {
+    transform: translateX(calc(-1 * var(--content-width))) !important;
+  }
+
+
+  .casino-left-result.casino-game-lucky7eu .casino-left-result-slider-open {
+    transform: translateX(0) !important;
+  }
+
+
+  .casino-left-result.casino-game-lucky7eu .casino-card-toggle {
+    position: relative !important;
+
+    width: 22px !important;
+    min-width: 22px !important;
+    max-width: 22px !important;
+
+    height: var(--content-height) !important;
+    min-height: var(--content-height) !important;
+
+    margin: 0 !important;
+    padding: 0 !important;
+
+    border: 0 !important;
+    border-radius: 0 10px 10px 0 !important;
+
+    background: #090410 !important;
+    color: #fff !important;
+
+    display: flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+
+    flex: 0 0 32px !important;
+
+    pointer-events: auto !important;
+    z-index: 99999 !important;
+  }
+}
+
+@media (max-width: 768px) {
+
+  /* Remove the 10px space from the left */
+  .casino-left-result.casino-game-war {
+    left: 0 !important;
+    width: auto !important;
+    margin: 0 !important;
+    padding: 0 !important;
+  }
+
+  /* Slider must start exactly from x = 0 */
+  .casino-left-result.casino-game-war .casino-left-result-slider {
+    left: 0 !important;
+    margin: 0 !important;
+    padding: 0 !important;
+
+    width: max-content !important;
+    display: flex !important;
+    align-items: center !important;
+
+    overflow: visible !important;
+  }
+
+  .casino-left-result.casino-game-war .casino-left-result-content {
+    margin: 0 !important;
+    padding: 0 !important;
+
+    width: max-content !important;
+    min-width: 0 !important;
+
+    flex: 0 0 auto !important;
+
+    display: flex !important;
+    align-items: center !important;
+    justify-content: flex-start !important;
+
+    gap: 0 !important;
+  }
+
+  /* The mt-2 wrapper is otherwise able to affect positioning */
+  .casino-left-result.casino-game-war .casino-left-result-content>div {
+    margin-left: 0 !important;
+    margin-right: 0 !important;
+
+    padding-left: 0 !important;
+    padding-right: 0 !important;
+  }
+
+  .casino-left-result.casino-game-war .casino-left-result-slider-close {
+    transform: translateX(calc(-1 * var(--content-width))) !important;
+  }
+
+
+  .casino-left-result.casino-game-war .casino-left-result-slider-open {
+    transform: translateX(0) !important;
+  }
+
+
+  .casino-left-result.casino-game-war .casino-card-toggle {
+    position: relative !important;
+
+    width: 22px !important;
+    min-width: 22px !important;
+    max-width: 22px !important;
+
+    height: var(--content-height) !important;
+    min-height: var(--content-height) !important;
+
+    margin: 0 !important;
+    padding: 0 !important;
+
+    border: 0 !important;
+    border-radius: 0 10px 10px 0 !important;
+
+    background: #090410 !important;
+    color: #fff !important;
+
+    display: flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+
+    flex: 0 0 32px !important;
+
+    pointer-events: auto !important;
+    z-index: 99999 !important;
+  }
+}
+
+@media (max-width: 768px) {
+
+  /* Remove the 10px space from the left */
+  .casino-left-result.casino-game-btable {
+    left: 0 !important;
+    width: auto !important;
+    margin: 0 !important;
+    padding: 0 !important;
+  }
+
+  /* Slider must start exactly from x = 0 */
+  .casino-left-result.casino-game-btable .casino-left-result-slider {
+    left: 0 !important;
+    margin: 0 !important;
+    padding: 0 !important;
+
+    width: max-content !important;
+    display: flex !important;
+    align-items: center !important;
+
+    overflow: visible !important;
+  }
+
+  .casino-left-result.casino-game-btable .casino-left-result-content {
+    margin: 0 !important;
+    padding: 0 !important;
+
+    width: max-content !important;
+    min-width: 0 !important;
+
+    flex: 0 0 auto !important;
+
+    display: flex !important;
+    align-items: center !important;
+    justify-content: flex-start !important;
+
+    gap: 0 !important;
+  }
+
+  /* The mt-2 wrapper is otherwise able to affect positioning */
+  .casino-left-result.casino-game-btable .casino-left-result-content>div {
+    margin-left: 0 !important;
+    margin-right: 0 !important;
+
+    padding-left: 0 !important;
+    padding-right: 0 !important;
+  }
+
+  .casino-left-result.casino-game-btable .casino-left-result-slider-close {
+    transform: translateX(calc(-1 * var(--content-width))) !important;
+  }
+
+
+  .casino-left-result.casino-game-btable .casino-left-result-slider-open {
+    transform: translateX(0) !important;
+  }
+
+
+  .casino-left-result.casino-game-btable .casino-card-toggle {
+    position: relative !important;
+
+    width: 22px !important;
+    min-width: 22px !important;
+    max-width: 22px !important;
+
+    height: var(--content-height) !important;
+    min-height: var(--content-height) !important;
+
+    margin: 0 !important;
+    padding: 0 !important;
+
+    border: 0 !important;
+    border-radius: 0 10px 10px 0 !important;
+
+    background: #090410 !important;
+    color: #fff !important;
+
+    display: flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+
+    flex: 0 0 32px !important;
+
+    pointer-events: auto !important;
+    z-index: 99999 !important;
+  }
+
+  .casino-game-poker .flip-card {
+    width: 22px !important;
+    height: 30px !important;
+
+    min-width: 22px !important;
+    min-height: 30px !important;
+
+    max-width: 22px !important;
+    max-height: 30px !important;
+  }
+
+  .casino-game-poker .flip-card-front {
+    width: 22px !important;
+    height: 30px !important;
+
+    min-width: 22px !important;
+    min-height: 30px !important;
+  }
+
+  .casino-game-poker .flip-card-front img {
+    width: 22px !important;
+    height: 30px !important;
+
+    min-width: 22px !important;
+    min-height: 30px !important;
+  }
+}
+
+/* =========================================================
+   LUCKY7 ONLY – Center the card vertically
+   ========================================================= */
+
+.casino-left-result.casino-game-lucky7 .casino-left-result-content .flip-card,
+.casino-left-result.casino-game-lucky7 .casino-left-result-content img {
+  margin-top: 0 !important;
+  margin-bottom: 0 !important;
+  align-self: center !important;
+  vertical-align: middle !important;
+}
+
+/* Parent containers – center vertically */
+.casino-left-result.casino-game-lucky7 .casino-left-result-content,
+.casino-left-result.casino-game-lucky7 .flip-card-container {
+  display: flex !important;
+  align-items: center !important;
+  justify-content: flex-start !important;
+}
+
+/* Single card result */
+.casino-left-result.casino-game-lucky7 .casino-left-result-content.single-card-result {
+  display: flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  min-height: 42px;
+}
+
+.casino-left-result.casino-game-lucky7eu .casino-left-result-content .flip-card,
+.casino-left-result.casino-game-lucky7eu .casino-left-result-content img {
+  margin-top: 0 !important;
+  margin-bottom: 0 !important;
+  align-self: center !important;
+  vertical-align: middle !important;
+}
+
+/* Parent containers – center vertically */
+.casino-left-result.casino-game-lucky7eu .casino-left-result-content,
+.casino-left-result.casino-game-lucky7eu .flip-card-container {
+  display: flex !important;
+  align-items: center !important;
+  justify-content: flex-start !important;
+}
+
+/* Single card result */
+.casino-left-result.casino-game-lucky7eu .casino-left-result-content.single-card-result {
+  display: flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  min-height: 42px;
+}
+
+.casino-left-result.casino-game-lucky7eu2 .casino-left-result-content .flip-card,
+.casino-left-result.casino-game-lucky7eu2 .casino-left-result-content img {
+  margin-top: 0 !important;
+  margin-bottom: 0 !important;
+  align-self: center !important;
+  vertical-align: middle !important;
+}
+
+/* Parent containers – center vertically */
+.casino-left-result.casino-game-lucky7eu2 .casino-left-result-content,
+.casino-left-result.casino-game-lucky7eu2 .flip-card-container {
+  display: flex !important;
+  align-items: center !important;
+  justify-content: flex-start !important;
+}
+
+/* Single card result */
+.casino-left-result.casino-game-lucky7eu2 .casino-left-result-content.single-card-result {
+  display: flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  min-height: 42px;
+}
+
+
+@media (max-width: 767px) {
+  .casino-left-result.casino-game-lottcard {
+    left: 4px !important;
+  }
+
+  .casino-left-result.casino-game-lottcard .casino-left-result-content>div {
+    display: flex !important;
+    flex-direction: row !important;
+    flex-wrap: nowrap !important;
+    align-items: center !important;
+    gap: 5px !important;
+    width: max-content !important;
+  }
+
+  .casino-left-result.casino-game-lottcard .casino-left-result-content>div>.mtop-2 {
+    display: flex !important;
+    flex: 0 0 auto !important;
+    width: auto !important;
+    margin: 0 !important;
+  }
+
+  .casino-left-result.casino-game-lottcard .flip-card-container {
+    display: flex !important;
+    flex-direction: row !important;
+    flex-wrap: nowrap !important;
+    align-items: center !important;
+    gap: 3px !important;
+    width: max-content !important;
+  }
+
+
+  .casino-left-result.casino-game-lottcard .flip-card-container>.flip-card {
+    flex: 0 0 20px !important;
+    width: 20px !important;
+    min-width: 20px !important;
+    height: 30px !important;
+    margin: 0 !important;
+  }
+
+  .casino-left-result.casino-game-lottcard .flip-card-container>.flip-card img {
+    width: 20px;
+    height: 30px;
+  }
+
+  .casino-game-dt20 .casino-left-result-slider {
+    left: -11px;
+  }
+
+  .casino-game-dt20 .casino-left-result-content {
+    padding: 6px 2px 6px 12px;
+  }
+
+  .casino-left-result.casino-game-cricketv3 .flip-card-container {
+    margin-top: 4px;
+  }
+}
+
+
+.scorecard {
+  min-height: 90px;
+  background-position: center;
+  background-size: cover;
+  position: relative;
+  margin-left: 4px;
+  margin-right: 4px;
+  width: calc(100% - 8px);
+  overflow: hidden !important;
+  scrollbar-width: none !important;
+  -ms-overflow-style: none !important;
+  transition: height 0.25s ease;
+}
+
+.scorecard::-webkit-scrollbar {
+  display: none !important;
+}
+
+
+@media (max-width:400px) {
+  .casino-left-result-slider:has(.card32-full-result) {
+    top: -28px !important;
+  }
+}
+
+/* =========================================
+   CMATCH20 - MOBILE CARD ALIGNMENT FIX
+========================================= */
+
+@media (max-width: 768px) {
+
+  .casino-left-result.casino-game-superover {
+    left: 0 !important;
+    bottom: -10px;
+  }
+
+  .casino-game-superover .superover-ball-img {
+    height: 15px;
+    width: 15px;
+  }
+
+  /* Fix CMATCH20 card cropping */
+  .casino-left-result.casino-game-cmatch20 .casino-left-result-slider {
+    left: 0 !important;
+  }
+
+
+  /* Keep double lines inside the toggle */
+  .casino-left-result.casino-game-cmatch20 .casino-card-toggle::before {
+    left: 4px !important;
+    right: auto !important;
+  }
+
+  .casino-left-result.casino-game-cmatch20 .casino-card-toggle::after {
+    right: 7px !important;
+    left: auto !important;
+  }
+
+  /* Card stays correctly aligned when open */
+  .casino-left-result.casino-game-cmatch20 .casino-left-result-slider-open {
+    transform: translateX(0) !important;
+  }
+
+  /* Move toggle 8px back toward the starting point when closed */
+  .casino-left-result.casino-game-cmatch20 .casino-left-result-slider-close {
+    transform: translateX(calc(-1 * (var(--content-width) - 10px) - 8px)) !important;
+  }
+
+
+}
+
+/* Teen120 - Fix Player / Dealer text clipping on mobile */
+@media (max-width: 768px) {
+  .casino-game-teen120 .teenpatti-player-row {
+    width: max-content !important;
+    min-width: max-content !important;
+    overflow: visible !important;
+    padding-left: 2px !important;
+  }
+
+  .casino-game-teen120 .teenpatti-player-row h5 {
+    display: block !important;
+    width: max-content !important;
+    min-width: max-content !important;
+
+    height: auto !important;
+    min-height: 18px !important;
+
+    font-size: 13px !important;
+    line-height: 18px !important;
+
+    padding: 1px 2px !important;
+    margin: 0 !important;
+
+    white-space: nowrap !important;
+    overflow: visible !important;
+    box-sizing: content-box !important;
+  }
+
+  .teen9-result {
+    padding: 0 4px;
+    gap: 7px;
+  }
+
+  .race17-total-count {
+    font-size: 12px;
+    margin-left: 2px;
+  }
+}
+
+
+/* Race17 - Desktop vertical card spacing only */
+@media (min-width: 769px) {
+  .casino-left-result.casino-game-race17 {
+    top: 65px !important;
+    z-index: 1000;
+  }
+
+  .casino-left-result.casino-game-race17 .casino-left-result-content .mtop-2 {
+    margin-bottom: 3px !important;
+  }
+
+  .casino-left-result.casino-game-race17 .casino-left-result-content .mtop-2:last-child {
+    margin-bottom: 0 !important;
+  }
+
+}
+
+@media (max-width:400px){
+    .casino-game-race17 .flip-card-container {
+    height: 24px !important;
+    min-height: 24px !important;
+    flex: 0 0 24px !important;
+  }
+
+  .casino-game-race17 .flip-card {
+    width: 16px !important;
+    height: 22px !important;
+
+    min-width: 16px !important;
+    min-height: 22px !important;
+
+    max-width: 16px !important;
+    max-height: 22px !important;
+  }
+
+  .casino-game-race17 .flip-card-inner {
+    width: 16px !important;
+    height: 22px !important;
+
+    min-width: 16px !important;
+    min-height: 22px !important;
+  }
+
+  .casino-game-race17 .flip-card-front {
+    width: 16px !important;
+    height: 22px !important;
+
+    min-width: 16px !important;
+    min-height: 22px !important;
+  }
+
+  .casino-game-race17 .flip-card-front img {
+    width: 16px !important;
+    height: 22px !important;
+
+    min-width: 16px !important;
+    min-height: 22px !important;
+
+    max-width: 16px !important;
+    max-height: 22px !important;
+
+    object-fit: cover !important;
+  }
+}

@@ -1,0 +1,183 @@
+.my-bets-content {
+    width: 100%;
+    min-height: 700px;
+    background: #2c3339;
+    color: #c5c9cc;
+    font-size: 11px;
+    overflow: hidden;
+}
+
+.casino-my-bets-content {
+    min-height: 0px;
+}
+
+.my-bets-section-title {
+    padding: 7px 4px;
+    font-size: 16px;
+    color: #eeeeee;
+}
+
+.my-bets-tabs-row {
+    display: flex;
+    align-items: center;
+    width: 100%;
+    min-width: 0;
+    height: 30px;
+    background: #2c3339;
+}
+
+.my-bets-tabs {
+    display: flex;
+    flex: 1;
+    min-width: 0;
+    align-items: stretch;
+    overflow-x: auto;
+    overflow-y: hidden;
+    scrollbar-width: none;
+    scroll-behavior: smooth;
+}
+
+.my-bets-tabs::-webkit-scrollbar {
+    display: none;
+}
+
+.my-bets-tab {
+    flex: 0 0 auto;
+    padding: 0 10px;
+    height: 38px;
+    border: none;
+    border-bottom: 2px solid transparent;
+    background: transparent;
+    color: var(--app-game-bet-text);
+    font-size: 12px;
+    white-space: nowrap;
+    cursor: pointer;
+}
+
+.my-bets-tab.active {
+    color: #c5c9cc;
+    border-bottom-color: #b9bec2;
+    font-weight: 600;
+}
+
+.my-bets-tab-arrow {
+    flex: 0 0 22px;
+    width: 22px;
+    height: 22px;
+    margin: 0 2px;
+    padding: 0;
+    border: none;
+    border-radius: 50%;
+    background: #41474c;
+    color: #c5c9cc;
+    font-size: 19px;
+    line-height: 20px;
+    cursor: pointer;
+}
+
+.my-bets-list {
+    width: 100%;
+    margin-top: 20px;
+}
+
+.my-casino-bet-list {
+    margin-top: 10px;
+}
+
+.my-bet-item {
+    width: 100%;
+    border-bottom: 1px solid #41474c;
+}
+
+.my-bet-details {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) 45px 45px;
+    align-items: start;
+    gap: 4px;
+    padding: 3px 5px;
+    min-height: 24px;
+}
+
+.my-bet-name {
+    min-width: 0;
+    line-height: 15px;
+    overflow-wrap: anywhere;
+    color: #c5c9cc;
+}
+
+.my-bet-odds,
+.my-bet-stake {
+    text-align: right;
+    white-space: nowrap;
+    line-height: 15px;
+    color: #c5c9cc;
+}
+
+.my-bets-empty {
+    padding: 20px 8px;
+    text-align: center;
+    color: #b9bec2;
+}
+
+.my-bets-content .my-bet-name,
+.my-bets-content .my-bet-odds,
+.my-bets-content .my-bet-stake {
+    border: none !important;
+    outline: none !important;
+    box-shadow: none !important;
+    background: transparent !important;
+    font-size: 12px !important;
+    color: var(--app-game-bet-text) !important;
+}
+
+.my-bet-name .back,
+.my-bet-odds .back,
+.my-bet-stake .back,
+.my-bet-name .lay,
+.my-bet-odds .lay,
+.my-bet-stake .lay {
+    border: none !important;
+    outline: none !important;
+    background-color: transparent !important;
+}
+
+@media (max-width: 767px) {
+    .my-bets-content {
+        padding-bottom: 0;
+    }
+
+    .my-bet-details {
+        grid-template-columns: minmax(0, 1fr) 40px 100px;
+        padding: 0 20px 0 5px;
+    }
+
+    .my-bets-tab {
+        padding: 0 8px;
+    }
+}
+
+
+.my-bet-item {
+    width: 100%;
+    border-bottom: 1px solid #41474c;
+    border-left: 4px solid transparent;
+    box-sizing: border-box;
+}
+
+/* Back bet — blue strip */
+.my-bet-item.bet-back {
+    border-left-color: #72bbef;
+}
+
+/* Lay bet — pink strip */
+.my-bet-item.bet-lay {
+    border-left-color: #faa9ba;
+}
+
+
+.casino-bets-header {
+    background-color: var(--app-primary);
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) 100px 40px;
+    font-size: 12px;
+}

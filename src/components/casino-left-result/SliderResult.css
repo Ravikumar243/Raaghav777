@@ -1,0 +1,452 @@
+/* =========================================================
+   RESULT
+========================================================= */
+.ab4-result {
+  width: 100%;
+  max-width: 245px;
+  background: #090410;
+  color: #fff;
+  box-sizing: border-box;
+  overflow: hidden;
+  border-radius: 0 0 10px 10px;
+}
+
+/* =========================================================
+   COUNT
+========================================================= */
+.ab4-next-count {
+  width: 100%;
+  height: 36px;
+  display: flex;
+  align-items: center;
+  padding-left: 34px;
+  box-sizing: border-box;
+  color: #bfc0c5;
+  font-size: 12px;
+  font-weight: 500;
+  line-height: 20px;
+}
+
+.ab4-next-count span {
+  color: #ffc107;
+}
+
+/* =========================================================
+   BODY
+========================================================= */
+.ab4-result-body {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  padding: 0 4px 6px;
+  box-sizing: border-box;
+}
+
+/* =========================================================
+   ROW
+========================================================= */
+.ab4-result-row {
+  width: 100%;
+  height: 54px;
+  display: flex;
+  align-items: center;
+  position: relative;
+  box-sizing: border-box;
+}
+
+/* =========================================================
+   LABEL
+========================================================= */
+.ab4-player-label {
+  width: 58px;
+  min-width: 58px;
+  height: 54px;
+  display: flex;
+  align-items: center;
+  color: #bfc0c5;
+  font-size: 12px;
+  font-weight: 700;
+  text-transform: uppercase;
+  line-height: 18px;
+  box-sizing: border-box;
+}
+
+/* =========================================================
+   SLIDER AREA
+========================================================= */
+.ab4-slider-row {
+  width: calc(100% - 58px);
+  height: 54px;
+  position: relative;
+  box-sizing: border-box;
+  padding-left: 22px;
+  padding-right: 22px;
+  overflow: visible;
+}
+
+.ab4-slider-full-width {
+  width: 100%;
+  padding-left: 22px;
+  padding-right: 22px;
+}
+
+/* Fixed viewport – prevents any expansion */
+.ab4-slider-viewport {
+  width: 100%;
+  height: 54px;
+  overflow: hidden;
+  position: relative;
+}
+
+/* =========================================================
+   SLICK
+========================================================= */
+.ab4-slider-row .slick-slider {
+  width: 100% !important;
+  height: 54px !important;
+}
+
+.ab4-slider-row .slick-list {
+  width: 100% !important;
+  height: 54px !important;
+  overflow: hidden !important;
+  margin: 0 !important;
+  padding: 0 !important;
+}
+
+.ab4-slider-row .slick-track {
+  height: 54px !important;
+  display: flex !important;
+  align-items: center;
+  margin: 0 !important;
+  padding: 0 !important;
+}
+
+.ab4-slider-row .slick-slide {
+  height: 54px !important;
+  display: flex !important;
+  align-items: center;
+  justify-content: center;
+  float: none !important;
+  min-width: 0 !important;
+  box-sizing: border-box !important;
+}
+
+.ab4-slider-row .slick-slide > div {
+  width: 100% !important;
+  height: 54px !important;
+  display: flex !important;
+  align-items: center;
+  justify-content: center;
+  box-sizing: border-box !important;
+}
+
+/* =========================================================
+   CARD
+========================================================= */
+.ab4-card-item {
+  width: 100% !important;
+  height: 54px !important;
+  display: flex !important;
+  align-items: center;
+  justify-content: center;
+  box-sizing: border-box;
+}
+
+.ab4-empty-card {
+  visibility: hidden !important;
+  pointer-events: none !important;
+}
+
+.ab4-card-placeholder {
+  width: 30px !important;
+  height: 42px !important;
+  min-width: 30px !important;
+  min-height: 42px !important;
+}
+
+.ab4-slider-row img.ab4-card {
+  width: 30px !important;
+  height: 42px !important;
+  min-width: 30px !important;
+  min-height: 42px !important;
+  max-width: 30px !important;
+  max-height: 42px !important;
+  display: block !important;
+  object-fit: cover !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  box-sizing: border-box;
+}
+
+/* =========================================================
+   ARROWS
+========================================================= */
+.ab4-custom-arrow {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 22px !important;
+  height: 54px !important;
+  margin: 0;
+  padding: 0;
+  border: 0;
+  outline: 0;
+  background: transparent !important;
+  color: #55565c;
+  font-family: Arial, sans-serif;
+  font-size: 27px;
+  font-weight: 400;
+  line-height: 1;
+  display: flex !important;
+  align-items: center;
+  justify-content: center;
+  z-index: 999;
+  cursor: pointer;
+  opacity: 1;
+  transition: color 0.15s ease;
+}
+
+.ab4-prev-arrow {
+  left: 0;
+}
+
+.ab4-next-arrow {
+  right: 0;
+}
+
+.ab4-custom-arrow:hover {
+  color: #fff;
+}
+
+.ab4-custom-arrow:active {
+  transform: translateY(-50%) scale(0.9);
+}
+
+/* =========================================================
+   MOBILE – COMPACT SIZE (yeh main fix hai)
+========================================================= */
+@media (max-width: 480px) {
+
+  .ab4-result {
+    width: 100%;
+    max-width: 220px;          /* ← size chhota kiya */
+    margin: 0 auto;           /* center */
+  }
+
+  .ab4-next-count {
+    height: 32px;
+    padding-left: 16px;
+    font-size: 12px;
+  }
+
+  .ab4-result-body {
+    padding: 0 2px 4px;
+  }
+
+  .ab4-result-row {
+    height: 48px;
+  }
+
+  .ab4-player-label {
+    width: 52px;
+    min-width: 52px;
+    height: 48px;
+    font-size: 11px;
+  }
+
+  .ab4-slider-row {
+    width: calc(100% - 52px);
+    height: 48px;
+    padding-left: 16px;
+    padding-right: 16px;
+  }
+
+  .ab4-slider-full-width {
+    width: 100%;
+    padding-left: 16px;
+    padding-right: 16px;
+  }
+
+  .ab4-slider-viewport {
+    height: 48px;
+    max-width: 140px;         /* ← 3 cards ke liye exact tight width */
+    margin: 0 auto;
+  }
+
+  .ab4-slider-row .slick-slider,
+  .ab4-slider-row .slick-list {
+    height: 48px !important;
+  }
+
+  .ab4-slider-row .slick-track {
+    height: 48px !important;
+  }
+
+  .ab4-slider-row .slick-slide,
+  .ab4-slider-row .slick-slide > div,
+  .ab4-card-item {
+    height: 48px !important;
+  }
+
+  /* Cards thode chhote */
+  .ab4-slider-row img.ab4-card,
+  .ab4-card-placeholder {
+    width: 28px !important;
+    height: 40px !important;
+    min-width: 28px !important;
+    min-height: 40px !important;
+    max-width: 28px !important;
+    max-height: 40px !important;
+  }
+
+  .ab4-custom-arrow {
+    width: 18px !important;
+    height: 48px !important;
+    font-size: 24px;
+    line-height: 48px;
+  }
+
+  .ab4-prev-arrow {
+    left: 0;
+  }
+
+  .ab4-next-arrow {
+    right: 0;
+  }
+}
+
+/* =========================================================
+   CARD + GAP (Desktop)
+========================================================= */
+.ab4-card-item {
+  width: 34px !important;          /* 30px card + 4px gap */
+  height: 54px !important;
+  display: flex !important;
+  align-items: center;
+  justify-content: center;
+  box-sizing: border-box;
+  padding: 0 2px;                  /* 2px left + 2px right = 4px gap */
+}
+
+.ab4-empty-card {
+  visibility: hidden !important;
+  pointer-events: none !important;
+}
+
+.ab4-card-placeholder {
+  width: 30px !important;
+  height: 42px !important;
+  min-width: 30px !important;
+  min-height: 42px !important;
+}
+
+.ab4-slider-row img.ab4-card {
+  width: 30px !important;
+  height: 42px !important;
+  min-width: 30px !important;
+  min-height: 42px !important;
+  max-width: 30px !important;
+  max-height: 42px !important;
+  display: block !important;
+  object-fit: cover !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  box-sizing: border-box;
+}
+
+/* =========================================================
+   MOBILE
+========================================================= */
+@media (max-width: 480px) {
+
+  .ab4-result {
+    width: 100%;
+    max-width: 200px;
+    margin: 0 auto;
+  }
+
+  .ab4-next-count {
+    height: 30px;
+    padding-left: 12px;
+    font-size: 11px;
+  }
+
+  .ab4-result-body {
+    padding: 0 2px 4px;
+  }
+
+  .ab4-result-row {
+    height: 42px;
+  }
+
+  .ab4-player-label {
+    width: 48px;
+    min-width: 48px;
+    height: 42px;
+    font-size: 11px;
+  }
+
+  .ab4-slider-row {
+    width: calc(100% - 48px);
+    height: 42px;
+    padding-left: 14px;
+    padding-right: 14px;
+  }
+
+  .ab4-slider-full-width {
+    width: 100%;
+    padding-left: 14px;
+    padding-right: 14px;
+  }
+
+  .ab4-slider-viewport {
+    height: 42px;
+    max-width: 110px;               /* 3 cards × 26px ≈ 78 + thoda padding */
+    margin: 0 auto;
+  }
+
+  .ab4-slider-row .slick-slider,
+  .ab4-slider-row .slick-list,
+  .ab4-slider-row .slick-track {
+    height: 42px !important;
+  }
+
+  .ab4-slider-row .slick-slide,
+  .ab4-slider-row .slick-slide > div {
+    height: 42px !important;
+  }
+
+  /* Mobile card size 22×30 + gap 3-4px */
+  .ab4-card-item {
+    width: 26px !important;        /* 22px card + 4px gap */
+    height: 42px !important;
+    padding: 0 2px;
+  }
+
+  .ab4-slider-row img.ab4-card,
+  .ab4-card-placeholder {
+    width: 22px !important;
+    height: 30px !important;
+    min-width: 22px !important;
+    min-height: 30px !important;
+    max-width: 22px !important;
+    max-height: 30px !important;
+  }
+
+  .ab4-custom-arrow {
+    width: 16px !important;
+    height: 42px !important;
+    font-size: 22px;
+    line-height: 42px;
+  }
+
+  .ab4-prev-arrow {
+    left: 0;
+  }
+
+  .ab4-next-arrow {
+    right: 0;
+  }
+}

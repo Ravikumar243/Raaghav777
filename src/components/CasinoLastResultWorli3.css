@@ -1,0 +1,405 @@
+/* =========================================
+   WORLI3 LAST RESULTS
+========================================= */
+
+.worli3-custom-last-results {
+    width: 100%;
+    background: #292e33;
+    box-sizing: border-box;
+}
+
+.worli3-custom-last-results-heading {
+    color: #b9c2cc;
+    font-size: 18px;
+    font-weight: 700;
+    margin-bottom: 8px;
+}
+
+.worli3-custom-last-results-grid {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 7px;
+    padding: 7px;
+    background: #080d12;
+    box-sizing: border-box;
+}
+
+.worli3-custom-result-button {
+    width: 100%;
+    height: 26px;
+    border: none;
+    border-radius: 0;
+    background: #414141;
+    color: #fdcf13;
+    font-size: 14px;
+    font-weight: 700;
+    cursor: pointer;
+}
+
+.worli3-custom-result-button:hover {
+    background: #555;
+}
+
+/* =========================================
+   CALENDAR MODAL
+========================================= */
+
+.worli3-calendar-overlay {
+    position: fixed;
+    inset: 0;
+    z-index: 999999;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 4px;
+    background: rgba(0, 0, 0, 0.75);
+}
+
+.worli3-calendar-modal {
+    width: 90%;
+    height: 90vh;
+    max-height: 90vh;
+    display: flex;
+    flex-direction: column;
+    background: #30353b;
+    border-radius: 4px;
+    overflow: hidden;
+    border: 1px solid #454a50;
+}
+
+/* Modal title */
+.worli3-calendar-header {
+    height: 28px;
+    min-height: 28px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 12px;
+    background: #087454;
+    color: #ffc400;
+    font-size: 16px;
+}
+
+.worli3-calendar-close {
+    background: transparent;
+    border: none;
+    color: #fff;
+    font-size: 22px;
+    font-weight: bold;
+    cursor: pointer;
+    line-height: 1;
+}
+
+/* Calendar body */
+.worli3-calendar-body {
+    flex: 1;
+    min-height: 0;
+    overflow-y: auto;
+    padding: 10px;
+    background: #30353b;
+}
+
+/* Month navigation */
+.worli3-calendar-month-header {
+    height: 80px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 70px;
+    background: #393d43;
+    border-bottom: 1px solid #494d53;
+}
+
+.worli3-calendar-month-header span {
+    min-width: 100px;
+    text-align: center;
+    color: #b8bdc5;
+    font-size: 14px;
+    font-weight: 800;
+}
+
+.worli3-calendar-month-header button {
+    width: 30px;
+    height: 32px;
+    border: 1px solid #4b5058;
+    border-radius: 10px;
+    background: #30343a;
+    color: #d4d6d9;
+    font-size: 14px;
+    font-weight: 700;
+    cursor: pointer;
+}
+
+/* Weekdays */
+.worli3-calendar-weekdays {
+    display: grid;
+    grid-template-columns: repeat(7, minmax(0, 1fr));
+    background: #30343a;
+}
+
+.worli3-calendar-weekdays div {
+    height: 38px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #ffbd00;
+    font-size: 14px;
+    font-weight: 800;
+    border: 1px solid #454a50;
+    box-sizing: border-box;
+}
+
+/* Dates grid */
+.worli3-calendar-dates {
+    display: grid;
+    grid-template-columns: repeat(7, minmax(0, 1fr));
+    background: #393d43;
+}
+
+.worli3-calendar-date-cell {
+    height: 120px;
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    padding-top: 12px;
+    border: 1px solid #454a50;
+    box-sizing: border-box;
+}
+
+.worli3-calendar-date-cell button {
+    min-width: 24px;
+    height: 28px;
+    padding: 0 8px;
+    border: 1px solid #80620a;
+    border-radius: 9px;
+    background: #080b0e;
+    color: #fff;
+    font-size: 14px;
+    font-weight: 800;
+    box-shadow: 0 3px 8px rgba(0, 0, 0, 0.5);
+    cursor: pointer;
+}
+
+.worli3-calendar-date-cell button.active {
+    background: #087454;
+    border-color: #ffc400;
+}
+
+/* =========================================
+   MOBILE RESPONSIVE
+========================================= */
+
+@media (max-width: 768px) {
+
+    .worli3-custom-last-results {
+        padding: 6px;
+    }
+
+    .worli3-custom-last-results-heading {
+        font-size: 15px;
+    }
+
+    .worli3-custom-last-results-grid {
+        gap: 5px;
+        padding: 5px;
+    }
+
+    .worli3-custom-result-button {
+        height: 34px;
+        font-size: 14px;
+    }
+
+    .worli3-calendar-overlay {
+        padding: 3px;
+    }
+
+    .worli3-calendar-modal {
+        height: 95vh;
+        max-height: 95vh;
+    }
+
+    .worli3-calendar-header {
+        height: 40px;
+        min-height: 40px;
+        font-size: 18px;
+    }
+
+    .worli3-calendar-month-header {
+        height: 55px;
+        gap: 12px;
+    }
+
+    .worli3-calendar-month-header span {
+        min-width: 130px;
+        font-size: 15px;
+    }
+
+    .worli3-calendar-month-header button {
+        width: 34px;
+        height: 36px;
+        font-size: 19px;
+    }
+
+    .worli3-calendar-weekdays div {
+        height: 38px;
+        font-size: 9px;
+    }
+
+    .worli3-calendar-date-cell {
+        height: 85px;
+        padding-top: 9px;
+    }
+
+    .worli3-calendar-date-cell button {
+        min-width: 27px;
+        height: 30px;
+        padding: 0 5px;
+        font-size: 14px;
+        border-radius: 6px;
+    }
+}
+
+
+/* =========================================
+   CALENDAR SCROLL - DESKTOP
+========================================= */
+
+.worli3-calendar-body {
+    flex: 1;
+    min-height: 0;
+    overflow: auto;
+    scrollbar-width: thin;
+    scrollbar-color: #080b0e #30353b;
+}
+
+/* Black scrollbar */
+.worli3-calendar-body::-webkit-scrollbar {
+    width: 8px;
+    height: 8px;
+}
+
+.worli3-calendar-body::-webkit-scrollbar-track {
+    background: #080b0e;
+}
+
+.worli3-calendar-body::-webkit-scrollbar-thumb {
+    background: #080b0e;
+    border-radius: 5px;
+}
+
+/* =========================================
+   MOBILE - HORIZONTAL + VERTICAL SCROLL
+========================================= */
+
+@media (max-width: 768px) {
+
+    .worli3-calendar-modal {
+        width: 100%;
+        height: 95vh;
+        max-height: 95vh;
+        overflow: hidden;
+    }
+
+    .worli3-calendar-body {
+        width: 100%;
+        overflow-x: auto;
+        overflow-y: auto;
+        -webkit-overflow-scrolling: touch;
+
+        /* Hide scrollbar but keep scrolling */
+        scrollbar-width: none;
+    }
+
+    .worli3-calendar-body::-webkit-scrollbar {
+        display: none;
+        width: 0;
+        height: 0;
+    }
+
+    /* Maintain calendar width */
+    .worli3-calendar-month-header,
+    .worli3-calendar-weekdays,
+    .worli3-calendar-dates {
+        min-width: 700px;
+        width: 700px;
+    }
+
+    /* Proper weekday spacing */
+    .worli3-calendar-weekdays {
+        grid-template-columns: repeat(7, minmax(100px, 1fr));
+    }
+
+    /* Maintain date column widths */
+    .worli3-calendar-dates {
+        grid-template-columns: repeat(7, minmax(100px, 1fr));
+    }
+
+    .worli3-calendar-weekdays div {
+        min-width: 100px;
+        font-size: 11px;
+        white-space: nowrap;
+    }
+
+    .worli3-calendar-date-cell {
+        min-width: 100px;
+        height: 85px;
+    }
+
+    .worli3-calendar-month-header {
+        gap: 12px;
+    }
+}
+
+/* =========================================
+   WORLI3 LAST RESULTS - MOBILE ONLY
+========================================= */
+
+@media (max-width: 768px) {
+
+    .worli3-custom-last-results {
+        width: 100%;
+        padding: 3px 12px;
+        background: #292e33;
+        box-sizing: border-box;
+    }
+
+    .worli3-custom-last-results-grid {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        align-items: center;
+        gap: 2px;
+        padding: 5px;
+        background: transparent;
+        box-sizing: border-box;
+    }
+
+    .worli3-custom-result-button {
+        flex: 0 0 calc(25% - 2px);
+        width: auto;
+        height: 25px;
+        min-width: 0;
+        padding: 0 2px;
+        border: 1px solid #111;
+        border-radius: 0;
+        background: #080808;
+        color: #ffcc00;
+        font-size: 12px;
+        font-weight: 700;
+        line-height: 1;
+        white-space: nowrap;
+        text-align: center;
+    }
+
+    /* Last ... button */
+    .worli3-custom-result-button:last-child {
+        flex: 0 0 24px;
+        width: 24px;
+    }
+
+    .worli3-custom-result-button:hover,
+    .worli3-custom-result-button:focus {
+        background: #080808;
+        color: #ffcc00;
+    }
+}

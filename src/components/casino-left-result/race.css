@@ -1,0 +1,485 @@
+/* =========================================================
+   RACE RESULT SLIDER - FINAL
+   ========================================================= */
+
+/* Outer slider area */
+.casino-left-result:has(.Cards-result.race) {
+  position: absolute !important;
+
+  left: 10px !important;
+  top: 104px !important;
+
+  width: 300px !important;
+  height: 235px !important;
+
+  overflow: visible !important;
+  z-index: 100 !important;
+
+  pointer-events: none !important;
+}
+
+
+/* =========================================================
+   SLIDER
+   ========================================================= */
+
+.casino-left-result-slider:has(.Cards-result.race) {
+  position: absolute !important;
+
+  top: -8px !important;
+  left: -8px !important;
+
+  width: 220px !important;
+  height: 220px !important;
+
+  display: block !important;
+
+  overflow: visible !important;
+
+  pointer-events: none !important;
+
+  /* IMPORTANT */
+  flex: 0 0 300px !important;
+}
+
+
+/* =========================================================
+   ACTUAL RACE PANEL
+   ========================================================= */
+
+.casino-left-result-content:has(.Cards-result.race) {
+  position: relative !important;
+
+  width: 200px !important;
+  min-width: 200px !important;
+  max-width: 300px !important;
+
+  height: 160px !important;
+  min-height: 160px !important;
+  max-height: 200px !important;
+
+  box-sizing: border-box !important;
+
+  flex: 0 0 200px !important;
+
+  padding: 8px !important;
+
+  margin: 0 !important;
+
+  background: rgba(9, 4, 16, 0.8) !important;
+
+  overflow: visible !important;
+
+  z-index: 100 !important;
+
+  pointer-events: auto !important;
+}
+
+
+/* =========================================================
+   RACE MAIN
+   ========================================================= */
+
+.Cards-result.race {
+  position: relative !important;
+
+  width: 100% !important;
+  min-width: 0 !important;
+  max-width: none !important;
+
+  height: 100% !important;
+
+  margin: 0 !important;
+  padding: 0 !important;
+
+  box-sizing: border-box !important;
+
+  overflow: visible !important;
+  /* background: rgba(9, 4, 16, 0.5) !important; */
+}
+
+
+/* =========================================================
+   RACE CARDS WRAPPER
+   ========================================================= */
+
+.Cards-result.race .casino-video-cards {
+  width: max-content !important;
+  min-width: 0 !important;
+
+  height: auto !important;
+
+  display: flex !important;
+  flex-direction: column !important;
+
+  align-items: flex-start !important;
+  justify-content: flex-start !important;
+
+  gap: 2px !important;
+
+  margin: 0 !important;
+  padding: 0 !important;
+
+  overflow: visible !important;
+}
+
+
+/* =========================================================
+   CARDS / POINTS
+   ========================================================= */
+
+.Cards-result.race .race-total-point {
+  width: max-content !important;
+
+  display: flex !important;
+  align-items: center !important;
+
+  gap: 14px !important;
+
+  margin: 0 0 4px 0 !important;
+  padding: 0 !important;
+
+  color: #fff !important;
+}
+
+.Cards-result.race .race-total-point>div {
+  text-align: center !important;
+
+  font-size: 11px !important;
+  line-height: 13px !important;
+
+  white-space: nowrap !important;
+}
+
+
+/* =========================================================
+   SUIT ROW
+   ========================================================= */
+
+.Cards-result.race .casino-video-cards>div {
+  width: max-content !important;
+  min-width: 0 !important;
+
+  height: 35px !important;
+  min-height: 35px !important;
+
+  display: flex !important;
+  flex-direction: column !important;
+
+  align-items: flex-start !important;
+  justify-content: flex-start !important;
+
+  margin: 0 !important;
+  padding: 0 !important;
+
+  overflow: visible !important;
+
+  flex: 0 0 35px !important;
+}
+
+
+/* =========================================================
+   CARD CONTAINER
+   ========================================================= */
+
+.Cards-result.race .flip-card-container {
+  position: relative !important;
+
+  width: max-content !important;
+  min-width: 0 !important;
+
+  height: 35px !important;
+  min-height: 35px !important;
+
+  display: flex !important;
+  flex-direction: row !important;
+
+  align-items: flex-start !important;
+  justify-content: flex-start !important;
+
+  gap: 2px !important;
+
+  margin: 0 !important;
+  padding: 0 !important;
+
+  overflow: visible !important;
+
+  flex: 0 0 auto !important;
+}
+
+
+/* =========================================================
+   ALL RACE CARDS
+   ========================================================= */
+
+.Cards-result.race .flip-card {
+  position: relative !important;
+
+  width: 25px !important;
+  min-width: 25px !important;
+  max-width: 25px !important;
+
+  height: 25px !important;
+  min-height: 25px !important;
+  max-height: 25px !important;
+
+  display: block !important;
+
+  flex: 0 0 25px !important;
+
+  margin: 0 !important;
+  padding: 0 !important;
+
+  box-sizing: border-box !important;
+
+  overflow: visible !important;
+}
+
+
+/* =========================================================
+   CARD INNER
+   ========================================================= */
+
+.Cards-result.race .flip-card-inner {
+  position: relative !important;
+
+  width: 25px !important;
+  height: 35px !important;
+
+  min-width: 25px !important;
+  min-height: 35px !important;
+
+  display: block !important;
+
+  transform: none !important;
+
+  overflow: visible !important;
+}
+
+
+/* =========================================================
+   CARD FRONT
+   ========================================================= */
+
+.Cards-result.race .flip-card-front {
+  position: relative !important;
+
+  top: auto !important;
+  left: auto !important;
+
+  width: 20px !important;
+  height: 28px !important;
+
+  min-width: 20px !important;
+  min-height: 28px !important;
+
+  display: block !important;
+
+  overflow: visible !important;
+
+  transform: none !important;
+}
+
+
+/* =========================================================
+   CARD IMAGES
+   ========================================================= */
+
+.Cards-result.race .flip-card-front img {
+  position: relative !important;
+
+  top: auto !important;
+  left: auto !important;
+
+  width: 20px !important;
+  height: 28px !important;
+
+  min-width: 20px !important;
+  min-height: 28px !important;
+
+  max-width: 20px !important;
+  max-height: 28px !important;
+
+  display: block !important;
+
+  object-fit: cover !important;
+
+  margin: 0 !important;
+  padding: 0 !important;
+
+  opacity: 1 !important;
+  visibility: visible !important;
+
+  transform: none !important;
+}
+
+
+/* =========================================================
+   HIDE BACK
+   ========================================================= */
+
+.Cards-result.race .flip-card-back {
+  display: none !important;
+}
+
+
+
+
+.casino-left-result-slider:has(.Cards-result.race) .casino-card-toggle {
+
+  position: absolute !important;
+
+  top: -1px !important;
+  right: -2px !important;
+
+  width: 22px !important;
+  min-width: 2px !important;
+  max-width: 22px !important;
+
+  height: 160px !important;
+  min-height: 160px !important;
+  max-height: 200px !important;
+
+  margin: 0 !important;
+  padding: 0 !important;
+
+  border-radius: 0 12px 12px 0 !important;
+
+  background: rgba(9, 4, 16, 0.8) !important;
+
+  z-index: 99999 !important;
+
+  display: flex !important;
+
+  align-items: center !important;
+  justify-content: center !important;
+
+  pointer-events: auto !important;
+}
+
+
+/* =========================================================
+   KEEP OPEN / CLOSE LOGIC
+   ========================================================= */
+
+.casino-left-result-slider-open:has(.Cards-result.race) {
+  transform: translateX(0) !important;
+}
+
+.casino-left-result-slider-close:has(.Cards-result.race) {
+  transform: translateX(calc(-1 * (var(--content-width) - 10px))) !important;
+}
+
+
+/* =========================================================
+   MOBILE
+   ========================================================= */
+
+@media (max-width: 480px) {
+
+  .casino-left-result:has(.Cards-result.race) {
+    width: 235px !important;
+    height: 200px !important;
+
+    left: 5px !important;
+    bottom: 0 !important;
+  }
+
+
+  .casino-left-result-slider:has(.Cards-result.race) {
+    width: 150px !important;
+    height: 190px !important;
+
+    top: -50px !important;
+    left: -5px !important;
+  }
+
+
+  .casino-left-result-content:has(.Cards-result.race) {
+    width: 150px !important;
+    min-width: 150px !important;
+    max-width: 150px !important;
+
+    height: 130px !important;
+    min-height: 130px !important;
+    max-height: 130px !important;
+
+    flex: 0 0 150px !important;
+
+    padding: 6px !important;
+  }
+
+
+  /* Mobile cards */
+  .Cards-result.race .flip-card-container {
+    height: 30px !important;
+    min-height: 30px !important;
+
+    gap: 2px !important;
+  }
+
+
+  .Cards-result.race .casino-video-cards>div {
+    height: 30px !important;
+    min-height: 30px !important;
+
+    flex: 0 0 30px !important;
+  }
+
+
+  .Cards-result.race .flip-card {
+    width: 16px !important;
+    min-width: 16px !important;
+    max-width: 16px !important;
+
+    height: 20px !important;
+    min-height: 20px !important;
+    max-height: 20px !important;
+
+    flex: 0 0 16px !important;
+  }
+
+
+  .Cards-result.race .flip-card-inner {
+    width: 16px !important;
+    height: 20px !important;
+
+    min-width: 16px !important;
+    min-height: 20px !important;
+  }
+
+
+  .Cards-result.race .flip-card-front {
+    width: 16px !important;
+    height: 20px !important;
+
+    min-width: 16px !important;
+    min-height: 20px !important;
+  }
+
+
+  .Cards-result.race .flip-card-front img {
+    width: 16px !important;
+    height: 20px !important;
+
+    min-width: 16px !important;
+    min-height: 20px !important;
+
+    max-width: 16px !important;
+    max-height: 20px !important;
+  }
+
+
+  /* Mobile toggle */
+  .casino-left-result-slider:has(.Cards-result.race) .casino-card-toggle {
+    width: 22px !important;
+    min-width: 22px !important;
+
+    height: 130px !important;
+    min-height: 130px !important;
+  }
+
+  .casino-left-result-slider:has(.Cards-result.race) .casino-card-toggle {
+    top: 0px !important;
+  }
+}

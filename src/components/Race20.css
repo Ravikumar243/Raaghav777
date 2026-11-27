@@ -1,0 +1,1186 @@
+/* =========================================================
+   RACE 20 MAIN
+========================================================= */
+
+.race-20-main-container {
+  width: 100%;
+  background-color: var(--app-casino-mogambo-bg);
+  color: var(--text-table);
+  display: flex;
+  flex-wrap: wrap;
+  margin-top: 5px;
+  box-sizing: border-box;
+}
+
+
+/* =========================================================
+   TOP CARDS
+========================================================= */
+
+.race-20-main-container>.com-casino-table-box:first-child {
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 10px;
+  box-sizing: border-box;
+}
+
+.casino-odd-box-container-race-20 {
+  width: calc(25% - 7.5px);
+  margin: 0 !important;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: flex-start;
+  box-sizing: border-box;
+}
+
+/* Card image */
+
+.cards-race {
+  height: 35px;
+  width: auto;
+  display: block;
+  margin: 0 auto 6px;
+}
+
+/* Card image wrapper */
+
+.casino-odd-box-container-race-20>.text-center {
+  width: 100% !important;
+  height: 55px;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+}
+
+
+
+
+.casino-odd-box-container-race-20 .casino-odds-box {
+  width: calc(50% - 3px);
+  min-height: 40px;
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+
+  padding: 5px 0;
+  box-sizing: border-box;
+
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.casino-odd-box-container-race-20 .casino-odds-box.back {
+  border: 2px solid #72bbef;
+  background-color: #72bbef40;
+}
+
+.casino-odd-box-container-race-20 .casino-odds-box.lay {
+  border: 2px solid #f994ba;
+  background-color: #f994ba40;
+}
+
+.casino-odd-box-container-race-20 .casino-odds-box .casino-odds {
+  font-size: 18px;
+  font-weight: bold;
+  line-height: 1;
+  color: var(--announcement-text);
+}
+
+.casino-odd-box-container-race-20 .casino-odds-box .casino-volume {
+  font-size: 11px;
+  font-weight: 400;
+  line-height: 1;
+  margin-top: 5px;
+  color: var(--announcement-text);
+}
+
+
+/* =========================================================
+   BOOK
+========================================================= */
+
+.casino-odd-box-container-race-20 .casino-nation-book {
+  width: 100%;
+  min-height: 20px;
+  text-align: center;
+}
+
+
+/* =========================================================
+   BOTTOM SECTION
+========================================================= */
+
+.race-20-main-container>.com-casino-table-box.mt-3 {
+  width: 100%;
+  display: flex;
+  align-items: stretch;
+  margin-top: 15px !important;
+  gap: 10px;
+  box-sizing: border-box;
+}
+
+
+/* =========================================================
+   LEFT - TOTAL POINTS / TOTAL CARDS
+========================================================= */
+
+.race-20-main-container .casino-table-left-box {
+  width: 33%;
+  padding: 5px;
+  box-sizing: border-box;
+
+  border: 1px solid var(--table-border);
+  background-color: var(--app-casino-mogambo-bg);
+}
+
+
+/* Remove table visual spacing */
+
+/* .race-20-main-container .casino-table-left-box table {
+  width: 100%;
+  margin-bottom: 12px !important;
+  border: 0 !important;
+}
+
+.race-20-main-container .casino-table-left-box table:last-child {
+  margin-bottom: 0 !important;
+}
+
+.race-20-main-container .casino-table-left-box th,
+.race-20-main-container .casino-table-left-box td {
+  border: 0 !important;
+  padding: 0 !important;
+  color: var(--announcement-text);
+} */
+
+/* 
+
+
+.race-20-main-container
+.casino-table-left-box
+td:first-child {
+  width: 45% !important;
+
+  text-align: left !important;
+  color: var(--announcement-text);
+  font-size: 14px;
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+
+
+
+.race-20-main-container
+.casino-table-left-box
+th {
+  font-size: 18px;
+  font-weight: 700;
+  text-align: center;
+  padding-bottom: 5px !important;
+} */
+
+
+.casino-odds-box-race-20 {
+  min-height: 40px;
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+
+  padding: 5px 0;
+
+  font-weight: bold;
+  box-sizing: border-box;
+
+  cursor: pointer;
+}
+
+.casino-table-left-box .lay-cell .casino-odds-box-race-20 {
+  border: 2px solid #f994ba;
+  background-color: #f994ba40;
+}
+
+.casino-table-left-box .back-cell .casino-odds-box-race-20 {
+  border: 2px solid #72bbef;
+  background-color: #72bbef40;
+}
+
+.casino-odds-box-race-20 .casino-odds {
+  font-size: 18px;
+  font-weight: bold;
+  line-height: 1;
+  color: var(--announcement-text);
+}
+
+.casino-odds-box-race-20 .casino-volume {
+  font-size: 11px;
+  margin-top: 5px;
+}
+
+
+/* =========================================================
+   RIGHT - WIN WITH
+========================================================= */
+
+.race-20-main-container .casino-table-right-box {
+  width: 67%;
+
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  grid-template-rows: repeat(2, auto);
+
+  gap: 12px;
+
+  padding: 5px;
+
+  box-sizing: border-box;
+
+  border: 1px solid var(--table-border);
+  background-color: var(--app-casino-mogambo-bg);
+}
+
+
+/* =========================================================
+   WIN WITH BOX
+========================================================= */
+
+.casino-odd-box-container-win {
+  width: 100% !important;
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  box-sizing: border-box;
+}
+
+
+/* Win with title */
+
+.casino-odd-box-container-win>.text-center {
+  width: 100%;
+  min-height: 30px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  font-size: 14px;
+  font-weight: 700;
+  color: var(--announcement-text);
+  margin-bottom: 5px;
+}
+
+
+/* Win with odds */
+
+.casino-odd-box-container-win .casino-odds-box {
+  width: 100% !important;
+  min-height: 40px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  font-size: 18px;
+  font-weight: bold;
+
+  box-sizing: border-box;
+
+  border: 2px solid #72bbef;
+  background-color: #72bbef40;
+}
+
+
+/* =========================================================
+   WIN WITH BOOK
+========================================================= */
+
+.casino-odd-box-container-win .casino-nation-book {
+  width: 100%;
+  text-align: center;
+  min-height: 20px;
+}
+
+
+/* =========================================================
+   SUSPENDED OVERLAY
+========================================================= */
+
+.race-20-main-container .position-relative {
+  position: relative !important;
+}
+
+.race-20-main-container .position-relative .bet-lock {
+  position: absolute !important;
+  inset: 0 !important;
+
+  display: flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+
+  z-index: 20 !important;
+
+  margin: 0 !important;
+  padding: 0 !important;
+
+  pointer-events: none !important;
+}
+
+
+.race20-bottom-section {
+  width: 100%;
+  display: flex;
+  align-items: stretch;
+  margin-top: 15px;
+  box-sizing: border-box;
+}
+
+
+/* =========================================================
+   LEFT - TOTAL POINTS / TOTAL CARDS
+========================================================= */
+
+.race20-total-section {
+  width: 33%;
+  display: flex;
+  flex-direction: column;
+  box-sizing: border-box;
+  padding: 5px 8px;
+}
+
+
+/* Each Total Points / Total Cards row */
+
+.race20-total-row {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  margin-bottom: 12px;
+  box-sizing: border-box;
+}
+
+.race20-total-row:last-child {
+  margin-bottom: 0;
+}
+
+
+/* =========================================================
+   TOTAL TITLE
+========================================================= */
+
+.race20-total-title {
+  width: 38%;
+  flex-shrink: 0;
+
+  font-size: 14px;
+  font-weight: 700;
+  color: var(--announcement-text);
+
+  text-align: left;
+  white-space: nowrap;
+  margin-top: 20px;
+}
+
+
+/* =========================================================
+   NO / YES AREA
+========================================================= */
+
+.race20-total-markets {
+  width: 170%;
+  display: flex;
+  gap: 6px;
+  box-sizing: border-box;
+}
+
+
+.race20-total-market {
+  width: 50%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+
+/* No / Yes */
+
+.race20-market-label {
+  width: 100%;
+  text-align: center;
+
+  font-size: 14px;
+  font-weight: 700;
+
+  color: var(--announcement-text);
+
+  margin-bottom: 6px;
+}
+
+
+/* =========================================================
+   TOTAL POINTS / TOTAL CARDS ODDS
+========================================================= */
+
+.race20-total-odds {
+  width: 100%;
+  min-height: 40px;
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+
+  box-sizing: border-box;
+
+  font-weight: bold;
+  cursor: pointer;
+}
+
+
+.race20-total-odds.race20-lay {
+  border: 2px solid #f994ba;
+  background-color: #f994ba40;
+}
+
+
+.race20-total-odds.race20-back {
+  border: 2px solid #72bbef;
+  background-color: #72bbef40;
+}
+
+
+.race20-total-odds .casino-odds {
+  font-size: 14px;
+  font-weight: bold;
+  line-height: 1;
+  color: var(--announcement-text);
+}
+
+
+.race20-total-odds .casino-volume {
+  font-size: 11px;
+  font-weight: 400;
+  margin-top: 5px;
+  line-height: 1;
+  color: var(--announcement-text);
+}
+
+
+/* =========================================================
+   TOTAL BOOK
+========================================================= */
+
+.race20-total-book {
+  width: 100%;
+  text-align: center;
+  min-height: 15px;
+}
+
+
+/* =========================================================
+   RIGHT - WIN WITH
+========================================================= */
+
+.race20-win-section {
+  width: 67%;
+
+  display: grid;
+
+  grid-template-columns:
+    repeat(3, 1fr);
+
+  grid-template-rows:
+    repeat(2, auto);
+
+  box-sizing: border-box;
+
+  padding: 5px 0;
+}
+
+
+/* =========================================================
+   EACH WIN WITH ITEM
+========================================================= */
+
+.race20-win-item {
+  width: 100%;
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+
+  box-sizing: border-box;
+
+  padding: 0 12px;
+
+  border-right: 2px solid #00a88f;
+}
+
+
+/* Remove right border from last column */
+
+.race20-win-item.race20-no-right-border {
+  border-right: none;
+}
+
+
+/* =========================================================
+   WIN WITH TITLE
+========================================================= */
+
+.race20-win-title {
+  width: 100%;
+
+  min-height: 30px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  text-align: center;
+
+  font-size: 14px;
+  font-weight: 700;
+
+  color: var(--announcement-text);
+
+  margin-bottom: 5px;
+}
+
+
+/* =========================================================
+   WIN WITH ODDS
+========================================================= */
+
+.race20-win-odds {
+  width: 100% !important;
+
+  min-height: 40px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  border: 2px solid #72bbef;
+  background-color: #72bbef40;
+
+  box-sizing: border-box;
+
+  font-size: 18px;
+  font-weight: bold;
+
+  cursor: pointer;
+}
+
+
+/* =========================================================
+   WIN WITH BOOK
+========================================================= */
+
+.race20-win-book {
+  width: 100%;
+  min-height: 20px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+
+/* =========================================================
+   SUSPENDED
+========================================================= */
+
+.race20-total-odds.position-relative,
+.race20-win-odds.position-relative {
+  position: relative !important;
+}
+
+
+.race20-total-odds .bet-lock,
+.race20-win-odds .bet-lock {
+  position: absolute !important;
+
+  inset: 0 !important;
+
+  width: 100% !important;
+  height: 100% !important;
+
+  display: flex !important;
+
+  align-items: center !important;
+  justify-content: center !important;
+
+  margin: 0 !important;
+  padding: 0 !important;
+
+  z-index: 20 !important;
+
+  pointer-events: none !important;
+}
+
+
+/* =========================================================
+   RACE 20 SUSPENDED OVERLAY
+========================================================= */
+
+.race-20-main-container .race20-locked {
+  position: relative !important;
+  overflow: hidden !important;
+  cursor: not-allowed !important;
+  opacity: 1 !important;
+}
+
+/* Overlay */
+.race-20-main-container .race20-locked::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+
+  background-color: var(--app-lucky-suspended-box-bg);
+
+  z-index: 5;
+  pointer-events: none;
+}
+
+/* Lock */
+.race-20-main-container .race20-locked .lock-img {
+  position: absolute !important;
+
+  top: 50% !important;
+  left: 50% !important;
+
+  transform: translate(-50%, -50%) !important;
+
+  width: 20px !important;
+  height: 20px !important;
+
+  display: block !important;
+
+  z-index: 10 !important;
+
+  pointer-events: none !important;
+
+  filter: var(--app-poison-lock-filter) !important;
+}
+
+
+/* =========================================================
+   RACE 20 - MOBILE VIEW
+   ========================================================= */
+
+.race20-mobile-view {
+  display: none;
+}
+
+
+@media (max-width: 768px) {
+
+  /* Hide existing desktop */
+  .race-20-main-container {
+    display: none !important;
+  }
+
+  .total-cards-section {
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    padding: 5px 2px;
+
+    box-sizing: border-box;
+  }
+
+  .total-cards,
+  .total-points {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    height: 22px;
+
+    padding: 2px 5px;
+
+    border: 1px solid #aaa;
+
+    box-sizing: border-box;
+
+    color: var(--announcement-text);
+
+    font-size: 12px;
+    font-weight: 600;
+
+    white-space: nowrap;
+  }
+
+  .total-cards strong,
+  .total-points strong {
+    margin-left: 3px;
+
+    color: #ffd400;
+
+    font-size: 9px;
+    font-weight: 700;
+  }
+
+  /* Show mobile */
+  .race20-mobile-view {
+    display: block !important;
+
+    width: 100% !important;
+
+    padding: 4px !important;
+
+    box-sizing: border-box !important;
+
+    background: var(--app-casino-mogambo-bg);
+
+    color: var(--announcement-text);
+  }
+
+
+  /* =======================================================
+     TOP 4 CARD ROWS
+     ======================================================= */
+
+  .race20-mobile-cards {
+    width: 100%;
+
+    display: flex;
+
+    flex-direction: column;
+
+    gap: 3px;
+
+    box-sizing: border-box;
+  }
+
+
+  .race20-mobile-card-row {
+    width: 100%;
+
+    display: grid;
+
+    grid-template-columns:
+      160px 1fr 1fr;
+
+    gap: 3px;
+
+    height: 43px;
+
+    box-sizing: border-box;
+  }
+
+
+  /* =======================================================
+     CARD
+     ======================================================= */
+
+  .race20-mobile-card {
+    height: 43px;
+
+    display: flex;
+
+    align-items: center;
+    justify-content: space-between;
+
+    box-sizing: border-box;
+    background-color: var(--app-teenpatti-input-bg);
+    overflow: hidden;
+  }
+
+
+  .race20-mobile-card img {
+    width: 27px !important;
+    height: 39px !important;
+
+    object-fit: cover !important;
+
+    display: block;
+
+    /* margin: 0 auto; */
+  }
+
+
+  /* =======================================================
+     BACK / LAY
+     ======================================================= */
+
+  .race20-mobile-odds {
+    position: relative;
+
+    width: 100%;
+
+    height: 43px;
+
+    min-height: 43px;
+
+    display: flex;
+
+    flex-direction: column;
+
+    align-items: center;
+    justify-content: center;
+
+    box-sizing: border-box;
+
+    cursor: pointer;
+
+    font-weight: bold;
+  }
+
+
+  .race20-mobile-odds.back {
+    border: 2px solid #72bbef;
+
+    background-color: #72bbef40;
+  }
+
+
+  .race20-mobile-odds.lay {
+    border: 2px solid #f994ba;
+
+    background-color: #f994ba40;
+  }
+
+
+  .race20-mobile-odds .casino-odds {
+    font-size: 14px;
+
+    line-height: 1;
+
+    font-weight: bold;
+  }
+
+
+  .race20-mobile-odds .casino-volume {
+    font-size: 8px;
+
+    line-height: 1;
+
+    margin-top: 3px;
+  }
+
+
+  /* =======================================================
+     NO / YES HEADER
+     ======================================================= */
+
+  .race20-mobile-no-yes-header {
+    width: 100%;
+
+    display: grid;
+
+    grid-template-columns:
+      152px 1fr 1fr;
+
+    gap: 3px;
+
+    margin-top: 7px;
+
+    margin-bottom: 2px;
+
+    box-sizing: border-box;
+
+    font-size: 12px;
+
+    font-weight: 700;
+
+    text-align: center;
+
+    text-transform: uppercase;
+  }
+
+
+  .race20-mobile-no-yes-header>div:nth-child(2),
+  .race20-mobile-no-yes-header>div:nth-child(3) {
+    display: flex;
+
+    align-items: center;
+    justify-content: center;
+
+    height: 18px;
+  }
+
+
+  /* =======================================================
+     TOTAL POINTS / TOTAL CARDS
+     ======================================================= */
+
+  .race20-mobile-total-section {
+    width: 100%;
+
+    display: flex;
+
+    flex-direction: column;
+
+    gap: 3px;
+
+    box-sizing: border-box;
+  }
+
+
+  .race20-mobile-total-row {
+    width: 100%;
+
+    display: grid;
+
+    grid-template-columns:
+      160px 1fr 1fr;
+
+    gap: 3px;
+
+    height: 42px;
+
+    box-sizing: border-box;
+  }
+
+
+  .race20-mobile-total-label {
+    grid-column: 1 / 2;
+
+    display: flex;
+
+    align-items: center;
+    justify-content: flex-start;
+
+    font-size: 12px;
+
+    font-weight: 600;
+
+    white-space: nowrap;
+
+    overflow: hidden;
+
+    text-transform: uppercase;
+    background: var(--app-teenpatti-input-bg);
+  }
+
+
+  /* =======================================================
+     TOTAL NO / YES BOX
+     ======================================================= */
+
+  .race20-mobile-total-box {
+    position: relative;
+
+    width: 100%;
+
+    height: 42px;
+
+    min-height: 42px;
+
+    display: flex;
+
+    flex-direction: column;
+
+    align-items: center;
+    justify-content: center;
+
+    box-sizing: border-box;
+
+    cursor: pointer;
+  }
+
+
+  .race20-mobile-total-box.lay {
+    border: 2px solid #f994ba;
+
+    background-color: #f994ba40;
+  }
+
+
+  .race20-mobile-total-box.back {
+    border: 2px solid #72bbef;
+
+    background-color: #72bbef40;
+  }
+
+
+  .race20-mobile-total-box .casino-odds {
+    font-size: 13px;
+
+    line-height: 1;
+  }
+
+
+  .race20-mobile-total-box .casino-volume {
+    font-size: 13px;
+
+    margin-top: 3px;
+
+    line-height: 1;
+  }
+
+
+  /* =======================================================
+     WIN WITH
+     ======================================================= */
+
+  .race20-mobile-win-section {
+    width: 100%;
+
+    display: grid;
+
+    grid-template-columns:
+      repeat(3, 1fr);
+
+    gap: 8px 6px;
+
+    margin-top: 8px;
+
+    box-sizing: border-box;
+  }
+
+
+  .race20-mobile-win-item {
+    width: 100%;
+
+    display: flex;
+
+    flex-direction: column;
+
+    align-items: center;
+
+    box-sizing: border-box;
+  }
+
+
+  .race20-mobile-win-title {
+    width: 100%;
+
+    min-height: 17px;
+
+    display: flex;
+
+    align-items: center;
+    justify-content: center;
+
+    text-align: center;
+
+    font-size: 12px;
+
+    font-weight: 600;
+
+    color: var(--app-game-bet-text);
+
+    white-space: nowrap;
+  }
+
+
+  .race20-mobile-win-box {
+    position: relative;
+
+    width: 86%;
+
+    height: 40px;
+
+    min-height: 40px;
+
+    display: flex;
+
+    align-items: center;
+    justify-content: center;
+
+    box-sizing: border-box;
+
+    border: 2px solid #72bbef;
+
+    background-color: #72bbef40;
+
+    cursor: pointer;
+  }
+
+
+  .race20-mobile-win-box .casino-odds {
+    font-size: 13px;
+
+    font-weight: bold;
+  }
+
+
+  /* =======================================================
+     BOTTOM HISTORY CARDS
+     ======================================================= */
+
+  .race20-mobile-history {
+   display: none;
+  }
+
+
+  .race20-mobile-history img {
+    width: 20px !important;
+
+    height: 29px !important;
+
+    min-width: 20px !important;
+
+    object-fit: cover !important;
+
+    display: block;
+  }
+
+
+  /* =======================================================
+     SUSPENDED
+     ======================================================= */
+
+  .race20-mobile-locked {
+    position: relative !important;
+
+    overflow: hidden !important;
+
+    cursor: not-allowed !important;
+
+    opacity: 1 !important;
+  }
+
+
+  .race20-mobile-locked::before {
+    content: "";
+
+    position: absolute;
+
+    inset: 0;
+
+    background-color:
+      var(--app-lucky-suspended-box-bg);
+
+    z-index: 5;
+
+    pointer-events: none;
+  }
+
+
+  .race20-mobile-locked .lock-img {
+    position: absolute !important;
+
+    top: 50% !important;
+
+    left: 50% !important;
+
+    transform:
+      translate(-50%, -50%) !important;
+
+    width: 18px !important;
+
+    height: 18px !important;
+
+    display: block !important;
+
+    z-index: 10 !important;
+
+    pointer-events: none !important;
+
+    filter:
+      var(--app-poison-lock-filter) !important;
+  }
+
+}

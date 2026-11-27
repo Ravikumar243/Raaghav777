@@ -1,0 +1,35 @@
+.roulette11-table-row {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  border-bottom: 1px solid var(--app-stastics-table-border);
+  border-left: 1px solid var(--app-stastics-table-border);
+  background-color: var(--app-casino-mogambo-bg);
+  color: var(--app-casino-title-text);
+}
+.roulette11-table-cell {
+  max-width: 50%;
+  width: 33.33%;
+  flex: 1;
+  padding: 4px 8px;
+  text-align: center;
+  border-right: 1px solid var(--app-stastics-table-border);
+  display: flex;
+  font-size: 13px;
+  justify-content: space-between;
+  color: var(--app-game-bet-text);
+}
+.statistics-box{
+  margin-bottom: 5px;
+}
+.statistics-title {
+   background-color: transparent !important;
+}
+.statistics-title span{
+  color:var(--app-caisno-inside-sidebar-text);
+  font-size: 20px;
+}
+
+.roulette11-table-row:first-child {
+  border-top: 1px solid var(--app-stastics-table-border);
+}

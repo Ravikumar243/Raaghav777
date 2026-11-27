@@ -1,0 +1,739 @@
+/* =========================================================
+   RACE TO 17 - MAIN WRAPPER
+========================================================= */
+
+.raceto17 {
+  width: 100%;
+  display: flex;
+  align-items: stretch;
+
+  margin-top: 5px;
+  padding: 10px 5px 5px;
+
+  box-sizing: border-box;
+  overflow: hidden;
+
+  position: relative;
+}
+
+
+/* =========================================================
+   EACH MARKET GROUP
+========================================================= */
+
+.raceto17 .casino-odd-box-container-queen {
+  flex: 1 1 0;
+  min-width: 0;
+
+  display: flex;
+  flex-wrap: wrap;
+
+  align-items: center;
+  justify-content: center;
+
+  padding: 0 8px;
+
+  box-sizing: border-box;
+
+  position: relative;
+}
+
+
+/* =========================================================
+   MIDDLE VERTICAL BORDER / SEPARATOR
+========================================================= */
+
+.raceto17 .casino-odd-box-container-queen:not(:last-child)::after {
+  content: "";
+
+  position: absolute;
+
+  top: 0;
+  right: 0;
+
+  width: 3px;
+  height: 100%;
+
+  background: rgba(255, 255, 255, 0.35);
+
+  z-index: 20;
+
+  pointer-events: none;
+}
+
+
+/* =========================================================
+   MARKET NAME
+========================================================= */
+
+.raceto17 .team-name {
+  width: 100% !important;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  text-align: center;
+
+  font-size: 14px !important;
+  font-weight: bolder;
+
+  color: var(--announcement-text);
+
+  line-height: 20px;
+
+  margin-bottom: 8px;
+
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+
+  box-sizing: border-box;
+}
+
+
+/* =========================================================
+   ODDS BOX
+========================================================= */
+
+.raceto17 .casino-odds-box {
+  width: calc(50% - 4px);
+
+  height: 40px;
+
+  min-width: 0;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  position: relative;
+
+  box-sizing: border-box;
+
+  cursor: pointer;
+
+  overflow: hidden;
+
+  padding: 5px 0 !important;
+
+  font-size: 14px !important;
+}
+
+
+/* =========================================================
+   BLUE / BACK
+========================================================= */
+
+.raceto17 .blue {
+  background-color: #72bbef40;
+
+  border: 2px solid #72bbef;
+
+  color: var(--announcement-text) !important;
+
+  font-size: 14px !important;
+}
+
+
+/* =========================================================
+   PINK / LAY
+========================================================= */
+
+.raceto17 .pink {
+  background-color: #f994ba40;
+
+  border: 2px solid #f994ba;
+
+   color: var(--announcement-text) !important;
+
+  font-size: 14px !important;
+}
+
+
+/* =========================================================
+   GAP BETWEEN BACK & LAY
+========================================================= */
+
+.raceto17 .blue {
+  margin-right: 4px;
+}
+
+.raceto17 .pink {
+  margin-left: 4px;
+}
+
+
+/* =========================================================
+   ODDS TEXT
+========================================================= */
+
+.raceto17 .casino-odds-box > b {
+  position: relative;
+
+  z-index: 7;
+
+  font-size: 14px;
+
+  font-weight: 700;
+
+  line-height: 1;
+}
+
+
+/* =========================================================
+   SUSPENDED BOX
+========================================================= */
+
+.raceto17 .race17-locked {
+  cursor: not-allowed !important;
+
+  background-color:
+    var(--app-lucky-suspended-box-bg) !important;
+}
+
+
+/* =========================================================
+   SUSPENDED OVERLAY
+   Same approach as Teen9
+========================================================= */
+
+.raceto17 .race17-locked::before {
+  content: "";
+
+  position: absolute;
+
+  inset: 0;
+
+  width: 100%;
+  height: 100%;
+
+  background-color:
+    var(--app-lucky-suspended-box-bg);
+
+  z-index: 5;
+
+  pointer-events: none;
+}
+
+
+/* =========================================================
+   LOCK ICON
+   MUST STAY ABOVE OVERLAY
+========================================================= */
+
+.raceto17 .race17-locked .lock-img {
+  position: absolute !important;
+
+  top: 50%;
+  left: 50%;
+
+  transform: translate(-50%, -50%);
+
+  width: 20px !important;
+  height: 20px !important;
+
+  z-index: 10 !important;
+
+  display: block !important;
+
+  pointer-events: none;
+
+  filter: var(--app-poison-lock-filter) !important;
+}
+
+
+/* =========================================================
+   BETLOCK WRAPPER
+   Keep lock above overlay
+========================================================= */
+
+.raceto17 .race17-locked > * {
+  position: relative;
+}
+
+
+/* =========================================================
+   PROFIT / LOSS
+========================================================= */
+
+.raceto17 .casino-nation-book {
+  width: 100% !important;
+
+  margin-top: 3px;
+
+  line-height: 16px;
+
+  text-align: center;
+}
+
+
+.raceto17 .market-book {
+  font-size: 12px;
+
+  font-weight: 700;
+}
+
+
+/* =========================================================
+   HOVER
+========================================================= */
+
+.raceto17 .casino-odds-box:not(.race17-locked):hover {
+  transform: translateY(-1px);
+}
+
+
+/* =========================================================
+   RESPONSIVE
+========================================================= */
+
+@media (max-width: 992px) {
+
+  .raceto17 .casino-odd-box-container-queen {
+    padding: 0 5px;
+  }
+
+  .raceto17 .casino-odds-box {
+    height: 55px;
+  }
+
+  .raceto17 .team-name {
+    font-size: 13px !important;
+  }
+
+  .raceto17 .casino-odds-box > b {
+    font-size: 13px;
+  }
+}
+
+
+/* =========================================================
+   TABLET / MOBILE
+========================================================= */
+
+ .desktop-profitloss{
+    display: block;
+  }
+
+  .mobile-profitloss{
+    display: none;
+  }
+
+@media (max-width: 768px) {
+
+  .desktop-profitloss{
+    display: none;
+  }
+   .mobile-profitloss{
+    display: block;
+  }
+  .raceto17 {
+    width: 100%;
+
+    display: block;
+
+    padding: 4px 0 0;
+
+    margin-top: 5px;
+
+    overflow: hidden;
+
+    box-sizing: border-box;
+  }
+
+
+  /* =====================================================
+     EACH MARKET = ONE ROW
+  ===================================================== */
+
+  .raceto17 .casino-odd-box-container-queen {
+    width: 100% !important;
+
+    min-width: 0 !important;
+
+    height: 40px;
+
+    display: grid !important;
+
+    grid-template-columns: 48% 25% 25%;
+
+    align-items: center;
+
+    padding: 0 !important;
+
+    margin: 4px 0 0 0;
+
+    box-sizing: border-box;
+
+    position: relative;
+    
+
+    border-bottom: 4px solid var(--app-casino-mogambo-bg);
+  }
+
+
+  /* =====================================================
+     REMOVE DESKTOP VERTICAL SEPARATOR
+  ===================================================== */
+
+  .raceto17
+    .casino-odd-box-container-queen:not(:last-child)::after {
+
+    display: none;
+  }
+
+
+  /* =====================================================
+     MARKET NAME / LEFT COLUMN
+  ===================================================== */
+
+  .raceto17 .team-name {
+    width: auto !important;
+
+    height: 100%;
+
+    min-width: 0;
+
+    grid-column: 1;
+
+    grid-row: 1;
+
+    display: flex !important;
+
+    align-items: center;
+
+    justify-content: flex-start;
+
+    padding: 0 7px !important;
+
+    margin: 0 !important;
+
+    background: var(--app-teenpatti-input-bg);
+
+    color: var(--announcement-text);
+
+    font-size: 10px !important;
+
+    font-weight: 700;
+
+    line-height: 1;
+
+    text-align: left;
+
+    white-space: nowrap;
+
+    overflow: hidden;
+
+    text-overflow: ellipsis;
+
+    box-sizing: border-box;
+    text-transform: uppercase;
+  }
+
+
+ .raceto17 .casino-odds-box {
+  width: 100% !important;
+  height: 40px !important;
+  min-width: 0;
+  margin: 0 !important;
+  padding: 0 !important;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  box-sizing: border-box;
+  overflow: hidden;
+  font-size: 11px !important;
+}
+
+
+  /* =====================================================
+     BLUE / BACK
+  ===================================================== */
+
+  .raceto17 .blue {
+    grid-column: 2;
+
+    grid-row: 1;
+
+    margin: 0 !important;
+
+    border: 2px solid #72bbef !important;
+
+    background-color: #72bbef40;
+
+    font-size: 11px !important;
+  }
+
+
+  /* =====================================================
+     PINK / LAY
+  ===================================================== */
+
+  .raceto17 .pink {
+  grid-column: 3;
+  grid-row: 1;
+
+  margin: 0 !important;
+
+  border: 2px solid #f994ba !important;
+  background-color: #f994ba40;
+
+  font-size: 11px !important;
+
+  /* ONLY GAP BETWEEN BACK & LAY */
+  margin-left: 4px !important;
+}
+
+
+  /* =====================================================
+     ODDS TEXT
+  ===================================================== */
+
+  .raceto17 .casino-odds-box > b {
+
+    position: relative;
+
+    z-index: 7;
+
+    font-size: 11px !important;
+
+    font-weight: 700;
+
+    line-height: 1;
+  }
+
+
+  /* =====================================================
+     SUSPENDED
+  ===================================================== */
+
+  .raceto17 .race17-locked {
+
+    cursor: not-allowed !important;
+
+    background-color:
+      var(--app-lucky-suspended-box-bg) !important;
+  }
+
+
+  /* =====================================================
+     SUSPENDED OVERLAY
+  ===================================================== */
+
+  .raceto17 .race17-locked::before {
+
+    content: "";
+
+    position: absolute;
+
+    inset: 0;
+
+    width: 100%;
+    height: 100%;
+
+    background-color:
+      var(--app-lucky-suspended-box-bg);
+
+    z-index: 5;
+
+    pointer-events: none;
+  }
+
+
+  /* =====================================================
+     LOCK ICON
+  ===================================================== */
+
+  .raceto17 .race17-locked .lock-img {
+
+    position: absolute !important;
+
+    top: 50%;
+    left: 50%;
+
+    transform: translate(-50%, -50%);
+
+    width: 16px !important;
+    height: 16px !important;
+
+    z-index: 10 !important;
+
+    display: block !important;
+
+    pointer-events: none;
+
+    filter:
+      var(--app-poison-lock-filter) !important;
+  }
+
+
+  /* =====================================================
+     BETLOCK WRAPPER
+  ===================================================== */
+
+  .raceto17 .race17-locked > * {
+
+    position: relative;
+  }
+
+
+  /* =====================================================
+     PROFIT / LOSS
+  ===================================================== */
+
+  .raceto17 .casino-nation-book {
+
+    width: 100% !important;
+
+    grid-column: 2 / 4;
+
+    grid-row: 2;
+
+    margin: 0;
+
+    line-height: 10px;
+
+    text-align: center;
+  }
+
+
+  .raceto17 .market-book {
+
+    font-size: 8px;
+
+    font-weight: 600;
+  }
+}
+
+/* =========================================================
+   RACE 17 - SUSPENDED OVERLAY + CENTER LOCK
+   ========================================================= */
+
+/* Suspended box must be the reference parent */
+.raceto17 .race17-locked {
+  position: relative !important;
+  overflow: hidden !important;
+}
+
+/* Full box overlay */
+.raceto17 .race17-locked::before {
+  content: "" !important;
+
+  position: absolute !important;
+  inset: 0 !important;
+
+  width: 100% !important;
+  height: 100% !important;
+
+  background: var(--app-lucky-suspended-box-bg) !important;
+
+  z-index: 8 !important;
+
+  pointer-events: none !important;
+}
+
+/* =========================================================
+   LOCK WRAPPER
+   This is centered relative to the odds box
+   ========================================================= */
+
+.raceto17 .race17-lock-wrapper {
+  position: absolute !important;
+
+  top: 0 !important;
+  left: 0 !important;
+
+  width: 100% !important;
+  height: 100% !important;
+
+  display: flex !important;
+
+  align-items: center !important;
+  justify-content: center !important;
+
+  z-index: 20 !important;
+
+  pointer-events: none !important;
+
+  margin: 0 !important;
+  padding: 0 !important;
+}
+
+/* BetLock itself */
+.raceto17 .race17-lock-wrapper > * {
+  position: static !important;
+
+  width: 100% !important;
+  height: 100% !important;
+
+  display: flex !important;
+
+  align-items: center !important;
+  justify-content: center !important;
+
+  margin: 0 !important;
+  padding: 0 !important;
+
+  pointer-events: none !important;
+}
+
+/* =========================================================
+   LOCK ICON
+   ========================================================= */
+
+.raceto17 .race17-lock-wrapper .lock-img {
+  position: static !important;
+
+  width: 22px !important;
+  height: 22px !important;
+
+  margin: 0 !important;
+  padding: 0 !important;
+
+  display: block !important;
+
+  transform: none !important;
+
+  z-index: 30 !important;
+
+  pointer-events: none !important;
+
+  filter: var(--app-poison-lock-filter) !important;
+}
+
+/* =========================================================
+   HIDE ODDS UNDER SUSPENDED OVERLAY
+   ========================================================= */
+
+.raceto17 .race17-locked > b {
+  position: relative !important;
+
+  z-index: 4 !important;
+}
+
+
+
+@media (max-width: 768px) {
+  .raceto17 .team-name {
+    display: flex !important;
+    align-items: center !important;
+    justify-content: space-between !important;
+    text-align: left !important;
+  }
+
+  .raceto17 .mobile-profitloss {
+    width: auto !important;
+    flex: 0 0 auto !important;
+    margin-left: auto !important;
+    text-align: right !important;
+    white-space: nowrap !important;
+    line-height: 1 !important;
+  }
+
+  .raceto17 .mobile-profitloss .market-book {
+    font-size: 8px !important;
+    font-weight: 700 !important;
+  }
+}

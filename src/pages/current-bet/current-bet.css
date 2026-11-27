@@ -1,0 +1,766 @@
+/* =========================================================
+   CURRENT BETS
+========================================================= */
+
+.report-page {
+  width: 100%;
+}
+
+.report-page .card {
+  margin-bottom: 10px;
+  border-top: 0;
+  border-radius: 0 !important;
+  border: 0;
+}
+
+.card-body {
+  padding: 6px;
+  background: var(--app-account-statement-bg);
+}
+
+.card {
+  box-shadow: 0 0 5px #a4a4a4;
+  border: 0;
+}
+
+.card-header {
+  border-radius: 0 !important;
+}
+
+.card-header span {
+  font-size: 20px;
+  font-weight: 400 !important;
+}
+
+
+/* =========================================================
+   BUTTON
+========================================================= */
+
+.btn-primary {
+  background-color: var(--bg-primary);
+  color: var(--text-primary);
+  border-color: var(--bg-primary);
+  border-radius: 0px;
+}
+
+.report-search-box {
+  width: 320px;
+  height: 36px;
+  background: var(--app-search-box-bg) !important;
+  color: var(--app-serach-box-text) !important;
+  /* border: 1px solid var(--app-input-border-color, #6c757d); */
+  display: flex;
+  align-items: center;
+  padding: 0 15px;
+  margin-left: auto;
+
+}
+
+.report-search-box input {
+  flex: 1;
+  border: none;
+  color: white;
+  outline: none;
+  font-size: 14px;
+}
+
+.report-search-box i {
+  font-size: 16px;
+  color: #666;
+  cursor: pointer;
+}
+
+
+.report-page .form-select {
+  background-color: var(--app-account-statement-input-bg) !important;
+  color: var(--app-account-statement-text) !important;
+  border: 1px solid var(--app-account-statement-border) !important;
+}
+
+.row.row10 {
+  margin-left: -10px;
+  margin-right: -10px;
+}
+
+
+
+
+.date-picker {
+  position: relative;
+  width: 100%;
+}
+
+.custom-datepicker-wrapper {
+  width: 100%;
+}
+
+.date-picker i {
+  position: absolute;
+  right: 10px;
+  top: 50%;
+  transform: translateY(-50%);
+  cursor: pointer;
+}
+
+
+/* =========================================================
+   INPUT
+========================================================= */
+
+.form-control:focus,
+.form-select:focus,
+.form-control:hover,
+.form-select:hover,
+.form-control:active,
+.form-select:active {
+  box-shadow: none;
+  border-color: var(--input-border-hover) !important;
+}
+
+
+.game-type-tabs {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  background: var(--app-current-bet-header-bg);
+
+  height: 40px;
+
+  margin-bottom: 20px;
+}
+
+.game-type-tabs button {
+  background: transparent;
+  border: none;
+
+  color: #fff;
+
+  font-size: 14px;
+
+  padding: 0 30px;
+
+  height: 100%;
+
+  cursor: pointer;
+
+  position: relative;
+}
+
+.game-type-tabs button.active {
+  font-weight: 400;
+}
+
+.game-type-tabs button.active::after {
+  content: "";
+
+  position: absolute;
+
+  left: 20%;
+
+  bottom: 0;
+
+  width: 60%;
+
+  height: 3px;
+
+  background: #fff;
+}
+
+
+/* =========================================================
+   TOTAL BETS
+========================================================= */
+
+.total-bets {
+  display: flex;
+  color: var(--app-current-bet-text);
+  justify-content: space-between;
+}
+
+.total-bets .total-bet,
+.total-bets .total-amount {
+  display: flex;
+  justify-content: space-between;
+  gap: 2px;
+  font-size: 14px;
+}
+
+
+/* =========================================================
+   DIV BASED TABLE
+========================================================= */
+
+.report-table-responsive {
+  width: 100%;
+
+  min-height: calc(100vh - 350px);
+
+  overflow-x: auto;
+  overflow-y: hidden;
+
+  -webkit-overflow-scrolling: touch;
+}
+
+
+/* Main table */
+
+.report-table-box {
+  width: 100%;
+}
+
+
+
+.report-table-header {
+  display: grid;
+
+  align-items: center;
+
+  background: #0d7a53;
+
+  color: #fff;
+
+  font-size: 14px;
+
+  font-weight: 400;
+
+  min-height: 30px;
+}
+
+
+.report-table-header {
+  min-height: 32px;
+}
+
+/* .report-table-header .report-table-cell {
+    min-height: 32px;
+    padding: 3px 5px;
+    font-size: 12px !important;
+} */
+
+/* =========================================================
+   SPORTS TABLE GRID
+========================================================= */
+
+.report-table-box.sports-table .report-table-header,
+.report-table-box.sports-table .report-table-row {
+
+  grid-template-columns:
+    8% 16% 20% 18% 12% 10% 12% 4%;
+
+}
+
+
+/* =========================================================
+   CASINO TABLE GRID
+========================================================= */
+
+.report-table-box.casino-table .report-table-header,
+.report-table-box.casino-table .report-table-row {
+
+  grid-template-columns:
+    22% 22% 20% 13% 13% 7% 3%;
+
+}
+
+
+/* =========================================================
+   BODY ROW
+========================================================= */
+
+.report-table-row {
+  display: grid;
+
+  align-items: stretch;
+
+  min-height: 45px;
+
+  background: var(--app-account-statement-bg);
+
+  color: var(--app-account-statement-text);
+}
+
+
+
+
+
+.report-table-cell {
+
+  min-width: 0;
+
+  padding: 8px;
+
+  display: flex;
+
+  align-items: center;
+
+  box-sizing: border-box;
+
+  font-size: 14px;
+
+  overflow: hidden;
+
+  white-space: nowrap;
+
+  text-overflow: ellipsis;
+}
+
+
+/* Header cell */
+
+.report-table-header .report-table-cell {
+  min-height: 30px;
+
+  font-size: 14px;
+
+  font-weight: 400;
+}
+
+
+/* Body cell */
+
+.report-table-row .report-table-cell {
+  min-height: 45px;
+
+  font-size: 16px;
+}
+
+
+/* =========================================================
+   BACK
+========================================================= */
+
+.report-table-cell.bg-info {
+  background-color: var(--bs-info) !important;
+}
+
+
+/* =========================================================
+   LAY
+========================================================= */
+
+.report-table-cell.bg-pink {
+  background-color: #f28ab2 !important;
+}
+
+
+/* =========================================================
+   CHECKBOX
+========================================================= */
+
+.report-table-cell input[type="checkbox"] {
+
+  width: 18px;
+
+  height: 18px;
+
+  margin: 0;
+
+  cursor: pointer;
+}
+
+
+/* =========================================================
+   ALIGNMENT
+========================================================= */
+
+.report-table-cell.text-end {
+  justify-content: flex-end;
+}
+
+
+/* =========================================================
+   NO RECORD
+========================================================= */
+
+.report-no-record {
+
+  width: 100%;
+
+  min-height: 35px;
+
+  display: flex;
+
+  align-items: center;
+
+  justify-content: center;
+
+  background: var(--app-account-statement-input-bg);
+
+  color: var(--app-account-statement-text);
+
+  font-size: 16px;
+}
+
+
+/* =========================================================
+   PAGINATION AREA
+========================================================= */
+
+.report-page .text-muted {
+  color: var(--app-account-statement-text) !important;
+}
+
+
+/* =========================================================
+   CURRENT BETS - MOBILE VIEW
+========================================================= */
+
+@media (max-width: 767px) {
+
+  .report-page .card {
+    background: var(--app-account-statement-bg) !important;
+  }
+
+  .report-page .card-body {
+    background: var(--app-account-statement-bg) !important;
+    margin-top: 20px;
+  }
+
+  .report-page {
+    width: 100%;
+    padding: 0 !important;
+    margin: 0 !important;
+    box-sizing: border-box;
+    overflow-x: hidden;
+  }
+
+  .report-page .card {
+    width: 100%;
+    margin: 0 !important;
+    border: 0 !important;
+    box-shadow: none !important;
+    border-radius: 0 !important;
+  }
+
+  .report-page .card-body {
+    width: 100%;
+    padding: 0 !important;
+    margin: 0 !important;
+    box-sizing: border-box;
+    margin-top: 50px !important;
+  }
+
+
+  /* =====================================================
+       TITLE + SEARCH
+    ===================================================== */
+
+  .report-title-card-header {
+    width: 100%;
+    display: block !important;
+    padding: 10px 8px 8px;
+    box-sizing: border-box;
+  }
+
+  .report-title-card-header h5,
+  .report-title-card-header h4,
+  .report-title-card-header .card-title {
+    font-size: 18px !important;
+    line-height: 22px;
+    margin: 0 0 8px !important;
+  }
+
+  .report-search-box {
+    width: 100% !important;
+    height: 40px !important;
+    min-height: 40px !important;
+    margin: 0 !important;
+    padding: 0 12px !important;
+    box-sizing: border-box;
+    margin-top: 70px !important;
+  }
+
+
+  .report-search-box input {
+    width: 100%;
+    height: 100%;
+    font-size: 12px !important;
+  }
+
+  .report-search-box i {
+    font-size: 17px !important;
+  }
+
+
+  .game-type-tabs {
+    width: 100%;
+    height: 52px !important;
+    margin: 0 0 15px !important;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+
+  .game-type-tabs button {
+    height: 100%;
+    padding: 0 18px !important;
+    font-size: 14px !important;
+  }
+
+  .game-type-tabs button.active::after {
+    left: 15%;
+    width: 70%;
+    height: 2px;
+  }
+
+
+  /* =====================================================
+       MATCHED / DELETED
+    ===================================================== */
+
+  .report-page .bet-status-row {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    gap: 18px;
+    padding: 0 4px;
+    margin-bottom: 10px;
+    box-sizing: border-box;
+  }
+
+  .report-page .bet-status-row label,
+  .report-page .bet-status-row span {
+    font-size: 12px !important;
+  }
+
+
+  /* =====================================================
+       SHOW ENTRIES + EXPORT
+    ===================================================== */
+
+  .report-page .justify-content-between {
+    width: 100% !important;
+    display: flex !important;
+    align-items: center !important;
+    justify-content: space-between !important;
+    flex-wrap: wrap !important;
+    padding: 0 2px;
+    margin: 0 !important;
+    box-sizing: border-box;
+  }
+
+  .report-page .justify-content-between>div {
+    padding: 0 !important;
+  }
+
+  .report-page .input-group {
+    display: flex;
+    align-items: center;
+    width: auto !important;
+    margin: 0 !important;
+  }
+
+  .report-page .input-group .form-select,
+  .report-page .input-group .form-control {
+    width: 80px !important;
+    height: 36px !important;
+    min-height: 36px !important;
+    padding: 4px 8px !important;
+    font-size: 12px !important;
+  }
+
+  .report-page .input-group span {
+    font-size: 12px !important;
+    white-space: nowrap;
+  }
+
+
+  /* =====================================================
+       EXPORT BUTTONS
+    ===================================================== */
+
+  .report-page .buttons-export,
+  .report-page .dt-buttons {
+    display: flex !important;
+    align-items: center;
+    gap: 5px;
+    margin-left: auto;
+  }
+
+  .report-page .buttons-export button,
+  .report-page .dt-buttons button {
+    width: 36px !important;
+    height: 36px !important;
+    padding: 3px !important;
+    font-size: 17px !important;
+    margin: 0 !important;
+  }
+
+
+  /* =====================================================
+       ALL / BACK / LAY
+    ===================================================== */
+
+  .report-page .bet-type-row {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    gap: 18px;
+    padding: 0 4px;
+    margin-top: 8px;
+    margin-bottom: 8px;
+    box-sizing: border-box;
+  }
+
+  .report-page .bet-type-row label,
+  .report-page .bet-type-row span {
+    font-size: 12px !important;
+  }
+
+
+  /* =====================================================
+       TOTAL BETS / TOTAL AMOUNT
+    ===================================================== */
+
+  .total-bets {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 0 2px;
+    margin-bottom: 8px;
+    font-size: 12px !important;
+  }
+
+
+  /* =====================================================
+       TABLE CONTAINER
+    ===================================================== */
+
+  .report-page .table-responsive {
+    width: 100% !important;
+    min-height: 300px !important;
+    overflow-x: hidden !important;
+    overflow-y: hidden;
+    margin: 0 !important;
+    padding: 0 !important;
+  }
+
+
+  /* =====================================================
+       DIV TABLE
+    ===================================================== */
+
+  .report-table {
+    width: 100% !important;
+    min-width: 0 !important;
+    table-layout: fixed;
+    box-sizing: border-box;
+  }
+
+
+  /* =====================================================
+       TABLE HEADER
+    ===================================================== */
+
+  .report-table-header {
+    width: 100% !important;
+    height: 59px !important;
+    min-height: 59px !important;
+
+    display: grid !important;
+
+    /*
+           Sports | Event | Market | Nation |
+           User Rate | Amount | Place Date | Action
+        */
+    grid-template-columns:
+      12% 15% 14% 14% 12% 11% 11% 11%;
+
+    background: #0d7a53 !important;
+    color: #fff !important;
+    box-sizing: border-box;
+  }
+
+  .report-table-header .report-table-cell {
+    width: 100% !important;
+    height: 59px !important;
+    min-height: 59px !important;
+
+    display: flex !important;
+    align-items: center !important;
+    justify-content: flex-start !important;
+
+    padding: 3px 3px !important;
+
+    font-size: 9px !important;
+    line-height: 13px !important;
+    font-weight: 600 !important;
+
+    white-space: normal !important;
+    word-break: normal !important;
+    overflow-wrap: break-word !important;
+
+    box-sizing: border-box;
+  }
+
+
+
+  .report-table-row {
+    width: 100% !important;
+    min-width: 0 !important;
+
+    display: grid !important;
+
+    grid-template-columns:
+      12% 15% 14% 14% 12% 11% 11% 11%;
+
+    box-sizing: border-box;
+  }
+
+  .report-table-row .report-table-cell {
+    min-width: 0 !important;
+    width: 100% !important;
+
+    padding: 6px 3px !important;
+
+    font-size: 9px !important;
+    line-height: 12px !important;
+
+    white-space: normal !important;
+    overflow-wrap: break-word !important;
+
+    box-sizing: border-box;
+  }
+
+
+  /* =====================================================
+       NO RECORDS
+    ===================================================== */
+
+  .report-table-row.no-records,
+  .report-table-no-data {
+    width: 100% !important;
+    min-width: 0 !important;
+    text-align: center !important;
+    font-size: 10px !important;
+    padding: 8px !important;
+  }
+
+
+  /* =====================================================
+       RADIO BUTTONS
+    ===================================================== */
+
+  .report-page input[type="radio"] {
+    width: 20px !important;
+    height: 20px !important;
+    margin-right: 5px !important;
+  }
+
+
+  /* =====================================================
+       GENERAL TEXT
+    ===================================================== */
+
+  .report-page {
+    font-size: 12px;
+  }
+
+  .report-page label {
+    font-size: 12px !important;
+  }
+
+}

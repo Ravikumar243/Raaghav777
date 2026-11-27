@@ -1,0 +1,137 @@
+.casino-last-results {
+  display: flex;
+  flex-wrap: nowrap;
+  align-items: center;
+  gap: 4px;
+  margin-top: 4px;
+  width: 100%;
+  max-width: 100%;
+  box-sizing: border-box;
+
+  overflow: hidden;
+  justify-content: flex-start;
+
+  background-color: var(--app-last-result-bg);
+  padding: 4px;
+}
+
+
+.casino-last-results.mobile-last-result-data {
+  background-color: transparent;
+}
+.casino-last-results.mobile-last-result-data.lottcard {
+  background-color: black;
+}
+
+.casino-last-results.mobile-last-result-data .result {
+  background: var(--app-primary-bg);
+}
+
+.casino-last-results .result {
+  flex: 1 1 0;
+  min-width: 0;
+  width: auto;
+  height: 32px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  background: var(--app-last-box-result-bg);
+  color: var(--app-last-result-text);
+  font-size: 13px;
+  font-weight: 700;
+
+  cursor: pointer;
+  margin-left: 0;
+
+  box-sizing: border-box;
+  overflow: hidden;
+}
+
+
+/* Hover */
+.casino-last-results .result:hover {
+  background: #b1b2b3;
+}
+
+
+/* Images inside result */
+.casino-last-results .result img {
+  max-width: 100%;
+  max-height: 28px;
+  object-fit: contain;
+}
+
+@media only screen and (min-width: 1280px) and (max-width: 1599px) {
+  .casino-last-results .result {
+    width: 23px;
+    height: 25px;
+    line-height: 25px;
+  }
+}
+
+
+/* =========================================================
+   MOBILE LAST RESULT
+   5 BOXES PER ROW
+   ========================================================= */
+
+@media (max-width: 767px) {
+
+  .mobile-last-result .roulette11,
+  .mobile-last-result .roulette12,
+  .mobile-last-result .roulette13,
+  .mobile-last-result .ourroullete {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    grid-template-rows: repeat(2, 32px);
+    gap: 3px;
+
+    width: 100%;
+    max-width: 100%;
+
+    padding: 4px;
+    box-sizing: border-box;
+
+    overflow: hidden;
+
+    background-color: var(--app-last-result-bg);
+  }
+
+  .mobile-last-result .roulette11 .result,
+  .mobile-last-result .roulette12 .result,
+  .mobile-last-result .roulette13 .result, 
+  .mobile-last-result .ourroullete .result {
+    width: 100%;
+    min-width: 0;
+
+    height: 32px;
+    min-height: 32px;
+    max-height: 32px;
+
+    margin: 0;
+
+    flex: none;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    box-sizing: border-box;
+
+    font-size: 13px;
+    font-weight: 700;
+  }
+
+  .mobile-last-result .roulette11 .result img,
+  .mobile-last-result .roulette12 .result img,
+  .mobile-last-result .roulette13 .result img,
+  .mobile-last-result .ourroullete .result img {
+    max-width: 100%;
+    max-height: 28px;
+    object-fit: contain;
+  }
+}
+
+

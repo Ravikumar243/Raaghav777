@@ -1,0 +1,449 @@
+/* =========================================================
+   LOTT CARD FLOATING PANEL
+========================================================= */
+
+.lottcard-scroll-sidebar {
+  position: fixed !important;
+
+  top: 85px !important;
+  right: 0 !important;
+
+  width: 345px;
+  max-width: 345px;
+
+  height: 100vh;
+
+  z-index: 99999;
+
+  background: #0b0b0b;
+
+  box-sizing: border-box;
+
+  overflow-y: auto;
+  overflow-x: hidden;
+
+  opacity: 0;
+  visibility: hidden;
+  pointer-events: none;
+
+  transform: translateX(100%);
+
+  transition:
+    transform 0.25s ease,
+    opacity 0.25s ease,
+    visibility 0.25s ease;
+}
+
+
+/* =========================================================
+   SHOW
+========================================================= */
+
+.lottcard-scroll-sidebar.show {
+  opacity: 1;
+  visibility: visible;
+  pointer-events: auto;
+
+  transform: translateX(0);
+}
+
+
+/* =========================================================
+   LOTT CARD SIDEBAR
+========================================================= */
+
+.lottcard-sidebar {
+  width: 100%;
+  max-width: 550px;
+
+  min-height: 100vh;
+
+  background: #0b0b0b;
+
+  box-sizing: border-box;
+
+  position: relative;
+
+  overflow: hidden;
+}
+
+
+/* =========================================================
+   TOP CARDS
+========================================================= */
+
+.lottcard-result-cards {
+  width: 100%;
+
+  height: 103px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  gap: 38px;
+
+  padding: 10px 15px 15px;
+
+  box-sizing: border-box;
+}
+
+
+/* =========================================================
+   CARD
+========================================================= */
+
+.lottcard-result-card {
+  width: 50px;
+  height: 75px;
+
+  flex: 0 0 75px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  box-sizing: border-box;
+}
+
+
+.lottcard-result-card img {
+  width: 55px;
+  height: 75px;
+
+  object-fit: fill;
+
+  display: block;
+}
+
+
+/* =========================================================
+   LAST RESULTS
+========================================================= */
+
+.lottcard-last-results {
+  width: 100%;
+
+  border-top: 1px solid #242424;
+  border-bottom: 1px solid #242424;
+
+  padding-bottom: 25px;
+
+  box-sizing: border-box;
+}
+
+
+/* =========================================================
+   LAST RESULTS TITLE
+========================================================= */
+
+.lottcard-last-results-title {
+  display: inline-flex;
+
+  width: 160px;
+  min-width: 160px;
+
+  height: 48px;
+
+  align-items: center;
+
+  padding: 0 12px;
+
+  box-sizing: border-box;
+
+  color: #cfcfcf;
+
+  font-size: 14px;
+  font-weight: 400;
+
+  border-top: 3px solid #f5b800;
+
+  background: linear-gradient(
+    to bottom,
+    #181818,
+    #0b0b0b
+  );
+}
+
+
+/* =========================================================
+   LAST RESULT GRID
+========================================================= */
+
+.lottcard-results-grid {
+  width: 100%;
+
+  display: grid;
+
+  grid-template-columns: repeat(10, 20px);
+
+  column-gap: 9px;
+  row-gap: 5px;
+
+  justify-content: center;
+
+  padding: 8px 5px 5px;
+
+  box-sizing: border-box;
+}
+
+
+/* =========================================================
+   RESULT CIRCLE
+========================================================= */
+
+.lottcard-result-number {
+  width: 28px;
+  height: 28px;
+
+  border-radius: 50%;
+
+  background: #151515;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  color: #cfcfcf;
+
+
+  font-size: 13px;
+  font-weight: 500;
+
+  line-height: 1;
+
+  box-sizing: border-box;
+}
+
+
+/* =========================================================
+   NO RESULT
+========================================================= */
+
+.lottcard-no-result {
+  grid-column: 1 / -1;
+
+  text-align: center;
+
+  color: #777;
+
+  font-size: 14px;
+
+  padding: 20px 0;
+}
+
+/* =========================================================
+   NO RESULT
+========================================================= */
+
+.lottcard-no-result {
+  grid-column: 1 / -1;
+
+  text-align: center;
+
+  color: #777;
+
+  font-size: 14px;
+
+  padding: 20px 0;
+}
+
+
+/* =========================================================
+   BUTTONS AREA
+========================================================= */
+
+.lottcard-sidebar-buttons {
+  width: 100%;
+
+  display: flex;
+
+  align-items: center;
+  justify-content: center;
+
+  gap: 26px;
+
+  padding: 19px 20px 18px;
+
+  box-sizing: border-box;
+}
+
+
+/* =========================================================
+   BUTTON
+========================================================= */
+
+.lottcard-sidebar-buttons button {
+  width: 88px;
+  height: 38px;
+
+  flex: 0 0 88px;
+
+  border: none;
+  outline: none;
+
+  border-radius: 30px;
+
+  background: #fbb62f;
+
+  color: #111;
+
+
+  font-size: 14px;
+  font-weight: 500;
+
+  cursor: pointer;
+
+  transition: transform 0.15s ease;
+}
+
+
+.lottcard-sidebar-buttons button:hover {
+  transform: scale(1.02);
+}
+
+
+.lottcard-sidebar-buttons button:active {
+  transform: scale(0.97);
+}
+
+
+/* =========================================================
+   MOBILE
+========================================================= */
+
+@media (max-width: 576px) {
+
+  .lottcard-scroll-sidebar {
+    top: 0 !important;
+    right: 0 !important;
+    left: 0 !important;
+
+    width: 100%;
+    max-width: 100%;
+
+    height: 100vh;
+
+    transform: translateY(-100%);
+  }
+
+
+  .lottcard-scroll-sidebar.show {
+    transform: translateY(0);
+  }
+
+
+  .lottcard-sidebar {
+    width: 100%;
+    max-width: 100%;
+
+    min-height: 100vh;
+  }
+
+
+  .lottcard-result-cards {
+    height: 145px;
+
+    gap: 25px;
+
+    padding: 10px;
+  }
+
+
+  .lottcard-result-card {
+    width: 65px;
+    height: 95px;
+
+    flex: 0 0 65px;
+  }
+
+
+  .lottcard-result-card img {
+    width: 65px;
+    height: 95px;
+  }
+
+
+  .lottcard-results-grid {
+    grid-template-columns: repeat(10, 36px);
+
+    column-gap: 6px;
+    row-gap: 7px;
+
+    padding: 12px 8px 5px;
+  }
+
+
+  .lottcard-result-number {
+    width: 36px;
+    height: 36px;
+
+    font-size: 16px;
+  }
+
+
+  .lottcard-sidebar-buttons {
+    gap: 10px;
+
+    padding: 18px 10px;
+  }
+
+
+  .lottcard-sidebar-buttons button {
+    width: auto;
+
+    flex: 1;
+
+    height: 55px;
+
+    font-size: 17px;
+  }
+}
+
+
+.lottcard-my-bets {
+  margin-top: 12px;
+  padding: 0 8px;
+}
+
+.lottcard-my-bets-title {
+  font-size: 13px;
+  font-weight: 600;
+  color: #fff;
+  margin-bottom: 8px;
+  text-transform: uppercase;
+}
+
+.lottcard-my-bets-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.lottcard-bet-item {
+  background: #2a2a2a;
+  border: 1px solid #444;
+  border-radius: 6px;
+  padding: 6px 10px;
+  min-width: 80px;
+  text-align: center;
+  color: #fff;
+  font-size: 12px;
+}
+
+.lottcard-bet-name {
+  display: block;
+  font-weight: 500;
+}
+
+.lottcard-bet-amount {
+  display: block;
+  margin-top: 2px;
+  color: #f5c542;
+  font-weight: 600;
+}
+
+.lottcard-no-bets {
+  color: #888;
+  font-size: 12px;
+}

@@ -1,0 +1,1711 @@
+/* =========================================================
+   TRAP MAIN CONTAINER
+========================================================= */
+
+.bg-table {
+  width: 100%;
+  box-sizing: border-box;
+}
+
+.bg-table .com-casino-table-box {
+  width: 100%;
+  display: flex;
+  gap: 0;
+  box-sizing: border-box;
+}
+
+
+/* =========================================================
+   TOP ROW - PLAYER A / PLAYER B
+========================================================= */
+
+.bg-table>.com-casino-table-box:first-of-type {
+  width: 100%;
+  display: flex;
+  gap: 13px;
+}
+
+
+/* Player A / Player B each take 50% */
+
+.bg-table>.com-casino-table-box:first-of-type .com-casino-table-child-box {
+  width: 50%;
+  flex: 0 0 50%;
+  box-sizing: border-box;
+}
+
+
+/* Center divider */
+
+.bg-table>.com-casino-table-box:first-of-type .com-casino-table-child-box:first-child {
+  border-right: 2px solid #777;
+}
+
+
+/* =========================================================
+   TABLE
+========================================================= */
+
+.bg-table .casino-table-poison {
+  width: 100% !important;
+  border-collapse: collapse;
+  table-layout: fixed;
+}
+
+
+/* =========================================================
+   PLAYER NAME = 60%
+   BACK = 20%
+   LAY = 20%
+========================================================= */
+
+.bg-table .responsive-w-60 {
+  width: 60% !important;
+}
+
+.bg-table .responsive-w-20 {
+  width: 20% !important;
+}
+
+
+/* =========================================================
+   PLAYER NAME CELL
+========================================================= */
+
+.bg-table .common-casino-nation-detail {
+  width: 100%;
+  min-height: 50px;
+
+  display: flex;
+  align-items: center;
+
+  box-sizing: border-box;
+}
+
+.bg-table .common-casino-nation-detail>span {
+  font-size: 18px;
+  font-weight: 700;
+}
+
+
+/* =========================================================
+   BACK / LAY BOX
+========================================================= */
+
+.bg-table .back-cell,
+.bg-table .lay-cell {
+  height: 50px;
+
+  font-size: 18px;
+  font-weight: 700;
+
+  text-align: center;
+  vertical-align: middle;
+
+  position: relative;
+
+  box-sizing: border-box;
+}
+
+
+/* =========================================================
+   LOCK - PERFECT CENTER
+========================================================= */
+
+.bg-table .back-cell>.bet-lock,
+.bg-table .lay-cell>.bet-lock,
+.bg-table .up-box>.bet-lock,
+.bg-table .down-box>.bet-lock {
+  position: absolute !important;
+
+  inset: 0 !important;
+
+  width: 100% !important;
+  height: 100% !important;
+
+  display: flex !important;
+
+  align-items: center !important;
+  justify-content: center !important;
+
+  margin: 0 !important;
+  padding: 0 !important;
+
+  z-index: 100 !important;
+
+  pointer-events: none !important;
+}
+
+
+/* =========================================================
+   SECOND ROW
+   HIGH/LOW 50% | JQK 50%
+========================================================= */
+
+.bg-table>.com-casino-table-box.mt-3 {
+  width: 100%;
+
+  display: flex;
+
+  gap: 13px;
+
+  margin-top: 20px !important;
+}
+
+
+/* High/Low */
+
+.bg-table>.com-casino-table-box.mt-3 .com-casino-table-child-box:first-child {
+  width: 50%;
+  flex: 0 0 50%;
+
+  box-sizing: border-box;
+}
+
+
+/* JQK */
+
+.bg-table>.com-casino-table-box.mt-3 .com-casino-table-child-box:last-child {
+  width: 50%;
+  flex: 0 0 50%;
+
+  box-sizing: border-box;
+}
+
+
+/* =========================================================
+   HIGH / LOW
+========================================================= */
+
+.seven-up-down-box {
+  width: 100%;
+
+  height: 80px;
+
+  display: flex;
+
+  justify-content: space-between;
+  align-items: center;
+
+  position: relative;
+
+  border: 2px solid #72bbef;
+
+  box-sizing: border-box;
+
+  overflow: hidden;
+}
+
+
+/* LOW */
+
+.up-box {
+  width: 50%;
+  height: 100%;
+
+  display: flex;
+
+  align-items: center;
+  justify-content: flex-end;
+
+  padding-left: 10px;
+  padding-right: 40px;
+
+  position: relative;
+
+  box-sizing: border-box;
+}
+
+
+/* HIGH */
+
+.down-box {
+  width: 50%;
+  height: 100%;
+
+  display: flex;
+
+  align-items: center;
+  justify-content: flex-start;
+
+  padding-left: 40px;
+  padding-right: 10px;
+
+  position: relative;
+
+  box-sizing: border-box;
+}
+
+
+/* =========================================================
+   SEVEN LOGO
+========================================================= */
+
+.seven-box {
+  z-index: 999;
+
+  position: absolute;
+
+  left: 50%;
+  top: 50%;
+
+  transform: translate(-50%, -50%);
+
+  display: flex;
+
+  align-items: center;
+  justify-content: center;
+
+  pointer-events: none;
+}
+
+.seven-box img {
+  height: 90px;
+
+  display: block;
+}
+
+
+/* =========================================================
+   LOW / HIGH TEXT
+========================================================= */
+
+.up-down-odds {
+  font-weight: bold;
+  font-size: 18px;
+  line-height: 1;
+}
+
+.up-box span,
+.down-box span {
+  font-size: 14px;
+  font-weight: 600;
+}
+
+
+/* =========================================================
+   J Q K
+========================================================= */
+
+.trap-card {
+  display: flex !important;
+
+  align-items: center !important;
+
+  gap: 4px;
+
+  height: 100%;
+
+  white-space: nowrap;
+}
+
+.trap-card img {
+  height: 40px;
+
+  width: auto;
+
+  margin-right: 0;
+
+  object-fit: contain;
+}
+
+
+/* =========================================================
+   JQK TABLE ROW
+========================================================= */
+
+.bg-table>.com-casino-table-box.mt-3 .com-casino-table-child-box:last-child .casino-table-poison {
+  height: 80px;
+}
+
+.bg-table>.com-casino-table-box.mt-3 .com-casino-table-child-box:last-child .casino-table-poison td {
+  height: 80px;
+}
+
+
+/* =========================================================
+   MOBILE ONLY
+   Desktop remains completely unchanged
+========================================================= */
+
+@media (max-width: 768px) {
+
+  /* =======================================================
+     PLAYER A + PLAYER B
+     Each player gets its OWN full-width row
+  ======================================================= */
+
+  .trap-players-row {
+    width: 100% !important;
+
+    display: flex !important;
+    flex-direction: column !important;
+
+    gap: 5px !important;
+  }
+
+
+  /* =======================================================
+     PLAYER BOX
+     Player Name = 65%
+     Back        = 17.5%
+     Lay         = 17.5%
+  ======================================================= */
+
+  .trap-player-box {
+    width: 100% !important;
+
+    display: grid !important;
+
+    grid-template-columns:
+      minmax(0, 3.7fr) minmax(0, 1fr) minmax(0, 1fr) !important;
+
+    min-height: 50px !important;
+
+    height: 50px !important;
+
+    gap: 4px !important;
+
+    box-sizing: border-box !important;
+  }
+
+
+  /* Remove desktop center divider on mobile */
+  .trap-player-box:first-child {
+    border-right: none !important;
+  }
+
+
+  /* =======================================================
+     PLAYER NAME
+  ======================================================= */
+
+  .trap-player-name {
+    width: 100% !important;
+
+    min-width: 0 !important;
+    min-height: 50px !important;
+
+    height: 50px !important;
+
+    padding: 0 6px !important;
+
+    display: flex !important;
+
+    align-items: center !important;
+    justify-content: flex-start !important;
+
+    box-sizing: border-box !important;
+  }
+
+
+  .trap-player-name>span {
+    font-size: 13px !important;
+
+    font-weight: 700 !important;
+
+    white-space: nowrap !important;
+  }
+
+
+  /* Book amount */
+  .trap-book {
+    left: 6px !important;
+    bottom: 1px !important;
+  }
+
+
+  /* =======================================================
+     BACK / LAY BOXES
+  ======================================================= */
+
+  .trap-player-box .trap-odds-box {
+    width: 100% !important;
+
+    height: 50px !important;
+
+    min-width: 0 !important;
+
+    font-size: 13px !important;
+
+    box-sizing: border-box !important;
+  }
+
+
+  /* =======================================================
+     BOTTOM ROW
+     HIGH/LOW first
+     JQK second
+  ======================================================= */
+
+  .trap-bottom-row {
+    width: 100% !important;
+
+    display: flex !important;
+
+    flex-direction: column !important;
+
+    gap: 6px !important;
+
+    margin-top: 6px !important;
+  }
+
+
+  /* =======================================================
+     HIGH / LOW = FULL WIDTH
+  ======================================================= */
+
+  .trap-highlow-box {
+    width: 100% !important;
+
+    min-width: 0 !important;
+  }
+
+
+  .seven-up-down-box {
+    width: 100% !important;
+
+    height: 55px !important;
+
+    min-height: 55px !important;
+
+    box-sizing: border-box !important;
+
+    overflow: visible !important;
+  }
+
+
+  /* LOW */
+  .trap-low {
+    width: 50% !important;
+
+    padding-right: 35px !important;
+
+    justify-content: flex-end !important;
+  }
+
+
+  /* HIGH */
+  .trap-high {
+    width: 50% !important;
+
+    padding-left: 35px !important;
+
+    justify-content: flex-start !important;
+  }
+
+
+
+  .trap-highlow-content {
+    line-height: 1 !important;
+
+    align-items: center !important;
+
+    justify-content: center !important;
+  }
+
+
+  .trap-highlow-odds {
+    font-size: 18px !important;
+
+    font-weight: 700 !important;
+  }
+
+
+  .trap-highlow-label {
+    margin-top: 3px !important;
+
+    font-size: 12px !important;
+
+    font-weight: 600 !important;
+  }
+
+
+  /* =======================================================
+     SEVEN LOGO
+     Keep it ABOVE the box
+  ======================================================= */
+
+  .seven-box {
+    left: 50% !important;
+    top: 50% !important;
+
+    z-index: 1000 !important;
+
+    transform: translate(-50%, -50%) !important;
+  }
+
+
+  .seven-box img {
+    width: auto !important;
+
+    height: 60px !important;
+
+    max-width: none !important;
+  }
+
+
+  /* =======================================================
+     JQK ROW = FULL WIDTH
+  ======================================================= */
+
+  .trap-jqk-box {
+    width: 100% !important;
+
+    height: 50px !important;
+
+    min-width: 0 !important;
+
+    display: grid !important;
+
+    grid-template-columns:
+      minmax(0, 3.7fr) minmax(0, 1fr) minmax(0, 1fr) !important;
+
+    gap: 4px !important;
+
+    box-sizing: border-box !important;
+  }
+
+
+  /* =======================================================
+     J Q K CARDS
+  ======================================================= */
+
+  .trap-jqk-cards {
+    width: 100% !important;
+
+    height: 50px !important;
+
+    min-width: 0 !important;
+
+    display: flex !important;
+
+    align-items: center !important;
+
+    justify-content: flex-start !important;
+
+    gap: 2px !important;
+
+    padding: 0 3px !important;
+
+    overflow: hidden !important;
+
+    box-sizing: border-box !important;
+  }
+
+
+  .trap-jqk-cards img {
+    height: 40px !important;
+
+    width: auto !important;
+
+    flex-shrink: 0 !important;
+
+    object-fit: contain !important;
+  }
+
+
+  /* JQK Back / Lay */
+  .trap-jqk-box .trap-odds-box {
+    width: 100% !important;
+
+    height: 50px !important;
+
+    font-size: 13px !important;
+  }
+
+
+
+
+  .trap-odds-box.trap-locked>.bet-lock,
+  .trap-highlow-side.trap-locked>.bet-lock {
+    width: 100% !important;
+    height: 100% !important;
+
+    display: flex !important;
+
+    align-items: center !important;
+    justify-content: center !important;
+  }
+
+
+  .trap-odds-box.trap-locked .lock-img,
+  .trap-highlow-side.trap-locked .lock-img {
+    width: 18px !important;
+    height: 18px !important;
+  }
+}
+
+/* =========================================================
+   TRAP MAIN
+========================================================= */
+
+.trap-container {
+  width: 100%;
+  margin-top: 5px;
+  box-sizing: border-box;
+  margin-bottom: 20px;
+}
+
+
+/* =========================================================
+   PLAYER A + PLAYER B
+========================================================= */
+
+.trap-players-row {
+  width: 100%;
+
+  display: grid;
+
+  grid-template-columns: 1fr 1fr;
+
+  gap: 10px;
+
+  box-sizing: border-box;
+}
+
+
+/* =========================================================
+   PLAYER BOX
+========================================================= */
+
+.trap-player-box {
+  width: 100%;
+
+  display: grid;
+
+  grid-template-columns:
+    minmax(0, 3fr) minmax(0, 1fr) minmax(0, 1fr);
+
+  min-height: 50px;
+  gap: 5px;
+  box-sizing: border-box;
+}
+
+
+/* Center divider */
+
+.trap-player-box:first-child {
+  border-right: 2px solid #777;
+}
+
+
+/* =========================================================
+   PLAYER NAME
+========================================================= */
+
+.trap-player-name {
+  min-width: 0;
+
+  min-height: 50px;
+
+  display: flex;
+
+  align-items: center;
+
+  justify-content: flex-start;
+
+  padding: 0 10px;
+
+  position: relative;
+
+  box-sizing: border-box;
+  background-color: var(--app-teenpatti-input-bg);
+}
+
+.trap-player-name>span {
+  color: #fff;
+
+  font-size: 14px;
+
+  font-weight: 700;
+
+  white-space: nowrap;
+}
+
+
+/* Book amount */
+
+.trap-book {
+  position: absolute;
+
+  left: 10px;
+  bottom: 2px;
+}
+
+
+/* =========================================================
+   BACK / LAY
+========================================================= */
+
+.trap-odds-box {
+  min-width: 0;
+
+  height: 50px;
+
+  display: flex;
+
+  align-items: center;
+
+  justify-content: center;
+
+  position: relative;
+
+  font-size: 14px;
+
+  font-weight: 700;
+
+  box-sizing: border-box;
+  color: var(--app-game-bet-text);
+  cursor: pointer;
+}
+
+
+/* Blue */
+
+.trap-back {
+  border: 2px solid #72bbef;
+
+  background: rgba(114, 187, 239, 0.12);
+}
+
+
+/* Pink */
+
+.trap-lay {
+  border: 2px solid #f28db5;
+
+  background: rgba(242, 141, 181, 0.08);
+}
+
+
+/* =========================================================
+   LOCK
+========================================================= */
+
+.trap-odds-box>.bet-lock,
+.trap-highlow-side>.bet-lock {
+  position: absolute !important;
+
+  inset: 0 !important;
+
+  width: 100% !important;
+  height: 100% !important;
+
+  display: flex !important;
+
+  align-items: center !important;
+  justify-content: center !important;
+
+  margin: 0 !important;
+  padding: 0 !important;
+
+  z-index: 999 !important;
+
+  pointer-events: none !important;
+}
+
+
+/* =========================================================
+   BOTTOM ROW
+========================================================= */
+
+.trap-bottom-row {
+  width: 100%;
+
+  display: grid;
+
+  grid-template-columns: 1fr 1fr;
+
+  gap: 10px;
+
+  margin-top: 20px;
+
+  box-sizing: border-box;
+}
+
+
+/* =========================================================
+   HIGH LOW
+========================================================= */
+
+.trap-highlow-box {
+  width: 100%;
+
+  min-width: 0;
+
+  box-sizing: border-box;
+}
+
+/* =========================================================
+   HIGH / LOW BOX
+========================================================= */
+
+.seven-up-down-box {
+  width: 100%;
+  height: 50px;
+
+  display: flex;
+  position: relative;
+
+  border: 2px solid #72bbef;
+  box-sizing: border-box;
+
+  /* IMPORTANT:
+     Seven image must be allowed to come outside the box
+  */
+  overflow: visible !important;
+}
+
+
+/* =========================================================
+   LOW
+========================================================= */
+
+.trap-highlow-side {
+  width: 50%;
+  height: 100%;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  position: relative;
+  box-sizing: border-box;
+
+  z-index: 1;
+}
+
+
+/* LOW */
+
+.trap-low {
+  padding-right: 45px;
+  justify-content: flex-end;
+}
+
+
+/* HIGH */
+
+.trap-high {
+  padding-left: 45px;
+  justify-content: flex-start;
+}
+
+
+/* =========================================================
+   LOW / HIGH CONTENT
+========================================================= */
+
+.trap-highlow-content {
+  display: flex;
+
+  flex-direction: column;
+
+  align-items: center;
+  justify-content: center;
+
+  line-height: 1;
+
+  position: relative;
+  z-index: 1;
+}
+
+
+/* Odds */
+
+.trap-highlow-odds {
+  font-size: 14px;
+  font-weight: 700;
+  line-height: 1.1;
+  color: #fff;
+}
+
+
+/* LOW / HIGH */
+
+.trap-highlow-label {
+  margin-top: 4px;
+
+  font-size: 14px;
+  font-weight: 600;
+
+  color: #fff;
+}
+
+
+/* =========================================================
+   SEVEN IMAGE
+========================================================= */
+
+.seven-box {
+  position: absolute;
+
+  left: 50%;
+  top: 50%;
+
+  transform: translate(-50%, -50%);
+
+  width: auto;
+  height: auto;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  /* MUST BE ABOVE LOW/HIGH */
+  z-index: 9999;
+
+  pointer-events: none;
+}
+
+.seven-box img {
+  display: block;
+
+  width: auto;
+  height: 70px;
+
+  max-width: none;
+
+  position: relative;
+  z-index: 9999;
+}
+
+/* =========================================================
+   JQK
+========================================================= */
+
+.trap-jqk-box {
+  width: 100%;
+
+  min-width: 0;
+
+  height: 50px;
+
+  display: grid;
+  gap: 5px;
+  grid-template-columns:
+    minmax(0, 3fr) minmax(0, 1fr) minmax(0, 1fr);
+
+  box-sizing: border-box;
+}
+
+
+/* Cards */
+
+.trap-jqk-cards {
+  min-width: 0;
+  height: 50px;
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  gap: 4px;
+  padding: 0 6px;
+  box-sizing: border-box;
+  background-color: var(--app-teenpatti-input-bg);
+  overflow: hidden;
+}
+
+.trap-jqk-cards img {
+  height: 42px;
+  width: auto;
+  flex-shrink: 0;
+  object-fit: contain;
+}
+
+
+.trap-jqk-box .trap-odds-box {
+  height: 50px;
+}
+
+
+@media (max-width: 768px) {
+
+  .trap-players-row {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .trap-player-box {
+    grid-template-columns:
+      minmax(0, 3fr) minmax(0, 1fr) minmax(0, 1fr);
+
+    min-height: 60px;
+  }
+
+  .trap-player-name {
+    min-height: 60px;
+
+    padding: 0 6px;
+  }
+
+  .trap-player-name>span {
+    font-size: 13px;
+  }
+
+  .trap-odds-box {
+    height: 60px;
+
+    font-size: 14px;
+  }
+
+  .trap-bottom-row {
+    grid-template-columns: 1fr 1fr;
+
+    margin-top: 6px;
+  }
+
+  .seven-up-down-box {
+    height: 65px;
+  }
+
+  .seven-box img {
+    height: 65px;
+  }
+
+  .trap-highlow-odds {
+    font-size: 13px;
+  }
+
+  .trap-highlow-label {
+    font-size: 10px;
+  }
+
+  .trap-low {
+    padding-right: 25px;
+  }
+
+  .trap-high {
+    padding-left: 25px;
+  }
+
+  .trap-jqk-box {
+    height: 65px;
+  }
+
+  .trap-jqk-cards {
+    height: 65px;
+
+    gap: 2px;
+
+    padding: 0 3px;
+  }
+
+  .trap-jqk-cards img {
+    height: 40px;
+  }
+
+  .trap-jqk-box .trap-odds-box {
+    height: 65px;
+  }
+
+}
+
+
+/* =========================================================
+   TRAP SUSPENDED OVERLAY
+========================================================= */
+
+/* Individual odds box */
+.trap-odds-box.trap-locked,
+.trap-highlow-side.trap-locked {
+  position: relative !important;
+  overflow: hidden !important;
+  cursor: not-allowed !important;
+  opacity: 1 !important;
+}
+
+
+/* Dark suspended overlay */
+.trap-odds-box.trap-locked::before,
+.trap-highlow-side.trap-locked::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+
+  background-color: var(--app-lucky-suspended-box-bg);
+
+  z-index: 5;
+  pointer-events: none;
+}
+
+
+/* Lock container */
+.trap-odds-box.trap-locked>.bet-lock,
+.trap-highlow-side.trap-locked>.bet-lock {
+  position: absolute !important;
+  inset: 0 !important;
+
+  width: 100% !important;
+  height: 100% !important;
+
+  display: flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+
+  margin: 0 !important;
+  padding: 0 !important;
+
+  z-index: 10 !important;
+
+  pointer-events: none !important;
+}
+
+
+/* White lock image */
+.trap-odds-box.trap-locked .lock-img,
+.trap-highlow-side.trap-locked .lock-img {
+  position: absolute !important;
+
+  top: 50% !important;
+  left: 50% !important;
+
+  transform: translate(-50%, -50%) !important;
+
+  width: 20px !important;
+  height: 20px !important;
+
+  display: block !important;
+
+  z-index: 20 !important;
+
+  pointer-events: none !important;
+
+  filter: var(--app-poison-lock-filter) !important;
+}
+
+
+
+/* =========================================================
+   NEW DIV BASED PLAYER / DEALER MARKET
+   DO NOT REMOVE OLD CSS
+========================================================= */
+
+.trap-market-row {
+  width: 100%;
+
+  display: grid;
+
+  grid-template-columns:
+    minmax(0, 3fr) minmax(0, 1fr) minmax(0, 1fr);
+
+  gap: 5px;
+
+  min-height: 30px;
+
+  box-sizing: border-box;
+}
+
+
+/* =========================================================
+   PLAYER / DEALER NAME
+========================================================= */
+
+.trap-market-name {
+  width: 100%;
+  min-width: 0;
+
+  min-height: 30px;
+
+  display: flex;
+
+  align-items: center;
+  justify-content: flex-start;
+
+  position: relative;
+
+  padding: 0 10px;
+
+  background: var(--app-teenpatti-input-bg);
+
+  color: var(--app-game-bet-text);
+
+  box-sizing: border-box;
+}
+
+
+.trap-market-name>span {
+  font-size: 14px;
+  font-weight: 700;
+
+  white-space: nowrap;
+}
+
+
+/* =========================================================
+   PROFIT / LOSS
+========================================================= */
+
+.trap-market-book {
+  position: absolute;
+
+  left: 10px;
+  bottom: 2px;
+
+  line-height: 1;
+}
+
+
+/* =========================================================
+   BACK / LAY BOX
+========================================================= */
+
+.trap-market-odds {
+  width: 100%;
+  height: 30px;
+
+  min-width: 0;
+
+  display: flex;
+
+  align-items: center;
+  justify-content: center;
+
+  position: relative;
+
+  box-sizing: border-box;
+
+  color: var(--app-game-bet-text);
+
+  font-size: 14px;
+  font-weight: 700;
+
+  cursor: pointer;
+
+  overflow: hidden;
+}
+
+
+/* =========================================================
+   BACK
+========================================================= */
+
+.trap-market-back {
+  border: 2px solid #72bbef;
+
+  background: rgba(114, 187, 239, 0.12);
+}
+
+
+/* =========================================================
+   LAY
+========================================================= */
+
+.trap-market-lay {
+  border: 2px solid #f28db5;
+
+  background: rgba(242, 141, 181, 0.08);
+}
+
+
+/* =========================================================
+   ODDS VALUE
+========================================================= */
+
+.trap-market-value {
+  width: 100%;
+  height: 100%;
+
+  display: flex;
+
+  align-items: center;
+  justify-content: center;
+
+  position: relative;
+
+  z-index: 2;
+
+  font-size: 14px;
+  font-weight: 700;
+}
+
+
+/* =========================================================
+   SUSPENDED BOX
+========================================================= */
+
+.trap-market-locked {
+  cursor: not-allowed !important;
+}
+
+
+/* =========================================================
+   SUSPENDED OVERLAY
+========================================================= */
+
+.trap-market-suspended-overlay {
+  position: absolute;
+
+  inset: 0;
+
+  width: 100%;
+  height: 100%;
+
+  background: var(--app-lucky-suspended-box-bg);
+
+  z-index: 5;
+
+  pointer-events: none;
+}
+
+
+/* =========================================================
+   LOCK CONTAINER
+========================================================= */
+
+.trap-market-lock {
+  position: absolute !important;
+
+  inset: 0 !important;
+
+  width: 100% !important;
+  height: 100% !important;
+
+  display: flex !important;
+
+  align-items: center !important;
+  justify-content: center !important;
+
+  margin: 0 !important;
+  padding: 0 !important;
+
+  z-index: 20 !important;
+
+  pointer-events: none !important;
+}
+
+
+/* =========================================================
+   LOCK IMAGE
+========================================================= */
+
+.trap-market-lock .lock-img {
+  position: absolute !important;
+
+  top: 50% !important;
+  left: 50% !important;
+
+  transform: translate(-50%, -50%) !important;
+
+  width: 20px !important;
+  height: 20px !important;
+
+  display: flex !important;
+
+  align-items: center !important;
+  justify-content: center !important;
+
+  margin: 0 !important;
+  padding: 0 !important;
+
+  z-index: 30 !important;
+}
+
+
+/* =========================================================
+   BET LOCK
+========================================================= */
+
+.trap-market-lock>.bet-lock {
+  position: absolute !important;
+
+  inset: 0 !important;
+
+  width: 100% !important;
+  height: 100% !important;
+
+  display: flex !important;
+
+  align-items: center !important;
+  justify-content: center !important;
+
+  margin: 0 !important;
+  padding: 0 !important;
+
+  z-index: 25 !important;
+
+  pointer-events: none !important;
+}
+
+
+/* =========================================================
+   SEVEN UP / DOWN SUSPENDED
+========================================================= */
+
+.trap-seven-locked {
+  position: relative !important;
+  overflow: hidden !important;
+  cursor: not-allowed !important;
+  opacity: 1 !important;
+}
+
+
+/* Overlay */
+.trap-seven-locked::before {
+  content: "";
+
+  position: absolute;
+  inset: 0;
+
+  width: 100%;
+  height: 100%;
+
+  background-color: var(--app-lucky-suspended-box-bg);
+
+  z-index: 5;
+
+  pointer-events: none;
+}
+
+
+/* Center lock */
+.trap-seven-locked .lock-img {
+  position: absolute !important;
+
+  top: 50% !important;
+  left: 50% !important;
+
+  transform: translate(-50%, -50%) !important;
+
+  width: 20px !important;
+  height: 20px !important;
+
+  display: block !important;
+
+  z-index: 10 !important;
+
+  pointer-events: none;
+
+  filter: var(--app-poison-lock-filter) !important;
+}
+
+
+/* =========================================================
+   CENTER DIVIDER BETWEEN PLAYER / DEALER
+========================================================= */
+
+.trap-players-row {
+  position: relative;
+}
+
+
+/* Vertical line in the middle gap */
+.trap-players-row::after {
+  content: "";
+
+  position: absolute;
+
+  top: 0;
+  bottom: 0;
+
+  left: 50.4%;
+
+  width: 2px;
+
+  background: #777;
+
+  transform: translateX(-50%);
+
+  z-index: 20;
+
+  pointer-events: none;
+}
+
+
+/* =========================================================
+   CENTER DIVIDER BETWEEN 7 UP / DOWN BOXES
+========================================================= */
+
+.trap-bottom-row {
+  position: relative;
+}
+
+
+/* Vertical line in the middle gap */
+.trap-bottom-row::after {
+  content: "";
+
+  position: absolute;
+
+  top: 0;
+  bottom: 0;
+
+  left: 50.4%;
+
+  width: 2px;
+
+  background: #777;
+
+  transform: translateX(-50%);
+
+  z-index: 20;
+
+  pointer-events: none;
+}
+
+
+.trap-player-name {
+  background-image: url("https://wver.sprintstaticdata.com/v239/static/front/img/trape-bg.png") !important;
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-color: transparent !important;
+  height: 50px;
+  display: flex !important;
+  justify-content: space-between !important;
+  align-items: center !important;
+}
+
+.trap-jqk-cards {
+  background-image: url("https://wver.sprintstaticdata.com/v239/static/front/img/trape-bg.png") !important;
+  background-size: cover;
+  background-repeat: no-repeat;
+}
+
+@media (max-width: 768px) {
+  .trap-players-row::after {
+    display: none !important;
+    content: none !important;
+  }
+
+  @media (max-width: 767px) {
+    .trap-bottom-row::after {
+      display: none !important;
+    }
+  }
+}
+
+
+.trap-player-name {
+  position: relative;
+  display: flex !important;
+  align-items: center !important;
+  justify-content: flex-start !important;
+  gap: 8px;
+  min-width: 0;
+  padding: 0 6px !important;
+  box-sizing: border-box;
+}
+
+.trap-player-name>span:first-child {
+  font-size: 13px;
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+.trap-book {
+  position: static !important;
+  display: inline-flex;
+  align-items: center;
+  margin-left: auto;
+  flex-shrink: 0;
+  line-height: 1;
+}
+
+.trap-book .market-book {
+  font-size: 11px;
+  font-weight: 700;
+  white-space: nowrap;
+  background-color: black;
+  padding: 2px 4px;
+}
+
+
+.trap-highlow-content {
+  position: relative;
+}
+
+.trap-highlow-book {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  font-size: 10px;
+  font-weight: 700;
+  white-space: nowrap;
+  z-index: 2;
+  background-color: black;
+  padding: 2px 4px;
+}
+
+.trap-low .trap-highlow-book {
+  left: -80px;
+}
+
+.trap-high .trap-highlow-book {
+  right: -80px;
+}
+
+.trap-jqk-cards {
+  position: relative;
+}
+
+.trap-jqk-book {
+  position: absolute;
+  right: 10px;
+  background-color: black;
+  padding: 2px 4px;
+
+}
+
+@media (max-width:768px) {
+  .trap-low .trap-highlow-book {
+    left: -115px;
+  }
+
+  .trap-high .trap-highlow-book {
+    right: -115px;
+  }
+}
+
+@media (max-width:768px) {
+  .trap-low .trap-highlow-book {
+    left: -95px;
+  }
+
+  .trap-high .trap-highlow-book {
+    right: -95px;
+  }
+}
+
+/* =========================================
+   HIGH / LOW PROFIT LOSS - ABOVE OVERLAY
+========================================= */
+
+.trap-highlow-content {
+  position: relative !important;
+  z-index: auto !important;
+}
+
+.trap-highlow-book {
+  position: absolute !important;
+  top: 50%;
+  transform: translateY(-50%);
+
+  font-size: 10px;
+  font-weight: 700;
+  white-space: nowrap;
+
+  z-index: 8 !important;
+
+  background-color: black;
+  padding: 2px 4px;
+}
+
+/* LOW amount */
+.trap-low .trap-highlow-book {
+  left: -80px;
+}
+
+/* HIGH amount */
+.trap-high .trap-highlow-book {
+  right: -80px;
+}
+
+/* Mobile positioning */
+@media (max-width: 768px) {
+  .trap-low .trap-highlow-book {
+    left: -95px !important;
+  }
+
+  .trap-high .trap-highlow-book {
+    right: -95px !important;
+  }
+}

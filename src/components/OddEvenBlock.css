@@ -1,0 +1,72 @@
+.odd-even {
+  display: flex;
+  position: relative;
+  width: 100%;
+  min-height: 24px;
+  gap: 4px;
+  color: #111111;
+}
+
+.odd,
+.even {
+  width: 100%;
+}
+
+.odd {
+  background-color: #52a7e4 !important;
+}
+
+.even {
+  background-color: #f994ba !important;
+}
+
+.odd-even.is-locked .odd {
+  background-color: #72bbef !important;
+}
+
+.odd-even.is-locked .even {
+  background-color: #f994ba !important;
+}
+
+.odd-even.is-locked.hide-lock .odd,
+.odd-even.is-locked.hide-lock .even {
+  background-color: transparent !important;
+  color: #aaa !important;
+  border: 0.5px solid var(--app-oddeven-box-border);
+}
+
+.blank-box {
+  background-color: transparent !important;
+  color: #aaa;
+  /* border: 0.5px solid var(--app-oddeven-box-border); */
+}
+
+.locked {
+  position: absolute;
+  top: 0;
+  left: 0;
+  bottom: 0;
+  right: 0;
+  justify-content: center;
+  align-items: center;
+  display: flex;
+  background-color: rgba(0, 0, 0, 0.5);
+  color: var(--text-secondary);
+}
+
+.common-block {
+  padding: 0 8px;
+  font-size: 16px;
+}
+
+@media (max-width: 768px) {
+
+  .odd-even.is-locked.hide-lock .odd,
+  .odd-even.is-locked.hide-lock .even,
+  .blank-box {
+    background-color: var(--app-table-bg) !important;
+  }
+  .common-block{
+    padding: 5px 8px;
+  }
+}

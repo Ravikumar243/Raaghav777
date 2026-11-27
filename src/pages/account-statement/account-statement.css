@@ -1,0 +1,546 @@
+/* Main Report */
+.report-page {
+    width: 100%;
+    padding: 10px;
+}
+
+.report-page .card {
+    border: 0;
+    border-radius: 0;
+    box-shadow: 0 0 5px rgba(0, 0, 0, .2);
+}
+
+.report-page .card-body {
+    padding: 15px;
+    background: var(--app-account-statement-bg);
+}
+
+/* ---------- Top Filter ---------- */
+
+.report-page .row10 {
+    display: flex;
+    /* align-items: flex-end; */
+    margin-left: -8px;
+    margin-right: -8px;
+}
+
+.report-page .row10>div {
+    padding-left: 8px;
+    padding-right: 8px;
+}
+
+.report-page label {
+    display: block;
+    margin-bottom: 6px;
+    font-size: 13px;
+    font-weight: 500;
+}
+
+/* Inputs */
+
+.report-page .form-control,
+.report-page .form-select {
+    height: 36px;
+    border-radius: 0;
+    border: 1px solid #aaa;
+    background: var(--app-input-bg);
+    font-size: 14px;
+    box-shadow: none;
+}
+
+/* Calendar */
+
+.date-picker {
+    position: relative;
+    width: 100%;
+}
+
+.date-picker .react-datepicker-wrapper {
+    width: 100%;
+}
+
+.date-picker .react-datepicker__input-container {
+    width: 100%;
+}
+
+.date-picker .form-control,
+.date-picker .react-datepicker__input-container input {
+    width: 100%;
+    padding-right: 45px;
+    /* leave space for icon */
+    box-sizing: border-box;
+}
+
+.report-page .form-select.report-type-select {
+    background: var(--app-account-statement-input-bg) !important;
+}
+
+.date-picker i {
+    position: absolute;
+    right: 14px;
+    top: 50%;
+    transform: translateY(-50%);
+    font-size: 18px;
+    color: var(--app-input-icon-color, #fff);
+    cursor: pointer;
+    z-index: 10;
+    pointer-events: auto;
+}
+
+/* Submit */
+
+.report-page .bttn-primary {
+    height: 36px;
+    background: #0d7a53;
+    color: white;
+    border: 0;
+    border-radius: 0;
+    font-size: 16px;
+    font-weight: 500;
+    margin-top: 0px !important;
+}
+
+/* ---------- Second Row ---------- */
+
+.report-page .input-group {
+    margin-bottom: 0;
+}
+
+.report-page .input-group .form-select,
+.report-page .input-group .form-control {
+    height: 36px;
+    width: 68px;
+}
+
+.report-page .input-group span {
+    font-size: 14px;
+}
+
+/* Search Right */
+
+.report-page .justify-content-between {
+    align-items: center;
+}
+
+.report-page .justify-content-between .col-lg-2:last-child {
+    margin-left: auto;
+}
+
+/* ---------- Table ---------- */
+
+.report-page .table {
+    margin-bottom: 0;
+}
+
+.report-page .table thead th {
+    background: #0d7a53;
+    color: #fff;
+    font-size: 13px;
+    padding: 6px 10px;
+    border: 0;
+}
+
+.report-page .table tbody tr {
+    padding: 12px 10px;
+    font-size: 17px;
+    vertical-align: middle;
+
+}
+
+.report-page .table tbody td {
+    padding: 12px 10px;
+    font-size: 14px;
+    vertical-align: middle;
+    background: var(--app-account-statement-bg);
+    color: var(--app-account-statement-text);
+}
+
+.report-page .table-responsive {
+    min-height: 450px;
+}
+
+.report-page .btn-col {
+    display: flex;
+    align-items: flex-end;
+    padding-bottom: 8px;
+}
+
+.report-page .btn-col .btn {
+    width: 100%;
+    height: 36px;
+}
+
+.report-title-card-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.report-search-box {
+    width: 320px;
+    height: 36px;
+    background: var(--app-search-box-bg) !important;
+    color: var(--app-serach-box-text) !important;
+    /* border: 1px solid var(--app-input-border-color, #6c757d); */
+    display: flex;
+    align-items: center;
+    padding: 0 15px;
+    margin-left: auto;
+
+}
+
+.report-search-box input {
+    flex: 1;
+    border: none;
+    color: white;
+    outline: none;
+    font-size: 14px;
+}
+
+.report-search-box i {
+    font-size: 16px;
+    color: #666;
+    cursor: pointer;
+}
+
+
+.report-page label {
+    display: block;
+    margin-bottom: 6px;
+    font-size: 13px;
+    font-weight: 500;
+    color: var(--app-input-label-color, #ffffff);
+}
+
+/* Inputs */
+.report-page .form-control,
+.report-page .form-select,
+.report-page .react-datepicker__input-container input {
+    background: var(--app-account-statement-bg) !important;
+    color: var(--app-account-statement-text, #ffffff) !important;
+    background-color: var(--app-account-statement-bg) !important;
+    border: 1px solid var(--app-account-statement-border) !important;
+}
+
+/* Placeholder */
+.report-page .form-control::placeholder,
+.report-page .report-search-box input::placeholder {
+    color: var(--app-account-statement-text);
+    opacity: 1;
+}
+
+/* Select option */
+.report-page .form-select option {
+    background: var(--app-input-bg);
+    color: var(--app-account-statement-text);
+}
+
+/* Calendar icon */
+.date-picker i,
+.report-search-box i {
+    color: var(--app-input-icon-color, #ffffff);
+}
+
+
+
+@media (max-width: 767px) {
+
+    .report-page .report-title-card-header,
+    .report-page .report-title-card-header>div {
+        width: 100% !important;
+    }
+
+    .report-page .row10 .date-picker {
+        width: 100%;
+    }
+
+    /* Date picker columns */
+    .report-page .row10>div:has(.date-picker) {
+        width: 50% !important;
+        flex: 0 0 50% !important;
+        box-sizing: border-box;
+        padding-left: 3px !important;
+        padding-right: 3px !important;
+    }
+
+    .report-page .card {
+        background: var(--app-account-statement-bg) !important;
+    }
+
+    .report-page .card-body {
+        background: var(--app-account-statement-bg) !important;
+        margin-top: 20px;
+    }
+
+
+    .report-page {
+        width: 100%;
+        padding: 4px;
+        box-sizing: border-box;
+    }
+
+    /* Card */
+    .report-page .card {
+        width: 100%;
+        margin: 0;
+        border-radius: 0;
+        box-shadow: none;
+        /* margin-top: 10px; */
+    }
+
+    .report-page .card-body {
+        padding: 6px;
+        width: 100%;
+        box-sizing: border-box;
+        /* margin-top: 20px; */
+    }
+
+
+
+    .report-title-card-header {
+        width: 100%;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        margin-bottom: 4px;
+    }
+
+    .report-title-card-header h5,
+    .report-title-card-header h4,
+    .report-title-card-header .card-title {
+        font-size: 13px !important;
+        margin: 0;
+    }
+
+
+
+
+    .report-page .row10 {
+        display: flex;
+        flex-wrap: wrap;
+        width: 100%;
+        margin-left: 0;
+        margin-right: 0;
+        row-gap: 0;
+    }
+
+    .report-page .row10>div {
+        padding-left: 0;
+        padding-right: 0;
+        margin-bottom: 4px;
+    }
+
+
+
+    .report-page label {
+        font-size: 9px;
+        margin-bottom: 2px;
+        line-height: 12px;
+    }
+
+
+
+
+    .report-page .form-control,
+    .report-page .form-select,
+    .report-page .react-datepicker__input-container input {
+        width: 100%;
+        height: 32px;
+        min-height: 32px;
+        padding: 4px 7px;
+        font-size: 10px;
+        border-radius: 0;
+        box-sizing: border-box;
+    }
+
+
+    .report-search-box {
+        width: 100%;
+        height: 30px;
+        min-height: 30px;
+        padding: 0 8px;
+        margin-left: 0;
+        box-sizing: border-box;
+        margin-top: 20px;
+    }
+
+    .report-search-box input {
+        width: 100%;
+        font-size: 10px;
+    }
+
+    .report-search-box i {
+        font-size: 13px;
+    }
+
+
+    .date-picker {
+        width: 100%;
+    }
+
+    .date-picker .react-datepicker-wrapper,
+    .date-picker .react-datepicker__input-container {
+        width: 100%;
+    }
+
+    .date-picker .form-control,
+    .date-picker .react-datepicker__input-container input {
+        width: 100%;
+        height: 32px;
+        padding-right: 30px;
+        font-size: 10px;
+    }
+
+    .date-picker i {
+        right: 7px;
+        font-size: 13px;
+    }
+
+
+    .report-page .form-select.report-type-select {
+        width: 100%;
+        height: 32px;
+        font-size: 10px;
+        background: var(--app-account-statement-input-bg) !important;
+    }
+
+
+    .report-page .bttn-primary {
+        width: 100%;
+        height: 32px;
+        min-height: 32px;
+        margin-top: 0 !important;
+        font-size: 11px;
+        padding: 4px 8px;
+    }
+
+    .report-page .btn-col {
+        width: 100%;
+        display: block;
+        padding-bottom: 0;
+        margin-bottom: 4px;
+    }
+
+    .report-page .btn-col .btn {
+        width: 100%;
+        height: 32px;
+    }
+
+
+    .report-page .justify-content-between {
+        width: 100%;
+        display: flex;
+        align-items: center;
+        justify-content: space-between !important;
+        flex-wrap: nowrap;
+        margin: 0;
+    }
+
+    .report-page .justify-content-between>div {
+        padding: 0;
+    }
+
+    .report-page .justify-content-between .col-lg-2:last-child {
+        margin-left: auto;
+    }
+
+    .report-page .input-group {
+        width: auto;
+        margin-bottom: 0;
+        display: flex;
+        align-items: center;
+    }
+
+    .report-page .input-group .form-select,
+    .report-page .input-group .form-control {
+        width: 65px;
+        height: 27px;
+        min-height: 27px;
+        font-size: 9px;
+        padding: 2px 5px;
+    }
+
+    .report-page .input-group span {
+        font-size: 9px;
+        white-space: nowrap;
+    }
+
+
+    /* =====================================================
+       EXPORT BUTTONS
+       ===================================================== */
+
+    .report-page .buttons-export,
+    .report-page .dt-buttons {
+        display: flex;
+        align-items: center;
+        gap: 3px;
+    }
+
+    .report-page .buttons-export button,
+    .report-page .dt-buttons button {
+        width: 28px;
+        height: 27px;
+        padding: 2px;
+        font-size: 12px;
+    }
+
+
+    /* =====================================================
+       TABLE
+    ===================================================== */
+
+    .report-page .table-responsive {
+        width: 100%;
+        min-height: 300px;
+        overflow-x: auto;
+        overflow-y: hidden;
+        -webkit-overflow-scrolling: touch;
+    }
+
+    .report-page .table {
+        width: 100%;
+        min-width: 500px;
+        margin-bottom: 0;
+        font-size: 9px;
+    }
+
+    .report-page .table thead th {
+        font-size: 9px;
+        padding: 5px 4px;
+        white-space: nowrap;
+        height: 22px;
+    }
+
+    .report-page .table tbody tr {
+        font-size: 9px;
+    }
+
+    .report-page .table tbody td {
+        padding: 5px 4px;
+        font-size: 9px;
+        white-space: nowrap;
+        vertical-align: middle;
+    }
+
+
+    /* =====================================================
+       NO RECORDS FOUND
+    ===================================================== */
+
+    .report-page .table tbody td[colspan] {
+        text-align: center;
+        font-size: 9px;
+        padding: 7px 4px;
+    }
+
+
+    /* =====================================================
+       SELECT OPTIONS
+    ===================================================== */
+
+    .report-page .form-select option {
+        font-size: 10px;
+    }
+
+}

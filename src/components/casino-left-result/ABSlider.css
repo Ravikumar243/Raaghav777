@@ -1,0 +1,678 @@
+/* =========================================================
+   MAIN RESULT BOX
+========================================================= */
+
+.Cards-result.ab2 {
+  width: 315px;
+  max-width: 100%;
+
+  height: 130px;
+
+  background: #090410;
+  color: #ffffff;
+
+  box-sizing: border-box;
+
+  overflow: hidden;
+
+  border-radius: 0 10px 10px 0;
+}
+
+
+/* =========================================================
+   MAIN INNER
+========================================================= */
+
+.ab-video-result-inner {
+  width: 100%;
+  height: 100%;
+
+  display: flex;
+  align-items: center;
+
+  box-sizing: border-box;
+
+  padding: 5px 8px;
+}
+
+
+/* =========================================================
+   A / B LABELS
+========================================================= */
+
+.ab-video-labels {
+  width: 25px;
+  min-width: 25px;
+
+  height: 100px;
+
+  display: flex;
+  flex-direction: column;
+
+  justify-content: center;
+
+  flex-shrink: 0;
+}
+
+
+.ab-video-label {
+  width: 100%;
+  height: 50px;
+
+  display: flex;
+  align-items: center;
+
+  color: #cfcfd4;
+
+  font-size: 14px;
+  font-weight: 500;
+
+  line-height: 1;
+
+  box-sizing: border-box;
+}
+
+
+/* =========================================================
+   FIRST 3 CARDS
+   KEEP THESE FIXED
+========================================================= */
+
+.ab-video-opening-card {
+  width: 48px;
+  min-width: 48px;
+
+  height: 100px;
+
+  display: flex;
+
+  align-items: center;
+  justify-content: center;
+
+  box-sizing: border-box;
+
+  flex-shrink: 0;
+}
+
+
+/* =========================================================
+   CARD 2 + CARD 3 FIXED COLUMN
+========================================================= */
+
+.ab-video-fixed-column {
+  width: 48px;
+  min-width: 48px;
+
+  height: 100px;
+
+  display: flex;
+
+  flex-direction: column;
+
+  align-items: center;
+  justify-content: center;
+
+  box-sizing: border-box;
+
+  flex-shrink: 0;
+}
+
+
+/* =========================================================
+   FIXED CARD SLOT
+========================================================= */
+
+.ab-video-fixed-column .ab-video-history-card {
+  width: 48px;
+  height: 50px;
+
+  display: flex;
+
+  align-items: center;
+  justify-content: center;
+
+  box-sizing: border-box;
+}
+
+
+/* =========================================================
+   CARD IMAGE
+========================================================= */
+
+.ab-video-card-image {
+  width: 30px !important;
+  height: 42px !important;
+
+  min-width: 30px !important;
+  min-height: 42px !important;
+
+  max-width: 30px !important;
+  max-height: 42px !important;
+
+  display: block !important;
+
+  object-fit: cover !important;
+
+  margin: 0 auto !important;
+  padding: 0 !important;
+
+  box-sizing: border-box;
+}
+
+
+/* =========================================================
+   EMPTY CARD
+========================================================= */
+
+.ab-video-empty-card {
+  width: 30px;
+  height: 42px;
+
+  flex-shrink: 0;
+}
+
+
+/* =========================================================
+   SLIDER AREA
+   CARD 4 ONWARD
+========================================================= */
+
+.ab-video-history {
+  position: relative;
+
+  /*
+   * Fixed width keeps the slider compact.
+   */
+  flex: 0 0 185px;
+
+  width: 185px;
+  min-width: 185px;
+
+  height: 100px;
+
+  box-sizing: border-box;
+
+  /*
+   * Space for left/right arrows.
+   */
+  padding: 0 18px;
+
+  overflow: hidden;
+}
+
+
+/* =========================================================
+   SLICK ROOT
+========================================================= */
+
+.ab-video-history .slick-slider {
+  width: 100%;
+  height: 100px;
+
+  position: relative;
+}
+
+
+/* =========================================================
+   SLICK LIST
+========================================================= */
+
+.ab-video-history .slick-list {
+  width: 100%;
+  height: 100px;
+
+  overflow: hidden;
+
+  margin: 0;
+  padding: 0;
+}
+
+
+/* =========================================================
+   SLICK TRACK
+========================================================= */
+
+.ab-video-history .slick-track {
+  height: 100px;
+
+  display: flex !important;
+
+  align-items: center;
+
+  margin: 0;
+  padding: 0;
+}
+
+
+/* =========================================================
+   SLICK SLIDE
+
+   IMPORTANT:
+   variableWidth is FALSE in React,
+   so Slick gives 3 equal columns.
+========================================================= */
+
+.ab-video-history .slick-slide {
+  height: 100px;
+
+  display: flex !important;
+
+  align-items: center;
+  justify-content: center;
+
+  float: none !important;
+
+  box-sizing: border-box;
+
+  margin: 0;
+  padding: 0;
+}
+
+
+/* =========================================================
+   SLICK INNER DIV
+========================================================= */
+
+.ab-video-history .slick-slide > div {
+  width: 100% !important;
+  height: 100px;
+
+  display: flex !important;
+
+  align-items: center;
+  justify-content: center;
+
+  box-sizing: border-box;
+
+  margin: 0;
+  padding: 0;
+}
+
+
+/* =========================================================
+   SLIDER COLUMN
+
+   Each column contains:
+
+   TOP
+   BOTTOM
+
+   Example:
+
+       5
+       4
+========================================================= */
+
+.ab-video-history-column {
+  width: 100% !important;
+
+  height: 100px;
+
+  display: flex;
+
+  flex-direction: column;
+
+  align-items: center;
+  justify-content: center;
+
+  box-sizing: border-box;
+
+  margin: 0;
+  padding: 0;
+}
+
+
+/* =========================================================
+   SLIDER CARD SLOT
+========================================================= */
+
+.ab-video-history-card {
+  width: 42px;
+  height: 50px;
+
+  display: flex;
+
+  align-items: center;
+  justify-content: center;
+
+  box-sizing: border-box;
+
+  margin: 0;
+  padding: 0;
+}
+
+
+/* =========================================================
+   EMPTY SLIDER COLUMN
+
+   Invisible but still occupies the full column.
+
+   This is important for:
+
+   Card 4:
+   [empty] [empty] [4]
+
+   Card 5:
+   [empty] [empty] [5]
+                    [4]
+========================================================= */
+
+.ab-video-history-column:has(
+  .ab-video-empty-card
+) {
+  pointer-events: none;
+}
+
+
+/* =========================================================
+   ROW ARROWS
+========================================================= */
+
+.ab-video-row-arrow {
+  position: absolute;
+
+  z-index: 100;
+
+  width: 20px;
+  height: 32px;
+
+  padding: 0;
+  margin: 0;
+
+  border: none;
+  outline: none;
+
+  background: transparent;
+
+  color: #777777;
+
+  font-family: Arial, sans-serif;
+
+  font-size: 28px;
+  font-weight: 300;
+
+  line-height: 1;
+
+  display: flex !important;
+
+  align-items: center;
+  justify-content: center;
+
+  cursor: pointer;
+
+  box-sizing: border-box;
+
+  transition:
+    color 0.2s ease,
+    opacity 0.2s ease;
+}
+
+
+/* =========================================================
+   LEFT ARROWS
+========================================================= */
+
+.ab-video-row-arrow-left {
+  left: -1px;
+}
+
+
+/* =========================================================
+   RIGHT ARROWS
+========================================================= */
+
+.ab-video-row-arrow-right {
+  right: -1px;
+}
+
+
+/* =========================================================
+   TOP ARROWS
+========================================================= */
+
+.ab-video-row-arrow-top {
+  top: 23px;
+}
+
+
+/* =========================================================
+   BOTTOM ARROWS
+========================================================= */
+
+.ab-video-row-arrow-bottom {
+  top: 70px;
+}
+
+
+/* =========================================================
+   HOVER
+========================================================= */
+
+.ab-video-row-arrow:hover {
+  color: #ffffff;
+}
+
+
+/* =========================================================
+   DISABLED
+========================================================= */
+
+.ab-video-arrow-disabled {
+  opacity: 0.25;
+
+  cursor: default;
+}
+
+
+/* =========================================================
+   ACTIVE
+========================================================= */
+
+.ab-video-row-arrow:active {
+  transform: scale(0.92);
+}
+
+
+/* =========================================================
+   MOBILE
+========================================================= */
+
+@media (max-width: 480px) {
+
+  /* =======================================================
+     RESULT BOX
+  ======================================================= */
+
+  .Cards-result.ab2 {
+    width: 100%;
+    max-width: 100%;
+
+    height: 130px;
+  }
+
+
+  /* =======================================================
+     INNER
+  ======================================================= */
+
+  .ab-video-result-inner {
+    width: 100%;
+    height: 100%;
+
+    padding: 5px 6px;
+  }
+
+
+  /* =======================================================
+     LABELS
+  ======================================================= */
+
+  .ab-video-labels {
+    width: 24px;
+    min-width: 24px;
+
+    height: 100px;
+  }
+
+
+  .ab-video-label {
+    width: 100%;
+
+    height: 50px;
+
+    font-size: 14px;
+  }
+
+
+  /* =======================================================
+     FIRST CARD
+  ======================================================= */
+
+  .ab-video-opening-card {
+    width: 44px;
+    min-width: 44px;
+
+    height: 100px;
+  }
+
+
+  /* =======================================================
+     FIXED CARD COLUMN
+  ======================================================= */
+
+  .ab-video-fixed-column {
+    width: 44px;
+    min-width: 44px;
+
+    height: 100px;
+  }
+
+
+  .ab-video-fixed-column .ab-video-history-card {
+    width: 44px;
+
+    height: 50px;
+  }
+
+
+  /* =======================================================
+     SLIDER
+  ======================================================= */
+
+  .ab-video-history {
+    flex: 0 0 175px;
+
+    width: 175px;
+    min-width: 175px;
+
+    height: 100px;
+
+    padding: 0 17px;
+  }
+
+
+  /* =======================================================
+     SLICK
+  ======================================================= */
+
+  .ab-video-history .slick-slider,
+  .ab-video-history .slick-list,
+  .ab-video-history .slick-track {
+    width: 100%;
+
+    height: 100px;
+  }
+
+
+  .ab-video-history .slick-slide {
+    height: 100px;
+  }
+
+
+  .ab-video-history .slick-slide > div {
+    height: 100px;
+  }
+
+
+  /* =======================================================
+     SLIDER COLUMN
+  ======================================================= */
+
+  .ab-video-history-column {
+    width: 100% !important;
+
+    height: 100px;
+  }
+
+
+  /* =======================================================
+     SLIDER CARD
+  ======================================================= */
+
+  .ab-video-history-card {
+    width: 40px;
+
+    height: 50px;
+  }
+
+
+  /* =======================================================
+     CARD IMAGE
+  ======================================================= */
+
+  .ab-video-card-image {
+    width: 30px !important;
+    height: 42px !important;
+
+    min-width: 30px !important;
+    min-height: 42px !important;
+
+    max-width: 30px !important;
+    max-height: 42px !important;
+
+    margin: 0 auto !important;
+  }
+
+
+  /* =======================================================
+     EMPTY CARD
+  ======================================================= */
+
+  .ab-video-empty-card {
+    width: 30px;
+
+    height: 42px;
+  }
+
+
+  /* =======================================================
+     ARROWS
+  ======================================================= */
+
+  .ab-video-row-arrow {
+    width: 19px;
+    height: 30px;
+
+    font-size: 27px;
+  }
+
+
+  .ab-video-row-arrow-left {
+    left: -1px;
+  }
+
+
+  .ab-video-row-arrow-right {
+    right: -1px;
+  }
+
+
+  .ab-video-row-arrow-top {
+    top: 22px;
+  }
+
+
+  .ab-video-row-arrow-bottom {
+    top: 69px;
+  }
+}

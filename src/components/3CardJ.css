@@ -1,0 +1,690 @@
+/* =========================================================
+   THREE CARD J - MAIN
+========================================================= */
+
+.three-card-j-main {
+    width: 100%;
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+    gap: 8px;
+    padding: 0;
+    margin: 0;
+    background: var(--app-casino-mogambo-bg);
+    box-sizing: border-box;
+}
+
+
+/* =========================================================
+   YES / NO WRAPPER
+========================================================= */
+
+.three-card-j-section {
+    width: 100%;
+    min-width: 0;
+    position: relative;
+    box-sizing: border-box;
+    overflow: hidden;
+}
+
+
+/* =========================================================
+   YES
+========================================================= */
+
+.three-card-j-section.yes-section {
+    border: 2px solid #72bbef;
+    background: #72bbef40;
+}
+
+.three-card-j-main .andar-box {
+    border: none;
+    padding: 12px 10px 0 18px;
+}
+
+
+/* =========================================================
+   NO
+========================================================= */
+
+.three-card-j-section.no-section {
+    border: 2px solid #f994ba;
+    background: #f994ba40;
+}
+
+
+/* =========================================================
+   CARD SECTION ROOT
+========================================================= */
+
+.three-card-j-section>* {
+    width: 100% !important;
+    max-width: 100% !important;
+    min-width: 0 !important;
+    box-sizing: border-box;
+}
+
+
+/* =========================================================
+   HEADER / TITLE
+
+   Works with common CardSection structures
+========================================================= */
+
+.three-card-j-section .card-section-header,
+.three-card-j-section .card-header,
+.three-card-j-section .card-section-title {
+    width: 100%;
+    height: 48px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    background: #242424;
+
+    color: #dedede;
+
+    font-size: 20px !important;
+    font-weight: 600 !important;
+
+    text-align: center;
+
+    padding: 0 !important;
+    margin: 0 !important;
+
+    box-sizing: border-box;
+}
+
+
+/* =========================================================
+   TITLE TEXT
+========================================================= */
+
+.three-card-j-section .card-section-title span {
+    font-size: 20px;
+}
+
+
+/* =========================================================
+   ODDS AREA
+========================================================= */
+
+.three-card-j-section .card-section-odd,
+.three-card-j-section .card-odd,
+.three-card-j-section .odd {
+    width: 100%;
+
+    height: 50px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    color: #dedede;
+
+    font-size: 28px !important;
+    font-weight: 600 !important;
+
+    padding: 0 !important;
+    margin: 0 !important;
+
+    box-sizing: border-box;
+}
+
+
+.three-card-j-main .cardj-title {
+    text-align: center;
+    background-color: #000 !important;
+    width: 100%;
+    padding: 2px 0;
+    color: var(--app-game-bet-text);
+    height: 32px;
+}
+
+
+.cardj-title-responsive {
+    justify-content: center !important;
+}
+
+/* Mobile: title and P&L centered */
+
+
+
+.three-card-j-section .card-section-cards,
+.three-card-j-section .cards-container,
+.three-card-j-section .card-list {
+    width: 100% !important;
+
+    display: grid !important;
+
+    grid-template-columns: repeat(5, 54px) !important;
+
+    justify-content: center !important;
+    align-items: center !important;
+
+    column-gap: 28px !important;
+    row-gap: 15px !important;
+
+    padding: 5px 10px 12px !important;
+    margin: 0 !important;
+
+    box-sizing: border-box !important;
+}
+
+
+/* =========================================================
+   CARD ITEM
+========================================================= */
+
+.three-card-j-section .card-section-cards>*,
+.three-card-j-section .cards-container>*,
+.three-card-j-section .card-list>* {
+    width: 54px !important;
+    height: 74px !important;
+
+    min-width: 54px !important;
+    min-height: 74px !important;
+
+    display: flex !important;
+
+    align-items: center !important;
+    justify-content: center !important;
+
+    margin: 0 !important;
+
+    box-sizing: border-box !important;
+}
+
+
+/* =========================================================
+   CARD IMAGE
+========================================================= */
+
+.three-card-j-section .card-section-cards img,
+.three-card-j-section .cards-container img,
+.three-card-j-section .card-list img {
+    width: 54px !important;
+    height: 74px !important;
+
+    max-width: 54px !important;
+    max-height: 74px !important;
+
+    object-fit: contain !important;
+
+    display: block !important;
+}
+
+
+/* =========================================================
+   DESCRIPTION
+========================================================= */
+
+.three-card-j-section .card-section-description,
+.three-card-j-section .description {
+    width: 100% !important;
+
+    min-height: 38px;
+
+    display: flex;
+
+    align-items: center;
+    justify-content: center;
+
+    color: #d5d5d5;
+
+    font-size: 16px !important;
+    line-height: 1.2 !important;
+
+    text-align: center;
+
+    padding: 4px 8px 8px !important;
+    margin: 0 !important;
+
+    box-sizing: border-box;
+
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: clip;
+}
+
+
+/* =========================================================
+   SUSPENDED AREA
+========================================================= */
+
+.three-card-j-section .lock-img {
+    position: absolute !important;
+
+    left: 0 !important;
+    right: 0 !important;
+    top: 0 !important;
+    bottom: 0 !important;
+
+    width: 100% !important;
+    height: 100% !important;
+
+    display: flex !important;
+
+    align-items: center !important;
+    justify-content: center !important;
+
+    margin: 0 !important;
+    padding: 0 !important;
+
+    z-index: 100 !important;
+
+    pointer-events: none;
+}
+
+
+/* =========================================================
+   LOCK ICON
+========================================================= */
+
+.three-card-j-section .lock-img img,
+.three-card-j-section .lock-img svg {
+    width: 28px !important;
+    height: 28px !important;
+
+    max-width: 28px !important;
+    max-height: 28px !important;
+
+    margin: 0 !important;
+
+    object-fit: contain;
+}
+
+
+
+
+
+
+/* =========================================================
+   MOBILE 9 CARD SLIDER
+   ========================================================= */
+
+.three-card-j-mobile-slider {
+    display: none;
+}
+
+.three-card-j-desktop-cards {
+    display: grid;
+}
+
+@media (max-width: 767px) {
+
+    /* =========================================
+     YES / NO - 2 ROWS
+  ========================================= */
+
+    .three-card-j-main {
+        display: grid !important;
+        grid-template-columns: 1fr !important;
+        grid-template-rows: auto auto !important;
+        gap: 4px !important;
+        width: 100% !important;
+    }
+
+    .three-card-j-section {
+        width: 100% !important;
+        min-width: 0 !important;
+    }
+
+
+    /* =========================================
+     COMPACT BOX
+  ========================================= */
+
+    .three-card-j-section.yes-section,
+    .three-card-j-section.no-section {
+        min-height: 0 !important;
+    }
+
+    .three-card-j-section .andar-box {
+        min-height: 0 !important;
+        height: auto !important;
+        padding: 0 !important;
+    }
+
+
+    .andar-box .cardj-title {
+        display: flex;
+        justify-content: flex-start
+    }
+
+
+    .three-card-j-main .andar-box .ab-titles {
+        position: relative !important;
+
+        height: 20px !important;
+        min-height: 20px !important;
+
+        display: flex !important;
+        align-items: center !important;
+
+        /* justify-content: flex-start !important; */
+
+        padding: 0 7px !important;
+        margin: 0 !important;
+
+        font-size: 11px !important;
+        line-height: 20px !important;
+
+        box-sizing: border-box !important;
+    }
+
+    /* 0 / odd */
+    .three-card-j-main .andar-box>h4 {
+        position: absolute !important;
+
+        top: 5px !important;
+        left: 45px !important;
+
+        width: auto !important;
+        height: 20px !important;
+        min-height: 20px !important;
+
+        display: flex !important;
+        align-items: center !important;
+        justify-content: flex-end !important;
+
+        margin: 0 !important;
+        padding: 0 !important;
+
+        font-size: 11px !important;
+        line-height: 20px !important;
+
+        z-index: 5 !important;
+    }
+
+    .three-card-j-main .andar-box>h4 b {
+        font-size: 11px !important;
+        font-weight: 500 !important;
+    }
+
+
+    /* =========================================
+     HIDE DESKTOP CARDS
+  ========================================= */
+
+    .three-card-j-desktop-cards {
+        display: none !important;
+    }
+
+
+    /* =========================================
+     MOBILE SLIDER
+  ========================================= */
+
+    .three-card-j-mobile-slider {
+        display: block !important;
+
+        position: relative !important;
+
+        width: 100% !important;
+
+        height: 38px !important;
+
+        overflow: hidden !important;
+
+        padding: 0 50px !important;
+
+        box-sizing: border-box !important;
+    }
+
+    .three-card-j-mobile-slider .slick-slider {
+        width: 100% !important;
+        height: 38px !important;
+    }
+
+    .three-card-j-mobile-slider .slick-list {
+        width: 100% !important;
+        height: 38px !important;
+
+        overflow: hidden !important;
+    }
+
+    .three-card-j-mobile-slider .slick-track {
+        display: flex !important;
+        align-items: center !important;
+
+        height: 38px !important;
+    }
+
+
+    /* =========================================
+     CARDS
+  ========================================= */
+
+    .three-card-j-mobile-slider .slick-slide {
+        height: 38px !important;
+
+        box-sizing: border-box !important;
+
+        padding: 0 1px !important;
+    }
+
+    .three-card-j-mobile-slide {
+        width: 100% !important;
+        height: 38px !important;
+
+        display: flex !important;
+
+        align-items: center !important;
+        justify-content: center !important;
+    }
+
+    .three-card-j-mobile-slide .card-odd-box {
+        width: 100% !important;
+
+        height: 38px !important;
+
+        display: flex !important;
+
+        flex-direction: column !important;
+
+        align-items: center !important;
+        justify-content: center !important;
+
+        margin: 0 !important;
+        padding: 0 !important;
+    }
+
+    .three-card-j-mobile-slide .card-wrapper {
+        width: 26px !important;
+        height: 36px !important;
+
+        margin: 0 !important;
+        padding: 0 !important;
+    }
+
+    .three-card-j-mobile-slide .card-ab-img {
+        width: 26px !important;
+        height: 36px !important;
+
+        max-width: 26px !important;
+        max-height: 36px !important;
+
+        object-fit: contain !important;
+
+        display: block !important;
+    }
+
+
+    /* =========================================
+     ARROWS
+     ========================================= */
+
+    .three-card-j-mobile-slider .slick-prev,
+    .three-card-j-mobile-slider .slick-next {
+
+        position: absolute !important;
+
+        top: 50% !important;
+        transform: translateY(-50%) !important;
+
+        z-index: 100 !important;
+
+        width: 20px !important;
+        height: 34px !important;
+
+        padding: 0 !important;
+        margin: 0 !important;
+
+        border: 0 !important;
+        border-radius: 0 !important;
+
+        background: #252c31 !important;
+
+        color: transparent !important;
+
+        font-size: 0 !important;
+        line-height: 0 !important;
+
+        text-indent: -9999px !important;
+
+        display: flex !important;
+
+        align-items: center !important;
+        justify-content: center !important;
+    }
+
+    .three-card-j-mobile-slider .slick-prev {
+        left: 24px !important;
+    }
+
+    .three-card-j-mobile-slider .slick-next {
+        right: 20px !important;
+    }
+
+
+    /* =========================================
+     IMPORTANT:
+     REMOVE ACTUAL "Previous" / "Next" TEXT
+  ========================================= */
+
+    .three-card-j-mobile-slider .slick-prev *,
+    .three-card-j-mobile-slider .slick-next * {
+        display: none !important;
+        visibility: hidden !important;
+    }
+
+
+    /* =========================================
+     ARROW ICONS
+  ========================================= */
+
+    .three-card-j-mobile-slider .slick-prev:before,
+    .three-card-j-mobile-slider .slick-next:before {
+
+        display: block !important;
+
+        font-family: Arial, sans-serif !important;
+
+        font-size: 24px !important;
+
+        line-height: 1 !important;
+
+        text-indent: 0 !important;
+
+        color: #999 !important;
+
+        opacity: 1 !important;
+    }
+
+    .three-card-j-mobile-slider .slick-prev:before {
+        content: "‹" !important;
+    }
+
+    .three-card-j-mobile-slider .slick-next:before {
+        content: "›" !important;
+    }
+
+
+    /* =========================================
+     HIDE CARD VALUE
+  ========================================= */
+
+    .three-card-j-mobile-slider .card-value {
+        display: none !important;
+    }
+
+    .three-card-j-mobile-slider .casino-nation-book {
+        display: none !important;
+    }
+
+
+    /* =========================================
+     REDUCE EXTRA SPACING
+  ========================================= */
+
+    .three-card-j-mobile-slider+* {
+        margin-top: 0 !important;
+    }
+
+    .three-card-j-section .andar-bahar-lock {
+        top: 20px !important;
+    }
+}
+
+@media (max-width: 767px) {
+    .cardj-title-responsive {
+        justify-content: space-between !important;
+        padding: 0 4px !important;
+    }
+}
+
+
+/* Only the card area is covered by the suspended overlay */
+.three-card-j-card-area {
+    position: relative;
+    width: 100%;
+    min-width: 0;
+}
+
+/* Keep the lock overlay within the card area */
+.three-card-j-card-area>.andar-bahar-lock {
+    position: absolute !important;
+    inset: 0 !important;
+    width: 100% !important;
+    height: 100% !important;
+    z-index: 100 !important;
+    pointer-events: auto;
+}
+
+/* Lock icon fills only the card area */
+.three-card-j-card-area .lock-img {
+    position: absolute !important;
+    inset: 0 !important;
+    width: 100% !important;
+    height: 100% !important;
+    display: flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    pointer-events: none;
+}
+
+/* Remark stays visible and above the card overlay */
+.three-card-j-card-area+.remark,
+.three-card-j-card-area~* {
+    position: relative;
+    z-index: 101;
+}
+
+@media (max-width: 767px) {
+    .three-card-j-card-area .andar-bahar-lock .lock-img {
+        display: none !important;
+    }
+}
+
+@media (max-width: 400px) {
+    .three-card-j-mobile-slide .card-wrapper {
+        width: 22px !important;
+        height: 30px !important;
+    }
+
+    .three-card-j-mobile-slide .card-ab-img {
+        width: 22px !important;
+        height: 30px !important;
+    }
+}

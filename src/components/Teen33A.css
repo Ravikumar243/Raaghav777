@@ -1,0 +1,1334 @@
+/* =========================================================
+   TEEN33 PLAYER GRID
+   ========================================================= */
+
+.teen33-table-box {
+  width: 100% !important;
+
+  display: grid !important;
+
+  grid-template-columns:
+    minmax(0, 1fr) 12px minmax(0, 1fr) !important;
+
+  gap: 0 !important;
+
+  position: relative !important;
+
+  box-sizing: border-box !important;
+}
+
+
+/* =========================================================
+   PLAYER COLUMN
+   ========================================================= */
+
+.teen33-player-column {
+  width: 100% !important;
+
+  min-width: 0 !important;
+
+  display: flex !important;
+
+  flex-direction: column !important;
+
+  gap: 5px !important;
+
+  box-sizing: border-box !important;
+}
+
+
+
+
+/* =========================================================
+   PLAYER ROW
+   NAME | BACK | LAY
+   ========================================================= */
+
+.teen33-simple-player {
+  width: 100% !important;
+  height: 40px !important;
+  min-height: 40px !important;
+
+  display: grid !important;
+
+  grid-template-columns:
+    minmax(0, 1fr) 80px 80px !important;
+
+  column-gap: 0 !important;
+  row-gap: 0 !important;
+
+  align-items: center !important;
+
+  box-sizing: border-box !important;
+
+  background: transparent !important;
+  overflow: visible !important;
+}
+
+
+.teen33-simple-player .teen33-lay-cell {
+  margin-left: 5px !important;
+}
+
+
+.teen33-simple-player-name {
+  width: 100% !important;
+
+  height: 30px !important;
+
+  display: flex !important;
+
+  align-items: center !important;
+
+  justify-content: space-between !important;
+
+  padding: 0 8px !important;
+
+  background: var(--app-teenpatti-input-bg) !important;
+
+  box-sizing: border-box !important;
+
+  font-size: 14px !important;
+
+  font-weight: 700 !important;
+
+  line-height: 1 !important;
+
+  white-space: nowrap !important;
+
+  overflow: hidden !important;
+
+  text-overflow: ellipsis !important;
+
+  color: var(--announcement-text) !important;
+}
+
+
+
+
+
+/* =========================================================
+   PROFIT / LOSS
+   ========================================================= */
+
+.teen33-simple-player-name .market-book {
+  margin-left: 5px !important;
+
+  font-size: 12px !important;
+
+  white-space: nowrap !important;
+}
+
+
+/* =========================================================
+   ODDS BOX
+   ========================================================= */
+
+.teen33-simple-player .teen33-odd-cell {
+  width: 100% !important;
+
+  height: 40px !important;
+  min-height: 40px !important;
+
+  display: flex !important;
+
+  align-items: center !important;
+  justify-content: center !important;
+
+  position: relative !important;
+
+  box-sizing: border-box !important;
+
+  font-size: 16px !important;
+
+  font-weight: 700 !important;
+
+  margin: 0 !important;
+}
+
+
+/* =========================================================
+   BACK BOX
+   ========================================================= */
+
+.teen33-simple-player .teen33-back-cell {
+  background: #72bbef40 !important;
+
+  border: 2px solid #72bbef !important;
+
+  color: var(--app-teenpatti-header-text) !important;
+}
+
+
+/* =========================================================
+   LAY BOX
+   ========================================================= */
+
+.teen33-simple-player .teen33-lay-cell {
+  background: #f994ba40 !important;
+
+  border: 2px solid #f994ba !important;
+
+  color: var(--app-teenpatti-header-text) !important;
+
+  margin-left: 5px !important;
+}
+
+
+/* =========================================================
+   CENTER DIVIDER
+   ========================================================= */
+
+.teen33-middle-divider {
+  width: 12px !important;
+
+  min-width: 12px !important;
+
+  height: 100% !important;
+
+  position: relative !important;
+
+  align-self: stretch !important;
+
+  box-sizing: border-box !important;
+}
+
+.teen33-middle-divider::after {
+  content: "" !important;
+
+  position: absolute !important;
+
+  top: 0 !important;
+  bottom: 0 !important;
+
+  left: 50% !important;
+
+  width: 2px !important;
+
+  transform: translateX(-50%) !important;
+
+  background: #777 !important;
+
+  z-index: 50 !important;
+
+  pointer-events: none !important;
+}
+
+
+/* =========================================================
+   SUSPENDED ODDS BOX
+   ========================================================= */
+
+.teen33-locked {
+  position: relative !important;
+  overflow: hidden !important;
+  isolation: isolate !important;
+  cursor: not-allowed !important;
+}
+
+
+/* =========================================================
+   DARK OVERLAY
+   ========================================================= */
+
+.teen33-locked::before {
+  content: "" !important;
+
+  position: absolute !important;
+
+  inset: 0 !important;
+
+  width: 100% !important;
+  height: 100% !important;
+
+  background: rgba(45, 45, 45, 0.72) !important;
+
+  z-index: 5 !important;
+
+  pointer-events: none !important;
+
+  border-radius: inherit !important;
+}
+
+
+/* =========================================================
+   BETLOCK WRAPPER
+   Find the existing BetLock using .lock-img
+   ========================================================= */
+
+.teen33-locked>*:has(.lock-img) {
+  position: absolute !important;
+
+  inset: 0 !important;
+
+  width: 100% !important;
+  height: 100% !important;
+
+  display: flex !important;
+
+  align-items: center !important;
+  justify-content: center !important;
+
+  z-index: 20 !important;
+
+  pointer-events: none !important;
+
+  background: transparent !important;
+}
+
+
+/* =========================================================
+   LOCK ICON
+   ========================================================= */
+
+.teen33-locked .lock-img {
+  position: absolute !important;
+
+  top: 50% !important;
+  left: 50% !important;
+
+  transform: translate(-50%, -50%) !important;
+
+  width: 20px !important;
+  height: 20px !important;
+
+  min-width: 20px !important;
+  min-height: 20px !important;
+
+  display: block !important;
+
+  visibility: visible !important;
+  opacity: 1 !important;
+
+  z-index: 30 !important;
+
+  pointer-events: none !important;
+
+  margin: 0 !important;
+
+  filter: var(--app-poison-lock-filter) !important;
+}
+
+.teen33-mobile-box {
+  display: none !important;
+}
+
+/* =========================================================
+   MOBILE - PLAYER 8, 9, 10, 11
+   ========================================================= */
+
+@media (max-width: 767px) {
+
+  /* Make both desktop columns stack into one column */
+  .teen33-table-box {
+    display: flex !important;
+    flex-direction: column !important;
+    width: 100% !important;
+    gap: 5px !important;
+  }
+
+  /* Both left/right player columns become one full-width column */
+  .teen33-player-column {
+    width: 100% !important;
+    display: contents !important;
+  }
+
+  /* Center divider is not required on mobile */
+  .teen33-middle-divider {
+    display: none !important;
+  }
+
+  /* =====================================================
+     PLAYER ROW
+     Player | Back | Lay
+     ===================================================== */
+
+  .teen33-simple-player {
+    width: 100% !important;
+    height: 40px !important;
+    min-height: 40px !important;
+
+    display: grid !important;
+
+    grid-template-columns:
+      minmax(0, 1fr) 120px 120px !important;
+
+    align-items: center !important;
+
+    background: transparent !important;
+  }
+
+  /* =====================================================
+     PLAYER NAME
+     ===================================================== */
+
+  .teen33-simple-player-name {
+    width: 99% !important;
+    height: 30px !important;
+
+    display: flex !important;
+    align-items: center !important;
+    justify-content: space-between !important;
+
+    padding: 0 8px !important;
+
+    background: var(--app-teenpatti-input-bg) !important;
+
+    font-size: 13px !important;
+    font-weight: 700 !important;
+
+    white-space: nowrap !important;
+    overflow: hidden !important;
+    text-overflow: ellipsis !important;
+  }
+
+  /* =====================================================
+     ODDS BOX
+     ===================================================== */
+
+  .teen33-simple-player .teen33-odd-cell {
+    width: 100% !important;
+
+    height: 40px !important;
+    min-height: 40px !important;
+
+    display: flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+
+    margin: 0 !important;
+
+    font-size: 13px !important;
+    font-weight: 700 !important;
+  }
+
+  /* BACK */
+
+  .teen33-simple-player .teen33-back-cell {
+    border: 2px solid #73c8ff !important;
+  }
+
+  /* LAY */
+
+  .teen33-simple-player .teen33-lay-cell {
+    border: 2px solid #ef9db9 !important;
+
+  }
+
+  .teen33-simple-player .teen33-lay-cell {
+    margin-left: 4px !important;
+  }
+
+  /* Hide old mobile layout */
+  .teen33-mobile-box {
+    display: none !important;
+  }
+}
+
+/* =========================================================
+   TEEN33 NEW DESIGN
+   IMPORTANT:
+   These classes are completely separate from old Teen33 CSS.
+========================================================= */
+
+
+/* =========================================================
+   MAIN WRAPPER
+========================================================= */
+
+.teen33-new-wrapper {
+  width: 100%;
+  box-sizing: border-box;
+}
+
+
+/* =========================================================
+   DESKTOP CONTAINER
+
+   Player A                         Player B
+   Player A | Back | Lay     |     Player B | Back | Lay
+   Main      | Box  | Box    |     Main      | Box  | Box
+========================================================= */
+
+.teen33-new-desktop {
+  width: 100%;
+
+  display: grid;
+
+  grid-template-columns:
+    minmax(0, 1fr) 12px minmax(0, 1fr);
+
+  align-items: stretch;
+
+  box-sizing: border-box;
+}
+
+
+/* =========================================================
+   LEFT / RIGHT SIDE
+========================================================= */
+
+.teen33-new-player-side {
+  width: 100%;
+
+  min-width: 0;
+
+  box-sizing: border-box;
+}
+
+
+/* =========================================================
+   HEADER
+
+   Player A | Back | Lay
+========================================================= */
+
+.teen33-new-header {
+  width: 100%;
+
+  height: 40px;
+  min-height: 40px;
+
+  display: grid;
+
+  grid-template-columns:
+    50% 25% 25%;
+
+  align-items: center;
+
+  box-sizing: border-box;
+}
+
+
+/* =========================================================
+   PLAYER TITLE
+========================================================= */
+
+.teen33-new-player-title {
+  width: 100%;
+
+  height: 40px;
+
+  display: flex;
+
+  align-items: center;
+
+  justify-content: flex-start;
+
+  padding: 0 8px;
+
+  box-sizing: border-box;
+
+  font-size: 14px;
+
+  font-weight: 400;
+
+  line-height: 1;
+}
+
+
+/* =========================================================
+   PLAYER A COLOR
+========================================================= */
+
+.teen33-new-player-a {
+  color: #ff3b3b !important;
+}
+
+
+/* =========================================================
+   PLAYER B COLOR
+========================================================= */
+
+.teen33-new-player-b {
+  color: #ffd900 !important;
+}
+
+
+/* =========================================================
+   BACK / LAY HEADER
+========================================================= */
+
+.teen33-new-column-title {
+  width: 100%;
+
+  height: 40px;
+
+  display: flex;
+
+  align-items: center;
+
+  justify-content: center;
+
+  box-sizing: border-box;
+
+  color: var(--app-game-bet-text);
+
+  font-size: 14px;
+
+  font-weight: 700;
+
+  line-height: 1;
+}
+
+
+/* =========================================================
+   MAIN ROW
+
+   Main | Back | Lay
+========================================================= */
+
+.teen33-new-main-row {
+  width: 100%;
+
+  height: 32px;
+  min-height: 32px;
+
+  display: grid;
+
+  grid-template-columns:
+    50% 25% 25%;
+
+  align-items: center;
+
+  box-sizing: border-box;
+}
+
+
+/* =========================================================
+   MAIN BOX
+========================================================= */
+
+.teen33-new-main-box {
+  width: 100%;
+
+  height: 30px;
+
+  display: flex;
+
+  align-items: center;
+
+  justify-content: flex-start;
+
+  padding: 0 8px;
+
+  box-sizing: border-box;
+
+  background-color: var(--app-teenpatti-input-bg);
+
+  color: var(--app-casino-title-text);
+
+  font-size: 14px;
+
+  font-weight: 700;
+
+  line-height: 1;
+}
+
+
+/* =========================================================
+   NEW ODDS BOX
+========================================================= */
+
+.teen33-new-odd-cell {
+  width: calc(100% - 6px);
+
+  height: 32px;
+
+  min-height: 32px;
+
+  margin: 0 3px;
+
+  display: flex;
+
+  align-items: center;
+
+  justify-content: center;
+
+  position: relative;
+
+  box-sizing: border-box;
+
+  font-size: 14px;
+
+  font-weight: 700;
+
+  line-height: 1;
+
+  cursor: pointer;
+}
+
+
+/* =========================================================
+   BACK
+========================================================= */
+
+.teen33-new-back-cell {
+  background: color-mix(in srgb,
+      var(--app-teenpatti-box-bg) 45%,
+      rgba(0, 0, 0, 0.5)) !important;
+
+  border: 2px solid #73c8ff !important;
+
+  color: var(--app-teenpatti-header-text) !important;
+}
+
+
+/* =========================================================
+   LAY
+========================================================= */
+
+.teen33-new-lay-cell {
+  background: color-mix(in srgb,
+      var(--app-teenpati-ley-box-bg) 45%,
+      rgba(0, 0, 0, 0.5)) !important;
+
+  border: 2px solid #ef9db9 !important;
+
+  color: var(--app-teenpatti-header-text) !important;
+}
+
+
+/* =========================================================
+   CENTER DIVIDER
+========================================================= */
+
+.teen33-new-center-divider {
+  width: 12px;
+
+  min-width: 12px;
+
+  position: relative;
+
+  align-self: stretch;
+
+  box-sizing: border-box;
+}
+
+
+.teen33-new-center-divider::after {
+  content: "";
+
+  position: absolute;
+
+  top: 0;
+  bottom: 0;
+
+  left: 50%;
+
+  width: 2px;
+
+  transform: translateX(-50%);
+
+  background-color: #777;
+
+  pointer-events: none;
+
+  z-index: 10;
+}
+
+/* =========================================================
+   NEW TEEN33 LOCK ICON
+   Same behavior as old .lock-img
+========================================================= */
+
+.teen33-new-locked>*:has(.teen33-new-lock-img) {
+  position: absolute !important;
+
+  inset: 0 !important;
+
+  width: 100% !important;
+  height: 100% !important;
+
+  display: flex !important;
+
+  align-items: center !important;
+  justify-content: center !important;
+
+  z-index: 20 !important;
+
+  pointer-events: none !important;
+
+  background: transparent !important;
+}
+
+
+/* =========================================================
+   DESKTOP LOCK ICON
+========================================================= */
+
+.teen33-new-locked .teen33-new-lock-img {
+  position: absolute !important;
+
+  top: 50% !important;
+  left: 50% !important;
+
+  transform: translate(-50%, -50%) !important;
+
+  width: 20px !important;
+  height: 20px !important;
+
+  min-width: 20px !important;
+  min-height: 20px !important;
+
+  display: block !important;
+
+  visibility: visible !important;
+  opacity: 1 !important;
+
+  z-index: 30 !important;
+
+  pointer-events: none !important;
+
+  margin: 0 !important;
+
+  filter: var(--app-poison-lock-filter) !important;
+}
+
+
+/* =========================================================
+   MOBILE LOCK WRAPPER
+========================================================= */
+
+.teen33-new-mobile-locked>*:has(.teen33-new-lock-img) {
+  position: absolute !important;
+
+  inset: 0 !important;
+
+  width: 100% !important;
+  height: 100% !important;
+
+  display: flex !important;
+
+  align-items: center !important;
+  justify-content: center !important;
+
+  z-index: 20 !important;
+
+  pointer-events: none !important;
+
+  background: transparent !important;
+}
+
+
+
+.teen33-new-mobile-locked .teen33-new-lock-img {
+  position: absolute !important;
+
+  top: 50% !important;
+  left: 50% !important;
+
+  transform: translate(-50%, -50%) !important;
+
+  width: 15px !important;
+  height: 15px !important;
+
+  min-width: 15px !important;
+  min-height: 15px !important;
+
+  display: block !important;
+
+  visibility: visible !important;
+  opacity: 1 !important;
+
+  z-index: 30 !important;
+
+  pointer-events: none !important;
+
+  margin: 0 !important;
+
+  filter: var(--app-poison-lock-filter) !important;
+}
+
+.teen33-new-mobile-player-name {
+  color: var(--announcement-text)
+}
+
+
+.teen33-new-mobile {
+  display: none;
+}
+
+
+
+@media (max-width: 767px) {
+
+  /* =========================================
+     HIDE DESKTOP
+  ========================================= */
+
+  .teen33-new-desktop {
+    display: none !important;
+  }
+
+
+  /* =========================================
+     SHOW MOBILE
+  ========================================= */
+
+  .teen33-new-mobile {
+    width: 100%;
+
+    display: block;
+
+    box-sizing: border-box;
+
+    overflow: hidden;
+  }
+
+
+  /* =========================================
+     MOBILE HEADER
+
+     MAIN | BACK | LAY
+  ========================================= */
+
+  .teen33-new-mobile-header {
+    width: 100%;
+
+    height: 24px;
+
+    display: grid;
+
+    grid-template-columns:
+      35% 32.5% 32.5%;
+
+    align-items: center;
+
+    box-sizing: border-box;
+  }
+
+
+  /* =========================================
+     MOBILE HEADER TEXT
+  ========================================= */
+
+  .teen33-new-mobile-title {
+    width: 100%;
+
+    height: 24px;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    box-sizing: border-box;
+
+    color: var(--app-teenpatti-header-text);
+
+    font-size: 11px;
+
+    font-weight: 700;
+
+    line-height: 1;
+
+    text-transform: uppercase;
+  }
+
+
+  /* MAIN LEFT ALIGN */
+
+  .teen33-new-mobile-title:first-child {
+    justify-content: flex-start;
+
+    padding-left: 6px;
+  }
+
+
+  /* =========================================
+     MOBILE PLAYER ROW
+  ========================================= */
+
+  .teen33-new-mobile-row {
+    width: 100%;
+
+    height: 25px;
+
+    min-height: 25px;
+
+    margin-top: 6px;
+
+    display: grid;
+
+    grid-template-columns:
+      35% 32.5% 32.5%;
+
+    align-items: center;
+
+    box-sizing: border-box;
+  }
+
+
+  /* =========================================
+     PLAYER NAME BOX
+  ========================================= */
+
+  .teen33-new-mobile-player {
+    width: 100%;
+
+    height: 25px;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: space-between;
+
+    padding: 0 6px;
+
+    box-sizing: border-box;
+
+    background: var(--app-teenpatti-input-bg);
+
+    color: var(--app-casino-title-text);
+
+    font-size: 9px;
+
+    font-weight: 700;
+
+    line-height: 1;
+
+    overflow: hidden;
+  }
+
+
+  /* =========================================
+     PLAYER NAME
+  ========================================= */
+
+  .teen33-new-mobile-player-name {
+    min-width: 0;
+
+    overflow: hidden;
+
+    white-space: nowrap;
+    font-size: 12px;
+    font-weight: 700;
+    text-transform: uppercase;
+    text-overflow: ellipsis;
+  }
+
+
+  /* =========================================
+     MOBILE PLAYER A
+  ========================================= */
+
+  .teen33-new-mobile-player-a {
+    color: var(--app-casino-title-text) !important;
+  }
+
+
+  /* =========================================
+     MOBILE PLAYER B
+  ========================================= */
+
+  .teen33-new-mobile-player-b {
+    color: var(--app-casino-title-text) !important;
+  }
+
+
+  /* =========================================
+     MOBILE PROFIT LOSS
+  ========================================= */
+
+  .teen33-new-mobile-player .market-book {
+    flex-shrink: 0;
+
+    margin-left: 4px;
+
+    font-size: 8px !important;
+
+    white-space: nowrap;
+  }
+
+
+  /* =========================================
+     MOBILE ODDS
+  ========================================= */
+
+  .teen33-new-mobile-odd {
+    width: calc(100% - 6px);
+
+    height: 23px;
+
+    margin: 0 3px;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    position: relative;
+
+    box-sizing: border-box;
+
+    font-size: 10px;
+
+    font-weight: 700;
+
+    line-height: 1;
+
+    cursor: pointer;
+  }
+
+
+  /* =========================================
+     MOBILE BACK
+  ========================================= */
+
+  .teen33-new-mobile-odd:not(.teen33-new-mobile-lay) {
+    background: color-mix(in srgb,
+        var(--app-teenpatti-box-bg) 45%,
+        rgba(0, 0, 0, 0.5)) !important;
+
+    border: 2px solid #73c8ff !important;
+
+    color: var(--app-teenpatti-header-text) !important;
+  }
+
+
+  /* =========================================
+     MOBILE LAY
+  ========================================= */
+
+  .teen33-new-mobile-lay {
+    background: color-mix(in srgb,
+        var(--app-teenpati-ley-box-bg) 45%,
+        rgba(0, 0, 0, 0.5)) !important;
+
+    border: 2px solid #ef9db9 !important;
+
+    color: var(--app-teenpatti-header-text) !important;
+  }
+
+
+  /* =========================================
+     MOBILE LOCK
+  ========================================= */
+
+  .teen33-new-mobile-locked {
+    position: relative !important;
+
+    overflow: hidden !important;
+
+    cursor: not-allowed !important;
+
+    isolation: isolate !important;
+
+    background: var(--app-lucky-suspended-box-bg) !important;
+  }
+
+
+  .teen33-new-mobile-locked::before {
+    content: "";
+
+    position: absolute;
+
+    inset: 0;
+
+    background: rgba(45, 45, 45, 0.72);
+
+    z-index: 5;
+
+    pointer-events: none;
+  }
+
+
+  /* =========================================
+     MOBILE LOCK ICON
+  ========================================= */
+
+  .teen33-new-mobile-locked .teen33-new-mobile-lock-img {
+    position: absolute !important;
+
+    top: 50% !important;
+
+    left: 50% !important;
+
+    transform: translate(-50%, -50%) !important;
+
+    width: 15px !important;
+
+    height: 15px !important;
+
+    min-width: 15px !important;
+
+    min-height: 15px !important;
+
+    display: block !important;
+
+    z-index: 20 !important;
+
+    pointer-events: none !important;
+
+    filter: var(--app-poison-lock-filter) !important;
+  }
+
+  /* MOBILE ROW */
+  .teen33-new-mobile-row {
+    width: 100% !important;
+    height: 36px !important;
+    min-height: 36px !important;
+
+    margin-top: 6px;
+
+    display: grid !important;
+    grid-template-columns: 35% 32.5% 32.5%;
+
+    align-items: center;
+    box-sizing: border-box;
+  }
+
+
+  /* MOBILE PLAYER / NAME BOX */
+  .teen33-new-mobile-player {
+    width: 100% !important;
+    height: 36px !important;
+    min-height: 36px !important;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    padding: 0 6px;
+    box-sizing: border-box;
+  }
+
+
+  /* MOBILE BACK + LAY BOX */
+  .teen33-new-mobile-odd {
+    width: calc(100% - 6px) !important;
+
+    height: 32px !important;
+    min-height: 32px !important;
+
+    margin: 0 3px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    position: relative;
+    box-sizing: border-box;
+
+    font-size: 10px;
+    font-weight: 700;
+    line-height: 1;
+  }
+
+}
+
+
+
+.teen33-new-locked,
+.teen33-new-mobile-locked {
+  position: relative !important;
+  overflow: hidden !important;
+  isolation: isolate !important;
+  cursor: not-allowed !important;
+  background: var(--app-lucky-suspended-box-bg) !important;
+}
+
+
+/* =========================================================
+   DARK OVERLAY
+   ========================================================= */
+
+.teen33-new-locked::before,
+.teen33-new-mobile-locked::before {
+  content: "" !important;
+  position: absolute !important;
+  inset: 0 !important;
+
+  background: rgba(45, 45, 45, 0.72) !important;
+
+  z-index: 5 !important;
+  pointer-events: none !important;
+}
+
+
+/* =========================================================
+   BETLOCK WRAPPER
+   ========================================================= */
+
+.teen33-new-locked>*,
+.teen33-new-mobile-locked>* {
+  position: absolute !important;
+
+  inset: 0 !important;
+
+  width: 100% !important;
+  height: 100% !important;
+
+  display: flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+
+  z-index: 20 !important;
+
+  pointer-events: none !important;
+
+  background: transparent !important;
+}
+
+
+/* =========================================================
+   LOCK ICON
+   Your JSX uses .lock-img
+   ========================================================= */
+
+.teen33-new-locked .lock-img,
+.teen33-new-mobile-locked .lock-img {
+  position: absolute !important;
+
+  top: 50% !important;
+  left: 50% !important;
+
+  transform: translate(-50%, -50%) !important;
+
+  width: 20px !important;
+  height: 20px !important;
+
+  min-width: 20px !important;
+  min-height: 20px !important;
+
+  display: block !important;
+
+  visibility: visible !important;
+  opacity: 1 !important;
+
+  z-index: 30 !important;
+
+  pointer-events: none !important;
+
+  margin: 0 !important;
+
+  filter: var(--app-poison-lock-filter) !important;
+}
+
+
+/* =========================================================
+   MOBILE ONLY
+   ========================================================= */
+
+@media (max-width: 767px) {
+
+  .teen33-new-mobile-locked .lock-img {
+    width: 15px !important;
+    height: 15px !important;
+
+    min-width: 15px !important;
+    min-height: 15px !important;
+
+    top: 50% !important;
+    left: 50% !important;
+
+    transform: translate(-50%, -50%) !important;
+
+    z-index: 30 !important;
+  }
+
+}

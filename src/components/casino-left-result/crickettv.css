@@ -1,0 +1,35 @@
+.cricket-tv {
+  width: 100%;
+  display: flex;
+  align-items: flex-start;
+}
+
+.mtop-2{
+  margin-top: 0.5rem;
+}
+
+.cricket-scorecard-wrapper {
+  width: 180px;
+  min-width: 180px;
+  height: 450px;
+  overflow: hidden;
+}
+
+.scorecard {
+  width: 100%;
+  height: 100%;
+  margin: 0 !important;
+}
+
+.scorecard-iframe {
+  width: 100%;
+  height: 100%;
+  border: 0;
+  display: block;
+}
+
+@media (max-width: 768px) {
+  .mtop-2 {
+    margin-top: 0px;
+  }
+}

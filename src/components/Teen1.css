@@ -1,0 +1,768 @@
+/* =========================================================
+   MAIN WRAPPER
+========================================================= */
+
+.teen1-wrapper {
+    width: 100%;
+    background: #20272b;
+    box-sizing: border-box;
+}
+
+
+/* =========================================================
+   PLAYER / DEALER TOP ROW
+========================================================= */
+
+.teen1-top-row {
+    width: 100%;
+
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+
+    gap: 5px;
+}
+
+
+/* =========================================================
+   PLAYER / DEALER CONTAINER
+========================================================= */
+
+.teen1-market-container {
+    width: 100%;
+    min-width: 0;
+
+    box-sizing: border-box;
+}
+
+
+.teen1-market-row {
+    width: 100%;
+    height: 50px;
+
+    display: grid;
+
+    grid-template-columns:
+        minmax(0, 1fr) 76px 5px 76px;
+
+    align-items: center;
+
+    box-sizing: border-box;
+}
+
+
+
+.teen1-market-name {
+    height: 30px;
+    width: 100%;
+    display: flex;
+    align-items: center;
+
+    padding: 0 15px;
+    padding-right: 0;
+    background-color: var(--app-teenpatti-input-bg);
+    color: var(--announcement-text);
+
+    font-size: 14px;
+    font-weight: 600;
+
+    position: relative;
+
+    overflow: hidden;
+
+    box-sizing: border-box;
+    justify-content: space-between;
+}
+
+.teen1-market-name>span:first-child {
+    white-space: nowrap;
+}
+
+
+/* =========================================================
+   BOOK VALUE
+========================================================= */
+
+/* .teen1-market-book {
+    position: absolute;
+
+    left: 15px;
+    top: 48px;
+
+    font-size: 16px;
+    font-weight: 500;
+
+    z-index: 2;
+} */
+
+
+/* =========================================================
+   BACK / LAY BOX
+========================================================= */
+
+.teen1-market-box {
+    width: 76px;
+    height: 30px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    font-size: 14px;
+    font-weight: 600;
+
+    cursor: pointer;
+
+    box-sizing: border-box;
+
+    position: relative;
+
+    overflow: hidden;
+}
+
+
+/* =========================================================
+   BACK = BLUE
+========================================================= */
+
+.teen1-back-box {
+    grid-column: 2;
+
+    border: 2px solid #72bbef;
+
+    background: #72bbef40;
+}
+
+
+/* =========================================================
+   LAY = PINK
+========================================================= */
+
+.teen1-lay-box {
+    grid-column: 4;
+
+    border: 2px solid #f994ba;
+
+    background: #f994ba40;
+}
+
+/* =========================================================
+   PLAYER / DEALER SUSPENDED BOX
+========================================================= */
+
+.teen1-market-box.teen1-locked {
+    position: relative !important;
+    overflow: hidden !important;
+    cursor: not-allowed !important;
+    opacity: 1 !important;
+}
+
+
+/* =========================================================
+   SUSPENDED OVERLAY
+========================================================= */
+
+.teen1-market-box.teen1-locked::before {
+    content: "";
+
+    position: absolute;
+    inset: 0;
+
+    background-color: var(--app-lucky-suspended-box-bg);
+
+    z-index: 5;
+
+    pointer-events: none;
+}
+
+
+/* =========================================================
+   SUSPENDED LOCK
+========================================================= */
+
+.teen1-market-box.teen1-locked .lock-img {
+    position: absolute !important;
+
+    top: 50%;
+    left: 50%;
+
+    transform: translate(-50%, -50%);
+
+    width: 20px !important;
+    height: 20px !important;
+
+    display: block !important;
+
+    z-index: 10 !important;
+
+    pointer-events: none;
+
+    filter: var(--app-poison-lock-filter) !important;
+}
+
+/* =========================================================
+   BOTTOM PLAYER / DEALER ROW
+========================================================= */
+
+.teen1-bottom-row {
+    width: 100%;
+
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+
+    gap: 5px;
+
+    margin-top: 5px;
+}
+
+
+/* =========================================================
+   BOTTOM CONTAINER
+========================================================= */
+
+.teen1-bottom-container {
+    width: 100%;
+    min-width: 0;
+
+    position: relative;
+}
+
+
+/* Hide mobile title on desktop */
+
+.teen1-mobile-title {
+    display: none;
+}
+
+
+/* =========================================================
+   7 UP / DOWN OUTER BOX
+========================================================= */
+
+.teen1-seven-box {
+    width: 100%;
+    height: 54px;
+
+    position: relative;
+
+    display: flex;
+    align-items: stretch;
+
+    border: 2px solid #6eb7ed;
+
+    background: #292f33;
+
+    box-sizing: border-box;
+
+    overflow: visible;
+}
+
+
+/* =========================================================
+   LEFT DOWN / RIGHT UP
+========================================================= */
+
+.teen1-seven-side {
+    width: 50%;
+    height: 100%;
+
+    position: relative;
+
+    display: flex;
+    align-items: center;
+
+    box-sizing: border-box;
+
+    cursor: pointer;
+}
+
+
+/* DOWN */
+
+.teen1-down {
+    justify-content: flex-end;
+
+    padding-right: 75px;
+}
+
+
+/* UP */
+
+.teen1-up {
+    justify-content: flex-start;
+
+    padding-left: 75px;
+}
+
+
+/* =========================================================
+   ODDS + LABEL
+========================================================= */
+
+.teen1-seven-content {
+    min-width: 70px;
+
+    display: flex;
+    flex-direction: column;
+
+    align-items: center;
+    justify-content: center;
+
+    position: relative;
+
+    z-index: 2;
+}
+
+
+/* ODDS */
+
+.teen1-seven-odds {
+    font-size: 18px;
+
+    font-weight: 600;
+
+    line-height: 1;
+
+    color: #bfc3c6;
+}
+
+
+.teen1-down {
+    justify-content: flex-end;
+    padding-right: 25px;
+}
+
+.teen1-up {
+    justify-content: flex-start;
+    padding-left: 25px;
+}
+
+.teen1-seven-label {
+    margin-top: 8px;
+
+    font-size: 13px;
+
+    font-weight: 400;
+
+    line-height: 1;
+
+    color: #bfc3c6;
+}
+
+
+/* =========================================================
+   CENTER 7
+========================================================= */
+
+.teen1-seven-center {
+    position: absolute;
+
+    left: 50%;
+    top: 50%;
+
+    transform: translate(-50%, -50%);
+
+    width: 70px;
+    height: 70px;
+
+    z-index: 20;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    pointer-events: none;
+}
+
+
+.teen1-seven-center img {
+    width: 105px;
+    height: 105px;
+
+    display: block;
+
+    object-fit: contain;
+}
+
+
+/* =========================================================
+   LOCK OVERLAY
+========================================================= */
+
+.teen1-seven-lock {
+    position: absolute;
+
+    top: 50%;
+
+    transform: translateY(-50%);
+
+    width: 38px;
+    height: 38px;
+
+    z-index: 10;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+
+/* DOWN LOCK = FAR LEFT */
+
+.teen1-down .teen1-seven-lock {
+    left: 105px;
+}
+
+
+/* UP LOCK = FAR RIGHT */
+
+.teen1-up .teen1-seven-lock {
+    right: 105px;
+}
+
+
+/* =========================================================
+   LOCKED SIDE
+========================================================= */
+
+.teen1-seven-locked {
+    cursor: not-allowed;
+}
+
+
+/*
+  IMPORTANT:
+  Keep the odds and DOWN/UP text visible behind the lock.
+  This gives the exact faded appearance of your second image.
+*/
+
+.teen1-seven-locked .teen1-seven-content {
+    opacity: 0.25;
+}
+
+
+
+
+@media (max-width: 767px) {
+
+    .teen1-top-row,
+    .teen1-bottom-row {
+        grid-template-columns: 1fr;
+        gap: 5px;
+    }
+
+
+    /* -----------------------------------------
+     TOP PLAYER / DEALER
+  ----------------------------------------- */
+
+    .teen1-market-row {
+        grid-template-columns: minmax(0, 1fr) 90px 5px 90px;
+        height: 48px;
+    }
+
+
+    .teen1-market-name {
+        font-size: 18px;
+        padding: 0 10px;
+    }
+
+
+    .teen1-market-box {
+        width: 86px;
+        height: 32px;
+    }
+
+
+    /* .teen1-market-book {
+        top: 46px;
+        left: 10px;
+    } */
+
+
+    /* -----------------------------------------
+     7 BOX
+  ----------------------------------------- */
+
+    .teen1-seven-box {
+        height: 75px;
+    }
+
+
+    .teen1-down {
+        padding-right: 55px;
+    }
+
+
+    .teen1-up {
+        padding-left: 55px;
+    }
+
+
+    .teen1-seven-center {
+        width: 92px;
+        height: 92px;
+    }
+
+
+    .teen1-seven-center img {
+        width: 92px;
+        height: 92px;
+    }
+
+
+    .teen1-seven-odds {
+        font-size: 22px;
+    }
+
+
+    .teen1-seven-label {
+        font-size: 17px;
+        margin-top: 6px;
+    }
+
+
+    .teen1-down .teen1-seven-lock {
+        left: 45px;
+    }
+
+
+    .teen1-up .teen1-seven-lock {
+        right: 45px;
+    }
+
+
+    .teen1-mobile-title {
+        display: none;
+    }
+}
+
+/* =========================================================
+   MOBILE ONLY PLAYER / 7 / DEALER LAYOUT
+========================================================= */
+
+.teen1-mobile-layout {
+  display: none;
+}
+
+
+@media (max-width: 767px) {
+
+  .teen1-bottom-row {
+    display: none !important;
+  }
+
+
+  /* =======================================================
+     MAIN MOBILE LAYOUT
+
+     PLAYER | 7 | DEALER
+  ======================================================= */
+
+  .teen1-mobile-layout {
+    width: 100%;
+    display: grid;
+
+    grid-template-columns: minmax(0, 1fr) 70px minmax(0, 1fr);
+
+    column-gap: 4px;
+
+    align-items: start;
+
+    box-sizing: border-box;
+
+    padding: 0 4px;
+  }
+
+
+  /* =======================================================
+     PLAYER / DEALER SIDE
+  ======================================================= */
+
+  .teen1-mobile-side {
+    width: 100%;
+
+    display: flex;
+    flex-direction: column;
+
+    gap: 2px;
+
+    min-width: 0;
+
+    box-sizing: border-box;
+  }
+
+
+  /* =======================================================
+     PLAYER / DEALER TITLE
+  ======================================================= */
+
+  .teen1-mobile-side-title {
+    width: 100%;
+
+    height: 16px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    color: #ffd900;
+
+    font-size: 11px;
+    font-weight: 700;
+
+    line-height: 1;
+
+    box-sizing: border-box;
+  }
+
+
+  /* =======================================================
+     UP / DOWN BOX
+  ======================================================= */
+
+  .teen1-mobile-seven-item {
+    width: 100%;
+    height: 52px;
+
+    position: relative;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    border: 2px solid #72bbef;
+
+    background: #292f33;
+
+    box-sizing: border-box;
+
+    cursor: pointer;
+
+    overflow: hidden;
+    padding: 0 3px;
+  }
+
+
+  .teen1-mobile-seven-content {
+    display: flex;
+
+    flex-direction: column;
+
+    align-items: end;
+    justify-content: flex-end;
+
+    position: relative;
+
+    z-index: 2;
+
+    line-height: 1;
+    margin-right: 10px;
+  }
+
+
+  .teen1-mobile-seven-odds {
+    font-size: 17px;
+
+    font-weight: 600;
+
+    color: #bfc3c6;
+
+    line-height: 1;
+  }
+
+
+  .teen1-mobile-seven-label {
+    margin-top: 5px;
+
+    font-size: 10px;
+
+    font-weight: 400;
+
+    color: #bfc3c6;
+
+    line-height: 1;
+  }
+
+
+  /* =======================================================
+     CENTER 7
+  ======================================================= */
+
+  .teen1-mobile-center-seven {
+    width: 70px;
+    height: 94px;
+
+    display: flex;
+
+    align-items: center;
+    justify-content: center;
+
+    position: relative;
+
+    z-index: 20;
+
+    pointer-events: none;
+
+    margin-top: 18px;
+  }
+
+
+  .teen1-mobile-center-seven img {
+    width: 68px;
+    height: 68px;
+
+    display: block;
+
+    object-fit: contain;
+  }
+
+
+  /* =======================================================
+     LOCKED BOX
+  ======================================================= */
+
+  .teen1-mobile-seven-item.teen1-seven-locked {
+    cursor: not-allowed;
+  }
+
+
+  .teen1-mobile-seven-item.teen1-seven-locked
+  .teen1-mobile-seven-content {
+    opacity: 0.25;
+  }
+
+
+  .teen1-mobile-seven-item .lock-img {
+    position: absolute;
+
+    top: 50%;
+    left: 50%;
+
+    transform: translate(-50%, -50%);
+
+    width: 18px !important;
+    height: 18px !important;
+
+    z-index: 10;
+
+    display: block;
+
+    pointer-events: none;
+
+    filter: var(--app-poison-lock-filter) !important;
+  }
+
+}
+
+@media (max-width: 767px) {
+  /* Dealer: Odds + UP/DOWN LEFT, Profit/Loss RIGHT */
+  .teen1-mobile-side-dealer .teen1-mobile-seven-item {
+    flex-direction: row-reverse !important;
+    padding: 0 5px;
+  }
+
+  .teen1-mobile-side-dealer .teen1-mobile-seven-content {
+    margin-right: 0 !important;
+    align-items: start;
+  }
+}

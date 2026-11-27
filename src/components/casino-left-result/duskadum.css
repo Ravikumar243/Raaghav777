@@ -1,0 +1,791 @@
+.dum10-header {
+  width: 200px;
+  min-width: 200px;
+  text-align: center;
+}
+
+/* Current Total + Card # */
+.dum10-header-info {
+  width: 100%;
+  max-width: 275px;
+  margin: 0 auto;
+  margin-top: 2px;
+  border: 1px solid #ddd;
+  background: #26242b;
+  color: #fff;
+  font-size: 12px;
+  line-height: 20px;
+  padding: 2px 8px 3px;
+  box-sizing: border-box;
+}
+
+/* Current total row */
+.dum10-current-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+  white-space: nowrap;
+}
+
+.dum10-current-total {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+}
+
+.dum10-total-value {
+  color: #ffd21c;
+  font-weight: 500;
+}
+
+/* Card number */
+.dum10-card-number {
+  white-space: nowrap;
+}
+
+/* Next Total */
+.dum10-next-total {
+  text-align: center;
+  white-space: nowrap;
+}
+
+
+/* =====================================================
+   MOBILE
+===================================================== */
+
+@media (max-width: 768px) {
+  
+
+  .dum10-header-info {
+    max-width: 275px;
+    font-size: 12px;
+    line-height: 19px;
+  }
+
+  .dum10-current-row {
+    gap: 5px;
+  }
+
+
+
+}
+
+
+/* =====================================================
+   DUS KA DUM - CURRENT CARD
+===================================================== */
+
+.dum10-current-card-wrapper {
+  position: absolute;
+  top: 85px;
+  left: 36%;
+  transform: translateX(-50%);
+
+  width: 80px;
+  height: 105px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  z-index: 20;
+}
+
+.dum10-current-card {
+  width: 52px;
+  height: 72px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  background: #3a3840;
+  padding: 6px;
+  box-sizing: border-box;
+}
+
+.dum10-current-card img {
+  width: 100%;
+  height: 58px;
+
+  display: block;
+}
+
+
+
+.casino-left-result:has(.Cards-result.duskadum) {
+  position: absolute !important;
+
+  left: 10px !important;
+  top: 104px !important;
+
+  width: 390px !important;
+  height: 150px !important;
+
+  overflow: visible !important;
+
+  z-index: 100 !important;
+
+  pointer-events: none !important;
+}
+
+
+/* =========================================================
+   MAIN OPEN / CLOSE SLIDER
+   ========================================================= */
+
+.casino-left-result-slider:has(.Cards-result.duskadum) {
+  position: absolute !important;
+
+  top: -8px !important;
+  left: -8px !important;
+
+  /* complete opened width */
+  width: 390px !important;
+  height: 125px !important;
+
+  display: flex !important;
+
+  align-items: flex-start !important;
+
+  overflow: visible !important;
+
+  pointer-events: none !important;
+
+  /*
+    VERY IMPORTANT
+    used by your existing open/close slider
+  */
+  --content-width: 350px;
+
+  flex: 0 0 390px !important;
+
+  transition: transform 0.35s ease !important;
+}
+
+
+/* =========================================================
+   ACTUAL DARK BOX
+   ========================================================= */
+
+.casino-left-result-content:has(.Cards-result.duskadum) {
+  position: relative !important;
+
+  width: 160px !important;
+  min-width: 160px !important;
+  max-width: 160px !important;
+
+  height: 80px !important;
+  min-height: 80px !important;
+  max-height: 80px !important;
+
+  flex: 0 0 180px !important;
+
+  box-sizing: border-box !important;
+
+  margin: 0 !important;
+  padding: 8px !important;
+
+  background: #090410 !important;
+
+  overflow: visible !important;
+
+  z-index: 100 !important;
+
+  pointer-events: auto !important;
+}
+
+
+/* =========================================================
+   DUSKADUM COMPONENT
+   ========================================================= */
+
+.Cards-result.duskadum {
+  position: relative !important;
+
+  width: 100% !important;
+  height: 100% !important;
+
+  margin: 0 !important;
+  padding: 0 !important;
+
+  box-sizing: border-box !important;
+
+  background: #090410 !important;
+
+  overflow: visible !important;
+}
+
+
+/* =========================================================
+   VIDEO CARDS
+   ========================================================= */
+
+.Cards-result.duskadum .casino-video-cards {
+  position: relative !important;
+
+  width: 100% !important;
+  height: 100% !important;
+
+  margin: 0 !important;
+  padding: 0 !important;
+
+  overflow: visible !important;
+}
+
+
+/* =========================================================
+   TOTAL TEXT
+   ========================================================= */
+
+.Cards-result.duskadum .dkd-total {
+  width: 100% !important;
+
+  display: flex !important;
+
+  align-items: flex-start !important;
+  justify-content: space-between !important;
+
+  margin: 0 0 6px 0 !important;
+  padding: 0 !important;
+
+  color: #ffffff !important;
+
+  font-size: 11px !important;
+  line-height: 14px !important;
+}
+
+
+/* =========================================================
+   CARDS + CURRENT CARD ROW
+   ========================================================= */
+
+.Cards-result.duskadum .casino-video-cards>.d-flex {
+  display: flex !important;
+
+  flex-direction: row !important;
+
+  align-items: flex-end !important;
+
+  justify-content: flex-start !important;
+
+  gap: 40px !important;
+
+  width: max-content !important;
+
+  overflow: visible !important;
+}
+
+
+/* =========================================================
+   SLICK CARDS AREA
+   ========================================================= */
+
+.Cards-result.duskadum .ab-cards-container {
+  position: relative !important;
+
+  width: 150px !important;
+  min-width: 150px !important;
+  max-width: 150px !important;
+
+  height: 65px !important;
+
+  overflow: visible !important;
+}
+
+
+.Cards-result.duskadum .ab-cards-container>.ms-4 {
+  width: 205px !important;
+
+  margin-left: 0 !important;
+
+  overflow: visible !important;
+}
+
+
+.Cards-result.duskadum .slick-slider {
+  position: relative !important;
+
+  width: 205px !important;
+  height: 65px !important;
+
+  overflow: visible !important;
+}
+
+
+.Cards-result.duskadum .slick-list {
+  width: 155px !important;
+  height: 65px !important;
+
+  margin: 0 auto !important;
+
+  overflow: hidden !important;
+}
+
+
+.Cards-result.duskadum .slick-track {
+  display: flex !important;
+
+  align-items: flex-start !important;
+
+  height: 65px !important;
+}
+
+
+.Cards-result.duskadum .slick-slide {
+  height: 65px !important;
+}
+
+
+.Cards-result.duskadum .slick-slide>div {
+  width: 32px !important;
+
+  margin: 0 !important;
+  padding: 0 !important;
+}
+
+
+.Cards-result.duskadum .slick-slide img {
+  width: 32px !important;
+  height: 44px !important;
+
+  display: block !important;
+
+  object-fit: cover !important;
+}
+
+
+/* =========================================================
+   SLICK LEFT / RIGHT ARROWS
+   ========================================================= */
+
+.Cards-result.duskadum .slick-arrow {
+  z-index: 20 !important;
+}
+
+
+.Cards-result.duskadum .slick-prev {
+  left: -2px !important;
+  top: 20px;
+}
+
+
+.Cards-result.duskadum .slick-next {
+  left: 120px !important;
+  top: 20px;
+}
+
+
+.Cards-result.duskadum .slick-prev::before,
+.Cards-result.duskadum .slick-next::before {
+  font-size: 30px !important;
+
+  opacity: 1 !important;
+
+  color: #ffffff !important;
+}
+
+
+/* =========================================================
+   CURRENT CARD RIGHT SIDE
+   ========================================================= */
+
+.Cards-result.duskadum .casino-video-current-card {
+  width: 60px !important;
+  min-width: 60px !important;
+
+  height: 75px !important;
+
+  display: flex !important;
+
+  align-items: center !important;
+  justify-content: center !important;
+
+  overflow: visible !important;
+}
+
+
+.Cards-result.duskadum .casino-video-current-card .flip-card {
+  width: 55px !important;
+  height: 75px !important;
+
+  min-width: 55px !important;
+  min-height: 75px !important;
+
+  max-width: 55px !important;
+  max-height: 75px !important;
+}
+
+
+.Cards-result.duskadum .casino-video-current-card .flip-card-inner {
+  width: 55px !important;
+  height: 75px !important;
+}
+
+
+.Cards-result.duskadum .casino-video-current-card .flip-card-front {
+  width: 55px !important;
+  height: 75px !important;
+}
+
+
+.Cards-result.duskadum .casino-video-current-card .flip-card-front img {
+  width: 55px !important;
+  height: 75px !important;
+
+  max-width: 55px !important;
+  max-height: 75px !important;
+
+  display: block !important;
+
+  object-fit: cover !important;
+}
+
+
+/* =========================================================
+   || OPEN/CLOSE TOGGLE
+   SAME STRUCTURE AS RACE
+   ========================================================= */
+
+.casino-left-result-slider:has(.Cards-result.duskadum) .casino-card-toggle {
+
+  position: absolute !important;
+
+  top: 0 !important;
+  left: 160px !important;
+
+  width: 22px !important;
+  min-width: 22px !important;
+  max-width: 22px !important;
+
+  height: 80px !important;
+  min-height: 80px !important;
+  max-height: 80px !important;
+
+  margin: 0 !important;
+  padding: 0 !important;
+
+  border-radius: 0 12px 12px 0 !important;
+
+  background: #090410 !important;
+
+  z-index: 99999 !important;
+
+  display: flex !important;
+
+  align-items: center !important;
+  justify-content: center !important;
+
+  pointer-events: auto !important;
+}
+
+
+/* =========================================================
+   OPEN
+   ========================================================= */
+
+.casino-left-result-slider-open:has(.Cards-result.duskadum) {
+  transform: translateX(0) !important;
+}
+
+
+/* =========================================================
+   CLOSE
+   Leave only || visible
+   ========================================================= */
+
+.casino-left-result-slider-close:has(.Cards-result.duskadum) {
+  transform: translateX(calc(-1 * (var(--content-width) + 8px))) !important;
+}
+
+
+/* =========================================================
+   MAKE SURE CONTENT DOES NOT GET HIDDEN WHILE OPEN
+   ========================================================= */
+
+.casino-left-result-slider-open:has(.Cards-result.duskadum) .casino-left-result-content {
+
+  visibility: visible !important;
+  opacity: 1 !important;
+
+  overflow: visible !important;
+}
+
+
+/* =========================================================
+   MOBILE
+   ========================================================= */
+
+
+.dkd-card-slide {
+  width: 34px !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  box-sizing: border-box;
+}
+
+.dkd-card-img {
+  width: 32px;
+  height: 44px;
+  display: block;
+  margin: 0;
+  padding: 0;
+}
+
+
+.Cards-result.duskadum .slick-slide {
+  width: 36px !important;
+}
+
+.Cards-result.duskadum .slick-slider {
+  position: relative !important;
+  width: 150px !important;
+  height: 65px !important;
+  overflow: visible !important;
+}
+
+.Cards-result.duskadum .slick-list {
+  width: 108px !important; /* 36px × 3 cards */
+  height: 65px !important;
+  margin: 0 auto !important;
+  overflow: hidden !important;
+}
+
+.Cards-result.duskadum .slick-track {
+  display: flex !important;
+  align-items: flex-start !important;
+  height: 65px !important;
+}
+
+.Cards-result.duskadum .slick-slide {
+  width: 36px !important;
+  height: 65px !important;
+}
+
+.Cards-result.duskadum .slick-slide > div {
+  width: 36px !important;
+  margin: 0 !important;
+  padding: 0 !important;
+}
+
+.Cards-result.duskadum .slick-slide img,
+.Cards-result.duskadum .dkd-card-img {
+  width: 36px !important;
+  height: 44px !important;
+  display: block !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  object-fit: cover !important;
+}
+
+@media (max-width: 767px) {
+
+    .casino-left-result:has(.Cards-result.duskadum){
+    top: 148px !important;
+  }
+
+  .dum10-header-info {
+    margin-top: 10px;
+    margin-left: -10px;
+  }
+  .dum10-current-card-wrapper {
+    top: 145px;
+    left: 38%;
+    width: 32px;
+    height: 40px;
+  }
+  .dum10-current-card{
+     width: 32px;
+    height: 40px;
+  }
+  .dum10-current-card img{
+     width: 22px;
+    height: 30px;
+  }
+
+  .casino-left-result-content:has(.Cards-result.duskadum) {
+    width: 120px !important;
+    min-width: 120px !important;
+    max-width: 120px !important;
+    height: 50px !important;
+    min-height: 50px !important;
+    max-height: 50px !important;
+  }
+
+  .Cards-result.duskadum .casino-video-cards {
+    width: 100% !important;
+    margin: 0 !important;
+    padding: 0 !important;
+  }
+
+  /* Row containing slider */
+  .Cards-result.duskadum .casino-video-cards>.d-flex {
+    display: flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    gap: 0 !important;
+    width: 100% !important;
+    margin: 0 !important;
+    padding: 0 !important;
+  }
+
+  .casino-left-result-slider:has(.Cards-result.duskadum) .casino-card-toggle {
+    left: 120px !important;
+    top: 0px !important;
+    height: 50px !important;
+    min-height: 50px !important;
+    max-height: 50px !important;
+  }
+
+  /* Container */
+  .Cards-result.duskadum .ab-cards-container {
+    width: 120px !important;
+    min-width: 120px !important;
+    max-width: 120px !important;
+
+    margin: 0 !important;
+    padding: 0 !important;
+  }
+
+  .Cards-result.duskadum .ab-cards-container>.ms-4 {
+    width: 120px !important;
+    margin: 0 !important;
+    padding: 0 !important;
+  }
+
+  /* Slider */
+  .Cards-result.duskadum .slick-slider {
+    position: relative !important;
+
+    width: 120px !important;
+    min-width: 120px !important;
+    max-width: 120px !important;
+
+    height: 40px !important;
+
+    margin: 0 auto !important;
+    padding: 0 22px !important;
+
+    box-sizing: border-box !important;
+  }
+
+  /* Area containing cards */
+  .Cards-result.duskadum .slick-list {
+    width: 76px !important;
+    height: 40px !important;
+
+    margin: 0 auto !important;
+    padding: 0 !important;
+
+    overflow: hidden !important;
+  }
+
+  /* Track */
+  .Cards-result.duskadum .slick-track {
+    display: flex !important;
+    align-items: center !important;
+
+    height: 40px !important;
+  }
+
+  /* Each card */
+  .Cards-result.duskadum .slick-slide {
+    width: 24px !important;
+    height: 40px !important;
+
+    margin: 0 !important;
+    padding: 0 !important;
+  }
+
+  .Cards-result.duskadum .slick-slide>div {
+    width: 24px !important;
+
+    margin: 0 !important;
+    padding: 0 !important;
+  }
+
+  /* Card image */
+  .Cards-result.duskadum .slick-slide img,
+  .Cards-result.duskadum .dkd-card-img {
+    width: 22px !important;
+    height: 30px !important;
+
+    display: block !important;
+
+    margin: 0 auto !important;
+    padding: 0 !important;
+
+    object-fit: fill !important;
+  }
+
+  /* =========================================
+     LEFT ARROW
+     ========================================= */
+
+  .Cards-result.duskadum .slick-prev {
+    position: absolute !important;
+
+    left: 0 !important;
+    top: 50% !important;
+
+    width: 20px !important;
+    height: 20px !important;
+
+    transform: translateY(-50%) !important;
+
+    margin: 0 !important;
+    padding: 0 !important;
+
+    z-index: 20 !important;
+  }
+
+  /* =========================================
+     RIGHT ARROW
+     ========================================= */
+
+  .Cards-result.duskadum .slick-next {
+    position: absolute !important;
+
+    left: 100px !important;
+    top: 50% !important;
+
+    width: 20px !important;
+    height: 20px !important;
+
+    transform: translateY(-50%) !important;
+
+    margin: 0 !important;
+    padding: 0 !important;
+
+    z-index: 20 !important;
+  }
+
+  /* Arrow icons */
+  .Cards-result.duskadum .slick-prev::before,
+  .Cards-result.duskadum .slick-next::before {
+    font-size: 17px !important;
+    line-height: 20px !important;
+
+    opacity: 1 !important;
+  }
+
+}
+
+@media (max-width: 400px){
+     .casino-left-result:has(.Cards-result.duskadum){
+    top: 125px !important;
+  }
+   .dum10-current-card-wrapper {
+    left: 47%;
+    top: 122px;
+   }
+   
+}
+
+@media (max-width: 380px){
+   .dum10-current-card-wrapper {
+    left: 47%;
+   }
+}

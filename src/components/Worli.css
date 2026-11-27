@@ -1,0 +1,1199 @@
+@font-face {
+  font-family: "Casino 3D Marquee Regular";
+  src: url("https://db.onlinewebfonts.com/t/3f7725f6e641df6ad0e55c6350983a43.eot");
+  src: url("https://db.onlinewebfonts.com/t/3f7725f6e641df6ad0e55c6350983a43.eot?#iefix") format("embedded-opentype"),
+    url("https://db.onlinewebfonts.com/t/3f7725f6e641df6ad0e55c6350983a43.woff2") format("woff2"),
+    url("https://db.onlinewebfonts.com/t/3f7725f6e641df6ad0e55c6350983a43.woff") format("woff"),
+    url("https://db.onlinewebfonts.com/t/3f7725f6e641df6ad0e55c6350983a43.ttf") format("truetype"),
+    url("https://db.onlinewebfonts.com/t/3f7725f6e641df6ad0e55c6350983a43.svg#Casino 3D Marquee Regular") format("svg");
+}
+
+@font-face {
+  font-family: "timer";
+  src: url("../assets/fonts/timer.woff") format("woff");
+  font-weight: normal;
+  font-style: normal;
+  font-display: swap;
+}
+
+.worli-table {
+  background-color: var(--bg-table);
+  color: var(--text-table);
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  margin-top: 5px;
+}
+
+.worli-table .nav {
+  display: flex;
+  flex-wrap: wrap;
+  padding-left: 0;
+  margin-bottom: 0;
+  list-style: none;
+  gap: 1px;
+}
+
+.worli-table .tab-content {
+  width: 100%;
+}
+
+.worlibox {
+  display: flex;
+  margin-top: 5px;
+  flex-wrap: wrap;
+  position: relative;
+  width: 100%;
+}
+
+.worli-left {
+  width: 60%;
+  display: flex;
+  flex-wrap: wrap;
+}
+
+.worli-right {
+  width: 40%;
+  display: flex;
+  flex-wrap: wrap;
+}
+
+.worli-box-title {
+  width: 100%;
+  text-align: center;
+  margin: 5px 0;
+  min-height: 24px;
+}
+
+.worli-box-row {
+  width: 100%;
+  display: flex;
+  flex-wrap: wrap;
+  margin-bottom: 2px;
+}
+
+.worli-odd-box {
+  text-align: center;
+  height: 70px;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  cursor: pointer;
+}
+
+.worli-box-row .selected {
+  background-color: var(--bg-success) !important;
+  color: #fff;
+}
+
+.worli-left .worli-odd-box,
+.worli-full .worli-odd-box {
+  width: calc(20% - 2px);
+  margin-right: 2px;
+}
+
+.worli-right .worli-odd-box {
+  width: calc(50% - 2px);
+  margin-right: 2px;
+}
+
+.worli-odd-box .worli-odd {
+  font-family: "timer", sans-serif !important;
+  font-size: 40px;
+  height: 40px;
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.worli-table .nav-pills .nav-link {
+  border-radius: 0px;
+  background-color: var(--bg-sidebar);
+  color: var(--text-sidebar);
+  white-space: nowrap;
+  text-align: center;
+}
+
+.worli-table .nav-pills .nav-link.active {
+  background-color: var(--bg-secondary);
+  color: var(--text-secondary);
+}
+
+.worli-table .nav-item {
+  flex: 1;
+}
+
+.sp .worli-right .worli-odd-box,
+.dp .worli-right .worli-odd-box,
+.chart56 .worli-right .worli-odd-box,
+.chart64 .worli-right .worli-odd-box,
+.colordp .worli-right .worli-odd-box {
+  height: 142px !important;
+  width: 100% !important;
+}
+
+.trio .worli-full .worli-odd-box {
+  width: 100%;
+}
+
+.random-bets {
+  width: fit-content;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  background-color: var(--bg-secondary70);
+  color: var(--text-secondary);
+  border-radius: 16px;
+  padding: 5px;
+  margin: 10px auto 0 auto;
+}
+
+.random-bets h4 {
+  font-size: 16px;
+}
+
+.lottery-btn.active {
+  border: 1px solid var(--bg-primary90);
+  background-color: var(--bg-primary);
+  color: var(--text-primary);
+}
+
+.random-bets button {
+  min-width: 50px;
+  height: 40px;
+  margin-right: 7px;
+  margin-bottom: 7px;
+  border-radius: 8px;
+}
+
+.trio .worli-odd-box {
+  width: 100%;
+}
+
+.abr .worli-right .worli-odd-box:last-child {
+  margin-right: 0;
+}
+
+.abr .worli-right .worli-odd-box {
+  width: 100%;
+}
+
+.lottcard-main {
+  background-color: var(--table-border);
+  color: var(--text-table);
+  flex-wrap: wrap;
+  justify-content: space-between;
+  /* margin-top: 5px; */
+  display: flex;
+  width: 100%;
+}
+
+.lottery-box {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  align-content: center;
+  padding: 0;
+  width: 100%;
+}
+
+.lottery-box .lottery-card {
+  width: 10%;
+  text-align: center;
+  margin: 5px 0;
+}
+
+.single {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  height: auto;
+  align-items: flex-start;
+  padding: 5px;
+}
+
+/* =========================================================
+   WORLI DARK THEME - MATCH FIRST IMAGE
+   Add this at the END of Worli.css
+   ========================================================= */
+
+/* Main container */
+.worli-table {
+  background-color: var(--app-worli-container-bg) !important;
+  color: #eeeeee !important;
+  border: none !important;
+}
+
+/* =========================================================
+   TOP TABS
+   ========================================================= */
+
+.worli-table .nav {
+  background-color: var(--app-worli-container-bg) !important;
+  gap: 2px !important;
+}
+
+.worli-table .nav-item {
+  background-color: transparent !important;
+}
+
+.worli-table .nav-pills .nav-link {
+  background-color: #34383c !important;
+  color: #bdbdbd !important;
+
+  border: none !important;
+  border-radius: 0 !important;
+
+  padding: 8px 15px !important;
+  min-height: 30px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  font-size: 14px !important;
+  font-weight: 400 !important;
+}
+
+/* Active tab */
+.worli-table .nav-pills .nav-link.active {
+  background-color: #45494d !important;
+  color: #ffffff !important;
+  font-weight: 500 !important;
+}
+
+/* =========================================================
+   TAB CONTENT BACKGROUND
+   ========================================================= */
+
+.worli-table .tab-content {
+  background-color: var(--app-worli-container-bg) !important;
+  color: #eeeeee !important;
+}
+
+.worli-table .tab-pane {
+  background-color: #292e32 !important;
+}
+
+/* =========================================================
+   COMMON DP / COLOR DP HEADER
+   ========================================================= */
+
+.worli-box-title {
+  background-color: var(--app-worli-container-bg) !important;
+  color: #bdbdbd !important;
+
+  min-height: 34px !important;
+  margin: 0 !important;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.worli-box-title b {
+  color: #bdbdbd !important;
+  font-size: 18px !important;
+  font-weight: 600 !important;
+}
+
+/* =========================================================
+   NUMBER / BET BOXES
+   ========================================================= */
+
+.worli-odd-box {
+  background-color: #72bbef40 !important;
+  color: #eeeeee !important;
+
+  border: 2px solid #72bbef !important;
+
+  box-sizing: border-box !important;
+  transition: background-color 0.15s ease, border-color 0.15s ease;
+}
+
+/* Number text */
+.worli-odd-box .worli-odd {
+  color: #eeeeee !important;
+}
+
+/* Small description under Line / Odd / Even */
+.worli-odd-box .d-block {
+  color: #dddddd !important;
+  font-size: 14px !important;
+  line-height: 1.2 !important;
+}
+
+/* Hover */
+.worli-odd-box:hover {
+  background-color: #49677c !important;
+}
+
+/* Selected */
+.worli-box-row .worli-odd-box.selected {
+  background-color: var(--bg-success) !important;
+  color: #ffffff !important;
+  border-color: #72c5f5 !important;
+}
+
+.worli-box-row .worli-odd-box.selected .worli-odd,
+.worli-box-row .worli-odd-box.selected .d-block {
+  color: #ffffff !important;
+}
+
+/* =========================================================
+   SINGLE SECTION SPACING
+   ========================================================= */
+
+.worlibox.single {
+  background-color: var(--app-worli-container-bg) !important;
+  padding: 5px !important;
+  box-sizing: border-box !important;
+}
+
+.worlibox.single .worli-box-row {
+  margin-bottom: 4px !important;
+}
+
+/* Small gap between left and right sections */
+.worlibox.single .worli-left {
+  padding-right: 3px !important;
+  box-sizing: border-box !important;
+}
+
+.worlibox.single .worli-right {
+  padding-left: 3px !important;
+  box-sizing: border-box !important;
+}
+
+/* =========================================================
+   LINE / ODD / EVEN BOXES
+   ========================================================= */
+
+.worli-right .worli-odd-box {
+  background-color: #405a6d !important;
+}
+
+.worli-right .worli-odd {
+  font-size: 38px !important;
+  color: #eeeeee !important;
+}
+
+/* =========================================================
+   REMOVE WHITE FLASH / BOOTSTRAP BACKGROUND
+   ========================================================= */
+
+.worli-table *,
+.worli-table .tab-content,
+.worli-table .tab-pane {
+  --bs-table-bg: transparent;
+}
+
+/* Prevent white background from Bootstrap */
+.worli-table .nav-pills {
+  background-color: var(--app-worli-container-bg) !important;
+}
+
+.worli-table .nav-link {
+  box-shadow: none !important;
+}
+
+/* =========================================================
+   WORLI SUSPENDED OVERLAY
+   ========================================================= */
+
+/* The tab content must be the overlay parent */
+.worli-table .tab-pane.position-relative {
+  position: relative !important;
+}
+
+/* Dark transparent overlay over COMPLETE betting area */
+.worli-table .tab-pane:has(.lock-img)::before {
+  content: "";
+  position: absolute;
+
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+
+  width: 100%;
+  height: 100%;
+
+  background: rgba(20, 23, 25, 0.72) !important;
+
+  z-index: 100;
+
+  pointer-events: all;
+}
+
+/* Keep the lock icon ABOVE the dark overlay */
+.worli-table .tab-pane:has(.lock-img) .lock-img {
+  position: absolute !important;
+
+  top: 50% !important;
+  left: 50% !important;
+
+  transform: translate(-50%, -50%) !important;
+
+  z-index: 101 !important;
+
+  display: block !important;
+}
+
+/* Make BetLock wrapper itself cover the tab if it has a wrapper */
+.worli-table .tab-pane:has(.lock-img)>* {
+  /* don't change normal layout */
+}
+
+/* Prevent clicking betting boxes while suspended */
+.worli-table .tab-pane:has(.lock-img) .worli-odd-box {
+  pointer-events: none !important;
+}
+
+/* Make sure lock remains visible */
+.worli-table .tab-pane:has(.lock-img) .lock-img,
+.worli-table .tab-pane:has(.lock-img) .lock-img * {
+  pointer-events: none !important;
+}
+
+/* =========================================================
+   WORLI MOBILE ONLY
+   Desktop layout remains completely unchanged
+   ========================================================= */
+
+@media (max-width: 768px) {
+
+  /* -------------------------
+     TOP TABS
+     ------------------------- */
+
+  .worli-table .nav {
+    display: flex !important;
+    flex-wrap: wrap !important;
+    gap: 1px !important;
+    width: 100%;
+  }
+
+  .worli-table .nav-item {
+    flex: 0 0 auto !important;
+  }
+
+  .worli-table .nav-pills .nav-link {
+    font-size: 13px !important;
+    padding: 7px 9px !important;
+    min-height: 32px !important;
+    white-space: nowrap !important;
+  }
+
+
+  /* -------------------------
+     SINGLE SECTION
+     ------------------------- */
+
+  .worlibox.single {
+    display: flex !important;
+    flex-wrap: wrap !important;
+    width: 100% !important;
+    padding: 4px !important;
+  }
+
+
+  /* Number section = full width */
+  .worlibox.single .worli-left {
+    width: 100% !important;
+    padding: 0 !important;
+    display: flex !important;
+    flex-wrap: wrap !important;
+  }
+
+
+  /* -------------------------
+     ODDS TITLE
+     ------------------------- */
+
+  .worlibox.single .worli-left .worli-box-title {
+    width: 100% !important;
+    min-height: 28px !important;
+    margin: 0 0 3px 0 !important;
+  }
+
+  .worlibox.single .worli-left .worli-box-title b {
+    font-size: 15px !important;
+  }
+
+
+  .worlibox.single .worli-left .worli-box-row {
+    width: 99% !important;
+    display: flex !important;
+    flex-wrap: nowrap !important;
+    gap: 4px !important;
+    margin-bottom: 2px !important;
+  }
+
+  .worlibox.single .worli-left .worli-odd-box {
+    width: calc(20% - 2px) !important;
+    flex: 0 0 calc(20% - 2px) !important;
+    margin-right: 0 !important;
+    height: 60px !important;
+  }
+
+
+  /* Number font */
+  .worlibox.single .worli-left .worli-odd {
+    font-size: 30px !important;
+    height: 34px !important;
+  }
+
+
+  /* -------------------------
+     LINE / ODD / EVEN
+     ------------------------- */
+
+  .worlibox.single .worli-right {
+    width: 100% !important;
+    padding: 0 !important;
+    display: flex !important;
+    flex-wrap: wrap !important;
+  }
+
+
+  .worlibox.single .worli-right .worli-box-row {
+    width: 100% !important;
+    display: flex !important;
+    flex-wrap: nowrap !important;
+    gap: 4px !important;
+    margin-bottom: 2px !important;
+  }
+
+
+  .worlibox.single .worli-right .worli-odd-box {
+    width: calc(50% - 1px) !important;
+    flex: 0 0 calc(50% - 1px) !important;
+    margin-right: 0 !important;
+    height: 65px !important;
+  }
+
+
+  /* Line / Odd / Even heading */
+  .worlibox.single .worli-right .worli-odd {
+    font-size: 26px !important;
+    height: 30px !important;
+  }
+
+
+  /* Description:
+     1|2|3|4|5
+     1|3|5|7|9
+     */
+  .worlibox.single .worli-right .d-block {
+    font-size: 11px !important;
+    line-height: 1.1 !important;
+    white-space: nowrap !important;
+  }
+
+
+  /* -------------------------
+     GENERAL MOBILE BOX
+     ------------------------- */
+
+  .worli-table .worli-odd-box {
+    /* border-width: 1px !important; */
+    box-sizing: border-box !important;
+  }
+
+
+  /* -------------------------
+     KEEP MOBILE INSIDE SCREEN
+     ------------------------- */
+
+  .worli-table,
+  .worli-table .tab-content,
+  .worli-table .tab-pane {
+    width: 100% !important;
+    max-width: 100% !important;
+    overflow-x: hidden !important;
+  }
+}
+
+/* =========================================================
+   WORLI 2 - MOBILE
+   EXACT TARGET LAYOUT
+========================================================= */
+
+@media (max-width: 767px) {
+
+  /* =========================================
+     MAIN
+  ========================================= */
+
+  .worlibox {
+    width: 100% !important;
+
+    display: flex !important;
+    flex-direction: column !important;
+
+    gap: 0 !important;
+
+    padding: 0 !important;
+    margin: 0 !important;
+
+    height: auto !important;
+    min-height: 0 !important;
+
+    box-sizing: border-box !important;
+  }
+
+
+  /* =========================================
+     SINGLE SECTION
+     FULL WIDTH
+  ========================================= */
+
+  .worli-left {
+    width: 100% !important;
+
+    display: flex !important;
+    flex-direction: column !important;
+
+    padding: 0 !important;
+    margin: 0 !important;
+
+    box-sizing: border-box !important;
+    gap: 4px;
+  }
+
+
+  /* =========================================
+     MULTI SECTION
+     FULL WIDTH
+  ========================================= */
+
+  .worli-right {
+    width: 100% !important;
+
+    display: flex !important;
+    flex-direction: column !important;
+
+    padding: 0 !important;
+    margin: 0 !important;
+
+    box-sizing: border-box !important;
+  }
+
+
+  /* =========================================
+     TITLE / ODDS
+     SHOW 9 ON TOP
+  ========================================= */
+
+  .worli-box-title {
+    width: 100% !important;
+
+    height: 28px !important;
+    min-height: 28px !important;
+
+    display: flex !important;
+
+    align-items: center !important;
+    justify-content: center !important;
+
+    padding: 0 !important;
+    margin: 0 !important;
+
+    background: transparent !important;
+
+    font-size: 12px !important;
+    line-height: 28px !important;
+
+    box-sizing: border-box !important;
+  }
+
+  .worli-box-title b {
+    font-size: 12px !important;
+    font-weight: 500 !important;
+  }
+
+
+  /* =========================================
+     LEFT NUMBER ROWS
+  ========================================= */
+
+  .worli-left .worli-box-row {
+    width: 100% !important;
+
+    display: grid !important;
+
+    grid-template-columns: repeat(5, 1fr) !important;
+
+    gap: 4px !important;
+
+    padding: 0 !important;
+    margin: 0 !important;
+
+    box-sizing: border-box !important;
+  }
+
+
+  /* =========================================
+     RIGHT LINE / ODD / EVEN
+  ========================================= */
+
+  .worli-right .worli-box-row {
+    width: 100% !important;
+
+    display: grid !important;
+
+    grid-template-columns: repeat(2, 1fr) !important;
+
+    gap: 4px !important;
+
+    padding: 0 !important;
+    margin: 0 !important;
+
+    box-sizing: border-box !important;
+  }
+
+
+  /* =========================================
+     NUMBER BOX
+  ========================================= */
+
+  .worli-left .worli-odd-box {
+    width: 100% !important;
+
+    height: 48px !important;
+    min-height: 48px !important;
+
+    margin: 0 !important;
+    padding: 0 !important;
+
+    display: flex !important;
+
+    align-items: center !important;
+    justify-content: center !important;
+
+    box-sizing: border-box !important;
+
+    border-radius: 0 !important;
+  }
+
+  .worli-left .worli-odd {
+    font-size: 30px !important;
+
+    line-height: 1 !important;
+
+    font-weight: 400 !important;
+  }
+
+
+  /* =========================================
+     LINE / ODD / EVEN BOX
+  ========================================= */
+
+  .worli-right .worli-odd-box {
+    width: 100% !important;
+
+    height: 62px !important;
+    min-height: 62px !important;
+
+    margin: 0 !important;
+    padding: 0 !important;
+
+    display: flex !important;
+
+    flex-direction: column !important;
+
+    align-items: center !important;
+    justify-content: center !important;
+
+    text-align: center !important;
+
+    box-sizing: border-box !important;
+
+    border-radius: 0 !important;
+  }
+
+
+  /* Main text */
+  .worli-right .worli-odd {
+    display: block !important;
+
+    font-size: 30px !important;
+
+    line-height: 30px !important;
+
+    font-weight: 500 !important;
+
+    white-space: nowrap !important;
+  }
+
+
+  /* Numbers below LINE / ODD */
+  .worli-right .worli-odd-box .d-block {
+    display: block !important;
+
+    margin: 0 !important;
+    padding: 0 !important;
+
+    font-size: 16px !important;
+
+    line-height: 12px !important;
+
+    white-space: nowrap !important;
+  }
+
+
+  /* =========================================
+     SMALL GAP BETWEEN SINGLE AND MULTI
+  ========================================= */
+
+  .worli-right {
+    margin-top: 8px !important;
+  }
+
+
+  /* =========================================
+     LOCK
+  ========================================= */
+
+  .worli-table>.lock-img {
+    z-index: 100 !important;
+  }
+}
+
+/* =========================================================
+   WORLI2 SUSPENDED OVERLAY
+========================================================= */
+
+.worli-table {
+  position: relative !important;
+}
+
+
+/* Complete dark overlay */
+.worli-table .worli-suspended-overlay {
+  position: absolute !important;
+
+  top: 0 !important;
+  left: 0 !important;
+  right: 0 !important;
+  bottom: 0 !important;
+
+  width: 100% !important;
+  height: 100% !important;
+
+  background: rgba(20, 23, 25, 0.72) !important;
+
+  z-index: 9999 !important;
+
+  display: flex !important;
+
+  align-items: center !important;
+  justify-content: center !important;
+
+  pointer-events: all !important;
+}
+
+
+/* BetLock container */
+.worli-table .worli-suspended-overlay>* {
+  position: static !important;
+
+  width: 100% !important;
+  height: 100% !important;
+
+  display: flex !important;
+
+  align-items: center !important;
+  justify-content: center !important;
+}
+
+
+/* Lock icon */
+.worli-table .worli-suspended-overlay .lock-img {
+  position: absolute !important;
+
+  top: 50% !important;
+  left: 50% !important;
+
+  transform: translate(-50%, -50%) !important;
+
+  width: 100% !important;
+  height: 100% !important;
+
+  display: flex !important;
+
+  align-items: center !important;
+  justify-content: center !important;
+
+  z-index: 10001 !important;
+
+  pointer-events: none !important;
+}
+
+
+/* Actual lock image */
+.worli-table .worli-suspended-overlay .lock-img img,
+.worli-table .worli-suspended-overlay .lock-img svg {
+  width: 30px !important;
+  height: 30px !important;
+
+  max-width: 30px !important;
+  max-height: 30px !important;
+
+  object-fit: contain !important;
+}
+
+
+/* Disable betting */
+.worli-table .worli-suspended-overlay~.worlibox .worli-odd-box {
+  pointer-events: none !important;
+}
+
+
+/* =========================================================
+   MOBILE
+========================================================= */
+
+@media (max-width: 767px) {
+
+  .worli-table .worli-suspended-overlay {
+    top: 0 !important;
+    left: 0 !important;
+    right: 0 !important;
+    bottom: 0 !important;
+
+    width: 100% !important;
+    height: 100% !important;
+
+    z-index: 99999 !important;
+  }
+
+  .worli-table .worli-suspended-overlay .lock-img img,
+  .worli-table .worli-suspended-overlay .lock-img svg {
+    width: 28px !important;
+    height: 28px !important;
+
+    max-width: 28px !important;
+    max-height: 28px !important;
+  }
+}
+
+
+
+@media (max-width: 767px) {
+  .worli-right .worli-box-row {
+    display: grid !important;
+    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+    gap: 4px !important;
+    width: 100% !important;
+    margin-top: 4px !important;
+  }
+
+  .worli-right .worli-odd-box {
+    width: 100% !important;
+    min-width: 0 !important;
+    margin: 0 !important;
+    box-sizing: border-box !important;
+  }
+
+  /* Only one box: full width */
+  .worli-right .worli-box-row:has(> .worli-odd-box:only-child) {
+    grid-template-columns: minmax(0, 1fr) !important;
+  }
+
+  /* Three boxes: third box takes the full row */
+  .worli-right .worli-box-row:has(> .worli-odd-box:nth-child(3):last-child)>.worli-odd-box:last-child {
+    grid-column: 1 / -1 !important;
+  }
+
+  .sp .worli-right .worli-odd-box,
+  .dp .worli-right .worli-odd-box,
+  .chart56 .worli-right .worli-odd-box,
+  .chart64 .worli-right .worli-odd-box,
+  .colordp .worli-right .worli-odd-box {
+    height: 98px !important;
+  }
+}
+
+
+
+
+/* WORLI - RESPONSIVE TABS */
+@media (max-width: 767px) {
+
+  .worli-table .nav {
+    display: flex !important;
+    flex-wrap: wrap !important;
+    justify-content: flex-start !important;
+    align-items: stretch !important;
+    gap: 1px !important;
+    width: 100% !important;
+  }
+
+  .worli-table .nav-item {
+    flex: 0 0 auto !important;
+    width: auto !important;
+    margin: 0 !important;
+  }
+
+  .worli-table .nav-pills .nav-link {
+    width: auto !important;
+    padding: 7px 8px !important;
+    font-size: 12px !important;
+    white-space: nowrap !important;
+    text-align: center !important;
+  }
+
+  /* Stretch tabs across the complete width of each row */
+  .worli-table .nav-item {
+    flex-grow: 1 !important;
+  }
+
+}
+
+
+
+/* =====================================
+   MOBILE PLACE BET SECTION
+   PANA / CYCLE / MOTOR SP ONLY
+===================================== */
+
+.worli-mobile-bet-actions {
+  display: none;
+}
+
+@media (max-width: 767px) {
+
+  .worli-mobile-bet-actions {
+    display: flex !important;
+    align-items: center;
+    justify-content: space-between;
+
+    width: 100%;
+    min-height: 42px;
+
+    padding: 5px 8px;
+    margin-top: 5px;
+
+    background: #444 !important;
+    box-sizing: border-box;
+    gap: 5px;
+  }
+
+  .worli-selected-label {
+    color: #eee;
+    font-size: 13px;
+    font-weight: 600;
+    flex: 1;
+    min-width: 0;
+    overflow-wrap: anywhere;
+  }
+
+  .worli-action-buttons {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    flex-shrink: 0;
+  }
+
+  .worli-clear-btn,
+  .worli-place-btn {
+    border: none;
+    border-radius: 0;
+
+    color: #fff;
+    font-size: 13px;
+    font-weight: 600;
+
+    padding: 6px 12px;
+    min-height: 30px;
+  }
+
+  .worli-clear-btn {
+    background: #e63946;
+  }
+
+  .worli-place-btn {
+    background: #28a745;
+  }
+
+  .worli-place-btn:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+  }
+
+}
+
+
+/* =========================================
+   ABR MOBILE - EXACT FIRST IMAGE LAYOUT
+========================================= */
+
+@media (max-width: 767px) {
+
+  .worli-full.abr {
+    display: grid !important;
+    grid-template-columns: repeat(3, minmax(0, 1fr)) !important;
+    gap: 3px !important;
+    width: 100% !important;
+  }
+
+  .worli-full.abr > .worli-box-title {
+    grid-column: 1 / -1 !important;
+  }
+
+  /* Remove row wrappers from grid layout */
+  .worli-full.abr .worli-box-row {
+    display: contents !important;
+  }
+
+  /* Common box styling */
+  .worli-full.abr .worli-odd-box {
+    width: 100% !important;
+    min-width: 0 !important;
+    height: 60px !important;
+    min-height: 60px !important;
+    margin: 0 !important;
+    box-sizing: border-box !important;
+  }
+
+  /* First row: A, B, R */
+  .worli-full.abr .worli-box-row:nth-of-type(2)
+  > .worli-odd-box:nth-child(-n+3) {
+    grid-row: 2 !important;
+  }
+
+  /* Second row: AB, AR, BR */
+  .worli-full.abr .worli-box-row:nth-of-type(3)
+  > .worli-odd-box:nth-child(-n+3) {
+    grid-row: 3 !important;
+  }
+
+  /* Third row: ABR full width */
+  .worli-full.abr .worli-box-row:nth-of-type(2)
+  > .worli-odd-box:nth-child(4) {
+    grid-column: 1 / -1 !important;
+    grid-row: 4 !important;
+    margin-top: 10px !important;
+  }
+
+  /* Fourth row: ABR CUT full width */
+  .worli-full.abr .worli-box-row:nth-of-type(3)
+  > .worli-odd-box:nth-child(4) {
+    grid-column: 1 / -1 !important;
+    grid-row: 5 !important;
+  }
+
+  .worli-full.abr .worli-odd-box .worli-odd {
+    font-size: 22px !important;
+    height: auto !important;
+    line-height: 1 !important;
+  }
+
+}
+

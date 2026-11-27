@@ -1,0 +1,387 @@
+@import url('https://fonts.googleapis.com/css2?family=Anonymous+Pro:wght@400;700&display=swap');
+
+
+.teen33-container {
+    width: 100%;
+    padding: 5px;
+    box-sizing: border-box;
+}
+
+
+
+.teen33-main-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 10px;
+    width: 100%;
+}
+
+.teen33-main-grid {
+    position: relative;
+}
+
+.teen33-main-grid::after {
+    content: "";
+
+    position: absolute;
+
+    top: 0;
+    bottom: 0;
+
+    left: 50%;
+
+    width: 2px;
+
+    background: #666;
+
+    transform: translateX(-50%);
+
+    z-index: 5;
+
+    pointer-events: none;
+}
+
+.teen33-second-grid {
+    margin-top: 25px;
+}
+
+
+/* =========================================================
+   SECTION
+   ========================================================= */
+
+.teen33-section {
+    width: 100%;
+    min-width: 0;
+}
+
+
+/* =========================================================
+   HEADER
+   ========================================================= */
+
+.teen33-header-row {
+    display: grid;
+    grid-template-columns: minmax(100px, 1fr) 80px 80px;
+
+    align-items: center;
+
+    height: 32px;
+
+    color: #bfc3c7;
+
+    font-size: 14px;
+    font-weight: 700;
+
+    text-align: center;
+}
+
+.teen33-header-row>div:first-child {
+    text-align: left;
+}
+
+
+/* =========================================================
+   MARKET ROW
+   ========================================================= */
+
+.teen33-market-row {
+    display: grid;
+
+    grid-template-columns:
+        minmax(100px, 1fr) 80px 80px;
+
+    gap: 5px;
+
+    height: 44px;
+
+    margin-bottom: 6px;
+
+    align-items: center;
+}
+
+.teen33-market-name {
+    margin-right: -5px !important;
+}
+
+
+/* =========================================================
+   MARKET NAME
+   ========================================================= */
+
+.teen33-market-name {
+    min-width: 0;
+    height: 30px;
+    display: flex;
+    align-items: center;
+
+    justify-content: flex-start;
+
+    padding: 0 7px;
+
+    background: var(--app-input-bg);
+
+    color: var(--announcement-text);
+
+    font-size: 14px;
+    font-weight: 700;
+
+    box-sizing: border-box;
+
+    white-space: nowrap;
+
+    overflow: hidden;
+
+    text-overflow: ellipsis;
+}
+
+.teen33-market-name .market-book {
+    margin-left: 8px;
+}
+
+
+/* =========================================================
+   BET BOX
+   ========================================================= */
+
+.teen33-bet-box {
+    position: relative;
+
+    height: 40px;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    box-sizing: border-box;
+
+    color: #eeeeee;
+
+    font-size: 14px;
+
+    font-weight: 700;
+
+    cursor: pointer;
+
+    overflow: hidden;
+}
+
+
+/* BACK */
+
+.teen33-back-box {
+    border: 2px solid #72bbef;
+
+    background: #72bbef40;
+}
+
+
+/* LAY */
+
+.teen33-lay-box {
+    border: 2px solid #ee91b8;
+
+    background: rgba(150, 90, 120, 0.35);
+}
+
+
+/* =========================================================
+   SUSPENDED
+   ========================================================= */
+
+.teen33-suspended {
+    position: absolute;
+
+    inset: 0;
+
+    background: rgba(45, 45, 45, 0.72);
+
+    z-index: 10;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    pointer-events: none;
+}
+
+.teen33-suspended .lock-img {
+    position: relative;
+
+    z-index: 20;
+
+    width: 23px !important;
+    height: 23px !important;
+}
+
+
+/* =========================================================
+   ODD / EVEN SMALL PROFIT
+   ========================================================= */
+
+.teen33-bet-box small {
+    position: absolute;
+
+    bottom: 1px;
+
+    font-size: 10px;
+
+    line-height: 10px;
+}
+
+
+/* =========================================================
+   TWO TOTAL
+   ========================================================= */
+
+.teen33-two-total-row {
+    grid-template-columns:
+        minmax(100px, 1fr) 80px 80px;
+}
+
+
+/* =========================================================
+   SINGLE NUMBERS
+   ========================================================= */
+
+.teen33-single-section {
+    width: 100%;
+
+    margin-top: 32px;
+}
+
+.teen33-single-title {
+    width: 100%;
+    height: 28px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #bfc3c7;
+    font-size: 20px;
+    font-weight: 700;
+    font-family: "Anonymous Pro", monospace !important;
+}
+
+/* 10 BOXES */
+
+.teen33-single-grid {
+    display: grid;
+
+    grid-template-columns:
+        repeat(10, minmax(0, 1fr));
+
+    gap: 5px;
+
+    width: 100%;
+}
+
+
+/* SINGLE BOX */
+
+.teen33-single-box {
+    position: relative;
+
+    height: 90px;
+
+    border: 2px solid #68b9f5;
+
+    background: rgba(70, 130, 170, 0.35);
+
+    display: flex;
+
+    flex-direction: column;
+
+    align-items: center;
+
+    justify-content: center;
+
+    color: #eeeeee;
+
+    font-size: 56px;
+
+    font-weight: 700;
+
+    cursor: pointer;
+
+    box-sizing: border-box;
+
+    overflow: hidden;
+}
+
+.teen33-single-box .market-book {
+    font-size: 12px;
+}
+
+
+/* =========================================================
+   RESPONSIVE
+   ========================================================= */
+
+@media (max-width: 1100px) {
+
+    .teen33-header-row,
+    .teen33-market-row {
+        grid-template-columns:
+            minmax(150px, 1fr) 110px 110px;
+    }
+
+    .teen33-single-box {
+        font-size: 42px;
+    }
+    
+}
+
+
+@media (max-width: 767px) {
+
+    .teen33-main-grid {
+        grid-template-columns: 1fr;
+        gap: 15px;
+    }
+      /* Hide center divider on mobile */
+    .teen33-main-grid::after {
+        display: none !important;
+    }
+
+    .teen33-second-grid {
+        margin-top: 15px;
+    }
+
+    .teen33-header-row,
+    .teen33-market-row {
+        grid-template-columns:
+            minmax(120px, 1fr) 105px 105px;
+    }
+
+    .teen33-market-name {
+        font-size: 10px;
+    }
+
+    .teen33-bet-box {
+        height: 40px;
+        font-size: 13px;
+    }
+
+    .teen33-market-row {
+        height: 40px;
+    }
+
+    .teen33-header-row {
+        height: 28px;
+        font-size: 13px;
+    }
+
+    .teen33-single-grid {
+        grid-template-columns:
+            repeat(5, minmax(0, 1fr));
+    }
+
+    .teen33-single-box {
+        height: 65px;
+        font-size: 34px;
+    }
+}

@@ -1,0 +1,1110 @@
+.casino-table-poison {
+  width: 100%;
+  border-collapse: separate;
+  border-spacing: 4px;
+  table-layout: fixed;
+}
+
+
+.bg-table {
+  background: #2c3339 !important;
+}
+
+.com-casino-table-box {
+  width: 100%;
+  background: var(--app-casino-mogambo-bg);
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0;
+  padding: 0;
+}
+
+.com-casino-table-child-box {
+  width: 50%;
+  box-sizing: border-box;
+  padding: 0 5px;
+}
+
+
+/* Vertical line between Player A and Player B */
+.com-casino-table-child-box:first-child {
+  border-right: 2px solid #555b60;
+  padding-right: 12px;
+}
+
+/* Player B side */
+.com-casino-table-child-box:nth-child(2) {
+  border-left: 0;
+  padding-left: 12px;
+}
+
+
+.com-casino-table-child-box .casino-table-poison {
+  margin: 0;
+  background: transparent !important;
+}
+
+
+
+
+
+
+
+
+.common-casino-nation-detail {
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  padding-right: 4px;
+}
+
+
+
+
+.responsive-w-60 {
+  width: 60% !important;
+}
+
+.responsive-w-20 {
+  width: 20% !important;
+}
+
+.responsive-w-22 {
+  width: 22% !important;
+}
+
+.responsive-w-13 {
+  width: 13% !important;
+}
+
+
+/* =========================================
+   DIV TABLE MAIN CONTAINER
+========================================= */
+
+.casino-table-div {
+  width: 100%;
+  box-sizing: border-box;
+}
+
+
+.casino-table-div-header {
+  width: 100%;
+  height: 30px;
+
+  display: flex;
+  align-items: center;
+
+  gap: 0;
+  margin: 0;
+  padding: 0;
+
+  box-sizing: border-box;
+}
+
+
+.casino-table-div-title {
+  width: 50% !important;
+  min-width: 50% !important;
+  max-width: 50% !important;
+
+  height: 30px;
+
+  display: flex;
+  align-items: center;
+
+  padding: 2px 5px;
+
+  box-sizing: border-box;
+
+  font-size: 14px;
+  font-weight: 400;
+}
+
+
+.casino-table-div-header-cell {
+  width: 25% !important;
+  min-width: 25% !important;
+  max-width: 25% !important;
+
+  height: 30px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  padding: 2px 4px;
+
+  box-sizing: border-box;
+
+  font-size: 14px;
+  font-weight: 700;
+}
+
+
+/* =========================================
+   PLAYER A
+========================================= */
+
+.com-casino-table-child-box:first-child .casino-table-div-title {
+  color: #ff4040 !important;
+}
+
+
+/* =========================================
+   PLAYER B
+========================================= */
+
+.com-casino-table-child-box:nth-child(2) .casino-table-div-title {
+  color: #ffd21a !important;
+}
+
+
+/* =========================================
+   BACK / LAY HEADER
+========================================= */
+
+.back-header {
+  color: var(--app-teenpatti-header-text) !important;
+  text-align: center;
+}
+
+
+.lay-header {
+  color: var(--app-teenpatti-header-text) !important;
+  text-align: center;
+}
+
+
+
+.casino-table-div-row {
+  width: 100%;
+
+  display: flex;
+  align-items: stretch;
+
+  height: 32px;
+  min-height: 32px;
+
+  gap: 0 !important;
+  margin: 0 0 3px 0;
+  padding: 0;
+
+  box-sizing: border-box;
+}
+
+
+/* =========================================
+   LABEL BOX
+========================================= */
+
+.casino-table-div-label {
+  width: 50% !important;
+  min-width: 50% !important;
+  max-width: 50% !important;
+
+  height: 32px;
+  min-height: 32px;
+
+  background: var(--app-teenpatti-input-bg);
+
+  color: var(--app-casino-title-text);
+
+  font-size: 17px;
+  font-weight: 700;
+
+  padding: 2px 8px;
+
+  display: flex;
+  align-items: center;
+
+  box-sizing: border-box;
+
+  overflow: hidden;
+
+  margin: 0 !important;
+}
+
+
+.common-casino-nation-detail {
+  width: 100%;
+  height: 100%;
+  gap: 0;
+  font-size: 14px;
+  overflow: hidden;
+}
+
+
+.white-space-nowrap {
+  white-space: nowrap;
+
+  width: auto !important;
+  min-width: 0 !important;
+
+  padding: 0 !important;
+  margin: 0 !important;
+
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+
+.casino-div-cell {
+  width: 25% !important;
+  min-width: 25% !important;
+  max-width: 25% !important;
+
+  height: 32px;
+  min-height: 32px;
+
+  display: flex;
+
+  align-items: center;
+  justify-content: center;
+
+  box-sizing: border-box;
+
+  font-size: 14px;
+  font-weight: 700;
+
+  cursor: pointer;
+
+  position: relative;
+
+  margin: 0 !important;
+  padding: 0 !important;
+
+  flex-shrink: 0;
+}
+
+
+
+.casino-div-cell.back-cell {
+  width: 25% !important;
+  min-width: 25% !important;
+  max-width: 25% !important;
+
+  height: 32px;
+
+  background: var(--app-teenpatti-box-input-back-bg) !important;
+
+  border: 2px solid #73c8ff !important;
+
+  color: var(--app-casino-title-text) !important;
+
+  box-sizing: border-box;
+}
+
+
+.casino-div-cell.lay-cell {
+  width: 25% !important;
+  min-width: 25% !important;
+  max-width: 25% !important;
+
+  height: 32px;
+
+  background: var(--app-teenpatti-box-input-lay-bg) !important;
+
+  border: 2px solid #ef9db9 !important;
+
+  color: var(--app-casino-title-text) !important;
+
+  box-sizing: border-box;
+  margin-left: 3px !important;
+}
+
+
+
+
+.casino-div-cell.back-cell:hover {
+  background: #46545d !important;
+}
+
+.casino-div-cell.lay-cell:hover {
+  background: #50464c !important;
+}
+
+
+/* =========================================
+   WIDTH
+========================================= */
+
+.responsive-w-60 {
+  width: 60% !important;
+}
+
+.responsive-w-20 {
+  width: 20% !important;
+}
+
+.responsive-w-22 {
+  width: 22% !important;
+}
+
+.responsive-w-13 {
+  width: 13% !important;
+}
+
+
+/* =========================================
+   WIDE LOCK
+========================================= */
+
+.wide-lock-cell {
+  width: 25% !important;
+  min-width: 25% !important;
+  max-width: 25% !important;
+
+  height: 32px !important;
+}
+
+
+/* =========================================
+   LOCK
+========================================= */
+
+.casino-div-cell .lock-img {
+  width: 100%;
+  height: 100%;
+
+  display: flex;
+
+  align-items: center;
+  justify-content: center;
+
+  color: #fff;
+}
+
+
+/* =========================================
+   CARD DIV TABLE
+========================================= */
+
+.casino-card-header-row,
+.casino-card-data-row {
+  width: 100%;
+  display: flex;
+  align-items: stretch;
+  box-sizing: border-box;
+}
+
+
+/* =========================================
+   HEADER
+========================================= */
+
+.casino-card-header-row {
+  min-height: 38px;
+  gap: 4px;
+}
+
+
+.casino-card-label-space {
+  width: 22%;
+  min-width: 22%;
+  box-sizing: border-box;
+}
+
+
+.casino-card-header-cell {
+  flex: 1;
+  min-width: 0;
+
+  height: 38px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  color: #b8bdc2;
+
+  font-size: 18px;
+  font-weight: 700;
+
+  box-sizing: border-box;
+}
+
+
+/* =========================================
+   ODD / EVEN ROW
+========================================= */
+
+.casino-card-data-row {
+  gap: 4px;
+  margin-bottom: 4px;
+
+  min-height: 40px;
+}
+
+
+/* =========================================
+   ODD / EVEN LABEL
+========================================= */
+
+.casino-card-label {
+  width: 22%;
+  min-width: 22%;
+
+  height: 40px;
+
+  display: flex;
+  align-items: center;
+
+  padding: 5px 8px;
+
+  box-sizing: border-box;
+
+  background: var(--app-teenpatti-input-bg);
+
+  color: var(--app-casino-title-text);
+
+  font-size: 14px;
+  font-weight: 700;
+}
+
+
+.casino-card-odd-even-cell {
+  flex: 1;
+  min-width: 0;
+
+  height: 40px;
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+
+  position: relative;
+
+  box-sizing: border-box;
+
+  background: var(--app-teenpatti-box-input-back-bg) !important;
+  border: 2px solid #73c8ff !important;
+
+  color: var(--app-casino-title-text);
+  font-size: 14px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+
+
+.casino-card-odd-even-cell:hover {
+  background: var(--app-teenpatti-box-input-back-bg) !important;
+}
+
+
+
+.casino-card-odd-even-cell .lock-img {
+  width: 100% !important;
+  height: 100% !important;
+
+  display: flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+}
+
+
+
+.casino-card-odd-even-cell>div {
+  box-sizing: border-box;
+}
+
+.casino-card-odd-even-cell>div.d-flex {
+  position: absolute !important;
+
+  top: 10px;
+  left: 0;
+  right: 0;
+  bottom: 0;
+
+  width: 100% !important;
+  height: 100% !important;
+
+  display: flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+}
+
+
+
+.odd-even-div-table {
+  width: 100%;
+  box-sizing: border-box;
+}
+
+/* HEADER */
+
+.odd-even-header {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  margin-bottom: 4px;
+}
+
+.odd-even-header-title {
+  width: 22%;
+  min-width: 22%;
+  height: 36px;
+}
+
+.odd-even-header-cell {
+  width: 13%;
+  min-width: 13%;
+  height: 36px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  color: #b8bdc2;
+  font-size: 14px;
+  font-weight: 700;
+}
+
+/* ROW */
+
+.odd-even-row {
+  width: 100%;
+
+  display: flex;
+  align-items: stretch;
+
+  gap: 4px;
+
+  margin-bottom: 4px;
+
+  box-sizing: border-box;
+}
+
+/* ODD / EVEN LABEL */
+
+.odd-even-label {
+  width: 22%;
+  min-width: 22%;
+
+  min-height: 40px;
+
+  background: #464646;
+
+  color: #e9e9e9;
+
+  font-size: 18px;
+  font-weight: 700;
+
+  padding: 5px 8px;
+
+  display: flex;
+  align-items: center;
+
+  box-sizing: border-box;
+}
+
+/* ODDS BOX */
+
+.odd-even-cell {
+  width: 13%;
+  min-width: 13%;
+
+  min-height: 40px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  box-sizing: border-box;
+
+  padding: 0;
+
+  position: relative;
+}
+
+/* BACK BOX */
+
+.odd-even-cell.back-cell {
+  background: #3b4146 !important;
+
+  border: 2px solid #73c8ff !important;
+
+  color: var(--app-casino-title-text) !important;
+}
+
+/* HOVER */
+
+.odd-even-cell.back-cell:hover {
+  background: #46545d !important;
+}
+
+
+/* =========================================
+   MOBILE TEENPATTI LAYOUT
+========================================= */
+
+.teen-mobile-layout {
+  display: none;
+}
+
+
+/* =========================================
+   MOBILE ONLY
+========================================= */
+
+@media (max-width: 576px) {
+
+  /* Hide your existing desktop layout */
+  .com-casino-table-box {
+    display: none !important;
+  }
+
+  .odd-even-div-table {
+    display: none !important;
+  }
+
+
+  /* Main mobile wrapper */
+  .teen-mobile-layout {
+    display: block !important;
+
+    width: 100%;
+
+    background: #2c3339;
+
+    box-sizing: border-box;
+
+    padding: 0 3px;
+  }
+
+
+  /* =========================================
+     SECTION
+  ========================================= */
+
+  .mobile-section {
+    width: 100%;
+
+    margin: 0 0 7px 0;
+
+    box-sizing: border-box;
+  }
+
+
+  /* =========================================
+     HEADER
+  ========================================= */
+
+  .mobile-section-header {
+    width: 100%;
+
+    height: 20px;
+
+    display: grid;
+
+    grid-template-columns:
+      34% 33% 33%;
+
+    align-items: center;
+
+    background: #2c3339;
+
+    color: #b8bdc2;
+
+    font-size:11px;
+
+    font-weight: 700;
+
+    text-transform: uppercase;
+
+    box-sizing: border-box;
+  }
+
+  .mobile-section-header>div {
+    height: 20px;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    padding: 0 3px;
+
+    box-sizing: border-box;
+  }
+
+  .mobile-section-header>div:first-child {
+    justify-content: flex-start;
+  }
+
+
+  /* =========================================
+     PLAYER / CARD ROW
+  ========================================= */
+
+  .mobile-betting-row {
+    width: 100%;
+
+    height: 40px;
+
+    min-height: 40px;
+
+    display: grid;
+
+    grid-template-columns:
+      33% 33% 33%;
+
+    gap: 0;
+
+    margin-bottom: 2px;
+    margin-top: 5px;
+
+    box-sizing: border-box;
+  }
+
+
+
+  .mobile-player-name {
+    width: 100%;
+
+    height: 36px;
+
+    min-height: 36px;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: space-between;
+
+    padding: 0 5px;
+
+    box-sizing: border-box;
+
+    background: #464646;
+
+    color: #e9e9e9;
+
+    font-size: 12px;
+
+    font-weight: 700;
+
+    white-space: nowrap;
+
+    overflow: hidden;
+  }
+
+
+
+  .mobile-bet-cell {
+    width: 100%;
+
+    height: 40px;
+
+    min-height: 40px;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    box-sizing: border-box;
+
+    font-size: 12px;
+
+    font-weight: 700;
+
+    color: #eeeeee;
+
+    cursor: pointer;
+
+    position: relative;
+
+    margin-left: 2px;
+  }
+
+
+
+  .mobile-back-cell {
+    background: #72bbef40 !important;
+
+    border: 2px solid #72bbef !important;
+  }
+
+
+  .mobile-lay-cell {
+    background: #f994ba40 !important;
+
+    border: 2px solid #f994ba !important;
+    margin-left: 8px;
+  }
+
+
+
+  .mobile-bet-cell>div {
+    display: flex;
+     flex-direction: column;
+    align-items: center;
+
+    justify-content: center;
+  }
+
+  .mobile-bet-cell .lock-img {
+    width: 100% !important;
+
+    height: 100% !important;
+
+    display: flex !important;
+
+    align-items: center !important;
+
+    justify-content: center !important;
+  }
+
+
+  /* =========================================
+     LOCK ICON
+  ========================================= */
+
+  .mobile-bet-cell .lock-img img {
+    width: 14px !important;
+
+    height: 14px !important;
+
+    object-fit: contain;
+  }
+
+
+  /* =========================================
+     CARD SECTION
+  ========================================= */
+
+  .mobile-cards-section {
+    margin-top: 2px;
+  }
+
+  .mobile-cards-section .mobile-betting-row {
+  grid-template-columns: 33% 32% 32% !important;
+}
+
+.mobile-cards-section
+.mobile-betting-row
+.mobile-bet-cell:nth-child(2) {
+  margin-left: 2px !important;
+}
+
+.mobile-cards-section
+.mobile-betting-row
+.mobile-bet-cell:nth-child(3) {
+  margin-left: 8px !important;
+}
+
+}
+
+
+@media (max-width: 576px) {
+
+  .mobile-cards-section .mobile-bet-cell {
+    position: relative !important;
+    display: flex !important;
+    flex-direction: column !important;
+    align-items: center !important;
+    justify-content: center !important;
+  }
+
+  .mobile-cards-section .teen-card-lock {
+    width: 100%;
+    height: 22px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+    z-index: 2;
+  }
+
+  .mobile-cards-section .mobile-card-bet-content {
+    position: relative !important;
+    z-index: 5 !important;
+    display: flex !important;
+    flex-direction: column !important;
+    align-items: center !important;
+    justify-content: center !important;
+    width: 100%;
+    line-height: 13px;
+  }
+
+  .mobile-cards-section .mobile-card-profit-loss {
+    display: block !important;
+    font-size: 12px !important;
+    line-height: 12px !important;
+    font-weight: 600 !important;
+  }
+
+}
+
+
+
+/* =========================================
+   TEEN DESKTOP - ODDS / LOCK / PROFIT LOSS
+   Keep Existing Box Height
+========================================= */
+
+@media (min-width: 577px) {
+
+  .casino-card-odd-even-cell {
+    height: 40px !important;
+    min-height: 40px !important;
+    box-sizing: border-box !important;
+
+    display: flex !important;
+    flex-direction: column !important;
+    align-items: center !important;
+    justify-content: center !important;
+
+    gap: 0 !important;
+    padding: 2px !important;
+    overflow: hidden !important;
+  }
+
+  /* Lock wrapper */
+  .casino-card-odd-even-cell .teen-card-lock {
+    position: relative !important;
+
+    width: 100% !important;
+    height: 21px !important;
+    flex: 0 0 21px !important;
+
+    display: flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+
+    margin: 0 !important;
+    padding: 0 !important;
+    z-index: 5 !important;
+    top: 13px;
+  }
+
+  /* Lock icon */
+  .casino-card-odd-even-cell
+  .teen-card-lock .bet-lock {
+    position: relative !important;
+    inset: auto !important;
+
+    width: 100% !important;
+    height: 17px !important;
+
+    display: flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+  }
+
+  .casino-card-odd-even-cell
+  .teen-card-lock .lock-img {
+    width: 100% !important;
+    height: 17px !important;
+
+    display: flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+  }
+
+  /* Odds + Amount wrapper */
+  .casino-card-odd-even-cell .casino-card-bet-content {
+    position: relative !important;
+    inset: auto !important;
+
+    width: 100% !important;
+    height: auto !important;
+
+    display: flex !important;
+    flex-direction: column !important;
+    align-items: center !important;
+    justify-content: center !important;
+
+    gap: 0 !important;
+    padding: 0 !important;
+    margin: 0 !important;
+
+    line-height: 13px !important;
+    z-index: 6 !important;
+  }
+
+  /* Odds */
+  .casino-card-odd-even-cell .casino-card-odds {
+    display: block !important;
+    position: relative !important;
+
+    font-size: 12px !important;
+    line-height: 14px !important;
+    white-space: nowrap !important;
+  }
+
+  /* Profit / Loss */
+  .casino-card-odd-even-cell .casino-card-profit-loss {
+    display: block !important;
+    position: relative !important;
+
+    font-size: 11px !important;
+    line-height: 13px !important;
+    font-weight: 700 !important;
+
+    white-space: nowrap !important;
+    margin: 0 !important;
+  }
+
+}
+
+
+/* =========================================
+   DESKTOP SUSPENDED BOX - BLACK BACKGROUND
+========================================= */
+
+@media (min-width: 577px) {
+
+  /* Main & Consecutive Back */
+  .com-casino-table-box .casino-div-cell.back-cell:has(.lock-img) {
+    background: #3d3c3c !important;
+    background-color: #3d3c3c !important;
+  }
+
+  /* Main & Consecutive Lay */
+  .com-casino-table-box .casino-div-cell.lay-cell:has(.lock-img) {
+    background: #3d3c3c !important;
+    background-color: #3d3c3c !important;
+  }
+
+  /* Cards Odd & Even */
+  .casino-card-odd-even-cell.teen-card-suspended {
+    background: #3d3c3c !important;
+    background-color: #3d3c3c !important;
+  }
+
+}
+
+@media (max-width: 576px) {
+
+  /* Suspended Main & Consecutive Back */
+  .teen-mobile-layout .mobile-betting-row
+  .mobile-bet-cell.mobile-back-cell:has(.lock-img) {
+    background: #3d3c3c !important;
+  }
+
+  /* Suspended Main & Consecutive Lay */
+  .teen-mobile-layout .mobile-betting-row
+  .mobile-bet-cell.mobile-lay-cell:has(.lock-img) {
+    background: #3d3c3c !important;
+  }
+
+  /* Suspended Cards Odd */
+  .mobile-cards-section .mobile-betting-row
+  .mobile-bet-cell:nth-child(2):has(.lock-img) {
+    background: #3d3c3c !important;
+  }
+
+  /* Suspended Cards Even */
+  .mobile-cards-section .mobile-betting-row
+  .mobile-bet-cell:nth-child(3):has(.lock-img) {
+    background: #3d3c3c !important;
+  }
+
+}

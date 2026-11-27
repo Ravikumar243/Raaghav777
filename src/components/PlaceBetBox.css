@@ -1,0 +1,791 @@
+.place-bet-box {
+  padding: 10px;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+/* Selected runner */
+.place-bet-for {
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  line-height: normal;
+  padding: 8px 0;
+  font-size: 14px;
+  font-weight: bold;
+  min-height: 40px;
+  color: #000;
+}
+
+.place-bet-for span {
+  max-width: 100%;
+  font-weight: 500;
+}
+
+.place-bet-title span{
+  font-size: 14px;
+  color: #000;
+  font-weight: 500;
+}
+.place-bet-box-body {
+  display: flex;
+  flex-direction: column;
+  padding: 4px 0;
+  font-size: 14px;
+  border-top: 1px solid var(--table-border);
+}
+
+.place-bet-box-amount {
+  display: flex;
+  align-items: stretch;
+  /* width: 100%;
+  gap: 5px; */
+}
+
+/* Stake */
+.place-bet-left {
+  display: flex;
+  gap: 4px;
+  flex: 1;
+  min-width: 0;
+}
+
+.place-bet-stake {
+  flex: 1;
+  min-width: 0;
+  max-width: 160px;
+}
+
+.place-bet-stake input {
+  width: 100%;
+  height: 36px !important;
+  padding: 8px 10px !important;
+  font-size: 14px !important;
+  font-weight: 300;
+  border-radius: 0;
+}
+
+/* Odds */
+/* Odds - smaller */
+.place-bet-odds {
+  width: 85px !important;
+  flex: 0 0 85px;
+  display: flex;
+  align-items: stretch;
+}
+
+.place-bet-odds input {
+  width: 50px;
+  height: 36px !important;
+  padding: 8px !important;
+  font-size: 14px !important;
+  font-weight: 400;
+  border-radius: 0;
+}
+
+/* Up/down buttons */
+.spinner-buttons {
+  display: flex;
+  flex-direction: column;
+  width: 35px;
+  height: 56px;
+}
+
+.place-bet-box-body .btn-default {
+  flex: 1;
+  width: 35px;
+  min-width: 35px;
+  height: 28px !important;
+  padding: 0;
+  border-radius: 0;
+  border: 1px solid #ddd;
+  background-color: #fff !important;
+  color: #000;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.place-bet-box-body .btn-default i {
+  font-size: 16px !important;
+}
+
+/* Profit */
+.place-bet-profit {
+  flex: 0 0 92px;
+  width: 90px;
+  text-align: right;
+  font-weight: bold;
+  font-size: 14px;
+  font-weight: 300;
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+}
+
+.game-details-place-bet .place-bet-profit .profit-text{
+   font-size: 12px;
+}
+.game-details-place-bet .place-bet-profit {
+  width: auto !important;
+  border: none;
+  overflow: hidden;
+  color: #000;
+  font-size: 14px;
+  text-transform: capitalize;
+  font-weight: 500;
+}
+
+/* Stake quick buttons */
+.place-bet-buttons {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 2px;
+  padding: 4px 0;
+}
+
+.place-bet-buttons .btn-place-bet {
+  width: 100%;
+  min-height: 30px;
+  padding: 5px;
+  background-color: var(--app-primary);
+  color: var(--app-primary-text);
+  border: 0;
+  font-weight: bold;
+  font-size: 16px;
+  border-radius: 0;
+  margin: 0;
+}
+
+/* Clear + Place */
+.place-bet-action-buttons {
+  display: flex;
+  gap: 2px;
+  padding: 8px 0 0;
+}
+
+.place-bet-action-buttons .btn {
+  flex: 1;
+  width: 50%;
+  min-width: 0;
+  height: 36px;
+  border-radius: 0;
+  font-size: 16px;
+  font-weight: 600;
+}
+
+.place-bet-action-buttons .btn-danger {
+  background-color: #dc3545;
+}
+
+.place-bet-action-buttons .btn-success {
+  background-color: #2f9c95;
+  border-color: #2f9c95;
+}
+
+/* =========================================================
+   MOBILE PLACE BET
+   Desktop styles remain completely unchanged
+========================================================= */
+
+@media (max-width: 767px) {
+
+  /* Main box */
+  .place-bet-box {
+    width: 100%;
+    padding: 8px !important;
+    box-sizing: border-box;
+    overflow: hidden;
+  }
+
+
+  /* =====================================================
+     SELECTED BET
+  ===================================================== */
+
+  .place-bet-for {
+    width: 100%;
+
+    min-height: 32px;
+
+    padding: 5px 0;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    font-size: 14px;
+    line-height: 16px;
+    font-weight: bold;
+
+    box-sizing: border-box;
+  }
+
+  .place-bet-for span {
+    max-width: 100%;
+
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+  }
+
+
+  /* =====================================================
+     STAKE + ODDS + PROFIT
+  ===================================================== */
+
+  .place-bet-box-body {
+    width: 100%;
+
+    padding: 5px 0;
+
+    box-sizing: border-box;
+  }
+
+
+  .place-bet-box-amount {
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    /* flex-direction: column; */
+    gap: 6px;
+    box-sizing: border-box;
+  }
+
+
+  /* =====================================================
+     STAKE + ODDS
+  ===================================================== */
+
+  .place-bet-left {
+    /* width: 100%; */
+
+    display: flex;
+
+    gap: 5px;
+
+    flex: none;
+
+    min-width: 0;
+
+    box-sizing: border-box;
+  }
+
+
+  /* Stake */
+  .place-bet-stake {
+    flex: 1;
+
+    width: auto;
+
+    max-width: none;
+
+    min-width: 0;
+  }
+
+  .game-details-place-bet .place-bet-stake {
+    width: 120px;
+  }
+
+
+  .place-bet-stake input {
+    width: 100%;
+
+    height: 38px !important;
+
+    padding: 6px 8px !important;
+
+    font-size: 14px !important;
+
+    box-sizing: border-box;
+  }
+
+
+  /* =====================================================
+     ODDS
+  ===================================================== */
+
+  .place-bet-odds {
+    width: 105px !important;
+
+    flex: 0 0 105px;
+
+    display: flex;
+
+    align-items: stretch;
+
+    min-width: 0;
+  }
+
+
+  .place-bet-odds input {
+    width: 70px;
+
+    height: 38px !important;
+
+    padding: 6px !important;
+
+    font-size: 14px !important;
+
+    box-sizing: border-box;
+  }
+
+
+  /* Spinner */
+  .spinner-buttons {
+    width: 35px;
+
+    height: 38px;
+
+    display: flex;
+
+    flex-direction: column;
+  }
+
+
+  .place-bet-box-body .btn-default {
+    width: 35px;
+
+    min-width: 35px;
+
+    height: 19px !important;
+
+    padding: 0;
+
+    border-radius: 0;
+
+    display: flex;
+
+    align-items: center;
+    justify-content: center;
+  }
+
+
+  .place-bet-box-body .btn-default i {
+    font-size: 13px !important;
+  }
+
+
+
+
+  .place-bet-profit {
+    /* width: 100%; */
+
+    flex: none;
+
+    min-height: 30px;
+
+    display: flex;
+
+    align-items: center;
+    justify-content: flex-start;
+
+    padding: 5px 0;
+
+    font-size: 13px;
+
+    font-weight: 500;
+
+    text-align: left;
+
+    border-top: 1px solid var(--table-border);
+
+    box-sizing: border-box;
+  }
+
+
+  .game-details-place-bet .place-bet-box {
+    width: 0;
+  }
+
+  .place-bet-buttons {
+    width: 100%;
+
+    display: grid;
+
+    grid-template-columns: repeat(4, 1fr);
+
+    gap: 3px;
+
+    padding: 5px 0;
+
+    box-sizing: border-box;
+  }
+
+
+  .place-bet-buttons .btn-place-bet {
+    width: 100%;
+
+    min-height: 36px;
+
+    padding: 4px 2px;
+
+    font-size: 14px;
+
+    border-radius: 0;
+
+    margin: 0;
+  }
+
+
+  /* =====================================================
+     CLEAR + PLACE
+  ===================================================== */
+
+  .place-bet-action-buttons {
+    width: 100%;
+
+    display: flex;
+
+    gap: 4px;
+
+    padding: 6px 0 0;
+
+    box-sizing: border-box;
+  }
+
+
+  .place-bet-action-buttons .btn {
+    flex: 1;
+
+    width: 50%;
+
+    min-width: 0;
+
+    height: 40px;
+
+    padding: 5px;
+
+    font-size: 14px;
+
+    font-weight: 600;
+
+    border-radius: 0;
+  }
+
+}
+
+
+
+@media (min-width: 768px) {
+
+  /* Main casino box */
+  .casino-place-bet {
+    width: 100%;
+    box-sizing: border-box;
+    padding: 0 !important;
+  }
+
+
+  /* =====================================================
+     HEADER
+  ===================================================== */
+
+  .casino-place-bet .casino-place-bet-content {
+    width: 100%;
+    box-sizing: border-box;
+  }
+
+  .casino-place-bet .casino-place-bet-header {
+    width: 100%;
+    height: 42px;
+
+    display: grid;
+    grid-template-columns: 34% 20% 30% 16%;
+
+    align-items: center;
+
+    background: var(--app-primary);
+
+    box-sizing: border-box;
+  }
+
+  .casino-place-bet .casino-place-bet-header>div {
+    font-size: 14px;
+    font-weight: 400;
+    color: #fff;
+
+    text-align: center;
+
+    white-space: nowrap;
+  }
+
+  .casino-place-bet .casino-place-bet-header>div:first-child {
+    text-align: left;
+    padding-left: 8px;
+  }
+
+  .casino-place-bet .casino-place-bet-header>div:last-child {
+    text-align: right;
+    padding-right: 8px;
+  }
+
+
+  /* =====================================================
+     PLAYER + ODDS + STAKE + PROFIT
+  ===================================================== */
+
+  .casino-place-bet .casino-place-bet-row {
+    width: 100%;
+    min-height: 56px;
+    height: 56px;
+    padding: 0 8px;
+    display: grid;
+
+    grid-template-columns:
+      30% 25% 30% 10%;
+    gap: 4px;
+    align-items: center;
+
+    box-sizing: border-box;
+  }
+
+
+  /* =====================================================
+     PLAYER
+  ===================================================== */
+
+  .casino-place-bet .casino-place-bet-player {
+    width: 100%;
+
+    padding-left: 2px;
+
+    font-size: 14px;
+    font-weight: 400;
+
+    color: #000;
+
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+
+    box-sizing: border-box;
+  }
+
+
+  /* =====================================================
+     ODDS
+  ===================================================== */
+
+  .casino-place-bet .casino-place-bet-odds {
+    width: 100%;
+    height: 36px;
+
+    display: flex;
+    flex-direction: row;
+
+    align-items: stretch;
+
+    min-width: 0;
+
+    box-sizing: border-box;
+  }
+
+  .casino-place-bet .casino-place-bet-odds input {
+    width: calc(100% - 35px);
+
+    height: 36px !important;
+
+    padding: 5px 8px !important;
+
+    font-size: 14px !important;
+    font-weight: 400;
+
+    border-radius: 0;
+
+    box-sizing: border-box;
+  }
+
+
+  /* =====================================================
+     ODDS SPINNER
+  ===================================================== */
+
+  .casino-place-bet .casino-place-bet-spinner {
+    width: 35px;
+    min-width: 35px;
+    height: 36px;
+
+    display: flex;
+    flex-direction: column;
+
+    flex: 0 0 35px;
+
+    box-sizing: border-box;
+  }
+
+  .casino-place-bet .casino-place-bet-spinner .btn-default {
+    width: 35px;
+    min-width: 35px;
+
+    height: 18px !important;
+
+    padding: 0;
+
+    border: 1px solid #ddd;
+    border-radius: 0;
+
+    background: #fff !important;
+    color: #000;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    box-sizing: border-box;
+  }
+
+  .casino-place-bet .casino-place-bet-spinner .btn-default i {
+    font-size: 14px !important;
+  }
+
+
+  /* =====================================================
+     STAKE
+  ===================================================== */
+
+  .casino-place-bet .casino-place-bet-stake {
+    width: 100%;
+    height: 36px;
+
+    min-width: 0;
+
+    box-sizing: border-box;
+  }
+
+  .casino-place-bet .casino-place-bet-stake input {
+    width: 100%;
+
+    height: 36px !important;
+
+    padding: 5px 8px !important;
+
+    font-size: 14px !important;
+    font-weight: 400;
+
+    border-radius: 0;
+
+    box-sizing: border-box;
+  }
+
+
+  /* =====================================================
+     PROFIT
+  ===================================================== */
+
+  .casino-place-bet .casino-place-bet-profit {
+    width: 100%;
+    height: 36px;
+
+    display: flex;
+
+    align-items: center;
+    justify-content: flex-end;
+
+    padding-right: 5px;
+
+    font-size: 14px;
+    font-weight: 400;
+
+    color: #000;
+
+    box-sizing: border-box;
+  }
+
+
+  /* =====================================================
+     QUICK BET BUTTONS
+  ===================================================== */
+
+  .casino-place-bet .place-bet-buttons {
+    width: 100%;
+
+    display: grid;
+
+    grid-template-columns: repeat(3, 1fr);
+
+    gap: 4px;
+
+    padding: 8px 6px;
+
+    box-sizing: border-box;
+  }
+
+  .casino-place-bet .place-bet-buttons .btn-place-bet {
+    width: 100%;
+
+    height: 34px;
+    min-height: 34px;
+
+    padding: 5px;
+    color: #fff;
+    font-size: 14px !important;
+    font-weight: 400;
+
+    border-radius: 0;
+
+    margin: 0;
+
+    box-sizing: border-box;
+  }
+
+
+  /* =====================================================
+     ACTION BUTTONS
+  ===================================================== */
+
+  .casino-place-bet .place-bet-action-buttons {
+    width: 100%;
+
+    display: flex;
+    justify-content: space-between;
+
+    gap: 4px;
+
+    padding: 6px;
+
+    box-sizing: border-box;
+  }
+
+
+  /* Clear */
+  .casino-place-bet .place-bet-action-buttons .btn-danger {
+    width: auto;
+
+    flex: 0 0 50%;
+
+    height: 40px;
+
+    padding: 5px 12px;
+
+    margin-left: auto;
+
+    background: transparent;
+
+    border: 0;
+
+    color: #000;
+
+    font-size: 14px !important;
+    font-weight: 400;
+
+    border-radius: 0;
+  }
+
+
+  /* Place */
+  .casino-place-bet .place-bet-action-buttons .btn-success {
+    width: 50%;
+
+    flex: 0 0 50%;
+
+    height: 40px;
+
+    font-size: 14px !important;
+    font-weight: 600;
+
+    border-radius: 0;
+  }
+
+}

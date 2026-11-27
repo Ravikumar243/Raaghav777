@@ -1,0 +1,1440 @@
+/* =========================================================
+   DT6
+========================================================= */
+
+.dt6-container {
+  width: 100%;
+  background: var( --app-casino-mogambo-bg);
+  color: #ffffff;
+  box-sizing: border-box;
+  padding: 8px;
+}
+
+
+/* =========================================================
+   TOP SECTION
+   DRAGON | PAIR | TIGER
+========================================================= */
+
+.dt6-top {
+  width: 100%;
+  display: grid;
+
+  grid-template-columns:
+    minmax(0, 1fr)
+    20%
+    minmax(0, 1fr);
+
+  gap: 6px;
+
+  box-sizing: border-box;
+}
+
+
+
+.dt6-main-market {
+  width: 100%;
+  min-width: 0;
+  height: 72px;
+  min-height: 72px;
+  max-height: 72px;
+
+  display: grid;
+
+  grid-template-columns:
+    minmax(0, 1fr)
+    75px
+    75px;
+
+  position: relative;
+
+  box-sizing: border-box;
+
+  overflow: hidden;
+}
+
+/* =========================================================
+   DRAGON
+========================================================= */
+
+.dt6-dragon-market {
+  border: 3px solid #ff3d45;
+  background: rgba(120, 55, 60, 0.45);
+}
+
+
+/* =========================================================
+   TIGER
+========================================================= */
+
+.dt6-tiger-market {
+  border: 3px solid #ffd500;
+  background: rgba(100, 100, 45, 0.40);
+}
+
+
+/* =========================================================
+   DRAGON / TIGER LABEL
+   NEVER GETS LOCKED
+========================================================= */
+
+.dt6-main-name {
+  min-width: 0;
+
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+
+  padding-left: 18px;
+
+  font-size: 14px;
+  font-weight: 700;
+
+  color: var(--app-game-bet-text);
+
+  position: relative;
+  z-index: 1;
+
+  box-sizing: border-box;
+}
+
+
+/* =========================================================
+   INDIVIDUAL BACK / LAY BOX
+========================================================= */
+
+.dt6-main-cell {
+  min-width: 0;
+  min-height: 36px;
+
+  margin: 12px 6px;
+
+  border: 2px solid #80c8f5;
+
+  background: rgba(75, 113, 139, 0.55);
+
+  display: flex;
+
+  align-items: center;
+  justify-content: center;
+
+  position: relative;
+
+  box-sizing: border-box;
+
+  cursor: pointer;
+
+  overflow: hidden;
+}
+
+
+/* Lay box */
+
+.dt6-lay-cell {
+  border-color: #f09abb;
+
+  background: rgba(120, 70, 85, 0.45);
+}
+
+
+/* =========================================================
+   VALUE INSIDE BACK / LAY
+========================================================= */
+
+.dt6-main-cell-content {
+  width: 100%;
+  height: 100%;
+
+  display: flex;
+
+  align-items: center;
+  justify-content: center;
+
+  position: relative;
+
+  z-index: 1;
+}
+
+
+.dt6-main-cell-value {
+  font-size: 14px;
+  font-weight: 700;
+
+  line-height: 20px;
+
+  color: #ffffff;
+}
+
+
+/* =========================================================
+   SUSPENDED OVERLAY
+   ONLY THE INDIVIDUAL BOX
+========================================================= */
+
+.dt6-main-cell.dt6-suspended {
+  position: relative;
+
+  overflow: hidden;
+}
+
+
+/* =========================================================
+   OVERLAY
+========================================================= */
+
+.dt6-main-cell.dt6-suspended::before {
+  content: "";
+
+  position: absolute;
+
+  inset: 0;
+
+  background: rgba(35, 35, 35, 0.62);
+
+  z-index: 10;
+
+  pointer-events: none;
+}
+
+
+/* =========================================================
+   LOCK
+========================================================= */
+
+.dt6-main-cell.dt6-suspended .dt6-lock {
+  position: absolute;
+
+  inset: 0;
+
+  display: flex;
+
+  align-items: center;
+  justify-content: center;
+
+  z-index: 30;
+
+  pointer-events: none;
+}
+
+
+/* =========================================================
+   LOCK IMAGE
+========================================================= */
+
+.dt6-main-cell.dt6-suspended .lock-img {
+  position: absolute !important;
+
+  top: 50% !important;
+  left: 50% !important;
+
+  transform: translate(
+    -50%,
+    -50%
+  ) !important;
+
+  width: 22px !important;
+  height: 22px !important;
+
+  display: block !important;
+
+  z-index: 40 !important;
+
+  pointer-events: none;
+}
+
+
+
+
+.dt6-pair-wrapper {
+  width: 100%;
+  min-width: 0;
+  height: 72px;
+  min-height: 72px;
+  max-height: 72px;
+
+  background: var(--app-input-bg);
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  gap: 10px;
+
+  padding: 8px 12px;
+
+  box-sizing: border-box;
+
+  border-left: 1px solid rgba(255, 255, 255, 0.08);
+  border-right: 1px solid rgba(255, 255, 255, 0.08);
+
+  overflow: hidden;
+}
+
+
+/* =========================================================
+   PAIR LABEL - OUTSIDE VALUE BOX
+========================================================= */
+
+.dt6-pair-label {
+  flex: 0 0 auto;
+
+  font-size: 14px;
+  font-weight: 700;
+
+  color: var(--app-game-bet-text);
+
+  white-space: nowrap;
+
+  line-height: 1;
+}
+
+
+/* =========================================================
+   PAIR VALUE BOX
+   12 IS INSIDE THIS BOX
+========================================================= */
+
+.dt6-pair-value-box {
+  width: 60px;
+  height: 40px;
+
+  min-width: 60px;
+  min-height: 40px;
+
+  border: 3px solid #80c8f5;
+
+  background: rgba(75, 113, 139, 0.55);
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  position: relative;
+
+  box-sizing: border-box;
+
+  cursor: pointer;
+
+  overflow: hidden;
+}
+
+
+/* =========================================================
+   PAIR VALUE - 12
+========================================================= */
+
+.dt6-pair-value {
+  font-size: 14px;
+  font-weight: 700;
+
+  color: var(--app-game-bet-text);
+
+  line-height: 1;
+
+  position: relative;
+  z-index: 2;
+}
+/* =========================================================
+   DRAGON / TIGER SECTION
+========================================================= */
+
+.dt6-two-section {
+  width: 100%;
+
+  display: grid;
+
+  grid-template-columns: 1fr 1fr;
+
+  gap: 10px;
+
+  box-sizing: border-box;
+}
+
+
+.dt6-half-section {
+  min-width: 0;
+}
+
+
+/* =========================================================
+   SECTION TITLE
+========================================================= */
+
+.dt6-section-title {
+  font-size: 14px;
+  font-weight: 700;
+
+  margin-bottom: 4px;
+
+  padding-left: 0;
+}
+
+
+/* Dragon title */
+
+.dt6-section-title.dragon {
+  color: #ff4147;
+}
+
+
+/* Tiger title */
+
+.dt6-section-title.tiger {
+  color: #ffd900;
+}
+
+
+/* =========================================================
+   FIRST BET ROW
+   ODDS
+========================================================= */
+
+.dt6-four-column {
+  width: 100%;
+
+  display: grid;
+
+  grid-template-columns:
+    repeat(4, minmax(0, 1fr));
+
+  gap: 5px;
+
+  box-sizing: border-box;
+}
+
+
+/* odds text */
+
+.dt6-odds-value {
+  height: 32px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  font-size: 13px;
+  font-weight: 700;
+
+  color: #b8bec3;
+}
+
+
+/* =========================================================
+   FIRST BET BOXES
+========================================================= */
+
+.dt6-small-bet {
+  min-height: 50px;
+
+  border: 3px solid #80c8f5;
+
+  background: var(--app-teenpatti-box-input-back-bg);
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  position: relative;
+
+  box-sizing: border-box;
+
+  cursor: pointer;
+}
+
+
+.dt6-small-bet-label {
+  font-size: 14px;
+  font-weight: 700;
+  color: var(--app-game-bet-text);
+  z-index: 1;
+}
+
+
+
+
+.dt6-card-icons {
+  display: flex;
+
+  align-items: center;
+  justify-content: center;
+
+  gap: 7px;
+
+  font-size: 34px;
+
+  line-height: 1;
+}
+
+.dt6-card-icons .card-black img,
+.dt6-card-icons .card-red img{
+   height: 30px;
+}
+
+
+/* =========================================================
+   SUIT ODDS SECTION
+========================================================= */
+
+.dt6-suit-section {
+  width: 100%;
+
+  margin-top: 22px;
+
+  box-sizing: border-box;
+}
+
+
+/* suit symbols */
+
+.dt6-suit-header {
+  width: 100%;
+
+  display: grid;
+
+  grid-template-columns:
+    repeat(4, minmax(0, 1fr));
+
+  gap: 5px;
+
+  margin-bottom: 8px;
+}
+
+
+.dt6-suit-title {
+  height: 38px;
+
+  display: flex;
+
+  align-items: center;
+  justify-content: center;
+
+  font-size: 32px;
+  font-weight: 700;
+
+  line-height: 1;
+}
+
+.dt6-suit-title .card-icon .card-black img,
+.dt6-suit-title .card-icon .card-red img{
+  height: 30px;
+}
+
+
+/* =========================================================
+   SUIT BET BOX
+========================================================= */
+
+.dt6-suit-row {
+  width: 100%;
+
+  display: grid;
+
+  grid-template-columns:
+    repeat(4, minmax(0, 1fr));
+
+  gap: 5px;
+
+  box-sizing: border-box;
+}
+
+
+.dt6-suit-cell {
+  min-height: 50px;
+
+  border: 3px solid #80c8f5;
+
+  background: var(--app-teenpatti-box-input-back-bg);
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+
+  position: relative;
+
+  box-sizing: border-box;
+
+  cursor: pointer;
+}
+
+
+.dt6-suit-value {
+  font-size: 14px;
+  font-weight: 700;
+  color: var(--app-game-bet-text);
+  z-index: 1;
+}
+
+
+/* =========================================================
+   SUSPENDED OVERLAY
+========================================================= */
+
+.dt6-suspended {
+  position: relative !important;
+  overflow: hidden !important;
+}
+
+
+/* overlay */
+
+.dt6-suspended::before {
+  content: "";
+
+  position: absolute;
+
+  inset: 0;
+
+  background: rgba(35, 35, 35, 0.58);
+
+  z-index: 10;
+
+  pointer-events: none;
+}
+
+
+/* =========================================================
+   LOCK
+========================================================= */
+
+.dt6-lock {
+  position: absolute !important;
+
+  inset: 0 !important;
+
+  display: flex !important;
+
+  align-items: center !important;
+  justify-content: center !important;
+
+  z-index: 50 !important;
+
+  pointer-events: none !important;
+}
+
+
+.dt6-lock .lock-img {
+  position: absolute !important;
+
+  top: 50% !important;
+  left: 50% !important;
+
+  transform: translate(-50%, -50%) !important;
+
+  width: 22px !important;
+  height: 22px !important;
+
+  z-index: 60 !important;
+
+  display: block !important;
+
+  pointer-events: none !important;
+}
+
+
+/* =========================================================
+   IMPORTANT:
+   CONTENT MUST STAY ABOVE BACKGROUND
+   BUT BELOW LOCK
+========================================================= */
+
+.dt6-small-bet > .dt6-small-bet-label,
+.dt6-small-bet > .dt6-card-icons,
+.dt6-suit-cell > .dt6-suit-value,
+.dt6-main-row,
+.dt6-pair-label {
+  position: relative;
+  z-index: 2;
+}
+
+
+/* =========================================================
+   DESKTOP / MOBILE VISIBILITY
+========================================================= */
+
+.dt6-mobile-markets {
+  display: none;
+}
+
+.dt6-desktop-markets {
+  display: block;
+}
+
+
+/* =========================================================
+   DESKTOP CENTER DIVIDER
+   Dragon | Tiger
+========================================================= */
+
+.dt6-desktop-markets {
+  position: relative;
+}
+
+
+/* Vertical line in exact middle */
+.dt6-desktop-markets::before {
+  content: "";
+
+  position: absolute;
+
+  top: 0;
+  bottom: 0;
+
+  left: 50%;
+
+  width: 2px;
+
+  background: #666;
+
+  transform: translateX(-50%);
+
+  z-index: 5;
+
+  pointer-events: none;
+}
+
+/* Pair layout */
+.dt6-pair-wrapper {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 5px;
+  overflow: hidden;
+}
+
+/* Odds box and P&L stacked vertically */
+.dt6-pair-content {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  flex: 1;
+  min-width: 0;
+  gap: 3px;
+}
+
+/* P&L below odds */
+.dt6-pair-content .dt6-profit {
+  display: block;
+  position: static !important;
+  width: 100%;
+  margin: 0;
+  /* text-align: center; */
+  font-size: 12px;
+  line-height: 14px;
+}
+
+
+.dt6-small-bet {
+  display: flex;
+  flex-direction: column;
+  text-align: center;
+  align-items: center;
+}
+
+.dt6-small-bet .dt6-profit {
+  display: block !important;
+  position: static !important;
+  width: 100%;
+  margin: 2px 0 0 !important;
+  padding: 0 !important;
+  text-align: center;
+  font-size: 12px;
+  line-height: 14px;
+}
+
+/* Keep the original box height */
+.dt6-small-bet.dt6-small-bet-has-profit {
+  height: auto !important;
+  min-height: 0 !important;
+  padding-bottom: 0 !important;
+}
+
+
+@media (max-width: 768px) {
+
+  /* =====================================================
+     TOP:
+     DRAGON | PAIR | TIGER
+  ===================================================== */
+
+  .dt6-top {
+    width: 100%;
+
+    display: grid;
+
+    grid-template-columns:
+      minmax(0, 1fr)
+      20%
+      minmax(0, 1fr);
+
+    gap: 4px;
+
+    box-sizing: border-box;
+  }
+
+
+  /* =====================================================
+     DRAGON / TIGER TOP BOX
+  ===================================================== */
+
+  .dt6-main-market {
+    width: 100%;
+
+    height: 70px;
+    min-height: 70px;
+    max-height: 70px;
+
+    display: grid;
+
+    grid-template-columns:
+      minmax(0, 1fr)
+      52px
+      52px;
+
+    box-sizing: border-box;
+
+    overflow: hidden;
+  }
+
+
+  /* =====================================================
+     DRAGON / TIGER LABEL
+  ===================================================== */
+
+  .dt6-main-name {
+    padding-left: 8px;
+
+    font-size: 14px;
+    font-weight: 700;
+
+    min-width: 0;
+
+    white-space: nowrap;
+  }
+
+
+  /* =====================================================
+     BACK / LAY BOX
+  ===================================================== */
+
+  .dt6-main-cell {
+    min-width: 0;
+
+    min-height: 46px;
+
+    height: 46px;
+
+    margin: 10px 3px;
+
+    border-width: 2px;
+
+    box-sizing: border-box;
+  }
+
+
+  .dt6-main-cell-value {
+    font-size: 13px;
+    line-height: 15px;
+  }
+
+
+  /* =====================================================
+     PAIR
+  ===================================================== */
+
+  .dt6-pair-wrapper {
+    width: 100%;
+
+    height: 70px;
+    min-height: 70px;
+    max-height: 70px;
+
+    padding: 5px;
+
+    gap: 5px;
+
+    box-sizing: border-box;
+
+    overflow: hidden;
+  }
+
+
+  .dt6-pair-label {
+    font-size: 13px;
+
+    white-space: nowrap;
+  }
+
+
+  .dt6-pair-value-box {
+    width: 58px;
+    height: 38px;
+
+    min-width: 58px;
+    min-height: 38px;
+
+    border-width: 2px;
+  }
+
+
+  .dt6-pair-value {
+    font-size: 12px;
+  }
+
+
+  /* =====================================================
+     HIDE DESKTOP MARKET STRUCTURE
+  ===================================================== */
+
+  .dt6-desktop-markets {
+    display: none;
+  }
+
+
+  /* =====================================================
+     SHOW MOBILE MARKET STRUCTURE
+  ===================================================== */
+
+  .dt6-mobile-markets {
+    display: block;
+
+    width: 100%;
+  }
+
+
+  /* =====================================================
+     EACH MOBILE SIDE
+     DRAGON COMPLETE
+     THEN TIGER COMPLETE
+  ===================================================== */
+
+  .dt6-mobile-side {
+    width: 100%;
+
+    min-width: 0;
+
+    margin-top: 8px;
+
+    box-sizing: border-box;
+  }
+
+
+  /* =====================================================
+     DRAGON / TIGER TITLE
+  ===================================================== */
+
+  .dt6-mobile-side .dt6-section-title {
+    font-size: 12px;
+
+    font-weight: 700;
+
+    margin-bottom: 2px;
+
+    padding-left: 0;
+  }
+
+
+  /* =====================================================
+     ODDS
+  ===================================================== */
+
+  .dt6-mobile-side .dt6-odds-value {
+    height: 24px;
+
+    font-size: 12px;
+
+    font-weight: 700;
+  }
+
+
+  /* =====================================================
+     EVEN / ODD / COLOR BOXES
+  ===================================================== */
+
+  .dt6-mobile-side .dt6-small-bet {
+    min-height: 50px;
+
+    height: 50px;
+
+    border-width: 2px;
+
+    box-sizing: border-box;
+  }
+
+
+  .dt6-mobile-side .dt6-small-bet-label {
+    font-size: 10px;
+  }
+
+
+  /* =====================================================
+     CARD ICONS
+  ===================================================== */
+
+  .dt6-mobile-side .dt6-card-icons {
+    gap: 3px;
+
+    font-size: 18px;
+
+    line-height: 1;
+  }
+
+
+  /* =====================================================
+     FOUR COLUMNS
+  ===================================================== */
+
+  .dt6-mobile-side .dt6-four-column {
+    width: 100%;
+
+    grid-template-columns:
+      repeat(4, minmax(0, 1fr));
+
+    gap: 3px;
+
+    box-sizing: border-box;
+  }
+
+
+  /* =====================================================
+     SUIT SECTION
+  ===================================================== */
+
+  .dt6-mobile-side .dt6-suit-section {
+    width: 100%;
+
+    margin-top: 8px;
+
+    box-sizing: border-box;
+  }
+
+
+  /* =====================================================
+     SUIT ICONS
+  ===================================================== */
+
+  .dt6-mobile-side .dt6-suit-header {
+    width: 100%;
+
+    grid-template-columns:
+      repeat(4, minmax(0, 1fr));
+
+    gap: 3px;
+
+    margin-bottom: 4px;
+  }
+
+
+  .dt6-mobile-side .dt6-suit-title {
+    height: 25px;
+
+    font-size: 20px;
+  }
+
+
+  /* =====================================================
+     SUIT BET BOXES
+  ===================================================== */
+
+  .dt6-mobile-side .dt6-suit-row {
+    width: 100%;
+
+    grid-template-columns:
+      repeat(4, minmax(0, 1fr));
+
+    gap: 3px;
+  }
+
+
+  .dt6-mobile-side .dt6-suit-cell {
+    min-height: 50px;
+
+    height: 50px;
+
+    border-width: 2px;
+
+    box-sizing: border-box;
+  }
+
+
+  .dt6-mobile-side .dt6-suit-value {
+    font-size: 11px;
+  }
+
+
+  /* =====================================================
+     LOCK
+  ===================================================== */
+
+  .dt6-mobile-side .dt6-lock .lock-img {
+    width: 16px !important;
+    height: 16px !important;
+  }
+
+
+  /* =====================================================
+     CONTAINER
+  ===================================================== */
+
+  .dt6-container {
+    width: 100%;
+
+    padding: 4px;
+
+    box-sizing: border-box;
+  }
+
+}
+
+
+
+@media (max-width: 768px) {
+
+  /* =========================================
+     TOP GRID
+     ========================================= */
+
+  .dt6-top {
+    width: 100% !important;
+
+    display: grid !important;
+
+    grid-template-columns:
+      minmax(0, 1fr)
+      20%
+      minmax(0, 1fr) !important;
+
+    gap: 4px !important;
+
+    box-sizing: border-box !important;
+  }
+
+
+  /* =========================================
+     DRAGON / TIGER MAIN BOX
+     ========================================= */
+
+  .dt6-main-market {
+    width: 100% !important;
+
+    height: 86px !important;
+    min-height: 86px !important;
+    max-height: 86px !important;
+
+    display: grid !important;
+
+    /*
+      ROW 1 = title
+      ROW 2 = back + lay
+    */
+    grid-template-columns:
+      minmax(0, 1fr)
+      minmax(0, 1fr) !important;
+
+    grid-template-rows:
+      30px
+      46px !important;
+
+    position: relative !important;
+
+    overflow: hidden !important;
+
+    box-sizing: border-box !important;
+  }
+
+
+  /* =========================================
+     DRAGON / TIGER TITLE
+     ========================================= */
+
+  .dt6-main-name {
+    grid-column: 1 / -1 !important;
+    grid-row: 1 !important;
+
+    width: 100% !important;
+    min-width: 0 !important;
+
+    height: 30px !important;
+
+    display: flex !important;
+
+    align-items: center !important;
+    justify-content: flex-start !important;
+
+    padding-left: 8px !important;
+    padding-right: 4px !important;
+
+    font-size: 14px !important;
+    font-weight: 700 !important;
+
+    line-height: 1 !important;
+
+    white-space: nowrap !important;
+
+    box-sizing: border-box !important;
+
+    position: relative !important;
+    z-index: 2 !important;
+  }
+
+
+  /* =========================================
+     BACK / LAY BOXES
+     ========================================= */
+
+  .dt6-main-cell {
+    width: auto !important;
+
+    min-width: 0 !important;
+
+    height: 42px !important;
+    min-height: 42px !important;
+
+    margin: 0 3px !important;
+
+    border-width: 2px !important;
+
+    box-sizing: border-box !important;
+  }
+
+
+  /* First box = BACK */
+  .dt6-main-market .dt6-main-cell:nth-child(2) {
+    grid-column: 1 !important;
+    grid-row: 2 !important;
+  }
+
+
+  /* Second box = LAY */
+  .dt6-main-market .dt6-main-cell:nth-child(3) {
+    grid-column: 2 !important;
+    grid-row: 2 !important;
+  }
+
+
+  /* =========================================
+     VALUES
+     ========================================= */
+
+  .dt6-main-cell-value {
+    font-size: 13px !important;
+
+    line-height: 15px !important;
+
+    font-weight: 700 !important;
+  }
+
+
+  /* =========================================
+     PAIR
+     ========================================= */
+
+  .dt6-pair-wrapper {
+    width: 100% !important;
+
+    height: 86px !important;
+    min-height: 86px !important;
+    max-height: 86px !important;
+
+    padding: 5px !important;
+
+    margin: 0 !important;
+
+    display: flex !important;
+
+    flex-direction: column !important;
+
+    align-items: stretch !important;
+    justify-content: flex-start !important;
+
+    gap: 5px !important;
+
+    box-sizing: border-box !important;
+
+    overflow: hidden !important;
+  }
+
+
+  /* =========================================
+     PAIR TITLE
+     ========================================= */
+
+  .dt6-pair-label {
+    width: 100% !important;
+
+    height: 30px !important;
+    min-height: 30px !important;
+
+    flex: none !important;
+
+    display: flex !important;
+
+    align-items: center !important;
+    justify-content: flex-start !important;
+
+    padding-left: 3px !important;
+
+    font-size: 13px !important;
+    font-weight: 700 !important;
+
+    line-height: 1 !important;
+
+    white-space: nowrap !important;
+  }
+
+
+  /* =========================================
+     PAIR VALUE BOX
+     ========================================= */
+
+  .dt6-pair-value-box {
+    width: 100% !important;
+
+    height: 42px !important;
+
+    min-width: 0 !important;
+    min-height: 42px !important;
+
+    flex: 1 !important;
+
+    border-width: 2px !important;
+
+    box-sizing: border-box !important;
+  }
+
+
+  .dt6-pair-value {
+    font-size: 13px !important;
+
+    line-height: 1 !important;
+
+    font-weight: 700 !important;
+  }
+
+
+  /* =========================================
+     LOCK
+     ========================================= */
+
+  .dt6-main-cell.dt6-suspended .lock-img {
+    width: 20px !important;
+    height: 20px !important;
+  }
+
+  .dt6-pair-value-box .lock-img {
+    width: 20px !important;
+    height: 20px !important;
+  }
+
+
+
+
+
+
+}
+
+
+@media (max-width: 768px) {
+  .dt6-main-market.dt6-has-profit {
+    height: 106px !important;
+    min-height: 106px !important;
+    max-height: 106px !important;
+
+    padding-bottom: 16px !important;
+    overflow: visible !important;
+  }
+
+  /* Keep Dragon/Tiger title at the top */
+  .dt6-main-market.dt6-has-profit .dt6-main-name {
+    grid-row: 1 !important;
+  }
+
+  /* Keep back/lay boxes in their original position */
+  .dt6-main-market.dt6-has-profit .dt6-main-cell {
+    grid-row: 2 !important;
+  }
+
+  /* P&L amount at the bottom, inside the border */
+  .dt6-main-market.dt6-has-profit .dt6-profit {
+    position: absolute !important;
+    bottom: 3px !important;
+    left: 0 !important;
+    right: 0 !important;
+
+    width: 100%;
+    text-align: center;
+    line-height: 14px;
+    font-size: 12px;
+    z-index: 5;
+  }
+}
+
+
+
+@media (max-width: 768px) {
+  /* Default Pair height: unchanged when there is no bet */
+  /* .dt6-pair-wrapper {
+    height: 70px !important;
+    min-height: 70px !important;
+    max-height: 70px !important;
+    overflow: hidden !important;
+    box-sizing: border-box !important;
+  } */
+
+  /* Increase height only when Pair has a bet amount */
+  .dt6-pair-wrapper.dt6-pair-has-profit {
+    height: 96px !important;
+    min-height: 96px !important;
+    max-height: 96px !important;
+    overflow: visible !important;
+  }
+
+  .dt6-pair-content {
+    display: flex !important;
+    flex-direction: column !important;
+    align-items: center !important;
+    justify-content: flex-start !important;
+    flex: 1 !important;
+    min-width: 0 !important;
+    gap: 4px !important;
+  }
+
+  .dt6-pair-content .dt6-pair-value-box {
+    width: 100% !important;
+    height: 38px !important;
+    min-height: 38px !important;
+    flex: none !important;
+  }
+
+  .dt6-pair-content .dt6-profit {
+    display: block !important;
+    position: static !important;
+    width: 100% !important;
+    margin: 0 !important;
+    text-align: center !important;
+    font-size: 12px !important;
+    line-height: 16px !important;
+  }
+}
+
+
+
+
+@media (min-width:769px){
+   .dt6-main-market.dt6-has-profit .dt6-profit {
+    position: absolute !important;
+    bottom: 0px !important;
+    left: -25px !important;
+    right: 0 !important;
+
+    width: 100%;
+    text-align: center;
+    line-height: 14px;
+    font-size: 12px;
+    z-index: 5;
+  }
+}
+
+
+

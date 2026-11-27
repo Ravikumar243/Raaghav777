@@ -1,0 +1,1160 @@
+/* =========================================================
+   LUCKY 7 MAIN
+========================================================= */
+
+.lucky7-container {
+    width: 100%;
+    background: #2c3339;
+    color: #ffffff;
+    box-sizing: border-box;
+    padding: 8px;
+    overflow: hidden;
+}
+
+
+/* =========================================================
+   COMMON
+========================================================= */
+
+.lucky7-section {
+    width: 100%;
+    margin-top: 15px;
+    box-sizing: border-box;
+}
+
+.lucky7-cards-section {
+    margin-top: 32px;
+}
+
+
+/* =========================================================
+   TOP SECTION
+
+   LOW CARD | 7 | HIGH CARD
+========================================================= */
+
+.lucky7-top {
+    width: 100%;
+
+    display: grid;
+
+    grid-template-columns:
+        minmax(0, 1fr) 160px minmax(0, 1fr);
+
+    gap: 8px;
+
+    box-sizing: border-box;
+}
+
+
+/* =========================================================
+   LOW / HIGH CARD BOX
+========================================================= */
+
+.lucky7-top-market {
+    height: 115px;
+    min-height: 115px;
+
+    position: relative;
+
+    display: flex;
+    align-items: center;
+
+    box-sizing: border-box;
+
+    overflow: hidden;
+}
+
+
+/* LOW */
+
+.lucky7-low {
+    border: 4px solid #ff3d45;
+    background: rgba(120, 55, 60, 0.45);
+
+    justify-content: center;
+}
+
+
+/* HIGH */
+
+.lucky7-high {
+    border: 4px solid #00b887;
+    background: rgba(0, 140, 100, 0.35);
+
+    justify-content: center;
+}
+
+
+/* =========================================================
+   TOP ODDS
+========================================================= */
+
+.lucky7-top-odds {
+    position: absolute;
+
+    top: 8px;
+    left: 0;
+    right: 0;
+
+    text-align: center;
+
+    font-size: 13px;
+    font-weight: 700;
+
+    color: #ffffff;
+
+    z-index: 2;
+}
+
+
+/* =========================================================
+   LOW / HIGH BET BOX
+========================================================= */
+
+.lucky7-top-bet {
+    width: 100%;
+    height: 100%;
+
+    display: flex;
+
+    align-items: center;
+    justify-content: center;
+
+    position: relative;
+
+    cursor: pointer;
+
+    box-sizing: border-box;
+}
+
+
+/* =========================================================
+   LABEL
+========================================================= */
+
+.lucky7-top-label {
+
+    font-size: 13px;
+    font-weight: 700;
+
+    color: var(--app-game-bet-text);
+    margin-top: 14px;
+    /* position: absolute;
+
+    top: 35px;
+    left: 12px;
+    right: 0; */
+
+
+    z-index: 2;
+}
+
+
+/* =========================================================
+   CENTER 7 CARD
+========================================================= */
+
+.lucky7-center-card {
+    height: 115px;
+
+    background: #454545;
+
+    display: flex;
+
+    align-items: center;
+    justify-content: center;
+
+    box-sizing: border-box;
+
+    overflow: hidden;
+}
+
+
+.lucky7-center-card img {
+    width: 42px;
+    height: 60px;
+
+    object-fit: contain;
+
+    display: block;
+}
+
+
+/* =========================================================
+   EVEN / ODD / RED / BLACK
+========================================================= */
+
+.lucky7-market-row {
+    width: 100%;
+
+    display: grid;
+
+    grid-template-columns:
+        repeat(4, minmax(0, 1fr));
+
+    gap: 7px;
+
+    box-sizing: border-box;
+}
+
+
+
+.lucky7-main-row {
+    width: 100%;
+    display: grid;
+
+    grid-template-columns:
+        1.35fr 1.2fr 1.35fr 1fr 1fr 1fr 1fr;
+
+    gap: 8px;
+
+    box-sizing: border-box;
+    align-items: stretch;
+}
+
+.lucky7-main-row>.lucky7-top-market.lucky7-low,
+.lucky7-main-row>.lucky7-center-card {
+    margin-right: -8px;
+}
+
+
+
+/* =========================================================
+   REMOVE INNER GRID WRAPPERS
+========================================================= */
+
+.lucky7-main-row .lucky7-top {
+    display: contents;
+}
+
+.lucky7-main-row .lucky7-market-row {
+    display: contents;
+}
+
+
+
+.lucky7-main-row .lucky7-top-market,
+.lucky7-main-row .lucky7-center-card,
+.lucky7-main-row .lucky7-market-box {
+    height: 76px;
+    min-height: 76px;
+}
+
+
+
+.lucky7-main-row .lucky7-market-box {
+    min-width: 0;
+}
+
+
+/* =========================================================
+   CENTER 7 CARD
+========================================================= */
+
+.lucky7-main-row .lucky7-center-card {
+    width: 100%;
+}
+
+
+/* =========================================================
+   LOW / HIGH
+========================================================= */
+
+.lucky7-main-row .lucky7-top-market {
+    width: 100%;
+    min-width: 0;
+}
+
+
+
+.lucky7-main-row .lucky7-market-box {
+    width: 100%;
+    box-sizing: border-box;
+}
+
+
+.lucky7-market-box {
+    min-width: 0;
+
+    height: 72px;
+    min-height: 72px;
+
+    position: relative;
+
+    background: var(--app-teenpatti-input-bg);
+
+    /* border: 3px solid #80c8f5; */
+
+    display: flex;
+
+    align-items: center;
+    justify-content: center;
+
+    box-sizing: border-box;
+
+    cursor: pointer;
+
+    overflow: hidden;
+}
+
+
+/* =========================================================
+   MARKET ODDS
+========================================================= */
+
+.lucky7-market-odds {
+    position: absolute;
+
+    top: 14px;
+
+    left: 0;
+    right: 0;
+
+    text-align: center;
+
+    font-size: 13px;
+    font-weight: 700;
+
+    color: #c0c5c9;
+
+    z-index: 2;
+}
+
+
+/* =========================================================
+   MARKET BET
+========================================================= */
+
+.lucky7-market-bet {
+    width: 100%;
+    height: 100%;
+
+    display: flex;
+
+    align-items: center;
+    justify-content: center;
+
+    position: relative;
+
+    z-index: 2;
+}
+
+
+.lucky7-market-label {
+    position: relative;
+    top: 10px;
+    left: 1px;
+    font-size: 13px;
+    font-weight: 700;
+}
+
+
+/* =========================================================
+   RED / BLACK ICON
+========================================================= */
+
+.lucky7-color-icons {
+    font-size: 30px;
+    font-weight: 700;
+
+    letter-spacing: 5px;
+}
+
+
+/* =========================================================
+   THREE CARD GROUPS
+========================================================= */
+
+.lucky7-groups {
+    width: 100%;
+
+    display: grid;
+
+    grid-template-columns:
+        repeat(4, minmax(0, 1fr));
+
+    gap: 12px;
+
+    box-sizing: border-box;
+}
+
+
+
+.lucky7-group-box {
+    min-width: 0;
+    height: 90px;
+
+    background: #353b40;
+    border: 4px solid #555b5f;
+
+    position: relative;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+
+    box-sizing: border-box;
+    cursor: pointer;
+
+    /* IMPORTANT */
+    overflow: visible;
+}
+
+
+/* =========================================================
+   ODDS
+   ALWAYS VISIBLE - EVEN WHEN SUSPENDED
+========================================================= */
+
+.lucky7-group-odds {
+    position: absolute;
+
+    top: -30px;
+    left: 0;
+    right: 0;
+
+    height: 25px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    font-size: 14px;
+    font-weight: 700;
+
+    color: #bfc4c8;
+
+    z-index: 100;
+
+    pointer-events: none;
+}
+
+
+/* =========================================================
+   CARD AREA
+========================================================= */
+
+.lucky7-group-cards {
+    width: 100%;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    gap: 7px;
+
+    position: relative;
+    z-index: 1;
+    padding: 4px 0 18px 0;
+}
+
+
+/* =========================================================
+   SUSPENDED OVERLAY
+========================================================= */
+
+.lucky7-group-box.lucky7-suspended {
+    position: relative;
+    overflow: visible !important;
+}
+
+
+/*
+   Overlay only covers the actual group/card box.
+   It does NOT cover the odds above it.
+*/
+
+.lucky7-group-box.lucky7-suspended::before {
+    content: "";
+
+    position: absolute;
+
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+
+    background: rgba(35, 35, 35, 0.65);
+
+    z-index: 10;
+
+    pointer-events: none;
+}
+
+
+/* =========================================================
+   LOCK
+========================================================= */
+
+.lucky7-group-box.lucky7-suspended .lucky7-lock {
+    position: absolute !important;
+
+    top: 0 !important;
+    left: 0 !important;
+    right: 0 !important;
+    bottom: 0 !important;
+
+    display: flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+
+    z-index: 50 !important;
+
+    pointer-events: none !important;
+}
+
+
+/* =========================================================
+   LOCK IMAGE
+========================================================= */
+
+.lucky7-group-box.lucky7-suspended .lucky7-lock .lock-img {
+    position: absolute !important;
+
+    top: 50% !important;
+    left: 50% !important;
+
+    transform: translate(-50%, -50%) !important;
+
+    width: 22px !important;
+    height: 22px !important;
+
+    display: block !important;
+
+    z-index: 60 !important;
+}
+
+
+
+/* =========================================================
+   GROUP CARD
+========================================================= */
+
+.lucky7-group-card {
+    width: 40px;
+    height: 56px;
+
+    object-fit: contain;
+
+    display: block;
+}
+
+
+/* =========================================================
+   ALL CARDS
+========================================================= */
+
+.lucky7-all-cards-section {
+    width: 100%;
+
+    box-sizing: border-box;
+
+    position: relative;
+}
+
+
+/* =========================================================
+   ALL CARD ODDS
+========================================================= */
+
+.lucky7-all-cards-odds {
+    width: 100%;
+
+    text-align: center;
+
+    font-size: 14px;
+    font-weight: 700;
+
+    color: #bfc4c8;
+
+    margin-bottom: 8px;
+}
+
+
+.lucky7-all-cards {
+    width: 100%;
+
+    display: grid;
+
+    grid-template-columns: repeat(12, minmax(0, 1fr));
+
+    gap: 8px;
+
+    align-items: start;
+    box-sizing: border-box;
+}
+
+.lucky7-all-cards .lucky7-single-card:nth-child(13) {
+    grid-column: 6 / span 2;
+}
+
+
+
+.lucky7-single-card {
+    min-width: 0;
+    width: 40px;
+    position: relative;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    box-sizing: border-box;
+
+    cursor: pointer;
+    overflow: hidden;
+}
+
+
+/* =========================================================
+   CARD IMAGE
+========================================================= */
+
+.lucky7-single-card img {
+    width: 40px;
+    height: 56px;
+
+    object-fit: contain;
+
+    display: block;
+}
+
+
+/* =========================================================
+   PROFIT LOSS
+========================================================= */
+
+.lucky7-profit {
+    position: absolute;
+
+    bottom: 3px;
+
+    left: 0;
+    right: 0;
+
+    text-align: center;
+
+    font-size: 12px;
+    font-weight: 700;
+
+    z-index: 100;
+}
+
+
+.lucky7-card-profit {
+    position: absolute;
+
+    bottom: -18px;
+
+    left: 0;
+    right: 0;
+
+    text-align: center;
+
+    font-size: 11px;
+
+    z-index: 3;
+}
+
+
+/* =========================================================
+   SUSPENDED
+   ONLY THE CURRENT BOX IS DARKENED
+========================================================= */
+
+.lucky7-suspended {
+    position: relative !important;
+
+    overflow: hidden !important;
+}
+
+
+/* =========================================================
+   SUSPENDED OVERLAY
+
+   DOES NOT COVER NEIGHBOURING BOXES
+========================================================= */
+
+.lucky7-suspended::before {
+    content: "";
+
+    position: absolute;
+
+    inset: 0;
+
+    background: rgba(35, 35, 35, 0.65);
+
+    z-index: 10;
+
+    pointer-events: none;
+}
+
+
+/* =========================================================
+   LOCK WRAPPER
+========================================================= */
+
+.lucky7-lock {
+    position: absolute !important;
+
+    inset: 0 !important;
+
+    display: flex !important;
+
+    align-items: center !important;
+    justify-content: center !important;
+
+    z-index: 50 !important;
+
+    pointer-events: none !important;
+}
+
+
+/* =========================================================
+   LOCK IMAGE
+========================================================= */
+
+.lucky7-lock .lock-img {
+    position: absolute !important;
+
+    top: 50% !important;
+    left: 50% !important;
+
+    transform: translate(-50%,
+            -50%) !important;
+
+    width: 22px !important;
+    height: 22px !important;
+
+    display: block !important;
+
+    z-index: 60 !important;
+
+    pointer-events: none !important;
+}
+
+
+
+
+
+.lucky7-color-icons {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 5px;
+    width: 100%;
+    margin-top: 16px;
+}
+
+.lucky7-color-icons img {
+    width: 22px;
+    height: 22px;
+    object-fit: contain;
+    display: block;
+}
+
+
+.lucky7-mobile-layout {
+    display: none;
+}
+
+@media (max-width: 768px) {
+
+    /* Hide existing desktop layout */
+    .lucky7-desktop-layout {
+        display: none;
+    }
+
+    /* Show mobile layout */
+    .lucky7-mobile-layout {
+        display: block;
+        width: 100%;
+    }
+
+
+    /* =====================================================
+       1. LOW | 7 | HIGH
+    ===================================================== */
+
+    .lucky7-mobile-top-row {
+        width: 100%;
+
+        display: grid;
+
+        grid-template-columns:
+            minmax(0, 1fr) 75px minmax(0, 1fr);
+
+        gap: 4px;
+
+        box-sizing: border-box;
+    }
+
+    .lucky7-mobile-top-row .lucky7-top-market {
+
+        height: 80px;
+        min-height: 80px;
+
+        border-width: 3px;
+
+        min-width: 0;
+    }
+
+    .lucky7-mobile-top-row .lucky7-center-card {
+
+        height: 80px;
+
+        min-width: 0;
+    }
+
+    .lucky7-mobile-top-row .lucky7-center-card img {
+
+        width: 45px;
+        height: 65px;
+    }
+
+
+    /* =====================================================
+       TOP ODDS
+    ===================================================== */
+
+    .lucky7-mobile-top-row .lucky7-top-odds {
+
+        top: 16px;
+
+        font-size: 11px;
+    }
+
+    .lucky7-mobile-top-row .lucky7-top-label {
+
+        font-size: 11px;
+    }
+
+
+    /* =====================================================
+       2. EVEN | ODD | RED | BLACK
+    ===================================================== */
+
+    .lucky7-mobile-market-row {
+
+        width: 100%;
+
+        display: grid;
+
+        grid-template-columns:
+            repeat(4, minmax(0, 1fr));
+
+        gap: 3px;
+
+        margin-top: 4px;
+
+        box-sizing: border-box;
+    }
+
+    .lucky7-mobile-market-row .lucky7-market-box {
+
+        width: 100%;
+
+        height: 74px;
+        min-height: 74px;
+        border: none;
+        border-width: 2px;
+        margin-top: 10px;
+        min-width: 0;
+    }
+
+    .lucky7-mobile-market-row .lucky7-market-odds {
+
+        top: 13px;
+
+        font-size: 18px;
+    }
+
+    .lucky7-mobile-market-row .lucky7-market-label {
+
+        font-size: 12px;
+        text-transform: uppercase;
+    }
+
+    .lucky7-mobile-market-row .lucky7-color-icons {
+
+        font-size: 17px;
+
+        letter-spacing: 1px;
+    }
+
+    .lucky7-mobile-market-row .lucky7-color-icons img {
+
+        width: 18px;
+        height: 18px;
+    }
+
+
+    /* =====================================================
+       3. GROUPS
+       2 BOXES PER ROW
+    ===================================================== */
+
+    .lucky7-mobile-groups {
+        width: 100%;
+
+        display: grid;
+
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+
+        gap: 15px;
+
+        margin-top: 28px;
+        margin-left: 20px;
+        box-sizing: border-box;
+    }
+
+    .lucky7-mobile-groups .lucky7-group-box {
+        width: 72%;
+        min-width: 0;
+
+        height: 92px;
+
+        border-width: 5px;
+
+        display: flex;
+        align-items: center;
+        justify-content: center;
+    }
+
+    .lucky7-mobile-groups .lucky7-group-odds {
+
+        top: -24px;
+
+        font-size: 10px;
+    }
+
+    .lucky7-mobile-groups .lucky7-group-cards {
+
+        gap: 4px;
+    }
+
+    .lucky7-mobile-groups .lucky7-group-card {
+
+        width: 38px;
+        height: 54px;
+    }
+
+
+    /* =====================================================
+       4. ALL CARDS
+       4 + 4 + 4 + 1 CENTER
+    ===================================================== */
+
+    .lucky7-mobile-all-cards-section {
+
+        width: 100%;
+
+        margin-top: 28px;
+
+        position: relative;
+    }
+
+    .lucky7-mobile-all-cards-section .lucky7-all-cards-odds {
+
+        width: 100%;
+
+        text-align: center;
+
+        font-size: 10px;
+
+        margin-bottom: 8px;
+    }
+
+    .lucky7-mobile-all-cards {
+
+        width: 100%;
+
+        display: grid;
+
+        grid-template-columns:
+            repeat(5, minmax(0, 1fr));
+
+        gap: 5px 8px;
+
+        align-items: start;
+
+        justify-items: center;
+
+        box-sizing: border-box;
+    }
+
+    .lucky7-mobile-all-cards .lucky7-single-card {
+        width: 42px;
+        min-width: 42px;
+        height: 58px;
+
+        display: flex;
+
+        align-items: center;
+        justify-content: center;
+
+        position: relative;
+
+        box-sizing: border-box;
+    }
+
+    .lucky7-mobile-all-cards .lucky7-single-card img {
+        width: 38px;
+        height: 54px;
+
+        object-fit: contain;
+
+        display: block;
+    }
+
+
+    .lucky7-mobile-all-cards .lucky7-single-card:nth-child(11) {
+        grid-column: 2;
+    }
+
+
+    /* =====================================================
+       MOBILE CARD P&L
+    ===================================================== */
+
+    .lucky7-mobile-all-cards .lucky7-card-profit {
+
+        position: absolute;
+
+        bottom: -16px;
+
+        left: 0;
+        right: 0;
+
+        text-align: center;
+
+        font-size: 9px;
+
+        z-index: 3;
+    }
+
+
+    /* =====================================================
+       LOCK
+    ===================================================== */
+
+    .lucky7-mobile-layout .lucky7-lock .lock-img {
+
+        width: 16px !important;
+        height: 16px !important;
+    }
+
+}
+
+@media (min-width: 1400px) {
+    .lucky7-all-cards {
+        grid-template-columns: repeat(13, minmax(0, 1fr));
+    }
+
+    .lucky7-all-cards .lucky7-single-card:nth-child(13) {
+        grid-column: auto;
+    }
+}
+
+
+
+@media (max-width: 768px) {
+    .lucky7-mobile-all-cards {
+        align-items: start !important;
+        row-gap: 5px !important;
+    }
+
+    /* Card and P/L in a vertical flex column */
+    .lucky7-mobile-all-cards .lucky7-single-card {
+        width: 42px !important;
+        min-width: 42px !important;
+        height: auto !important;
+        min-height: 0 !important;
+
+        display: flex !important;
+        flex-direction: column !important;
+        align-items: center !important;
+        justify-content: flex-start !important;
+        gap: 3px !important;
+
+        position: relative !important;
+        overflow: visible !important;
+        box-sizing: border-box !important;
+    }
+
+    /* Card image keeps its original size */
+    .lucky7-mobile-all-cards .lucky7-single-card img {
+        width: 38px !important;
+        height: 54px !important;
+        flex: 0 0 54px !important;
+        object-fit: contain !important;
+        display: block !important;
+    }
+
+    /* P/L stays in normal flow, not absolute */
+    .lucky7-mobile-all-cards .lucky7-card-profit {
+        position: static !important;
+        display: block !important;
+
+        width: 100% !important;
+        min-height: 14px !important;
+        margin: 0 !important;
+        padding: 0 !important;
+
+        text-align: center !important;
+        white-space: nowrap !important;
+        line-height: 14px !important;
+        font-size: 12px !important;
+
+        z-index: auto !important;
+    }
+
+    /* Suspended overlay covers only the image area */
+    .lucky7-mobile-all-cards .lucky7-single-card.lucky7-suspended::before {
+        top: 0 !important;
+        left: 2px !important;
+        right: 2px !important;
+        bottom: auto !important;
+        height: 54px !important;
+
+        z-index: 10 !important;
+        pointer-events: none !important;
+    }
+
+    /* Lock remains centered over the card image */
+    .lucky7-mobile-all-cards .lucky7-single-card .lucky7-lock {
+        position: absolute !important;
+        top: 0 !important;
+        left: 2px !important;
+        right: 2px !important;
+        bottom: auto !important;
+        height: 54px !important;
+
+        display: flex !important;
+        align-items: center !important;
+        justify-content: center !important;
+        z-index: 11 !important;
+        pointer-events: none !important;
+    }
+}
+
+@media (max-width: 400px) {
+    .lucky7-mobile-groups .lucky7-group-box {
+        width: 77%;
+        height: 84px;
+    }
+
+    .lucky7-mobile-groups .lucky7-group-card {
+        width: 35px !important;
+        height: 49px !important;
+    }
+}
+
+@media (max-width: 360px) {
+    .lucky7-mobile-groups .lucky7-group-card {
+        width: 32px !important;
+        height: 49px !important;
+    }
+}

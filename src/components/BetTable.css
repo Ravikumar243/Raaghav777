@@ -1,0 +1,302 @@
+.bet-table {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  background-color: var(--app-table-bg);
+  align-content: flex-start;
+}
+
+.bet-table-header {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  min-height: 40px;
+
+  /* border-bottom: 1px solid var(--app-table-border);
+  border-top: 1px solid var(--app-table-border); */
+
+  color: var(--app-game-bet-text);
+
+  padding: 5px 0;
+
+  box-sizing: border-box;
+}
+
+
+.nav-link.active.cricket {
+  background: #27357d;
+  color: #fff;
+}
+
+.nav-link.active.football {
+  background: #11b67a;
+  color: #fff;
+}
+
+.nav-link.active.tennis {
+  background: #ff8b17;
+  color: #fff;
+}
+
+.nav-link.active.table-tennis {
+  background: #1d1d1d;
+  color: #fff;
+}
+
+.nav-link.active.mixed-martial-arts {
+  background: #6b4ca5;
+  color: #fff;
+}
+
+.nav-link.active.golf {
+  background: #16804b;
+  color: #fff;
+}
+
+.nav-link.active.boxing {
+  background: #8b3a3a;
+  color: #fff;
+}
+
+.nav-link.active.horse-racing {
+  background: #7d5529;
+  color: #fff;
+}
+
+.nav-link.active.greyhound-racing {
+  background: #5f5f5f;
+  color: #fff;
+}
+
+.nav-link.active.politics {
+  background: #6d3fc7;
+  color: #fff;
+}
+
+.nav-pills .nav-link.active i {
+  color: #fff;
+}
+
+
+
+.bet-nation-name {
+  width: 56%;
+  padding: 0 5px;
+  font-size: 14px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  box-sizing: border-box;
+  min-width: 0;
+}
+
+.bet-nation-odd {
+  width: 14%;
+  text-align: center;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 4px;
+  font-size: 14px;
+  box-sizing: border-box;
+}
+
+.bet-table-body {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  position: relative;
+  gap: 4px;
+}
+
+.bet-table-row {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 0;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  justify-content: flex-start;
+  align-items: center;
+  background-color: var(--app-table-bg);
+  position: relative;
+  gap: 4px;
+}
+
+.bet-table-row:before {
+  position: absolute;
+  width: 100%;
+  height: 0.5px;
+  left: 0;
+  right: 0;
+  background-color: var(--app-table-border);
+  content: "";
+  bottom: 0;
+  z-index: 9;
+}
+
+
+
+
+.bet-nation-odd .odd-box {
+  width: 50%;
+  padding: 1px;
+}
+
+.game-cell-wrapper {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  min-width: 0;
+  gap: 8px;
+}
+
+
+.live-game-label {
+  width: 65px;
+  min-width: 65px;
+  flex-shrink: 0;
+
+  position: relative;
+
+  color: #00d89c;
+  font-size: 16px;
+  text-align: center;
+
+  padding-bottom: 7px;
+}
+
+
+/* Animated Live underline */
+.live-game-label::after {
+  content: "";
+  position: absolute;
+
+  height: 2px;
+  background-color: #00d89c;
+
+  bottom: 2px;
+  left: 50%;
+
+  width: 25px;
+
+  transform: translateX(-50%);
+
+  animation: liveLineAnimation 1.2s ease-in-out infinite;
+}
+
+
+@keyframes liveLineAnimation {
+  0% {
+    width: 25px;
+  }
+
+  50% {
+    width: 65px;
+  }
+
+  100% {
+    width: 25px;
+  }
+}
+
+
+
+.game-date-time {
+  width: 150px;
+  min-width: 150px;
+  flex-shrink: 0;
+
+  display: flex;
+  align-items: center;
+  border-right: 1px solid var(--app-table-border);
+}
+
+
+.game-date {
+  width: 90px;
+  color: var(--app-game-bet-text);
+  font-size: 14px;
+}
+
+
+.game-time {
+  width: 75px;
+  color: var(--app-game-bet-text);
+  font-size: 14px;
+}
+
+
+.game-name {
+  flex: 1;
+  min-width: 0;
+}
+
+
+.game-name .responsive-bold {
+  display: block;
+  font-size: 13px;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  color: var(--app-game-bet-text);
+  font-weight: 400;
+  letter-spacing: 0.8px;
+}
+
+.responsive-bold-text {
+  font-size: 12px;
+}
+
+
+.game-cell-wrapper>.game-icon {
+  flex-shrink: 0;
+}
+
+.game-name-box {
+  padding-left: 2px;
+  width: calc(100% - 265px);
+  vertical-align: top;
+  line-height: 22px;
+}
+
+.live-game .game-name-box {
+  width: calc(100% - 180px);
+}
+
+
+@media (max-width : 768px) {
+  .bet-table-row {
+    border: 4px solid grey !important;
+    background-color: grey !important;
+  }
+
+  .bet-nation-name {
+    padding: 10px 5px;
+    background-color: var(--app-table-bg);
+  }
+}
+
+.mobile-break {
+  display: none;
+}
+
+@media (max-width: 400px) {
+  .menu-tabs.nav-tabs .nav-item .nav-link.live-casino-text {
+    white-space: normal !important;
+    text-align: center;
+    line-height: 16px;
+    min-width: 0;
+    width: 100%;
+    padding: 4px 2px !important;
+  }
+
+  .mobile-break {
+    display: block;
+  }
+}

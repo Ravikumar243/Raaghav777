@@ -1,0 +1,480 @@
+.report-page {
+  width: 100%;
+  padding: 8px;
+}
+
+.report-page .card {
+  margin-bottom: 0;
+  border-top: 0;
+  border-radius: 0 !important;
+  border: 0;
+  background: var(--app-account-statement-bg);
+  box-shadow: none;
+}
+
+.card-body {
+  padding: 16px;
+  /* background: #343a40; */
+}
+
+.card {
+  box-shadow: none;
+  border: 0;
+}
+
+.card-header {
+  border-radius: 0 !important;
+  /* background: #2f343a !important; */
+  /* border-bottom: 1px solid #474c52; */
+  padding: 10px 16px;
+}
+
+.card-header span {
+  font-size: 22px;
+  font-weight: 500 !important;
+  color: var(--app-account-statement-text);
+}
+
+.bttn-primary {
+  background-color: #126E51;
+  color: #fff;
+  border-color: #126E51;
+  border-radius: 0;
+  height: 36px;
+  font-size: 18px;
+}
+
+.row.row10 {
+  margin-left: -8px;
+  margin-right: -8px;
+}
+
+.row.row10>[class*="col"] {
+  padding-left: 8px;
+  padding-right: 8px;
+}
+
+
+.report-page .round-id {
+  width: 250px;
+}
+
+
+
+
+.date-picker {
+  position: relative;
+  width: 100%;
+}
+
+.custom-datepicker-wrapper {
+  width: 100%;
+}
+
+.date-picker i {
+  position: absolute;
+  right: 15px;
+  top: 50%;
+  transform: translateY(-50%);
+  cursor: pointer;
+  color: #d5d5d5;
+}
+
+.report-page .form-control,
+.report-page .form-select {
+  height: 36px;
+  border-radius: 0;
+  border: 1px solid #aaa;
+  background: var(--app-input-bg);
+  font-size: 14px;
+  box-shadow: none;
+}
+
+.report-page .form-control,
+.report-page .form-select,
+.report-page .react-datepicker__input-container input {
+  background: var(--app-account-statement-bg) !important;
+  color: var(--app-account-statement-text, #ffffff) !important;
+  background-color: var(--app-account-statement-bg) !important;
+  border: 1px solid var(--app-account-statement-border) !important;
+}
+
+.report-page .form-select.casino-type {
+  background: var(--app-account-statement-input-bg) !important;
+}
+
+.report-page .form-select.count-value {
+  background: var(--app-account-statement-input-bg) !important;
+}
+
+
+.form-control::placeholder {
+  color: #cfcfcf;
+}
+
+.form-control:focus,
+.form-select:focus,
+.form-control:hover,
+.form-select:hover,
+.form-control:active,
+.form-select:active {
+  box-shadow: none;
+  border-color: #6b6b6b !important;
+  background: #4b4848;
+  color: #fff;
+}
+
+
+.game-type-tabs {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: #2f343a;
+  height: 50px;
+  margin-bottom: 20px;
+}
+
+.game-type-tabs button {
+  background: transparent;
+  border: none;
+  color: #fff;
+  font-size: 18px;
+  padding: 0 30px;
+  height: 100%;
+  cursor: pointer;
+  position: relative;
+}
+
+.game-type-tabs button.active {
+  font-weight: 600;
+}
+
+.game-type-tabs button.active::after {
+  content: "";
+  position: absolute;
+  left: 20%;
+  bottom: 0;
+  width: 60%;
+  height: 3px;
+  background: #fff;
+}
+
+.total-bets {
+  color: #d5d5d5;
+}
+
+.input-group span {
+  color:var(--app-account-statement-text);
+  font-size: 13px;
+}
+
+/* .input-group .form-control {
+  background: #4b4848;
+} */
+
+.report-page small {
+  color: #bdbdbd !important;
+}
+
+
+/* =========================================================
+   CASINO RESULTS BOX
+========================================================= */
+
+.casino-results-box {
+  width: 100%;
+  overflow: hidden;
+}
+
+
+/* =========================================================
+   HEADER
+========================================================= */
+
+.casino-results-header {
+  width: 100%;
+  display: flex;
+  align-items: stretch;
+  background: #126E51 !important;
+  color: var(--app-account-statement-text) !important;
+  min-height: 36px;
+}
+
+
+
+
+.casino-round-id {
+  width: 250px;
+  min-width: 250px;
+  padding: 8px 10px;
+  display: flex;
+  align-items: center;
+  font-size: 14px;
+  font-weight: 600;
+  box-sizing: border-box;
+}
+
+.casino-winner {
+  flex: 1;
+  min-width: 0;
+  padding: 8px 10px;
+  display: flex;
+  align-items: center;
+  font-size: 14px;
+  font-weight: 600;
+  box-sizing: border-box;
+}
+
+
+
+.casino-results-body {
+  width: 100%;
+}
+
+
+
+.casino-result-row {
+  width: 100%;
+  display: flex;
+  align-items: stretch;
+  min-height: 36px;
+
+  background: var(--app-account-statement-bg) !important;
+  color: var(--app-account-statement-text) !important;
+
+  border-bottom: 1px solid var(--table-border);
+
+  cursor: pointer;
+
+  transition: background-color 0.15s ease;
+}
+
+.casino-result-row:hover {
+  background: #3b4148 !important;
+}
+
+
+/* Row text should not be bold */
+.casino-result-row .casino-round-id,
+.casino-result-row .casino-winner {
+  font-weight: 400;
+}
+
+
+/* =========================================================
+   NO RESULT
+========================================================= */
+
+.casino-no-result {
+  width: 100%;
+  min-height: 52px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  background: var(--app-input-bg);
+
+  color: var(--app-account-statement-text);
+
+  font-size: 15px;
+  text-align: center;
+
+  box-sizing: border-box;
+}
+
+
+/* =========================================================
+   MOBILE ONLY - CASINO RESULTS
+   Desktop CSS remains completely unchanged
+========================================================= */
+
+@media (max-width: 576px) {
+
+  /* Main page */
+  .report-page {
+    width: 100%;
+    padding: 4px;
+    overflow-x: hidden;
+  }
+
+  .report-page .card {
+    width: 100%;
+    margin: 0;
+  }
+
+  .report-page .card-body {
+    padding: 8px 0;
+    margin-top: 20px;
+  }
+
+
+  .report-page .card-header {
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 6px;
+    padding: 8px 4px;
+  }
+
+  .report-page .card-header>* {
+    width: 100%;
+  }
+
+  .report-search-box {
+    width: 100% !important;
+    position: relative;
+    margin-top: 20px;
+    display: block;
+  }
+
+  .report-search-box input {
+    width: 100% !important;
+    height: 40px;
+    box-sizing: border-box;
+    padding: 0 40px 0 14px;
+    border: 0 !important;
+    border-radius: 0 !important;
+    background: #4a4848 !important;
+    color: #fff !important;
+    font-size: 14px;
+  }
+
+  .report-search-box i {
+    position: absolute;
+    right: 12px;
+    top: 50%;
+    transform: translateY(-50%);
+    color: #8d99a5;
+    font-size: 18px;
+    pointer-events: none;
+  }
+
+  .report-search-box input::placeholder {
+    color: #ddd;
+  }
+
+
+
+
+  /* =====================================================
+     FORM ROW
+  ===================================================== */
+
+  .report-page .row.row10 {
+    margin-left: 0;
+    margin-right: 0;
+  }
+
+  .report-page .row.row10>[class*="col"] {
+    padding-left: 4px;
+    padding-right: 4px;
+  }
+
+
+  /* =====================================================
+     DATE + CASINO TYPE
+     SAME ROW - 50% / 50%
+  ===================================================== */
+
+  .report-page .date-picker {
+    width: 100%;
+  }
+
+  .report-page .custom-datepicker-wrapper {
+    width: 100%;
+  }
+
+  .report-page .date-picker .form-control,
+  .report-page .casino-type {
+    width: 100% !important;
+    height: 38px;
+    box-sizing: border-box;
+  }
+
+
+  /* =====================================================
+     SUBMIT
+     FULL WIDTH
+  ===================================================== */
+
+  .report-page .bttn-primary {
+    width: 100%;
+    height: 42px;
+    font-size: 17px;
+  }
+
+
+  /* =====================================================
+     CASINO RESULT TABLE
+  ===================================================== */
+
+  .casino-results-box {
+    width: 100%;
+    overflow: hidden;
+  }
+
+  .casino-results-header {
+    width: 100%;
+    min-height: 36px;
+  }
+
+  .casino-round-id {
+    width: 50% !important;
+    min-width: 0 !important;
+    padding: 8px;
+    font-size: 13px;
+    box-sizing: border-box;
+  }
+
+  .casino-winner {
+    width: 50% !important;
+    min-width: 0 !important;
+    padding: 8px;
+    font-size: 13px;
+    box-sizing: border-box;
+  }
+
+  .casino-result-row {
+    width: 100%;
+    min-height: 38px;
+  }
+
+  .casino-result-row .casino-round-id,
+  .casino-result-row .casino-winner {
+    width: 50% !important;
+    min-width: 0 !important;
+    padding: 8px;
+
+    font-size: 13px;
+
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+  }
+
+  .casino-no-result {
+    width: 100%;
+    min-height: 38px;
+    font-size: 14px;
+  }
+
+
+  /* =====================================================
+     SHOW ENTRIES
+  ===================================================== */
+
+  .report-page .input-group {
+    width: auto;
+  }
+
+  .report-page .input-group span {
+    font-size: 13px;
+    white-space: nowrap;
+  }
+
+  .report-page .form-select.count-value {
+    height: 36px;
+    min-width: 75px;
+  }
+}

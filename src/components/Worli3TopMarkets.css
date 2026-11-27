@@ -1,0 +1,145 @@
+
+.worli3-top-markets-container {
+  width: 100%;
+  background-color: #1e2b37;
+  color: #fff;
+  padding: 3px 4px;
+  border-bottom: 1px solid #141f29;
+  overflow: hidden;
+}
+
+/* Horizontal draggable strip */
+.worli3-cards-scroll {
+  display: flex;
+  flex-wrap: nowrap;
+  align-items: center;
+  gap: 4px;
+  width: 100%;
+  overflow-x: auto;
+  overflow-y: hidden;
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+
+  cursor: grab;
+  user-select: none;
+  -webkit-user-select: none;
+  touch-action: pan-y;
+}
+
+.worli3-cards-scroll::-webkit-scrollbar {
+  display: none;
+}
+
+.worli3-cards-scroll.dragging {
+  cursor: grabbing;
+}
+
+/* Market card */
+.worli3-market-card {
+  flex: 0 0 120px;
+  width: 120px;
+  min-width: 120px;
+  height: 58px;
+
+  background-color: #303b49;
+  border: 1px solid #3d4b5b;
+  border-radius: 2px;
+
+  padding: 3px 4px;
+
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  align-items: center;
+
+  text-align: center;
+  cursor: pointer;
+  user-select: none;
+
+  transition: background-color 0.15s ease;
+}
+
+.worli3-market-card:hover {
+  background-color: #3b4858;
+}
+
+/* Selected market */
+.worli3-market-card.active {
+  background-color: #087c55 !important;
+  border-color: #079b69 !important;
+  box-shadow: none;
+}
+
+.worli3-market-name {
+  width: 100%;
+  overflow: hidden;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+
+  font-size: 14px;
+  font-weight: 500;
+  text-transform: uppercase;
+  color: #ffffff;
+  line-height: 1.1;
+}
+
+.worli3-market-timer {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 3px;
+
+  font-family: monospace, sans-serif;
+  font-size: 14px;
+  font-weight: 700;
+  color: #FDCF13;
+  line-height: 1;
+}
+
+.worli3-stopwatch-icon {
+  flex-shrink: 0;
+}
+
+.worli3-market-card.active .worli3-market-timer {
+  color: #FDCF13;
+}
+
+.worli3-market-time {
+  width: 100%;
+  overflow: hidden;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+
+  font-size: 11px;
+  font-weight: 400;
+  color: #fff;
+  text-transform: uppercase;
+  line-height: 1.1;
+}
+
+.worli3-market-card.active .worli3-market-time {
+  color: #ffffff;
+}
+
+@media (max-width: 767px) {
+  .worli3-market-card {
+    height: 50px;
+  }
+  .worli3-market-name {
+    font-size: 11px;
+  }
+  .worli3-market-timer {
+    font-size: 10px;
+  }
+}
+
+/* Mobile Sticky Market Header */
+@media (max-width: 767px) {
+    .worli3-top-markets-container {
+        position: sticky;
+        top: 0;
+        z-index: 1005;
+        overflow: visible;
+        width: 100%;
+    }
+}

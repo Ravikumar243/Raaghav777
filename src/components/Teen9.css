@@ -1,0 +1,413 @@
+/* =========================================
+   MAIN WRAPPER
+========================================= */
+
+.teen9-wrapper {
+  width: 100%;
+  background: var(--app-casino-mogambo-bg);
+  box-sizing: border-box;
+  overflow-x: auto;
+}
+
+
+
+.teen9-header-row {
+  width: 100%;
+  min-width: 700px;
+
+  display: grid;
+
+  grid-template-columns:
+    22% repeat(6, 13%);
+
+  align-items: center;
+
+  box-sizing: border-box;
+}
+
+
+/* Empty top-left cell */
+
+.teen9-corner-cell {
+  height: 38px;
+}
+
+
+/* Category names */
+
+.teen9-category-header {
+  min-height: 38px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  padding: 3px 4px;
+
+  color: var(--app-teenpatti-header-text);
+
+  font-size: 14px;
+  font-weight: 700;
+
+  text-align: center;
+
+  box-sizing: border-box;
+}
+
+
+/* =========================================
+   PLAYER ROW
+========================================= */
+
+.teen9-player-row {
+  width: 100%;
+  min-width: 700px;
+
+  display: grid;
+
+  grid-template-columns:
+    22% repeat(6, 13%);
+
+  align-items: center;
+
+  box-sizing: border-box;
+
+  margin-bottom: 6px;
+}
+
+
+/* =========================================
+   PLAYER NAME
+========================================= */
+
+.teen9-player-name {
+  height: 30px;
+
+  display: flex;
+  align-items: center;
+
+  padding: 0 8px;
+
+  background-color: var(--app-teenpatti-input-bg);
+
+  color: var(--app-casino-title-text);
+
+  font-size: 14px;
+  font-weight: 700;
+
+  box-sizing: border-box;
+}
+
+
+/* =========================================
+   BET BOX
+========================================= */
+
+.teen9-bet-box {
+  height: 44px;
+
+  margin-left: 5px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  position: relative;
+
+  background: color-mix(in srgb,
+      var(--app-teenpatti-box-bg) 45%,
+      rgba(0, 0, 0, 0.5));
+
+  border: 2px solid #73c8ff;
+
+  color: var(--app-teenpatti-header-text);
+
+  box-sizing: border-box;
+
+  cursor: pointer;
+
+  overflow: hidden;
+}
+
+.teen9-player-row .teen9-player-name + .teen9-bet-box {
+  margin-left: 0;
+}
+
+
+
+.teen9-bet-content {
+  width: 100%;
+  height: 100%;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  position: relative;
+
+  box-sizing: border-box;
+}
+
+
+/* Odds */
+
+.teen9-odd {
+  font-size: 16px;
+  font-weight: 700;
+}
+
+
+/* Profit / Loss */
+
+.teen9-profit {
+  position: absolute;
+
+  bottom: -2px;
+
+  left: 50%;
+
+  transform: translateX(-50%);
+
+  font-size: 10px;
+  font-weight: 600;
+
+  white-space: nowrap;
+  z-index: 2000;
+}
+
+
+/* =========================================
+   SUSPENDED
+========================================= */
+
+.teen9-locked {
+  cursor: not-allowed !important;
+
+  background-color: var(--app-lucky-suspended-box-bg) !important;
+}
+
+
+/* Suspended overlay */
+
+.teen9-locked::before {
+  content: "";
+
+  position: absolute;
+
+  inset: 0;
+
+  background-color: var(--app-lucky-suspended-box-bg);
+
+  z-index: 5;
+
+  pointer-events: none;
+}
+
+
+/* Lock icon */
+
+.teen9-locked .lock-img {
+  position: absolute !important;
+
+  top: 50%;
+  left: 50%;
+
+  transform: translate(-50%, -50%);
+
+  width: 20px !important;
+  height: 20px !important;
+
+  z-index: 10 !important;
+
+  display: block !important;
+
+  pointer-events: none;
+
+  filter: var(--app-poison-lock-filter) !important;
+}
+
+.teen9-mobile-view {
+  display: none;
+}
+
+.teen9-wrapper {
+  overflow-x: hidden !important;
+}
+
+.teen9-header-row,
+.teen9-player-row {
+  min-width: 0 !important;
+}
+
+@media (max-width: 767px) {
+
+
+  .teen9-desktop-view {
+    display: none !important;
+  }
+
+  .teen9-mobile-view {
+    display: block;
+    width: 100%;
+    overflow: hidden;
+  }
+
+
+
+  .teen9-mobile-header-row {
+    width: 100%;
+    display: grid;
+    grid-template-columns: 22% 26% 26% 26%;
+    align-items: center;
+    box-sizing: border-box;
+  }
+
+  .teen9-mobile-corner {
+    height: 30px;
+  }
+
+  .teen9-mobile-player-header {
+    height: 30px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: var(--app-teenpatti-header-text);
+    font-size: 11px;
+    font-weight: 700;
+    text-align: center;
+    box-sizing: border-box;
+    text-transform: uppercase;
+  }
+
+
+  .teen9-mobile-category-row {
+    width: 100%;
+    display: grid;
+    grid-template-columns:
+      22% 26% 26% 26%;
+    align-items: center;
+
+    box-sizing: border-box;
+
+    margin-bottom: 4px;
+  }
+
+
+
+  .teen9-mobile-category {
+    height: 40px;
+    display: flex;
+    align-items: center;
+    padding: 0 5px;
+    background-color: var(--app-teenpatti-input-bg);
+    color: var(--app-casino-title-text);
+    font-size: 10px;
+    font-weight: 700;
+
+    box-sizing: border-box;
+    text-transform: uppercase;
+    line-height: 12px;
+  }
+
+
+  .teen9-mobile-view .teen9-bet-box {
+    width: auto;
+
+    height: 40px;
+    min-height: 40px;
+
+    margin-left: 3px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    position: relative;
+
+    background: color-mix(in srgb,
+        var(--app-teenpatti-box-bg) 45%,
+        rgba(0, 0, 0, 0.5)) !important;
+
+    border: 2px solid #73c8ff !important;
+
+    color: var(--app-teenpatti-header-text);
+
+    box-sizing: border-box;
+
+    cursor: pointer;
+
+    overflow: hidden;
+  }
+
+  .teen9-mobile-view .teen9-mobile-category + .teen9-bet-box {
+  margin-left: 0;
+}
+
+
+  /* =========================================
+     ODDS
+  ========================================= */
+
+  .teen9-mobile-view .teen9-odd {
+    font-size: 13px;
+    font-weight: 800;
+  }
+
+
+  .teen9-profit{
+    margin-bottom: -4px;
+  }
+
+  .teen9-mobile-view .teen9-profit {
+    font-size: 10px;
+    bottom: 0;
+  }
+
+
+  /* =========================================
+     LOCK
+  ========================================= */
+
+  .teen9-mobile-view .teen9-locked {
+    cursor: not-allowed !important;
+
+    background-color:
+      var(--app-lucky-suspended-box-bg) !important;
+  }
+
+  .teen9-mobile-view .teen9-locked::before {
+    content: "";
+
+    position: absolute;
+    inset: 0;
+
+    background-color:
+      var(--app-lucky-suspended-box-bg);
+
+    z-index: 5;
+
+    pointer-events: none;
+  }
+
+  .teen9-mobile-view .teen9-locked .lock-img {
+    position: absolute !important;
+
+    top: 50%;
+    left: 50%;
+
+    transform: translate(-50%, -50%);
+
+    width: 18px !important;
+    height: 18px !important;
+
+    z-index: 10 !important;
+
+    display: block !important;
+
+    pointer-events: none;
+
+    filter: var(--app-poison-lock-filter) !important;
+  }
+}
+
+

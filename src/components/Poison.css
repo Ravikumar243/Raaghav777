@@ -1,0 +1,578 @@
+.casino-table-left-box,
+.casino-table-center-box,
+.casino-table-right-box {
+  width: calc(50% - 2px);
+}
+
+.poison-table-head,
+.poison-table-body {
+  background-color: var(--app-casino-mogambo-bg);
+}
+
+
+.poison-right-table tbody tr:nth-child(2),
+.poison-right-table tbody tr:nth-child(2) td {
+  border: none !important;
+  border-left: none !important;
+  border-right: none !important;
+  border-top: none !important;
+  border-bottom: none !important;
+  background: transparent !important;
+}
+
+/* Icon cells */
+.poison-right-table tbody tr:nth-child(2) td {
+  box-shadow: none !important;
+  outline: none !important;
+}
+
+.casino-table-left-box {
+  /* border-right: 2px solid #fff; */
+  padding-right: 4px;
+}
+
+
+
+/* =========================================
+   MAIN POISON CONTAINER
+========================================= */
+
+.poison-div-wrapper {
+  width: 100%;
+  display: flex;
+  align-items: stretch;
+  background: var(--app-casino-mogambo-bg);
+  box-sizing: border-box;
+  padding: 10px 0 !important;
+}
+
+
+
+
+
+/* =========================================
+   COMMON DETAIL
+========================================= */
+
+.poison-player-name .common-casino-nation-detail {
+  width: 100%;
+
+  display: flex;
+  align-items: center;
+  flex-direction: row;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  min-height: 36px;
+  color: var(--announcement-text);
+  padding-right: 4px;
+
+}
+
+
+/* =========================================
+   POISON PLAYER SECTION
+========================================= */
+
+.poison-left-div {
+  width: 50% !important;
+  box-sizing: border-box;
+
+  display: flex;
+  flex-direction: column;
+
+  justify-content: center;
+
+  padding: 8px 0px !important;
+}
+
+
+.poison-player-row {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  gap: 0;
+  margin: 3px 0;
+  min-height: 30px;
+}
+
+
+
+.poison-player-name {
+  width: 52% !important;
+  min-width: 52% !important;
+
+  height: 30px;
+
+  background: var(--app-teenpatti-input-bg);
+  color: var(--app-teenpatti-header-text);
+
+  font-size: 14px;
+  font-weight: 700;
+
+  padding: 0 8px;
+
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+
+  box-sizing: border-box;
+}
+
+.poison-lay-cell {
+  margin-left: 6px;
+}
+
+
+/* =========================================
+   BACK / LAY
+========================================= */
+
+.poison-main-cell {
+  height: 32px !important;
+
+  flex: 1 1 0;
+
+  min-width: 0;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  box-sizing: border-box;
+
+  font-size: 17px;
+  font-weight: 700;
+
+  cursor: pointer;
+
+  position: relative;
+}
+
+
+/* BACK */
+
+.poison-back-cell {
+  background: color-mix(in srgb,
+      var(--app-teenpatti-box-bg) 45%,
+      rgba(0, 0, 0, 0.5)) !important;
+
+  border: 2px solid #73c8ff !important;
+
+  color: var(--app-teenpatti-header-text)_ !important;
+}
+
+
+/* LAY */
+
+.poison-lay-cell {
+   background: color-mix(in srgb,
+      var(--app-teenpati-ley-box-bg) 45%,
+      rgba(0, 0, 0, 0.5)) !important;
+
+
+  border: 2px solid #ef9db9 !important;
+
+  color: var(--app-teenpatti-header-text) !important;
+}
+
+
+
+.poison-main-cell .lock-img {
+  width: 100%;
+  height: 100%;
+
+  display: flex;
+
+  align-items: center;
+  justify-content: center;
+
+  color: #fff;
+}
+
+
+
+
+.poison-back-cell:hover {
+  background: #46545d !important;
+}
+
+.poison-lay-cell:hover {
+  background: #50464c !important;
+}
+
+
+
+.poison-vertical-divider {
+  width: 2px;
+
+  margin: 0 10px;
+
+  background: grey;
+
+  flex-shrink: 0;
+}
+
+
+/* =========================================
+   RIGHT POISON SECTION
+========================================= */
+
+.poison-right-div {
+  width: 50%;
+
+  box-sizing: border-box;
+
+  padding-left: 0;
+}
+
+
+/* =========================================
+   POISON TITLE
+========================================= */
+
+.poison-title {
+  width: 100%;
+
+  height: 38px;
+
+  display: flex;
+
+  align-items: center;
+  justify-content: center;
+
+  color: #FDCF13;
+
+  font-size: 13px;
+
+  font-weight: 700;
+}
+
+
+/* =========================================
+   TOP ODDS
+========================================= */
+
+.poison-odds-row {
+  width: 100%;
+
+  display: grid;
+
+  grid-template-columns: repeat(4, 1fr);
+
+  gap: 6px;
+
+  margin-bottom: 4px;
+}
+
+
+.poison-odd-value {
+  height: 30px;
+
+  display: flex;
+
+  align-items: center;
+  justify-content: center;
+
+  color: var(--app-poison-text);
+
+  font-size: 16px;
+
+  font-weight: 700;
+}
+
+
+
+
+.poison-bet-row {
+  width: 100%;
+
+  display: grid;
+
+  grid-template-columns: repeat(4, 1fr);
+
+  gap: 6px;
+}
+
+
+.poison-bet-box {
+  min-height: 40px;
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  
+  position: relative;
+
+  background: color-mix(in srgb,
+      var(--app-teenpatti-box-bg) 45%,
+      rgba(0, 0, 0, 0.5)) !important;
+
+  border: 2px solid #73c8ff;
+
+  color: var(--app-lucky-box-text);
+
+  font-size: 14px;
+
+  font-weight: 700;
+
+  box-sizing: border-box;
+
+  cursor: pointer;
+}
+
+.poison-bet-box .market-nation-book{
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.poison-bet-box:hover {
+  background: #46545d;
+}
+
+.poison-color-icon-img{
+  display: flex;
+}
+.poison-color-icon-img img{
+  width: 20px;
+  height: 20px;
+}
+.poison-locked {
+  position: relative !important;
+  overflow: hidden;
+}
+
+.poison-locked::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background-color: var(--app-lucky-suspended-box-bg);
+  z-index: 5;
+  pointer-events: none;
+}
+
+/* Lock icon above overlay */
+.poison-locked .lock-img {
+  position: absolute !important;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 20px !important;
+  height: 20px !important;
+  z-index: 10 !important;
+  display: block !important;
+  pointer-events: none;
+  filter: var(--app-poison-lock-filter) !important;
+}
+
+
+/* =========================================
+   POISON LABEL
+========================================= */
+
+.poison-label {
+  position: relative;
+
+  z-index: 1;
+
+  text-align: center;
+}
+
+
+/* =========================================
+   CARD ICON ROW
+========================================= */
+
+.poison-card-icon-row {
+  width: 100%;
+
+  display: grid;
+
+  grid-template-columns: repeat(4, 1fr);
+
+  gap: 6px;
+
+  min-height: 65px;
+
+  align-items: center;
+}
+
+
+.poison-card-icon {
+  height: 55px;
+
+  display: flex;
+
+  align-items: center;
+
+  justify-content: center;
+
+  background: transparent;
+
+  border: none;
+
+  font-size: 28px;
+}
+
+.poison-card-icon span img{
+  height: 20px;
+}
+
+
+.card-black {
+  color: #fff;
+}
+
+
+.card-red {
+  color: #ff4444;
+}
+
+
+/* =========================================
+   BOTTOM ROW
+========================================= */
+
+.poison-bottom-row {
+  width: 100%;
+
+  display: grid;
+
+  grid-template-columns: repeat(4, 1fr);
+
+  gap: 6px;
+}
+
+
+.poison-bottom-box {
+  min-height: 42px;
+}
+
+
+.poison-bottom-odd {
+  position: relative;
+
+  z-index: 1;
+
+  color: var(--app-lucky-box-text);
+
+  font-size: 17px;
+
+  font-weight: 700;
+}
+
+
+
+@media (max-width: 767px) {
+
+  /* Main container becomes vertical */
+  .poison-div-wrapper {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+    padding: 10px 2px !important;
+  }
+
+  /* Player section - full width */
+  .poison-left-div {
+    width: 100% !important;
+    padding: 8px 0 !important;
+  }
+
+  /* Each player row */
+  .poison-player-row {
+    width: 100%;
+    min-height: 32px;
+    margin: 3px 0;
+  }
+
+  /* Player name */
+  .poison-player-name {
+    width: 52% !important;
+    min-width: 52% !important;
+    height: 32px;
+    font-size: 12px;
+  }
+
+  /* Back/Lay automatically take remaining space */
+  .poison-main-cell {
+    height: 32px !important;
+    flex: 1 1 0;
+    font-size: 12px;
+  }
+
+  /* Keep lay gap */
+  .poison-lay-cell {
+    margin-left: 6px;
+  }
+
+  /* Remove desktop vertical divider */
+  .poison-vertical-divider {
+    display: none !important;
+  }
+
+  /* Poison right section moves below Player A/B */
+  .poison-right-div {
+    width: 100% !important;
+    padding-left: 0;
+  }
+
+  /* Poison title */
+  .poison-title {
+    width: 100%;
+    height: 20px;
+    font-size:12px;
+  }
+
+  /* Top odds - 4 equal columns */
+  .poison-odds-row {
+    width: 100%;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 4px;
+    margin-bottom: 4px;
+  }
+
+  .poison-odd-value {
+    height: 30px;
+    font-size: 12px;
+  }
+
+  /* Even/Odd/Red/Black boxes */
+  .poison-bet-row {
+    width: 100%;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 4px;
+  }
+
+  .poison-bet-box {
+    min-height: 40px;
+    font-size: 13px;
+  }
+
+  /* Card icons */
+  .poison-card-icon-row {
+    width: 100%;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 4px;
+    min-height: 65px;
+  }
+
+  .poison-card-icon {
+    height: 55px;
+    font-size: 26px;
+  }
+
+  /* Bottom boxes */
+  .poison-bottom-row {
+    width: 100%;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 4px;
+  }
+
+  .poison-bottom-box {
+    min-height: 44px;
+  }
+
+}

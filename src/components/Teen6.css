@@ -1,0 +1,1941 @@
+  /* =========================================================
+    TEEN6 MAIN PLAYER SECTION
+  ========================================================= */
+
+  .teen6-main-section {
+    width: 100%;
+  }
+
+  /* Header */
+
+  .teen6-main-header {
+    width: 100%;
+    min-height: 45px;
+
+    display: grid;
+    grid-template-columns: 1fr 20% 20%;
+
+    align-items: center;
+  }
+
+  /* Player A / Player B */
+
+  .teen6-player-title {
+    font-size: 14px;
+    font-weight: 400;
+  }
+
+  .player-a-title {
+    color: #ff3b3b;
+  }
+
+  .player-b-title {
+    color: #ffd21c;
+  }
+
+  .teen6-main-section:nth-child(2) .teen6-player-title {
+    color: #ffd21c;
+  }
+
+  /* Back header */
+
+  .teen6-back-header {
+    height: 45px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    color: #bfc3c8;
+    font-size: 14px;
+    font-weight: 700;
+  }
+
+  /* Lay header */
+
+  .teen6-lay-header {
+    height: 45px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    color: #bfc3c8;
+    font-size: 14px;
+    font-weight: 700;
+  }
+
+
+
+  .teen6-main-row {
+    width: 100%;
+
+    display: grid;
+    grid-template-columns: 1fr 25% 25%;
+    align-items: center;
+    min-height: 52px;
+  }
+
+
+  /* Main name */
+
+  .teen6-main-name {
+    min-width: 0;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    padding: 0 8px;
+
+    background: #464646;
+
+    color: #eeeeee;
+    height: 32px;
+    font-size: 14px;
+    font-weight: 700;
+  }
+
+
+  /* Main odds */
+
+  .teen6-main-odd {
+    min-height: 42px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    font-size: 14px;
+    font-weight: 700;
+
+    cursor: pointer;
+
+    overflow: hidden;
+  }
+
+
+  /* Back */
+
+  .teen6-back-box {
+    background: var(--app-teenpatti-box-input-container-bg);
+
+    border: 2px solid #73c8ff;
+
+    color: var(--app-teenpatti-box-input-container-text);
+  }
+
+
+  /* Lay */
+
+  .teen6-lay-box {
+    margin-left: 5px;
+
+    background: #614b5b;
+
+    border: 3px solid #ff91bd;
+
+    color: var(--app-teenpatti-box-input-container-text)
+  }
+
+
+  /* =========================================================
+    UNDER / OVER
+  ========================================================= */
+
+  .teen6-under-over {
+    width: 100%;
+
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+
+    gap: 8px;
+
+    margin-top: 20px;
+  }
+
+
+  /* Individual Under / Over */
+
+  .teen6-uo-box {
+    width: 100%;
+
+    min-height: 32px;
+
+    display: grid;
+    grid-template-columns: 1fr 50px;
+
+    align-items: stretch;
+  }
+
+
+  /* Name */
+
+  .teen6-uo-name {
+    min-width: 0;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    padding: 0 8px;
+
+    background: #464646;
+
+    color: #eeeeee;
+
+    font-size: 14px;
+    font-weight: 700;
+  }
+
+
+  /* Odds */
+
+  .teen6-uo-odd {
+    min-height: 32px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    background: var(--app-teenpatti-box-input-container-bg);
+
+    border: 2px solid #73c8ff;
+
+    color: #ffffff;
+
+    font-size: 14px;
+    font-weight: 500;
+
+    cursor: pointer;
+
+    overflow: hidden;
+  }
+
+
+
+
+
+  /* =========================================================
+    PLAYER CONTAINER
+  ========================================================= */
+
+  .teen6-casino-players {
+    width: 100%;
+
+    display: grid;
+
+    /* Player A | Divider | Player B */
+    grid-template-columns: minmax(0, 1fr) 8px minmax(0, 1fr);
+
+    gap: 0;
+
+    align-items: stretch;
+  }
+
+
+  /* =========================================================
+    MIDDLE DIVIDER
+  ========================================================= */
+
+  .teen6-middle-divider {
+    width: 3px;
+
+    height: 100%;
+
+    background: #777;
+
+    align-self: stretch;
+  }
+
+  .teen6-wrapper {
+    width: 100%;
+    margin-top: 5px;
+  }
+
+  .teen6-player-box {
+    min-width: 0;
+    background: var(--app-casino-mogambo-bg);
+    padding: 0 4px 8px;
+  }
+
+
+
+  .teen6-card-section .card-odd-box-ab {
+    width: 100% !important;
+    min-width: 0 !important;
+
+    height: 100px;
+
+    margin: 0 !important;
+    padding: 0 !important;
+
+    position: relative;
+
+    display: flex !important;
+    flex-direction: column !important;
+    align-items: center !important;
+
+    box-sizing: border-box;
+  }
+
+
+  /* =========================================================
+    CARD VALUE / ODDS
+    SHOW AT TOP
+  ========================================================= */
+
+  .teen6-card-section .card-odd-box-ab .casino-nation-book {
+
+    width: 100%;
+
+    height: 22px;
+
+    position: absolute;
+
+    top: 0;
+    left: 0;
+
+    display: flex;
+
+    align-items: center;
+    justify-content: center;
+
+    color: var(--app-poison-text);
+
+    font-size: 16px;
+
+    font-weight: 700;
+
+    line-height: 22px;
+
+    z-index: 2;
+
+    white-space: nowrap;
+  }
+
+
+  /* =========================================================
+    CARD IMAGE WRAPPER
+    CENTER OF BOX
+  ========================================================= */
+
+  .teen6-card-section .card-odd-box-ab>div.position-relative {
+
+    position: absolute !important;
+
+    top: 14px;
+    left: 0;
+
+    width: 100%;
+
+    height: 78px;
+
+    display: flex !important;
+
+    align-items: center !important;
+    justify-content: center !important;
+
+    box-sizing: border-box;
+
+    z-index: 1;
+  }
+
+
+  /* =========================================================
+    CARD IMAGE
+  ========================================================= */
+
+  .teen6-card-section .card-odd-box-ab img {
+
+    width: 48px !important;
+    height: 56px !important;
+
+    max-width: 100%;
+
+    object-fit: contain;
+
+    display: block;
+
+    margin: 0 auto;
+  }
+
+
+  /* =========================================================
+    PROFIT / LOSS BELOW CARD
+  ========================================================= */
+
+  .teen6-card-section .card-odd-box-ab>.text-center {
+
+    position: absolute;
+
+    bottom: -18px;
+
+    left: 0;
+
+    width: 100%;
+
+    min-height: 16px;
+
+    font-size: 13px;
+
+    line-height: 16px;
+
+    text-align: center;
+
+    z-index: 2;
+  }
+
+
+
+
+
+
+  /* =========================================================
+    TEEN6 BOTTOM
+  ========================================================= */
+
+  .teen6-bottom-section {
+    width: 100%;
+    display: grid;
+    grid-template-columns: 38% 62%;
+    gap: 10px;
+    padding: 12px 12px 10px;
+    box-sizing: border-box;
+  }
+
+
+  /* =========================================================
+    LEFT SIDE
+  ========================================================= */
+
+  .teen6-left-markets {
+    width: 100%;
+    min-width: 0;
+  }
+
+
+
+
+  .teen6-suits-row {
+    width: 100% !important;
+
+    display: grid !important;
+    grid-template-columns: repeat(4, minmax(0, 1fr)) !important;
+
+    gap: 8px !important;
+    margin: 0 !important;
+    padding: 0 !important;
+  }
+
+  .teen2other {
+    width: 100%;
+    display: grid !important;
+    grid-template-columns: repeat(12, minmax(0, 1fr)) !important;
+
+    column-gap: 8px;
+    row-gap: 12px;
+
+    width: 100%;
+    padding: 12px 10px 10px;
+
+    box-sizing: border-box;
+    align-items: start;
+  }
+
+  .teen2other>.teen2other-child {
+    position: relative;
+    width: 100% !important;
+    min-width: 0 !important;
+
+    margin: 0 !important;
+    padding: 0 !important;
+
+    box-sizing: border-box;
+
+    display: flex !important;
+    flex-direction: column !important;
+    align-items: stretch !important;
+  }
+
+
+  .teen6-special-value {
+    width: 100%;
+
+    height: 30px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    color: #bfc3c8;
+
+    font-size: 14px;
+    font-weight: 700;
+
+    line-height: 1;
+
+    flex-shrink: 0;
+  }
+
+  .teen6-special-box {
+    width: 100% !important;
+
+    height: 60px !important;
+    min-height: 60px !important;
+
+    position: relative !important;
+
+    display: flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+
+    padding: 0 !important;
+    margin: 0 !important;
+
+    box-sizing: border-box !important;
+
+    overflow: hidden !important;
+  }
+
+
+  .teen6-special-icon {
+    position: absolute;
+
+    top: 50%;
+    left: 50%;
+
+    transform: translate(-50%, -50%);
+
+    width: 100%;
+
+    display: flex;
+
+    align-items: center;
+    justify-content: center;
+
+    font-size: 32px;
+
+    line-height: 1;
+
+    z-index: 2;
+  }
+
+
+  /* =========================================================
+    ODD / EVEN TEXT
+    CENTER
+  ========================================================= */
+
+  .teen6-special-label {
+    position: absolute;
+
+    top: 50%;
+    left: 50%;
+
+    transform: translate(-50%, -50%);
+
+    width: 100%;
+
+    display: flex;
+
+    align-items: center;
+    justify-content: center;
+
+    color: #eeeeee;
+
+    font-size: 14px;
+
+    font-weight: 700;
+
+    line-height: 1;
+
+    z-index: 2;
+  }
+
+
+  /* =========================================================
+    PROFIT / LOSS
+    BOTTOM
+  ========================================================= */
+
+  .teen6-special-book {
+    position: absolute;
+
+    bottom: 3px;
+    left: 0;
+
+    width: 100%;
+
+    display: flex;
+
+    justify-content: center;
+
+    align-items: center;
+
+    font-size: 13px;
+
+    line-height: 16px;
+
+    z-index: 3;
+  }
+
+
+  .teen2other>.teen2other-child:nth-child(1) {
+    grid-column: 1 / 4;
+    grid-row: 1;
+  }
+
+  .teen2other>.teen2other-child:nth-child(2) {
+    grid-column: 4 / 7;
+    grid-row: 1;
+  }
+
+  .teen2other>.teen2other-child:nth-child(3) {
+    grid-column: 7 / 10;
+    grid-row: 1;
+  }
+
+  .teen2other>.teen2other-child:nth-child(4) {
+    grid-column: 10 / 13;
+    grid-row: 1;
+  }
+
+
+  /* =========================================================
+    SUIT BOX DESIGN
+  ========================================================= */
+
+  .teen2other>.teen2other-child:nth-child(1) .casino-odds-box,
+
+  .teen2other>.teen2other-child:nth-child(2) .casino-odds-box,
+
+  .teen2other>.teen2other-child:nth-child(3) .casino-odds-box,
+
+  .teen2other>.teen2other-child:nth-child(4) .casino-odds-box {
+
+    width: 100% !important;
+    height: 62px !important;
+    min-height: 62px !important;
+
+    margin: 0 !important;
+    background: var(--app-teenpatti-box-input-container-bg);
+    display: flex !important;
+    align-items: center !important;
+    justify-content: space-between !important;
+
+    padding: 5px 10px !important;
+
+    box-sizing: border-box;
+
+    position: relative;
+  }
+
+
+  /* Suit symbol */
+
+  .teen2other>.teen2other-child:nth-child(-n + 4) .casino-odds-box>span {
+
+    font-size: 32px;
+    line-height: 1;
+  }
+
+
+  /* Suit odds */
+
+  .teen2other>.teen2other-child:nth-child(-n + 4) .casino-odds-box>div {
+
+    display: flex;
+    align-items: center;
+  }
+
+
+  /* =========================================================
+    ODD
+    SMALL BOX
+  ========================================================= */
+
+  .teen2other>.teen2other-child:nth-child(5) {
+
+    grid-column: 1 / 3;
+    grid-row: 2;
+
+    width: 100% !important;
+  }
+
+
+  /* =========================================================
+    EVEN
+    SMALL BOX
+  ========================================================= */
+
+  .teen2other>.teen2other-child:nth-child(6) {
+
+    grid-column: 3 / 5;
+    grid-row: 2;
+
+    width: 100% !important;
+  }
+
+
+  /* =========================================================
+    ODD / EVEN BOX DESIGN
+  ========================================================= */
+
+  .teen2other>.teen2other-child:nth-child(5) .casino-odds-box,
+
+  .teen2other>.teen2other-child:nth-child(6) .casino-odds-box {
+
+    width: 100% !important;
+
+    height: 40px !important;
+    min-height: 40px !important;
+
+    margin: 0 !important;
+
+    padding: 0 10px !important;
+
+    display: flex !important;
+    align-items: center !important;
+    justify-content: space-between !important;
+    background: var(--app-teenpatti-box-input-container-bg);
+    box-sizing: border-box;
+
+    position: relative;
+  }
+
+
+  /* Odd / Even text */
+
+  .teen2other>.teen2other-child:nth-child(5) .casino-odds-box>span,
+
+  .teen2other>.teen2other-child:nth-child(6) .casino-odds-box>span {
+
+    font-size: 14px;
+    font-weight: 700;
+
+    white-space: nowrap;
+  }
+
+
+  /* Odd / Even odds */
+
+  .teen2other>.teen2other-child:nth-child(5) .casino-odds-box>div,
+
+  .teen2other>.teen2other-child:nth-child(6) .casino-odds-box>div {
+
+    margin-left: auto;
+
+    font-size: 14px;
+    font-weight: 700;
+  }
+
+
+  .teen2other>.teen6-card-section {
+    grid-column: 5 / 13;
+    grid-row: 2 / span 3;
+
+    width: 90% !important;
+    min-width: 0 !important;
+
+    display: grid !important;
+
+    /* 14 columns */
+    grid-template-columns: repeat(14, minmax(0, 1fr)) !important;
+
+    align-content: start;
+    align-items: center;
+
+    padding: 0 !important;
+    margin: 0 0 0 10px !important;
+
+
+    background: transparent !important;
+
+    box-sizing: border-box;
+  }
+
+
+  /* Every card takes 2 columns */
+  .teen2other>.teen6-card-section>.card-odd-box-ab {
+    grid-column: span 2;
+
+    width: 100% !important;
+    min-width: 0 !important;
+
+    margin: 0 !important;
+    padding: 0 !important;
+  }
+
+
+  /* =========================================================
+    SECOND ROW - CENTER 6 CARDS
+  ========================================================= */
+
+  /* Card 8 */
+  .teen2other>.teen6-card-section>.card-odd-box-ab:nth-child(8) {
+    grid-column: 2 / 4;
+  }
+
+  /* Card 9 */
+  .teen2other>.teen6-card-section>.card-odd-box-ab:nth-child(9) {
+    grid-column: 4 / 6;
+  }
+
+  /* Card 10 */
+  .teen2other>.teen6-card-section>.card-odd-box-ab:nth-child(10) {
+    grid-column: 6 / 8;
+  }
+
+  /* Card 11 */
+  .teen2other>.teen6-card-section>.card-odd-box-ab:nth-child(11) {
+    grid-column: 8 / 10;
+  }
+
+  /* Card 12 */
+  .teen2other>.teen6-card-section>.card-odd-box-ab:nth-child(12) {
+    grid-column: 10 / 12;
+  }
+
+  /* Card 13 */
+  .teen2other>.teen6-card-section>.card-odd-box-ab:nth-child(13) {
+    grid-column: 12 / 14;
+  }
+
+
+  /* =========================================================
+    CARD ODDS
+  ========================================================= */
+
+  .teen2other>.teen6-card-section .card-odd-box-ab>.casino-nation-book {
+
+    width: 100%;
+
+    height: 22px;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    font-size: 14px;
+
+    font-weight: 400;
+
+    white-space: nowrap;
+  }
+
+
+  /* =========================================================
+    CARD IMAGE WRAPPER
+  ========================================================= */
+
+  .teen2other>.teen6-card-section .card-odd-box-ab>div:nth-child(2) {
+
+    width: 100%;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    position: relative;
+  }
+
+
+  /* =========================================================
+    CARD IMAGE
+  ========================================================= */
+
+  .teen2other>.teen6-card-section .card-odd-box-ab img {
+    /* width: 48px !important;
+    height: 70px !important; */
+    /* max-width: 100%; */
+
+    object-fit: contain;
+
+    display: block;
+  }
+
+
+  /* =========================================================
+    CARD MARKET BOOK
+  ========================================================= */
+
+  .teen2other>.teen6-card-section .card-odd-box-ab>.text-center {
+
+    min-height: 18px;
+
+    font-size: 13px;
+
+    line-height: 18px;
+  }
+
+
+  /* .teen6-suits-row .teen2other-child {
+    width: 100% !important;
+    min-width: 0 !important;
+    max-width: none !important;
+    margin: 0 !important;
+    padding: 0 !important;
+  } */
+
+
+  /* Suit box */
+  .teen6-suits-row .casino-odds-box {
+    width: 100% !important;
+    height: 70px !important;
+    min-height: 70px !important;
+
+    margin: 0 !important;
+    padding: 0 !important;
+
+    display: flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+
+    box-sizing: border-box !important;
+
+    background: var(--app-teenpatti-box-input-container-bg);
+    border: 3px solid #73c8ff;
+  }
+
+
+  /* Suit symbol */
+  .teen6-suits-row .casino-odds-box>span {
+    font-size: 32px;
+    line-height: 1;
+  }
+
+
+  /* Suit odds */
+  .teen6-suits-row .casino-odds-box>div {
+    position: absolute;
+    top: 3px;
+    right: 6px;
+  }
+
+
+  /* =========================================================
+    ODD EVEN - EXACTLY 2 IN ONE ROW
+  ========================================================= */
+
+  .teen6-odd-even-row {
+    width: 100% !important;
+
+    display: grid !important;
+    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+
+    gap: 8px !important;
+
+    margin-top: 28px !important;
+    padding: 0 !important;
+  }
+
+
+  /* Override old child */
+  /* .teen6-odd-even-row .teen2other-child {
+    width: 100% !important;
+    min-width: 0 !important;
+    max-width: none !important;
+
+    margin: 0 !important;
+    padding: 0 !important;
+  } */
+
+
+  /* Odd / Even box */
+  .teen6-odd-even-row .casino-odds-box {
+    width: 100% !important;
+    height: 60px !important;
+    min-height: 60px !important;
+
+    margin: 0 !important;
+    padding: 0 12px !important;
+
+    display: flex !important;
+    align-items: center !important;
+    justify-content: space-between !important;
+
+    box-sizing: border-box !important;
+
+    background: #425e73;
+    border: 3px solid #73c8ff;
+  }
+
+
+  /* Text */
+  .teen6-odd-even-row .casino-odds-box>span {
+    font-size: 20px;
+    font-weight: 700;
+    white-space: nowrap;
+  }
+
+
+  /* Odds */
+  .teen6-odd-even-row .casino-odds-box>div {
+    margin-left: auto;
+  }
+
+
+  /* =========================================================
+    CARDS
+  ========================================================= */
+
+  .teen6-cards-area {
+    width: 100%;
+    min-width: 0;
+
+    display: grid !important;
+
+    /* 6 cards per row */
+    grid-template-columns: repeat(6, minmax(45px, 1fr)) !important;
+
+    column-gap: 10px !important;
+    row-gap: 14px !important;
+
+    align-items: start;
+    align-content: start;
+
+    padding: 0 !important;
+  }
+
+
+  /* Card container */
+  .teen6-cards-area .card-odd-box-ab {
+    width: 100% !important;
+    min-width: 0 !important;
+
+    margin: 0 !important;
+    padding: 0 !important;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+
+
+  /* Card odds */
+  .teen6-cards-area .card-odd-box-ab>.casino-nation-book {
+    width: 100%;
+
+    height: 22px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    color: #bfc3c8;
+    font-size: 16px;
+    font-weight: 700;
+  }
+
+
+  /* Card image wrapper */
+  .teen6-cards-area .card-odd-box-ab>div:nth-child(2) {
+    width: 100%;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+
+
+  /* Card */
+  .teen6-cards-area .card-odd-box-ab img {
+    width: 50px !important;
+    height: 70px !important;
+
+    max-width: 100%;
+    object-fit: contain;
+
+    display: block;
+  }
+
+
+
+  /* ================= TEEN6 SUSPENDED OVERLAY ================= */
+
+  /* Common overlay color */
+  .teen6-wrapper {
+    --teen6-suspended-overlay: var(--app-lucky-suspended-box-bg,
+        rgba(55, 55, 55, 0.72));
+  }
+
+  /* Suit, Odd and Even boxes */
+  .teen6-wrapper .teen6-special-box.teen6-special-locked {
+    position: relative !important;
+    overflow: hidden !important;
+    cursor: not-allowed !important;
+    opacity: 1 !important;
+  }
+
+  .teen6-wrapper .teen6-special-box.teen6-special-locked::before {
+    content: "" !important;
+    position: absolute !important;
+    inset: 0 !important;
+    display: block !important;
+    background: var(--teen6-suspended-overlay) !important;
+    z-index: 5 !important;
+    pointer-events: none !important;
+  }
+
+  /* Card image wrapper */
+  .teen6-wrapper .teen6-card-locked {
+    position: absolute !important;
+    top: 14px !important;
+    left: 0 !important;
+    width: 100% !important;
+    height: 78px !important;
+    overflow: hidden !important;
+    cursor: not-allowed !important;
+    opacity: 1 !important;
+    z-index: 4 !important;
+  }
+
+  /* Overlay for the existing JSX overlay element */
+  .teen6-wrapper .teen6-card-locked .teen6-card-overlay {
+    position: absolute !important;
+    inset: 0 !important;
+    display: block !important;
+    background: var(--teen6-suspended-overlay) !important;
+    z-index: 5 !important;
+    pointer-events: none !important;
+  }
+
+  /* Keep card image beneath the overlay */
+  .teen6-wrapper .teen6-card-locked img {
+    position: relative !important;
+    z-index: 1 !important;
+  }
+
+  /* Main Back/Lay and Under/Over boxes */
+  .teen6-wrapper .teen6-main-odd.teen6-suspended,
+  .teen6-wrapper .teen6-uo-odd.teen6-suspended {
+    position: relative !important;
+    overflow: hidden !important;
+    cursor: not-allowed !important;
+    opacity: 1 !important;
+  }
+
+  .teen6-wrapper .teen6-main-odd.teen6-suspended::before,
+  .teen6-wrapper .teen6-uo-odd.teen6-suspended::before {
+    content: "" !important;
+    position: absolute !important;
+    inset: 0 !important;
+    display: block !important;
+    background: var(--teen6-suspended-overlay) !important;
+    z-index: 5 !important;
+    pointer-events: none !important;
+  }
+
+  /* Keep odds text visible beneath the overlay */
+  .teen6-wrapper .teen6-main-odd.teen6-suspended>span,
+  .teen6-wrapper .teen6-uo-odd.teen6-suspended>span {
+    position: relative;
+    z-index: 2;
+  }
+
+  /* Lock icon above the overlay */
+  .teen6-wrapper .teen6-special-box .lock-img,
+  .teen6-wrapper .teen6-card-locked .lock-img,
+  .teen6-wrapper .teen6-suspended .lock-img {
+    position: absolute !important;
+    top: 50% !important;
+    left: 50% !important;
+    transform: translate(-50%, -50%) !important;
+    width: 20px !important;
+    height: 20px !important;
+    display: block !important;
+    z-index: 10 !important;
+    pointer-events: none !important;
+    filter: var(--app-poison-lock-filter) !important;
+  }
+
+
+  /* P&L below each card */
+
+
+  /* P&L below each card */
+  .teen6-wrapper .teen6-card-section .card-odd-box-ab {
+    height: 116px !important;
+    min-height: 116px !important;
+    overflow: visible !important;
+  }
+
+  .teen6-wrapper .teen6-card-section .teen6-card-profit-loss {
+    position: absolute !important;
+    top: 100px !important;
+    left: 0 !important;
+    width: 100% !important;
+    min-height: 16px !important;
+    line-height: 16px !important;
+    font-size: 12px !important;
+    text-align: center !important;
+    white-space: nowrap !important;
+    overflow: visible !important;
+    z-index: 5 !important;
+  }
+
+  .teen6-wrapper .teen6-card-section {
+    overflow: visible !important;
+  }
+
+
+  @media (max-width: 1200px) and (min-width: 768px) {
+
+    .teen6-bottom-section {
+      grid-template-columns: 40% 60%;
+    }
+
+    .teen6-suits-row {
+      grid-template-columns: repeat(4, minmax(0, 1fr)) !important;
+    }
+
+    .teen6-cards-area {
+      grid-template-columns: repeat(6, minmax(40px, 1fr)) !important;
+      gap: 8px !important;
+    }
+
+    .teen6-cards-area .card-odd-box-ab img {
+      width: 45px !important;
+      height: 64px !important;
+    }
+  }
+
+
+  /* =========================================================
+    MOBILE PLAYER SECTION
+    DESKTOP = HIDDEN
+  ========================================================= */
+
+  .teen6-mobile-players {
+    display: none;
+  }
+
+
+  @media (max-width: 767px) {
+
+    /* =======================================================
+      HIDE OLD DESKTOP PLAYER SECTION
+    ======================================================= */
+
+    .teen6-casino-players {
+      display: none !important;
+    }
+
+
+    .teen6-mobile-players {
+      width: 100% !important;
+
+      display: block !important;
+
+      padding: 0 4px !important;
+      margin: 0 !important;
+
+      box-sizing: border-box;
+    }
+
+
+    /* =======================================================
+      PLAYER A / PLAYER B MAIN
+    ======================================================= */
+
+    .teen6-mobile-main-player {
+      width: 100% !important;
+
+      margin: 0 !important;
+      padding: 0 !important;
+
+      box-sizing: border-box;
+    }
+
+
+    /* =======================================================
+      MAIN HEADER
+    ======================================================= */
+
+    .teen6-mobile-main-player .teen6-main-header {
+      width: 100% !important;
+
+      display: grid !important;
+
+      grid-template-columns: 1fr 20% 20% !important;
+
+      min-height: 38px !important;
+
+      margin: 0 !important;
+    }
+
+
+    .teen6-mobile-main-player .teen6-player-title {
+      font-size: 14px !important;
+
+      padding-left: 5px !important;
+
+      display: flex !important;
+      align-items: center !important;
+    }
+
+
+    .teen6-mobile-main-player .teen6-back-header,
+    .teen6-mobile-main-player .teen6-lay-header {
+      height: 38px !important;
+
+      display: flex !important;
+
+      align-items: center !important;
+      justify-content: center !important;
+
+      font-size: 14px !important;
+    }
+
+
+    .teen6-main-section {
+      margin: 6px 0;
+    }
+
+    .teen6-mobile-main-player .teen6-main-row {
+      width: 100% !important;
+
+      display: grid !important;
+
+      grid-template-columns: 1fr 27% 27% !important;
+
+      min-height: 40px !important;
+
+      margin: 0 !important;
+    }
+
+
+    .teen6-mobile-main-player .teen6-main-name {
+      width: 100% !important;
+
+      height: 32px !important;
+
+      font-size: 13px !important;
+
+      padding: 0 5px !important;
+    }
+
+
+    .teen6-mobile-main-player .teen6-main-odd {
+      width: 100% !important;
+
+      height: 40px !important;
+
+      min-height: 40px !important;
+
+      font-size: 13px !important;
+
+      margin: 0 !important;
+    }
+
+
+    .teen6-mobile-main-player .teen6-lay-box {
+      margin-left: 4px !important;
+    }
+
+
+    /* =======================================================
+      UNDER / OVER SECTION
+    ======================================================= */
+
+    .teen6-mobile-uo-section {
+      width: 100% !important;
+
+      margin: 2px 0 4px !important;
+
+      padding: 0 !important;
+
+      box-sizing: border-box;
+    }
+
+
+    /* Player A / Player B text */
+    .teen6-mobile-uo-title {
+      width: 100% !important;
+
+      height: 22px !important;
+
+      display: flex !important;
+
+      align-items: center !important;
+
+      padding-left: 4px !important;
+
+      font-size: 11px !important;
+
+      font-weight: 600 !important;
+    }
+
+
+    /* =======================================================
+      UNDER / OVER FULL WIDTH
+    ======================================================= */
+
+    .teen6-mobile-uo-section .teen6-under-over {
+      width: 100% !important;
+
+      display: grid !important;
+
+      grid-template-columns: 1fr !important;
+
+      gap: 3px !important;
+
+      margin: 0 !important;
+
+      padding: 0 !important;
+    }
+
+
+
+    .teen6-mobile-uo-section .teen6-uo-box {
+      width: 100% !important;
+      min-height: 32px !important;
+
+      height: 32px !important;
+
+      display: grid !important;
+
+      grid-template-columns: 1fr 218px !important;
+
+      margin: 0 !important;
+
+      padding: 0 !important;
+    }
+
+
+    .teen6-mobile-uo-section .teen6-uo-name {
+      width: 100% !important;
+
+      height: 32px !important;
+
+      font-size: 12px !important;
+
+      padding: 0 5px !important;
+    }
+
+
+    .teen6-mobile-uo-section .teen6-uo-odd {
+      width: 100% !important;
+
+      height: 32px !important;
+
+      min-height: 32px !important;
+
+      font-size: 12px !important;
+
+      border-width: 2px !important;
+    }
+
+
+    /* =======================================================
+      LOCK
+    ======================================================= */
+
+    .teen6-mobile-main-player .lock-img,
+    .teen6-mobile-uo-section .lock-img {
+      width: 18px !important;
+      height: 18px !important;
+    }
+
+
+    /* =======================================================
+      GAP BEFORE SUIT SECTION
+    ======================================================= */
+
+    .teen6-mobile-players+.teen2other {
+      margin-top: 6px !important;
+    }
+
+  }
+
+  /* =========================================================
+    TEEN6 MOBILE BOTTOM SECTION
+    DESKTOP IS NOT AFFECTED
+  ========================================================= */
+
+  @media (max-width: 767px) {
+
+    /* =======================================================
+      MAIN BOTTOM CONTAINER
+    ======================================================= */
+
+    .teen2other {
+      width: 100% !important;
+
+      display: grid !important;
+
+      /*
+        12 columns
+
+        SUITS:
+        3 + 3 + 3 + 3 = 12
+
+        ODD/EVEN:
+        6 + 6 = 12
+      */
+      grid-template-columns: repeat(12, minmax(0, 1fr)) !important;
+
+      column-gap: 4px !important;
+      row-gap: 8px !important;
+
+      width: 100% !important;
+
+      margin: 8px 0 0 !important;
+
+      padding: 0 4px 10px !important;
+
+      box-sizing: border-box !important;
+
+      align-items: start !important;
+    }
+
+
+    /* =======================================================
+      4 SUIT BOXES
+      FULL WIDTH - ONE ROW
+    ======================================================= */
+
+    .teen2other>.teen2other-child:nth-child(1) {
+      grid-column: 1 / 4 !important;
+      grid-row: 1 !important;
+    }
+
+    .teen2other>.teen2other-child:nth-child(2) {
+      grid-column: 4 / 7 !important;
+      grid-row: 1 !important;
+    }
+
+    .teen2other>.teen2other-child:nth-child(3) {
+      grid-column: 7 / 10 !important;
+      grid-row: 1 !important;
+    }
+
+    .teen2other>.teen2other-child:nth-child(4) {
+      grid-column: 10 / 13 !important;
+      grid-row: 1 !important;
+    }
+
+
+    /* =======================================================
+      SUIT VALUE
+      OUTSIDE BOX
+    ======================================================= */
+
+    .teen2other>.teen2other-child:nth-child(-n + 4) .teen6-special-value {
+
+      width: 100% !important;
+
+      height: 20px !important;
+
+      display: flex !important;
+
+      align-items: center !important;
+      justify-content: center !important;
+
+      font-size: 13px !important;
+
+      line-height: 20px !important;
+      margin-top: 10px;
+      box-sizing: border-box !important;
+    }
+
+
+    /* =======================================================
+      SUIT BOX
+    ======================================================= */
+
+    .teen2other>.teen2other-child:nth-child(-n + 4) .teen6-special-box {
+
+      width: 100% !important;
+
+      height: 62px !important;
+      min-height: 62px !important;
+
+      margin: 10px 0 0 0 !important;
+      padding: 0 !important;
+
+      display: flex !important;
+
+      align-items: center !important;
+      justify-content: center !important;
+
+      box-sizing: border-box !important;
+    }
+
+
+    .teen2other>.teen2other-child:nth-child(-n + 4) .teen6-special-icon {
+
+      width: 100% !important;
+      height: 100% !important;
+
+      display: flex !important;
+
+      align-items: center !important;
+      justify-content: center !important;
+
+      font-size: 24px !important;
+    }
+
+
+    .teen6-special-icon .card-icon .card-black img,
+    .teen6-special-icon .card-icon .card-red img {
+      height: 30px !important;
+    }
+
+    /* =======================================================
+      ODD
+      FULL 50% WIDTH
+    ======================================================= */
+
+    .teen2other>.teen2other-child:nth-child(5) {
+
+      grid-column: 1 / 7 !important;
+
+      grid-row: 2 !important;
+
+      width: 100% !important;
+
+      margin: 15px 0 0 0 !important;
+      padding: 0 !important;
+
+    }
+
+
+    /* =======================================================
+      EVEN
+      FULL 50% WIDTH
+    ======================================================= */
+
+    .teen2other>.teen2other-child:nth-child(6) {
+
+      grid-column: 7 / 13 !important;
+
+      grid-row: 2 !important;
+
+      width: 100% !important;
+
+        margin: 15px 0 0 0 !important;
+      padding: 0 !important;
+    }
+
+
+    /* =======================================================
+      ODD / EVEN VALUE
+      OUTSIDE BOX
+    ======================================================= */
+
+    .teen2other>.teen2other-child:nth-child(5) .teen6-special-value,
+
+    .teen2other>.teen2other-child:nth-child(6) .teen6-special-value {
+
+      width: 100% !important;
+
+      height: 20px !important;
+
+      display: flex !important;
+
+      align-items: center !important;
+      justify-content: center !important;
+
+      font-size: 13px !important;
+
+      line-height: 20px !important;
+    }
+
+
+    /* =======================================================
+      ODD / EVEN BOX
+      EACH TAKES HALF OF SCREEN
+    ======================================================= */
+
+    .teen2other>.teen2other-child:nth-child(5) .teen6-special-box,
+
+    .teen2other>.teen2other-child:nth-child(6) .teen6-special-box {
+
+      width: 100% !important;
+
+      height: 40px !important;
+      min-height: 40px !important;
+
+      margin: 10px 0 0 0 !important;
+      padding: 0 !important;
+
+      display: flex !important;
+
+      align-items: center !important;
+      justify-content: center !important;
+
+      box-sizing: border-box !important;
+    }
+
+
+    .teen2other>.teen2other-child:nth-child(5) .teen6-special-label,
+
+    .teen2other>.teen2other-child:nth-child(6) .teen6-special-label {
+
+      width: 100% !important;
+      height: 100% !important;
+
+      display: flex !important;
+
+      align-items: center !important;
+      justify-content: center !important;
+
+      font-size: 13px !important;
+
+      font-weight: 700 !important;
+    }
+
+
+    /* =======================================================
+      CARD SECTION
+      
+      IMPORTANT:
+      FORCE IT TO NEXT ROW
+      
+      NOT BESIDE ODD/EVEN
+    ======================================================= */
+
+    .teen2other>.teen6-card-section {
+
+      grid-column: 1 / 13 !important;
+
+      grid-row: 3 !important;
+
+      width: 100% !important;
+
+      min-width: 0 !important;
+
+      display: grid !important;
+
+      grid-template-columns: repeat(10, minmax(0, 1fr)) !important;
+
+      column-gap: 2px !important;
+      row-gap: 8px !important;
+
+      padding: 0 30px !important;
+
+      margin: 4px 0 0 !important;
+
+      background: transparent !important;
+
+      box-sizing: border-box !important;
+
+      align-items: start !important;
+    }
+
+
+    /* =======================================================
+      CARD
+    ======================================================= */
+
+    .teen2other>.teen6-card-section>.card-odd-box-ab {
+
+      grid-column: span 2 !important;
+
+      width: 100% !important;
+
+      min-width: 0 !important;
+
+      margin: 0 !important;
+
+      padding: 0 !important;
+
+      display: flex !important;
+
+      flex-direction: column !important;
+
+      align-items: center !important;
+
+      box-sizing: border-box !important;
+    }
+
+
+    /* =======================================================
+      CENTER LAST 3 CARDS
+      
+      A  2  3  4  5
+      6  7  8  9  10
+          J  Q  K
+    ======================================================= */
+
+    .teen2other>.teen6-card-section>.card-odd-box-ab:nth-child(11) {
+
+      grid-column: 3 / 5 !important;
+    }
+
+    .teen2other>.teen6-card-section>.card-odd-box-ab:nth-child(12) {
+
+      grid-column: 5 / 7 !important;
+    }
+
+    .teen2other>.teen6-card-section>.card-odd-box-ab:nth-child(13) {
+
+      grid-column: 7 / 9 !important;
+    }
+
+
+    /* =======================================================
+      CARD VALUE
+      ABOVE CARD
+    ======================================================= */
+
+    .teen2other>.teen6-card-section .casino-nation-book {
+
+      width: 100% !important;
+
+      height: 18px !important;
+
+      display: flex !important;
+
+      align-items: center !important;
+      justify-content: center !important;
+
+      font-size: 10px !important;
+
+      line-height: 18px !important;
+
+      white-space: nowrap !important;
+    }
+
+
+    /* =======================================================
+      CARD IMAGE
+    ======================================================= */
+
+    .teen2other>.teen6-card-section .card-odd-box-ab img {
+
+      width: 38px !important;
+
+      height: 55px !important;
+
+      object-fit: contain !important;
+
+      display: block !important;
+    }
+
+
+    /* =======================================================
+      CARD IMAGE WRAPPER
+    ======================================================= */
+
+    .teen2other>.teen6-card-section .card-odd-box-ab>div.position-relative {
+
+      width: 100% !important;
+
+      display: flex !important;
+
+      align-items: center !important;
+      justify-content: center !important;
+
+      position: relative !important;
+      height: 64px !important;
+    }
+
+
+
+
+  }
+
+  @media (max-width: 767px) {
+    .teen6-mobile-main-player .teen6-mobile-player-title-hidden {
+      display: none !important;
+    }
+
+    .teen6-wrapper .teen6-card-section .card-odd-box-ab {
+      height: 68px !important;
+      min-height: 68px !important;
+    }
+
+    .teen2other>.teen6-card-section .casino-nation-book {
+      font-size: 14px !important;
+    }
+  }
+
+  /* =====================================================
+   TEEN6 - DYNAMIC ROW HEIGHT FOR CARD BET AMOUNT
+===================================================== */
+
+  @media (max-width: 767px) {
+
+    /* Card height should grow according to its content */
+    .teen6-wrapper .teen6-card-section .card-odd-box-ab {
+      height: auto !important;
+      min-height: 0 !important;
+      overflow: visible !important;
+      margin-top: 5px !important;
+    }
+
+    /* Keep profit/loss in normal document flow */
+    .teen6-wrapper .teen6-card-section .teen6-card-profit-loss {
+      position: static !important;
+      top: auto !important;
+      left: auto !important;
+
+      width: 100% !important;
+      min-height: 16px !important;
+
+      margin-top: 7px !important;
+
+      line-height: 16px !important;
+      font-size: 12px !important;
+
+      text-align: center !important;
+      white-space: nowrap !important;
+
+      overflow: visible !important;
+      z-index: 5 !important;
+    }
+
+    /* Don't reserve space when there is no bet */
+    .teen6-wrapper .teen6-card-section .teen6-card-profit-loss:empty {
+      display: none !important;
+    }
+
+    /* Grid automatically adjusts each row height */
+    .teen6-wrapper .teen6-card-section {
+      grid-auto-rows: auto !important;
+      align-items: start !important;
+      row-gap: 8px !important;
+      overflow: visible !important;
+    }
+
+    
+  .teen6-wrapper .teen6-card-section
+  .card-odd-box-ab:has(.teen6-card-locked)
+  > .casino-nation-book {
+
+    position: absolute !important;
+
+    top: 0 !important;
+    left: 0 !important;
+
+    width: 100% !important;
+
+    height: 18px !important;
+    min-height: 18px !important;
+
+    padding: 0 !important;
+    margin: 0 !important;
+
+    line-height: 18px !important;
+
+    display: flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+
+    overflow: visible !important;
+
+    z-index: 6 !important;
+  }
+
+
+  }
+
+
+ 

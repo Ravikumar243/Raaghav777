@@ -1,0 +1,276 @@
+
+
+.casino-odd-box-container-queen {
+  width: calc(25% - 7.5px);
+  margin-right: 10px;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+}
+
+.casino-odd-box-container-queen .casino-odds-box {
+  width: 49%;
+  height: 50px;
+}
+
+.casino-odds-box.back {
+    border: 2px solid #72bbef;
+    background-color: #72bbef40;
+}
+.casino-odds-box.lay {
+    border: 2px solid #f994ba;
+    background-color: #f994ba40;
+}
+
+.com-casino-table-box .casino-odd-box-container-queen:last-child {
+  margin-right: 0px;
+}
+
+
+
+.casino-odd-box-container-queen .casino-odds-box.queen-locked {
+  position: relative !important;
+  overflow: hidden !important;
+  cursor: not-allowed !important;
+  opacity: 1 !important;
+}
+
+
+
+.casino-odd-box-container-queen .casino-odds-box.queen-locked::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+
+  background-color: var(--app-lucky-suspended-box-bg);
+
+  z-index: 5;
+  pointer-events: none;
+}
+
+
+
+.casino-odd-box-container-queen
+  .casino-odds-box.queen-locked
+  .lock-img {
+  position: absolute !important;
+
+  top: 50% !important;
+  left: 50% !important;
+
+  transform: translate(-50%, -50%) !important;
+
+  width: 20px !important;
+  height: 20px !important;
+
+  display: block !important;
+
+  z-index: 10 !important;
+
+  pointer-events: none;
+
+  filter: var(--app-poison-lock-filter) !important;
+}
+
+
+/* =========================================================
+   QUEEN MOBILE VISIBILITY
+========================================================= */
+
+.queen-mobile-row {
+  display: none;
+}
+
+
+/* =========================================================
+   MOBILE ONLY
+========================================================= */
+
+@media (max-width: 768px) {
+
+  /* IMPORTANT:
+     Make mobile rows stack vertically
+     instead of behaving like desktop flex items
+  */
+  .queen-com-casino-table-box {
+    width: 100% !important;
+    display: block !important;
+    flex-wrap: unset !important;
+    overflow: hidden !important;
+  }
+
+  .queen-desktop {
+    display: none !important;
+  }
+
+  .queen-mobile-row {
+    width: 100% !important;
+    height: 40px !important;
+
+    display: grid !important;
+    grid-template-columns: 50% 25% 25% !important;
+
+    margin: 0 !important;
+    padding: 0 !important;
+
+    gap: 0 !important;
+
+    box-sizing: border-box !important;
+  }
+
+  .queen-mobile-total {
+    width: 100% !important;
+    height: 36px !important;
+
+    display: flex !important;
+    align-items: center !important;
+    justify-content: flex-start !important;
+
+    padding-left: 5px !important;
+
+    box-sizing: border-box !important;
+
+    background: #414141;
+
+    border-bottom: 2px solid #292929;
+
+    color: var(--announcement-text);
+  }
+
+  .queen-mobile-total b {
+    font-size: 10px !important;
+    line-height: 1 !important;
+    font-weight: 700 !important;
+    text-transform: uppercase;
+  }
+
+  .queen-mobile-back,
+  .queen-mobile-lay {
+    width: 100% !important;
+    height: 36px !important;
+
+    display: flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+
+    margin: 0 !important;
+    padding: 0 !important;
+
+    box-sizing: border-box !important;
+
+    position: relative !important;
+    overflow: hidden !important;
+
+    color: var(--announcement-text) !important;
+
+    font-size: 13px;
+    font-weight: 600;
+  }
+
+  .queen-mobile-back {
+    border: 2px solid #72bbef !important;
+    background-color: #72bbef40 !important;
+  }
+
+  .queen-mobile-lay {
+    border: 2px solid #f994ba !important;
+    background-color: #f994ba40 !important;
+    margin-left: 5px !important;
+  }
+
+  /* Suspended */
+  .queen-mobile-locked {
+    position: relative !important;
+    overflow: hidden !important;
+    cursor: not-allowed !important;
+  }
+
+  .queen-mobile-overlay {
+    position: absolute !important;
+    inset: 0 !important;
+
+    width: 100% !important;
+    height: 100% !important;
+
+    background-color: var(
+      --app-lucky-suspended-box-bg
+    ) !important;
+
+    z-index: 5 !important;
+    pointer-events: none !important;
+  }
+
+  .queen-mobile-locked .lock-img {
+    position: absolute !important;
+
+    top: 50% !important;
+    left: 50% !important;
+
+    transform: translate(-50%, -50%) !important;
+
+    width: 15px !important;
+    height: 15px !important;
+
+    margin: 0 !important;
+    padding: 0 !important;
+
+    display: block !important;
+
+    z-index: 10 !important;
+    pointer-events: none !important;
+
+    filter: var(
+      --app-poison-lock-filter
+    ) !important;
+  }
+
+}
+
+
+@media (max-width: 768px) {
+  .queen-mobile-row {
+    display: flex !important;
+    align-items: center !important;
+    justify-content: space-between !important;
+    gap: 4px !important;
+    width: 100% !important;
+    height: 36px !important;
+    padding: 0 3px !important;
+    box-sizing: border-box !important;
+  }
+
+  .queen-mobile-total {
+    display: flex !important;
+    align-items: center !important;
+    justify-content: space-between !important;
+    flex: 1 1 auto !important;
+    min-width: 0 !important;
+    height: 36px !important;
+    padding: 0 5px !important;
+    box-sizing: border-box !important;
+    gap: 6px !important;
+  }
+
+  .queen-mobile-total b {
+    white-space: nowrap !important;
+    flex-shrink: 1 !important;
+  }
+
+  .queen-mobile-book {
+    display: flex !important;
+    align-items: center !important;
+    justify-content: flex-end !important;
+    flex-shrink: 0 !important;
+    white-space: nowrap !important;
+    margin-left: auto !important;
+  }
+
+  .queen-mobile-back,
+  .queen-mobile-lay {
+    flex: 0 0 25% !important;
+    width: auto !important;
+    min-width: 0 !important;
+    height: 30px !important;
+    margin: 0 !important;
+  }
+}

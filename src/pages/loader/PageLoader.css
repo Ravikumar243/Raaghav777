@@ -1,0 +1,120 @@
+
+.page-loader {
+  position: fixed;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  background: #222831;
+  overflow: hidden;
+  z-index: 999999;
+}
+
+/* Ball */
+.ball-wrapper {
+  width: 60px;
+  height: 60px;
+  position: relative;
+  z-index: 2;
+  animation: bounce 1.4s cubic-bezier(.25, .46, .45, .94) infinite;
+}
+
+.ball {
+  width: 100%;
+  height: 100%;
+  display: block;
+  object-fit: contain;
+  animation: spin 1.4s linear infinite;
+}
+
+/* Ground shadow */
+.shadow {
+  width: 48px;
+  height: 9px;
+  margin-top: 2px;
+
+  border-radius: 50%;
+  background: #555b9d;
+
+  box-shadow: 0 0 8px rgba(100, 105, 200, 0.35);
+
+  transform: scaleX(1.2);
+  transform-origin: center;
+
+  animation: shadowBounce 1.4s cubic-bezier(.25, .46, .45, .94) infinite;
+}
+
+/* Ball movement */
+@keyframes bounce {
+
+  /* Ground touch */
+  0% {
+    transform: translateY(0);
+  }
+
+  /* Maximum height */
+  30% {
+    transform: translateY(-130px);
+  }
+
+  /* First ground touch */
+  50% {
+    transform: translateY(0);
+  }
+
+  /* Second smaller bounce */
+  68% {
+    transform: translateY(-48px);
+  }
+
+  /* Second ground touch */
+  82% {
+    transform: translateY(0);
+  }
+
+  /* Final tiny bounce */
+  92% {
+    transform: translateY(-14px);
+  }
+
+  /* Final ground touch */
+  100% {
+    transform: translateY(0);
+  }
+}
+
+/* Ball rotation */
+@keyframes spin {
+  from {
+    transform: rotate(0deg);
+  }
+
+  to {
+    transform: rotate(720deg);
+  }
+}
+
+/* Shadow expands when ball touches ground */
+@keyframes shadowBounce {
+
+  0%, 50%, 82%, 100% {
+    transform: scaleX(1.2);
+    opacity: 1;
+  }
+
+  30% {
+    transform: scaleX(0.35);
+    opacity: 0.25;
+  }
+
+  68% {
+    transform: scaleX(0.65);
+    opacity: 0.5;
+  }
+
+  92% {
+    transform: scaleX(0.9);
+    opacity: 0.75;
+  }
+}

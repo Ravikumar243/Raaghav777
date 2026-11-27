@@ -1,0 +1,498 @@
+/* =====================================================
+   ANDAR BAHAR MOBILE RESULT
+===================================================== */
+
+  .ab-card-section{
+    width: 100%;
+    display: flex;
+    gap: 5px;
+  }
+
+.ab-mobile-result {
+  display: none;
+}
+
+
+
+
+@media (max-width: 767px) {
+
+  .ab-mobile-result {
+    display: block;
+    width: 100%;
+    height: auto;
+
+    margin: 0;
+    padding: 3px 0 4px;
+
+    background: #303030;
+
+    box-sizing: border-box;
+
+    overflow: hidden;
+  }
+
+
+
+
+  /* ===================================================
+     NEXT CARD COUNT
+  =================================================== */
+
+  .ab-mobile-next-count {
+    width: 100%;
+    height: 22px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    margin: 0;
+    padding: 0;
+
+    color: #aaa;
+
+    font-size: 9px;
+    font-weight: 500;
+
+    line-height: 22px;
+
+    box-sizing: border-box;
+  }
+
+  .ab-mobile-next-count span {
+    color: #ffd600;
+    font-weight: 600;
+  }
+
+
+  /* ===================================================
+     RESULT ROW
+  =================================================== */
+
+  .ab-mobile-result-row {
+    width: 100%;
+    height: 29px;
+
+    display: flex;
+    align-items: center;
+
+    margin: 0;
+    padding: 0;
+
+    box-sizing: border-box;
+  }
+
+
+  /* ===================================================
+     ANDAR / BAHAR TEXT
+  =================================================== */
+
+  .ab-mobile-result-label {
+    width: 65px;
+    min-width: 65px;
+
+    height: 29px;
+
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+
+    padding-right: 7px;
+
+    color: #aaa;
+
+    font-size: 10px;
+    font-weight: 700;
+
+    text-transform: uppercase;
+
+    box-sizing: border-box;
+  }
+
+
+  /* ===================================================
+     SLIDER WRAPPER
+  =================================================== */
+
+  .ab-mobile-slider-wrapper {
+    flex: 1;
+
+    min-width: 0;
+
+    height: 29px;
+
+    display: flex;
+    align-items: center;
+
+    box-sizing: border-box;
+  }
+
+
+  /* ===================================================
+     LEFT / RIGHT ARROW
+  =================================================== */
+
+  .ab-mobile-arrow {
+    flex: 0 0 20px;
+
+    width: 20px;
+    min-width: 20px;
+
+    height: 29px;
+
+    padding: 0;
+    margin: 0;
+
+    border: 0;
+    outline: none;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    background: transparent;
+
+    color: #777;
+
+    font-size: 22px;
+    font-weight: 400;
+
+    line-height: 29px;
+
+    cursor: pointer;
+
+    box-sizing: border-box;
+
+    z-index: 10;
+  }
+
+  .ab-mobile-arrow:active {
+    color: #fff;
+  }
+
+
+  /* ===================================================
+     SLIDER CONTAINER
+  =================================================== */
+
+  .ab-mobile-slider {
+    flex: 1;
+
+    min-width: 0;
+
+    width: 100%;
+    height: 29px;
+
+    overflow: hidden;
+
+    box-sizing: border-box;
+  }
+
+
+  /* ===================================================
+     SLICK
+  =================================================== */
+
+  .ab-mobile-slider .slick-slider {
+    width: 100%;
+    height: 29px;
+  }
+
+  .ab-mobile-slider .slick-list {
+    width: 100%;
+    height: 29px;
+
+    overflow: hidden;
+  }
+
+  .ab-mobile-slider .slick-track {
+    height: 29px;
+
+    display: flex;
+    align-items: center;
+  }
+
+
+  /* ===================================================
+     EACH SLIDE
+  =================================================== */
+
+  .ab-mobile-slider .slick-slide {
+    height: 29px;
+
+    box-sizing: border-box;
+  }
+
+  .ab-mobile-slider .slick-slide > div {
+    height: 29px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+
+
+  .ab-mobile-slide {
+    width: 100%;
+
+    height: 29px;
+
+    display: flex !important;
+
+    align-items: center;
+    justify-content: center;
+
+    padding: 0 2px;
+
+    box-sizing: border-box;
+  }
+
+
+  /* ===================================================
+     RESULT CARD
+  =================================================== */
+
+  .ab-mobile-result-card {
+    width: 22px;
+    height: 27px;
+
+    display: block;
+
+    object-fit: fill;
+
+    margin: 0;
+
+    border-radius: 1px;
+
+    box-sizing: border-box;
+  }
+
+
+  /* ===================================================
+     EMPTY CARD
+  =================================================== */
+
+  .ab-mobile-empty-card {
+    width: 22px;
+    height: 27px;
+
+    visibility: hidden;
+  }
+
+
+  /* ===================================================
+     REMOVE SLICK OUTLINE / EXTRA SPACING
+  =================================================== */
+
+  .ab-mobile-slider .slick-slide,
+  .ab-mobile-slider .slick-slide > div {
+    outline: none;
+  }
+
+}
+
+
+
+@media (max-width: 767px) {
+
+  .ab-mobile-result-row {
+    width: 100%;
+    height: 41px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    box-sizing: border-box;
+  }
+
+
+  /* =========================================
+     LABEL
+  ========================================= */
+
+  .ab-mobile-result-label {
+    width: 65px;
+    min-width: 65px;
+
+    height: 41px;
+
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+
+    padding-right: 7px;
+
+    color: #aaa;
+
+    font-size: 12px;
+    font-weight: 700;
+
+    box-sizing: border-box;
+  }
+
+
+  /* =========================================
+     SLIDER WRAPPER
+  ========================================= */
+
+  .ab-mobile-slider-wrapper {
+    width: 133px;
+    min-width: 133px;
+    max-width: 133px;
+
+    height: 41px;
+
+    display: flex;
+    align-items: center;
+
+    flex: 0 0 133px;
+
+    box-sizing: border-box;
+  }
+
+
+  /* =========================================
+     ARROWS
+  ========================================= */
+
+  .ab-mobile-arrow {
+    width: 19px;
+    min-width: 19px;
+    max-width: 19px;
+
+    height: 41px;
+
+    padding: 0;
+    margin: 0;
+
+    border: 0;
+    outline: none;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    background: transparent;
+
+    color: #777;
+
+    font-size: 21px;
+    line-height: 41px;
+
+    flex: 0 0 19px;
+
+    z-index: 5;
+  }
+
+
+  /* =========================================
+     SLIDER
+  ========================================= */
+
+  .ab-mobile-slider {
+    width: 95px;
+    min-width: 95px;
+    max-width: 95px;
+
+    height: 41px;
+
+    flex: 0 0 95px;
+
+    overflow: hidden;
+
+    box-sizing: border-box;
+  }
+
+
+  .ab-mobile-slider .slick-slider {
+    width: 95px;
+    height: 41px;
+  }
+
+
+  .ab-mobile-slider .slick-list {
+    width: 95px;
+    height: 41px;
+
+    overflow: hidden;
+  }
+
+
+  .ab-mobile-slider .slick-track {
+    height: 41px;
+
+    display: flex;
+    align-items: center;
+  }
+
+
+  /* =========================================
+     EACH SLIDE
+  ========================================= */
+
+  .ab-mobile-slider .slick-slide {
+    height: 41px;
+
+    box-sizing: border-box;
+  }
+
+
+  .ab-mobile-slider .slick-slide > div {
+    height: 41px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+
+
+  .ab-mobile-slide {
+    width: 31.66px;
+
+    height: 41px;
+
+    display: flex !important;
+
+    align-items: center;
+    justify-content: center;
+
+    padding: 0;
+
+    box-sizing: border-box;
+  }
+
+
+  /* =========================================
+     RESULT CARD
+  ========================================= */
+
+  .ab-mobile-result-card {
+    width: 27px;
+    height: 39px;
+
+    display: block;
+
+    object-fit: fill;
+
+    margin: 0;
+
+    border-radius: 1px;
+
+    box-sizing: border-box;
+  }
+
+
+  /* =========================================
+     EMPTY
+  ========================================= */
+
+  .ab-mobile-empty-card {
+    width: 27px;
+    height: 39px;
+
+    visibility: hidden;
+  }
+
+}

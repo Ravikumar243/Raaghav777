@@ -1,0 +1,383 @@
+@import url('https://fonts.googleapis.com/css2?family=Rajdhani:wght@300;400;500;600;700&display=swap');
+
+
+.card-meter-board {
+  width: 100%;
+  box-sizing: border-box;
+  margin-top: 5px;
+  overflow: hidden;
+}
+
+
+
+.top-board {
+  width: 100%;
+  min-height: 145px;
+  background-color: var(--app-casino-meter-top-card-bg);
+  padding: 15px 30px;
+  box-sizing: border-box;
+
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 5px;
+}
+
+
+/* =========================================================
+   LOW / HIGH ROW
+========================================================= */
+
+.card-status {
+  width: 100%;
+  min-height: 55px;
+
+  display: flex;
+  align-items: center;
+  flex-wrap: nowrap;
+
+  box-sizing: border-box;
+
+  position: relative;
+}
+
+
+.card-status > div:first-child {
+  width: 120px !important;
+  min-width: 120px;
+
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+
+  white-space: nowrap;
+
+  position: relative;
+  z-index: 2;
+}
+
+
+
+.card-status > div:last-child {
+  position: absolute;
+
+  left: 50%;
+  top: 50%;
+
+  transform: translate(-50%, -50%);
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  flex-wrap: nowrap;
+
+  gap: 5px !important;
+
+  width: max-content;
+  max-width: calc(100% - 160px);
+}
+
+.card-status b {
+  font-family: "Rajdhani", sans-serif;
+  color: #21ff21;
+  font-size: 22px;
+  font-weight: 500;
+}
+
+
+/* =========================================================
+   TOP RESULT CARDS
+========================================================= */
+
+.card-status>div:last-child {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 5px !important;
+}
+
+
+.card-multi {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.card-multi img {
+  display: block;
+
+  width: auto;
+  height: 42px;
+
+  object-fit: contain;
+  background: #fff;
+}
+
+/* =========================================================
+   BOTTOM LOW / HIGH GRID
+========================================================= */
+
+.card-meter-grid {
+  width: 100%;
+
+  display: flex;
+  flex-wrap: nowrap;
+  align-items: stretch;
+
+  gap: 10px;
+
+  padding: 0 4px 5px;
+  box-sizing: border-box;
+}
+
+
+/* =========================================================
+   LOW / HIGH PANEL
+========================================================= */
+
+.bottom-grid {
+  position: relative;
+
+  width: calc(50% - 5px);
+  min-width: 0;
+
+  padding: 10px 15px 12px;
+
+  box-sizing: border-box;
+
+  border: 1px solid var(--table-border);
+  background-color: var(--app-teenpatti-input-bg);
+
+  cursor: pointer;
+
+  overflow: hidden;
+}
+
+
+/* =========================================================
+   LOW / HIGH TITLE
+========================================================= */
+
+.bottom-grid>div:first-child {
+  width: 100%;
+}
+
+
+.bottom-grid .text-center.d-flex.justify-content-center.align-items-center {
+  min-height: 45px !important;
+
+  font-size: 14px;
+  font-weight: 600;
+
+  color: #ffd400 !important;
+
+  margin: 0;
+}
+
+
+
+.casino-nation-book {
+  width: 100%;
+
+  margin-top: 5px;
+
+  text-align: center;
+}
+
+
+.casino-nation-book .market-book {
+  font-size: 13px;
+  font-weight: 600;
+}
+
+/* =========================================================
+   CMETER BET AREA
+========================================================= */
+
+.cmeter-bet-area {
+  width: 100%;
+  position: relative !important;
+  overflow: hidden !important;
+  box-sizing: border-box;
+}
+
+
+/* =========================================================
+   CMETER TITLE
+========================================================= */
+
+.cmeter-title {
+  min-height: 50px !important;
+  width: 100%;
+
+  color: #ffd400 !important;
+
+  font-size: 20px;
+  font-weight: 700;
+
+  position: relative;
+  z-index: 1;
+}
+
+.cmeter-title b {
+  color: #ffd400 !important;
+}
+
+
+/* =========================================================
+   CMETER CARDS
+========================================================= */
+
+.cmeter-card-box {
+  width: 100%;
+
+  display: flex;
+  flex-wrap: wrap;
+
+  justify-content: center;
+  align-items: center;
+
+  gap: 10px;
+
+  padding: 10px 0;
+
+  box-sizing: border-box;
+
+  position: relative;
+  z-index: 1;
+}
+
+
+/* =========================================================
+   INDIVIDUAL CARD
+========================================================= */
+
+.card-meter-grid .card-odd-box-ab {
+  width: 40px;
+  height: 46px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  box-sizing: border-box;
+
+  border: 1px solid rgba(255, 214, 0, 0.35);
+
+  background: rgba(0, 0, 0, 0.08);
+
+  position: relative;
+}
+
+
+.card-meter-grid .card-odd-box-ab img {
+  display: block;
+
+  width: auto;
+  height: 56px;
+
+  max-width: 100%;
+
+  object-fit: contain;
+}
+
+
+/* =========================================================
+   CMETER SUSPENDED
+   SAME APPROACH AS BACCARAT
+========================================================= */
+
+.card-meter-grid .cmeter-bet-area.cmeter-locked {
+  position: relative !important;
+
+  overflow: hidden !important;
+
+  cursor: not-allowed !important;
+
+  opacity: 1 !important;
+}
+
+
+/* =========================================================
+   SUSPENDED OVERLAY
+========================================================= */
+
+.card-meter-grid .cmeter-card-box.cmeter-locked::before {
+
+  content: "";
+
+  position: absolute;
+
+  inset: 0;
+
+  width: 100%;
+  height: 100%;
+
+  background-color: var(--app-lucky-suspended-box-bg);
+
+  z-index: 5;
+  padding-top: 10px;
+  pointer-events: none;
+}
+
+
+/* =========================================================
+   LOCK
+========================================================= */
+
+.card-meter-grid .cmeter-bet-area.cmeter-locked .lock-img {
+
+  position: absolute !important;
+
+  top: 50% !important;
+  left: 50% !important;
+
+  transform: translate(-50%, -50%) !important;
+
+  width: 24px !important;
+  height: 24px !important;
+
+  margin: 0 !important;
+  padding: 0 !important;
+
+  display: block !important;
+
+  z-index: 10 !important;
+
+  pointer-events: none !important;
+
+  filter: var(--app-poison-lock-filter) !important;
+}
+
+
+/* =========================================================
+   MAKE SURE CONTENT IS BELOW OVERLAY
+========================================================= */
+
+.card-meter-grid .cmeter-bet-area.cmeter-locked .cmeter-title,
+.card-meter-grid .cmeter-bet-area.cmeter-locked .cmeter-card-box {
+  position: relative;
+  z-index: 1;
+}
+
+
+.card-section,
+.card-section h5,
+.cards-container,
+.single-card-img {
+  box-sizing: border-box;
+}
+
+
+
+@media (max-width: 768px){
+  .card-meter-grid {
+    flex-direction: column;
+    gap:10px;
+  }
+  .cmeter-card-box{
+    column-gap: 30px;
+  }
+}

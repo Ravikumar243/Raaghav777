@@ -1,0 +1,136 @@
+.latest-event {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  width: 100%;
+  margin-bottom: 4px;
+  /* background: var(--bg-primary); */
+  background-color: transparent;
+  padding: 0;
+  align-items: flex-start;
+}
+
+.latest-event-item {
+  flex: 1;
+  max-width: 100%;
+  min-width: calc(20% - 4px);
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  padding: 4px;
+  /* background: var(--bg-secondary); */
+  margin-right: 4px;
+  border-radius: 0;
+  color: var(--app-input-text);
+  margin-bottom: 0;
+}
+
+.latest-event-item a {
+  color: var(--app-input-text) !important;
+  font-size: 16px;
+  text-align: center;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+}
+
+.latest-event-item a span {
+  margin-left: 5px;
+  white-space: nowrap;
+  height: auto;
+  max-width: calc(100% - 42px);
+  width: 100%;
+  text-overflow: ellipsis;
+  overflow: hidden;
+}
+
+.blink_me {
+  /* animation: blinker 1s linear infinite; */
+  animation: none;
+  justify-content: space-between;
+}
+
+@keyframes blinker {
+  1% {
+    opacity: 1;
+  }
+
+  50% {
+    opacity: 0;
+  }
+
+  100% {
+    opacity: 1;
+  }
+}
+
+.icon-4:before {
+  content: "\e905";
+}
+.latest-event-mobile{
+    display:none;
+}
+
+@media(max-width:1199px){
+
+    .latest-event-desktop{
+        display:none;
+    }
+
+    .latest-event-mobile{
+        display:block;
+        height:40px;
+        overflow:hidden;
+       
+    }
+
+   .fixture-content .latest-event-item{
+    animation:fixtureSlide 5s ease-in-out;
+}
+}
+
+@media (max-width : 768px) {
+  .latest-event{
+    display: none;
+  }
+}
+/* @keyframes slideUp{
+
+    from{
+        transform:translateY(100%);
+        opacity:0;
+    }
+
+    to{
+        transform:translateY(0);
+        opacity:1;
+    }
+
+} */
+
+@keyframes fixtureSlide{
+
+    0%{
+        transform:translateY(100%);
+        opacity:0;
+    }
+
+    10%{
+        transform:translateY(0);
+        opacity:1;
+    }
+
+    80%{
+        transform:translateY(0);
+        opacity:1;
+    }
+
+    100%{
+        transform:translateY(-100%);
+        opacity:0;
+    }
+
+}
+

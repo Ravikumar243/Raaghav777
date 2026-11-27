@@ -1,0 +1,492 @@
+.custom-footer {
+  width: 100%;
+  background: var(--app-bg);
+  color: var(--app-footer-text);
+  margin-top: 10px;
+  overflow: hidden;
+}
+
+
+/* =========================
+   TOP BAR
+========================= */
+
+.footer-top-bar {
+  height: 46px;
+  background: #444;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.footer-top-bar h3 {
+  color: var(--app-footer-primary-text);
+  margin: 0;
+
+  font-size: 18px;
+  font-weight: 700;
+  line-height: 1;
+}
+
+
+/* =========================
+   BODY
+========================= */
+
+.footer-body {
+  padding: 18px 55px 8px;
+}
+
+
+/* =========================
+   LINKS
+========================= */
+
+.footer-links {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  gap: 18px;
+
+  margin-bottom: 24px;
+}
+
+ .footer-links a {
+    display: inline-block;
+
+    width: fit-content;
+
+    justify-self: center;
+
+    font-size: 12px;
+    font-weight: 600;
+
+    text-align: center;
+    line-height: 1.2;
+    color: var(--app-footer-text);
+    text-decoration: none;
+
+    border-bottom: 1px solid var(--app-footer-text);
+
+    padding-bottom: 2px;
+  }
+.footer-links span {
+  color: #aeb3b8;
+  font-size: 22px;
+}
+
+
+/* =========================
+   SECURITY
+========================= */
+
+.footer-security {
+  display: flex;
+
+  justify-content: space-between;
+  align-items: center;
+
+  margin-bottom: 14px;
+}
+
+
+/* =========================
+   SSL
+========================= */
+
+.ssl-box {
+  display: flex;
+  align-items: center;
+
+  gap: 14px;
+}
+
+.ssl-box img {
+  width: 150px;
+  height: auto;
+
+  object-fit: contain;
+}
+
+.ssl-text {
+  display: flex;
+  flex-direction: column;
+}
+
+.ssl-text strong {
+  color: var(--app-footer-text);
+
+  font-size: 13px;
+  font-weight: 700;
+
+  line-height: 1.1;
+}
+
+.ssl-text p {
+  margin: 2px 0 0;
+
+  color: var(--app-footer-text);
+
+  font-size: 13px;
+  line-height: 1.2;
+}
+
+
+/* =========================
+   CERTIFICATION ICONS
+========================= */
+
+.certification-icons {
+  display: flex;
+
+  align-items: center;
+
+  gap: 12px;
+}
+
+.certification-icons img {
+  width: 30px;
+  height: 30px;
+
+  object-fit: contain;
+}
+
+
+/* =========================
+   DIVIDER
+========================= */
+
+.footer-body hr {
+  border: 0;
+
+  border-top: 1px dashed var(--app-bg-text);
+
+  margin: 0;
+}
+
+
+/* =========================
+   COPYRIGHT
+========================= */
+
+.copyright {
+  text-align: center;
+
+  margin: 15px 0 0;
+
+  color: var(--app-footer-text);
+
+  font-size: 13px;
+
+  line-height: 1.2;
+}
+
+
+/* =========================================================
+   MOBILE
+========================================================= */
+
+@media (max-width: 768px) {
+
+  .custom-footer {
+    margin-top: 5px;
+  }
+
+
+  /* =========================
+     TOP BAR
+  ========================= */
+
+  .footer-top-bar {
+    height: 38px;
+
+    justify-content: flex-start;
+
+    padding: 0 7px;
+  }
+
+  .footer-top-bar h3 {
+    font-size: 18px;
+
+    font-weight: 700;
+  }
+
+
+  /* =========================
+     BODY
+  ========================= */
+
+  .footer-body {
+    padding: 7px 7px 6px;
+  }
+
+
+  /* =========================
+     LINKS
+  ========================= */
+
+  .footer-links {
+    display: grid;
+
+    grid-template-columns: 1fr 1fr;
+
+    column-gap: 15px;
+    row-gap: 8px;
+
+    width: 100%;
+
+    margin-bottom: 8px;
+  }
+
+  .footer-links a {
+    font-size: 12px;
+
+    font-weight: 600;
+
+    text-align: center;
+
+    line-height: 1.2;
+    /* border-bottom: 1px solid var(--announcement-text); */
+  }
+
+  .footer-links span {
+    display: none;
+  }
+
+
+  /* =========================
+     SECURITY SECTION
+  ========================= */
+
+  .footer-security {
+    display: flex;
+
+    flex-direction: column;
+
+    justify-content: center;
+    align-items: center;
+
+    width: 100%;
+
+    margin-bottom: 7px;
+  }
+
+
+  /* =========================
+     SSL - CENTER
+  ========================= */
+
+  .ssl-box {
+    display: flex;
+
+    justify-content: center;
+    align-items: center;
+
+    gap: 7px;
+
+    width: 100%;
+  }
+
+  .ssl-box img {
+    width: 100px;
+
+    height: auto;
+  }
+
+  .ssl-text {
+    text-align: left;
+    margin-left: .5rem;
+  }
+
+  .ssl-text strong {
+    font-size: 12px;
+
+    line-height: 1.1;
+  }
+
+  .ssl-text p {
+    font-size: 12px;
+
+    margin: 1px 0 0;
+
+    line-height: 1.1;
+  }
+
+
+  /* =========================
+     18+ / GAMECARE / GT
+     BELOW SSL
+  ========================= */
+
+  .certification-icons {
+    display: flex;
+
+    justify-content: center;
+    align-items: center;
+
+    gap: 7px;
+
+    width: 100%;
+
+    margin-top: 7px;
+    margin-right: 0;
+  }
+
+  .certification-icons img {
+    width: 30px;
+    height: 30px;
+
+    object-fit: contain;
+  }
+
+
+  /* =========================
+     DIVIDER
+  ========================= */
+
+  .footer-body hr {
+    border: 0;
+
+    border-top: 1px dashed #858b90;
+
+    margin: 0;
+  }
+
+
+  /* =========================
+     COPYRIGHT
+  ========================= */
+
+  .copyright {
+    text-align: center;
+
+    font-size: 9px;
+
+    margin: 8px 0 0;
+
+    line-height: 1.1;
+  }
+}
+
+
+
+.age-popup-content {
+    height: 100%;
+    overflow-y: auto;
+    background-color: var(--app-table-bg);
+    padding: 100px 64px 30px 64px;
+
+    box-sizing: border-box;
+
+    font-family: Arial, sans-serif;
+}
+
+
+/* =========================
+   18+ ICON
+========================= */
+
+.age-popup-icon {
+    margin-bottom: 5px;
+}
+
+.age-popup-icon img {
+    width: 50px;
+    height: 50px;
+    object-fit: contain;
+}
+
+
+/* =========================
+   HEADING
+========================= */
+
+.age-popup-content h3 {
+    margin: 0 0 22px;
+
+    color: var(--app-game-bet-text);;
+    font-size: 14px;
+    font-weight: 700;
+}
+
+
+/* =========================
+   TEXT
+========================= */
+
+.age-popup-content p {
+    margin: 0 0 22px;
+
+    color: var(--app-game-bet-text);;
+
+    font-size: 13.5px;
+    line-height: 1.45;
+}
+.age-popup-content a {
+  font-weight: 400;
+  color: #007bff;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+.age-popup-content a:hover {
+  text-decoration: underline;
+}
+
+/* =========================
+   SUB HEADING
+========================= */
+
+.age-popup-content h4 {
+    margin: 25px 0 22px;
+
+    color: var(--app-game-bet-text);
+
+    font-size: 14px;
+    font-weight: 700;
+}
+
+
+/* =========================
+   POPUP SCROLLBAR
+========================= */
+
+.age-popup-content::-webkit-scrollbar {
+    width: 8px;
+}
+
+.age-popup-content::-webkit-scrollbar-track {
+    background: var(--app-table-bg);
+}
+
+.age-popup-content::-webkit-scrollbar-thumb {
+    background: #999;
+    border-radius: 5px;
+}
+
+.age-popup-content::-webkit-scrollbar-thumb:hover {
+    background: #777;
+}
+
+
+/* =========================
+   MOBILE
+========================= */
+
+@media (max-width: 600px) {
+
+    .age-popup {
+        width: calc(100% - 20px);
+        height: 90vh;
+    }
+
+    .age-popup-content {
+        padding: 70px 30px 25px;
+    }
+
+    .age-popup-content p {
+        font-size: 12px;
+    }
+}

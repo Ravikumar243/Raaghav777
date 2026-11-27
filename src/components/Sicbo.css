@@ -1,0 +1,727 @@
+.sicbo-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.sicbo-title-box {
+  background-color: #666666;
+  color: #fff;
+  border-radius: 10px;
+  padding: 0 5px;
+  height: 18px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 11px;
+  min-width: 70px;
+  -webkit-border-radius: 10px;
+  -moz-border-radius: 10px;
+  -ms-border-radius: 10px;
+  -o-border-radius: 10px;
+}
+.sicbo-middle {
+  display: flex;
+  flex-wrap: nowrap;
+  margin-top: 5px;
+  justify-content: space-between;
+}
+.sicbo-square-box {
+  text-transform: uppercase;
+  background-image:var(--app-sicbo-box-bg);
+  border-radius: 6px;
+  padding: 5px;
+  color: #1d1b2d;
+  display: flex;
+  justify-content: center;
+  flex-direction: column;
+  align-items: center;
+  margin: 0 1px;
+  flex: 1 1 auto;
+  cursor: pointer;
+}
+.sicbo-middle-small,
+.sicbo-middle-big {
+  flex: unset;
+  min-width: 60px;
+}
+.sicbo-middle-top-row {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  width: 100%;
+}
+.sicbo-middle-middle-row {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  margin-top: 10px;
+  width: 100%;
+}
+.sicbo-cube-box-container {
+  display: flex;
+  flex-wrap: wrap;
+  flex-direction: column;
+  margin: 0 1px;
+}
+.sicbo-middle-middle-row .sicbo-cube-box-container {
+  flex: 1 auto;
+}
+.sicbo-cube-box-group {
+  display: flex;
+  flex-wrap: wrap;
+  margin-top: 5px;
+}
+.sicbo-cube-double,
+.sicbo-cube-tripple {
+  position: relative;
+}
+.sicbo-cube-double img:first-child {
+  position: absolute;
+  left: 5px;
+  top: 5px;
+}
+.sicbo-cube-double img {
+  height: 20px;
+  width: 20px;
+}
+.sicbo-cube-double img:last-child {
+  position: absolute;
+  right: 5px;
+  bottom: 5px;
+}
+.sicbo-cube-box {
+  width: 50px;
+  height: 50px;
+}
+.sicbo-cube-tripple img:first-child {
+  position: absolute;
+  left: 5px;
+  top: 5px;
+}
+.sicbo-cube-tripple img:nth-child(2) {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  transform: translate(-50%, -50%);
+}
+.sicbo-cube-tripple img:last-child {
+  position: absolute;
+  right: 5px;
+  bottom: 5px;
+}
+.sicbo-cube-tripple img {
+  height: 13px;
+  width: 13px;
+}
+.sicbo-bottom .sicbo-cube-box {
+  flex: unset;
+  height: 60px;
+  justify-content: space-between;
+}
+.sicbo-cube-combination img {
+  height: 20px;
+  width: 20px;
+}
+.sicbo-bottom {
+  display: flex;
+  margin-top: 10px;
+}
+.sicbo-bottom .sicbo-cube-box-container {
+  margin: 0 auto;
+}
+.sicbo-middle-middle-row
+  .sicbo-cube-box-container:first-child
+  .sicbo-title-box {
+  display: flex;
+  justify-content: space-between;
+}
+.sicbo-middle-midle {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  width: auto;
+}
+.sicbo-box-value {
+  font-weight: bold;
+  font-size: 13px;
+}
+
+
+@media (min-width: 1200px) {
+
+  /* Main middle area */
+  .sicbo-middle {
+    display: flex;
+    flex-wrap: nowrap !important;
+    width: 100%;
+    gap: 6px;
+    align-items: stretch;
+  }
+
+  /* SMALL */
+  .sicbo-middle-small {
+    flex: 0 0 60px !important;
+    width: 60px !important;
+    min-width: 60px !important;
+    margin: 0 !important;
+  }
+
+  /* BIG */
+  .sicbo-middle-big {
+    flex: 0 0 60px !important;
+    width: 60px !important;
+    min-width: 60px !important;
+    margin: 0 !important;
+  }
+
+  /* CENTER */
+  .sicbo-middle-midle {
+    flex: 1 1 auto !important;
+    min-width: 0 !important;
+    width: 100% !important;
+    margin: 0 !important;
+  }
+
+  /* =====================================================
+     ODD + 4 TO 17 + ANY TRIPLE
+     ALL IN ONE ROW
+  ===================================================== */
+
+  .sicbo-middle-top-row {
+    display: grid !important;
+
+    grid-template-columns:
+      repeat(8, minmax(0, 1fr))
+      minmax(0, 1.8fr)
+      repeat(7, minmax(0, 1fr));
+
+    gap: 2px;
+
+    width: 100% !important;
+    margin: 0 !important;
+    padding: 0 !important;
+  }
+
+  /* Every top box */
+  .sicbo-middle-top-row > .sicbo-square-box {
+    width: 100% !important;
+    min-width: 0 !important;
+    margin: 0 !important;
+
+    box-sizing: border-box;
+
+    height: 42px;
+
+    padding: 4px 2px !important;
+
+    text-align: center;
+
+    overflow: hidden;
+  }
+
+  /* =====================================================
+     EVEN
+     FULL WIDTH SECOND ROW
+  ===================================================== */
+
+  .sicbo-middle-top-row > .sicbo-square-box:nth-child(17) {
+    grid-column: 1 / -1 !important;
+
+    width: 100% !important;
+    height: 55px;
+
+    margin: 0 !important;
+  }
+
+  /* =====================================================
+     TEXT INSIDE BOXES
+  ===================================================== */
+
+  .sicbo-middle-top-row > .sicbo-square-box > div {
+    white-space: nowrap;
+    line-height: 1.1;
+    font-size: 13px;
+  }
+
+  /* ANY TRIPLE can wrap */
+  .sicbo-middle-top-row > .sicbo-square-box:nth-child(9) > div:first-child {
+    white-space: normal;
+    line-height: 1.1;
+  }
+
+  /* Odds */
+  .sicbo-middle-top-row .sicbo-box-value {
+    font-weight: bold;
+    white-space: nowrap;
+    
+  }
+}
+
+
+
+@media (min-width: 1200px) {
+
+
+
+  .sicbo-middle-midle {
+    flex: 1 1 auto !important;
+    min-width: 0 !important;
+    width: 100% !important;
+  }
+
+
+
+  .sicbo-middle-middle-row {
+    display: grid !important;
+
+    grid-template-columns: 1fr 1fr !important;
+
+    width: 100% !important;
+
+    gap: 4px;
+
+    margin-top: 10px;
+  }
+
+  /* Each section gets 1/3 width */
+  .sicbo-middle-middle-row
+    > .sicbo-cube-box-container {
+    width: 100% !important;
+    min-width: 0 !important;
+    margin: 0 !important;
+  }
+
+ .sicbo-middle-middle-row
+    > .sicbo-cube-box-container:nth-child(3) {
+
+    grid-column: 1 / -1 !important;
+
+    width: 100% !important;
+    min-width: 0 !important;
+
+    margin: 0 !important;
+  }
+
+  .sicbo-middle-middle-row
+    .sicbo-cube-box-container
+    .sicbo-title-box {
+
+    width: 100% !important;
+
+    white-space: nowrap;
+
+    overflow: hidden;
+
+    box-sizing: border-box;
+  }
+
+
+  /* =====================================================
+     SIX DICE - ALWAYS ONE ROW
+  ===================================================== */
+
+  .sicbo-middle-middle-row
+    .sicbo-cube-box-group {
+
+    display: flex !important;
+
+    flex-wrap: nowrap !important;
+
+    width: 100% !important;
+
+    gap: 3px;
+
+    margin-top: 5px;
+
+    overflow: hidden;
+  }
+
+
+  /* Every dice box gets equal width */
+  .sicbo-middle-middle-row
+    .sicbo-cube-box-group
+    .sicbo-cube-box {
+
+    flex: 1 1 0 !important;
+
+    width: 0 !important;
+
+    min-width: 0 !important;
+
+    height: 50px !important;
+
+    margin: 0 !important;
+
+    box-sizing: border-box;
+  }
+
+
+  /* =====================================================
+     DICE IMAGES
+  ===================================================== */
+
+  .sicbo-middle-middle-row
+    .sicbo-cube-box
+    img {
+
+    max-width: 20px;
+    max-height: 20px;
+
+    width: auto;
+    height: auto;
+  }
+
+
+  /* Triple dice slightly smaller */
+  .sicbo-middle-middle-row
+    .sicbo-cube-tripple
+    img {
+
+    max-width: 13px;
+    max-height: 13px;
+  }
+
+
+  /* =====================================================
+     5:1 TWO DICE
+     ALL 15 BOXES IN ONE ROW
+  ===================================================== */
+
+  .sicbo-bottom {
+    display: flex !important;
+
+    width: 100% !important;
+
+    margin-top: 10px;
+
+    flex-wrap: nowrap !important;
+  }
+
+
+  .sicbo-bottom
+    .sicbo-cube-box-container {
+
+    width: 100% !important;
+
+    flex: 1 1 100% !important;
+
+    min-width: 0 !important;
+
+    margin: 0 !important;
+  }
+
+
+  .sicbo-bottom
+    .sicbo-title-box {
+
+    width: 100% !important;
+
+    white-space: nowrap;
+
+    box-sizing: border-box;
+  }
+
+
+  /* 15 combinations = ONE ROW */
+  .sicbo-bottom
+    .sicbo-cube-box-group {
+
+    display: flex !important;
+
+    flex-wrap: nowrap !important;
+
+    width: 100% !important;
+
+    gap: 3px;
+
+    margin-top: 5px;
+
+    overflow: hidden;
+  }
+
+
+  /* Make all 15 combination boxes fit equally */
+  .sicbo-bottom
+    .sicbo-cube-box-group
+    .sicbo-cube-combination {
+
+    flex: 1 1 0 !important;
+
+    width: 0 !important;
+
+    min-width: 0 !important;
+
+    height: 60px !important;
+
+    margin: 0 !important;
+
+    box-sizing: border-box;
+  }
+
+
+  /* Combination dice */
+  .sicbo-bottom
+    .sicbo-cube-combination
+    img {
+
+    width: 20px !important;
+
+    height: 20px !important;
+
+    max-width: 20px;
+
+    max-height: 20px;
+  }
+}
+
+
+/* =========================================================
+   SICBO SUSPENDED
+   SAME BEHAVIOR AS BACCARAT
+========================================================= */
+
+/* Suspended box */
+.sicbo-square-box.sicbo-suspended,
+.sicbo-cube-box.sicbo-suspended {
+  position: relative !important;
+  overflow: hidden !important;
+  cursor: not-allowed !important;
+  opacity: 1 !important;
+}
+
+
+/* =========================================================
+   OVERLAY
+========================================================= */
+
+.sicbo-square-box.sicbo-suspended::before,
+.sicbo-cube-box.sicbo-suspended::before {
+  content: "";
+
+  position: absolute !important;
+  inset: 0 !important;
+
+  width: 100% !important;
+  height: 100% !important;
+
+  background-color: var(--app-lucky-suspended-box-bg) !important;
+
+  border-radius: inherit;
+
+  z-index: 5 !important;
+
+  pointer-events: none !important;
+}
+
+
+/* =========================================================
+   LOCK CONTAINER
+========================================================= */
+
+.sicbo-square-box.sicbo-suspended .bet-lock,
+.sicbo-cube-box.sicbo-suspended .bet-lock {
+  position: absolute !important;
+
+  inset: 0 !important;
+
+  width: 100% !important;
+  height: 100% !important;
+
+  display: flex !important;
+
+  align-items: center !important;
+  justify-content: center !important;
+
+  background: transparent !important;
+
+  z-index: 10 !important;
+
+  pointer-events: none !important;
+}
+
+
+/* =========================================================
+   LOCK IMAGE
+========================================================= */
+
+.sicbo-square-box.sicbo-suspended .lock-img,
+.sicbo-cube-box.sicbo-suspended .lock-img {
+  position: absolute !important;
+
+  top: 50% !important;
+  left: 50% !important;
+
+  transform: translate(-50%, -50%) !important;
+
+  width: 20px !important;
+  height: 20px !important;
+
+  min-width: 20px !important;
+  min-height: 20px !important;
+
+  max-width: 20px !important;
+  max-height: 20px !important;
+
+  margin: 0 !important;
+  padding: 0 !important;
+
+  display: block !important;
+
+  visibility: visible !important;
+  opacity: 1 !important;
+
+  z-index: 11 !important;
+
+  pointer-events: none !important;
+
+  filter: var(--app-poison-lock-filter) !important;
+}
+
+
+
+
+
+
+
+
+@media (min-width: 1490px) {
+
+  .sicbo-middle-top-row {
+    display: grid !important;
+
+    grid-template-columns:
+      repeat(8, minmax(0, 1fr))
+      minmax(0, 1.8fr)
+      repeat(8, minmax(0, 1fr));
+
+    gap: 2px;
+
+    width: 100% !important;
+    margin: 0 !important;
+    padding: 0 !important;
+  }
+
+  /* EVEN = 17th box */
+  .sicbo-middle-top-row > .sicbo-square-box:nth-child(17) {
+    grid-column: 17 !important;
+
+    width: 100% !important;
+    height: 42px !important;
+
+    margin: 0 !important;
+    box-sizing: border-box;
+  }
+}
+
+
+
+/* =========================================================
+   SICBO SUSPENDED - MOBILE
+========================================================= */
+
+@media (max-width: 767px) {
+
+  /* =====================================================
+     SUSPENDED BOX
+  ===================================================== */
+
+  .sicbo-square-box.sicbo-suspended,
+  .sicbo-cube-box.sicbo-suspended {
+    position: relative !important;
+    overflow: hidden !important;
+    cursor: not-allowed !important;
+    opacity: 1 !important;
+  }
+
+
+  /* =====================================================
+     OVERLAY
+  ===================================================== */
+
+  .sicbo-square-box.sicbo-suspended::before,
+  .sicbo-cube-box.sicbo-suspended::before {
+    content: "";
+
+    position: absolute !important;
+    inset: 0 !important;
+
+    width: 100% !important;
+    height: 100% !important;
+
+    background-color: var(--app-lucky-suspended-box-bg) !important;
+
+    border-radius: inherit !important;
+
+    z-index: 5 !important;
+
+    pointer-events: none !important;
+  }
+
+
+  /* =====================================================
+     BET LOCK
+  ===================================================== */
+
+  .sicbo-square-box.sicbo-suspended .bet-lock,
+  .sicbo-cube-box.sicbo-suspended .bet-lock {
+    position: absolute !important;
+
+    top: 0 !important;
+    left: 0 !important;
+
+    width: 100% !important;
+    height: 100% !important;
+
+    display: flex !important;
+
+    align-items: center !important;
+    justify-content: center !important;
+
+    margin: 0 !important;
+    padding: 0 !important;
+
+    background: transparent !important;
+
+    z-index: 10 !important;
+
+    pointer-events: none !important;
+  }
+
+
+  /* =====================================================
+     LOCK IMAGE
+  ===================================================== */
+
+  .sicbo-square-box.sicbo-suspended .bet-lock .lock-img,
+  .sicbo-cube-box.sicbo-suspended .bet-lock .lock-img {
+    position: absolute !important;
+
+    top: 50% !important;
+    left: 50% !important;
+
+    transform: translate(-50%, -50%) !important;
+
+    width: 17px !important;
+    height: 17px !important;
+
+    min-width: 17px !important;
+    min-height: 17px !important;
+
+    max-width: 17px !important;
+    max-height: 17px !important;
+
+    display: block !important;
+
+    visibility: visible !important;
+    opacity: 1 !important;
+
+    margin: 0 !important;
+    padding: 0 !important;
+
+    z-index: 11 !important;
+
+    pointer-events: none !important;
+
+    filter: var(--app-poison-lock-filter) !important;
+  }
+}

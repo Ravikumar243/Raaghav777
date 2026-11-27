@@ -1,0 +1,667 @@
+.teen41-casino-table-box {
+  width: 100%;
+  display: flex;
+  flex-wrap: nowrap;
+  align-items: stretch;
+  gap: 0;
+  padding-right: 4px;
+  background-color: var(--app-casino-mogambo-bg);
+  box-sizing: border-box;
+}
+
+
+
+.teen41-casino-table-child-box {
+  width: calc((100% - 2px) / 2);
+  flex: 0 0 calc((100% - 2px) / 2);
+  background-color: var(--app-casino-mogambo-bg);
+  box-sizing: border-box;
+  overflow: hidden;
+}
+
+.teen41-middle-divider {
+  width: 12px;
+  min-width: 12px;
+  flex: 0 0 12px;
+  align-self: stretch;
+  background-color: var(--app-casino-mogambo-bg);
+  position: relative;
+}
+
+.teen41-middle-divider::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  left: 50%;
+  width: 2px;
+  transform: translateX(-50%);
+  background-color: #777;
+}
+
+
+
+.teen41-header {
+  width: 100%;
+  min-height: 30px;
+
+  display: grid;
+
+
+  grid-template-columns: 60% 20% 20%;
+
+  align-items: stretch;
+}
+
+
+/* Header name */
+
+.teen41-header-name {
+  display: flex;
+  align-items: center;
+  padding: 5px 8px;
+  font-size: 14px;
+  font-weight: 700;
+
+  text-align: left;
+}
+
+.teen41-casino-table-child-box:first-child .teen41-header-name {
+  color: #ff3b3b !important;
+}
+
+.teen41-casino-table-child-box:nth-of-type(3) .teen41-header-name {
+  color: #ffd900 !important;
+}
+
+
+/* Back header */
+
+.teen41-header-back {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  min-height: 30px;
+
+  /* background-color: #80caff; */
+  color: var(--app-teenpatti-header-text);
+
+  font-size: 13px;
+  font-weight: 700;
+
+  /* border-left: 1px solid var(--table-border); */
+}
+
+
+/* Lay header */
+
+.teen41-header-lay {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  min-height: 30px;
+
+  /* background-color: #ffc0cb; */
+  color: var(--app-teenpatti-header-text);
+
+  font-size: 13px;
+  font-weight: 700;
+
+  /* border-left: 1px solid var(--table-border); */
+}
+
+
+
+.teen41-main-row {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  min-height: 60px;
+  box-sizing: border-box;
+}
+
+.teen41-name-cell {
+  width: 50%;
+  flex: 0 0 50%;
+  min-width: 0;
+  height: 30px;
+  display: flex;
+  align-items: center;
+  padding: 5px 8px;
+  background-color: var(--app-teenpatti-input-bg);
+  color: var(--text-table);
+  box-sizing: border-box;
+}
+
+.teen41-main-row .teen41-odd-cell {
+  width: 24%;
+  flex: 0 0 24%;
+  height: 40px;
+  min-height: 40px;
+  box-sizing: border-box;
+}
+
+
+.poison-player-name {
+  width: 52% !important;
+  min-width: 52% !important;
+
+  height: 30px;
+
+  background: var(--app-teenpatti-input-bg);
+  color: var(--app-teenpatti-header-text);
+
+  font-size: 14px;
+  font-weight: 700;
+
+  padding: 0 8px;
+
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+
+  box-sizing: border-box;
+}
+
+
+.poison-back-cell {
+  background: color-mix(in srgb,
+      var(--app-teenpatti-box-bg) 45%,
+      rgba(0, 0, 0, 0.5)) !important;
+
+  border: 2px solid #73c8ff !important;
+
+  color: var(--app-teenpatti-header-text)_ !important;
+}
+
+.poison-lay-cell {
+  background: color-mix(in srgb,
+      var(--app-teenpati-ley-box-bg) 45%,
+      rgba(0, 0, 0, 0.5)) !important;
+
+
+  border: 2px solid #ef9db9 !important;
+  margin-left: 3px;
+  color: var(--app-teenpatti-header-text) !important;
+}
+
+
+
+/* Name + profit */
+
+.teen41-name-content {
+  width: 100%;
+  color: white;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 5px;
+  font-size: 14px;
+  min-width: 0;
+}
+
+
+/* Name */
+
+.teen41-name-content>span:first-child {
+  /* overflow: hidden;
+
+  text-overflow: ellipsis;
+
+  white-space: nowrap; */
+}
+
+
+/* =========================================
+   ODDS CELLS
+========================================= */
+
+.teen41-odd-cell {
+  min-height: 40px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  position: relative;
+
+  font-size: 15px;
+  font-weight: 700;
+
+  color: #000;
+
+  cursor: pointer;
+
+  box-sizing: border-box;
+
+  border-left: 2px solid var(--app-casino-mogambo-bg);
+}
+
+
+/* BACK */
+
+.teen41-back-cell {
+  background-color: #80caff;
+}
+
+
+/* LAY */
+
+.teen41-lay-cell {
+  background-color: #ffc0cb;
+}
+
+
+/* =========================================
+   SUSPENDED
+========================================= */
+
+.teen41-locked {
+  position: relative !important;
+
+  overflow: hidden !important;
+
+  cursor: not-allowed !important;
+
+  background-color: var(--app-lucky-suspended-box-bg) !important;
+}
+
+
+/*
+  If BetLock itself doesn't create the
+  overlay, use this.
+*/
+
+.teen41-locked::before {
+  content: "";
+
+  position: absolute;
+
+  inset: 0;
+
+  background-color: var(--app-lucky-suspended-box-bg);
+
+  z-index: 5;
+
+  pointer-events: none;
+}
+
+
+/* Lock */
+
+.teen41-locked .lock-img {
+  position: absolute !important;
+
+  top: 50%;
+  left: 50%;
+
+  transform: translate(-50%, -50%);
+
+  width: 20px !important;
+  height: 20px !important;
+
+  z-index: 10 !important;
+
+  display: block !important;
+
+  pointer-events: none;
+
+  filter: var(--app-poison-lock-filter) !important;
+}
+
+
+/* =========================================
+   UNDER / OVER
+========================================= */
+
+.teen41-under-over-row {
+  width: 100%;
+
+  display: flex;
+
+  flex-wrap: wrap;
+  margin-top: 10px;
+  justify-content: space-between;
+
+  gap: 4px;
+
+  padding-top: 5px;
+
+  box-sizing: border-box;
+}
+
+
+/* Each fancy */
+
+.teen41-fancy-box {
+  width: calc(50% - 2px);
+
+  min-height: 40px;
+
+  display: grid;
+  justify-content: center;
+  align-items: center;
+  grid-template-columns: 70% 30%;
+
+  box-sizing: border-box;
+}
+
+
+/* Fancy name */
+
+.teen41-fancy-name {
+  display: flex;
+
+  align-items: center;
+  background-color: var(--app-teenpatti-input-bg);
+  padding: 5px 8px;
+
+  color: var(--text-table);
+
+  min-width: 0;
+}
+
+
+/* Fancy back */
+
+.teen41-fancy-back {
+  /* min-height: 40px; */
+  height: 30px;
+  width: 40px;
+  display: flex;
+
+  align-items: center;
+
+  justify-content: center;
+
+  position: relative;
+
+  background-color: #80caff;
+
+  color: #000;
+  font-size: 14px;
+  font-weight: 700;
+
+  cursor: pointer;
+
+  border-left: 2px solid var(--app-casino-mogambo-bg);
+}
+
+
+/* =========================================
+   MOBILE / DESKTOP VISIBILITY
+========================================= */
+
+.teen41-mobile-view {
+  display: none;
+}
+
+
+
+@media (max-width: 767px) {
+
+  /* Hide existing desktop layout */
+  .teen41-casino-table-box {
+    display: none !important;
+  }
+
+  /* Show mobile layout */
+  .teen41-mobile-view {
+    display: block;
+    width: 100%;
+  }
+
+  .teen41-mobile-table {
+    width: 100%;
+    box-sizing: border-box;
+  }
+
+
+
+  .teen41-mobile-header {
+    width: 100%;
+    height: 30px;
+    display: flex;
+    align-items: center;
+  }
+
+  .teen41-mobile-header-name {
+    width: 35%;
+    flex: 0 0 35%;
+    padding-left: 6px;
+
+    color: var(--app-teenpatti-header-text);
+    font-size: 11px;
+    font-weight: 700;
+
+    display: flex;
+    align-items: center;
+  }
+
+  .teen41-mobile-header-back {
+    width: 32.5%;
+    flex: 0 0 32.5%;
+
+    color: var(--app-teenpatti-header-text);
+    font-size: 11px;
+    font-weight: 700;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+
+  .teen41-mobile-header-lay {
+    width: 32.5%;
+    flex: 0 0 32.5%;
+
+    color: var(--app-teenpatti-header-text);
+    font-size: 11px;
+    font-weight: 700;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+
+
+  .teen41-mobile-match-row {
+    width: 100%;
+    height: 40px;
+    margin-top: 5px;
+    display: flex;
+    align-items: center;
+
+    box-sizing: border-box;
+  }
+
+  .teen41-mobile-player-name {
+    width: 35%;
+    flex: 0 0 35%;
+
+    height: 40px;
+
+    display: flex;
+    align-items: center;
+
+    padding: 5px 6px;
+
+    background-color: var(--app-teenpatti-input-bg);
+
+    color: var(--app-teenpatti-header-text);
+
+    font-size: 11px;
+    font-weight: 700;
+
+    box-sizing: border-box;
+  }
+
+  .teen41-mobile-match-row .teen41-odd-cell {
+    width: 32.1%;
+    flex: 0 0 32.1%;
+
+    height: 40px;
+    min-height: 40px;
+  }
+
+  .teen41-mobile-match-row .poison-lay-cell {
+    margin-left: 3px;
+  }
+
+
+  /* =========================================
+     FANCY
+  ========================================= */
+
+  .teen41-mobile-fancy-wrapper {
+    width: 100%;
+    margin-top: 5px;
+  }
+
+  .teen41-mobile-fancy-row {
+    width: 100%;
+    height: 35px;
+
+    display: flex;
+    align-items: center;
+
+    margin-bottom: 3px;
+  }
+
+  .teen41-mobile-fancy-name {
+    width: 50%;
+    flex: 0 0 50%;
+
+    height: 35px;
+
+    display: flex;
+    align-items: center;
+
+    padding: 5px 6px;
+
+    background-color: var(--app-teenpatti-input-bg);
+
+    color: var(--text-table);
+
+    font-size: 11px;
+    font-weight: 700;
+
+    box-sizing: border-box;
+  }
+
+  .teen41-mobile-fancy-title {
+    width: 100%;
+    height: 25px;
+    display: flex;
+    align-items: center;
+    padding: 0 6px;
+
+    color: #ffd900;
+    font-size: 11px;
+    font-weight: 700;
+
+    box-sizing: border-box;
+  }
+
+  .teen41-mobile-fancy-odds {
+    width: 50%;
+    flex: 0 0 50%;
+
+    height: 35px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    box-sizing: border-box;
+  }
+}
+
+@media (max-width: 767px) {
+
+  .teen41-mobile-match-row .poison-back-cell,
+  .teen41-mobile-fancy-odds {
+    background: #3f6078 !important;
+    border: 2px solid #73c8ff !important;
+    color: #fff !important;
+    opacity: 1 !important;
+    filter: none !important;
+  }
+
+  .teen41-mobile-match-row .poison-lay-cell {
+    background: #765264 !important;
+    border: 2px solid #ef9db9 !important;
+    color: #fff !important;
+    opacity: 1 !important;
+    filter: none !important;
+  }
+
+  .teen41-mobile-player-name,
+  .teen41-mobile-fancy-name {
+    background: var(--app-teenpatti-input-bg) !important;
+    color: var(--announcement-text) !important;
+    opacity: 1 !important;
+    filter: none !important;
+    font-size: 12px;
+    font-weight: 700;
+  }
+
+  .teen41-mobile-player-name {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 6px;
+
+    min-width: 0;
+    padding: 0 8px;
+    box-sizing: border-box;
+  }
+
+  .teen41-player-name {
+    min-width: 0;
+
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+  }
+
+  .teen41-player-profit {
+    flex-shrink: 0;
+
+    font-size: 13px;
+    font-weight: 700;
+    white-space: nowrap;
+  }
+
+  .teen41-mobile-fancy-name {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    flex: 1;
+    min-width: 0;
+
+    padding: 0 8px;
+    box-sizing: border-box;
+  }
+
+  .teen41-mobile-fancy-name>span:first-child {
+    min-width: 0;
+
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+  }
+
+  .teen41-mobile-fancy-name .market-book {
+    flex: 0 0 auto;
+
+    margin-left: 6px;
+
+    font-size: 13px;
+    font-weight: 700;
+    white-space: nowrap;
+  }
+}

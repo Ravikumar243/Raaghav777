@@ -1,0 +1,1962 @@
+@font-face {
+    font-family: "Casino 3D Marquee Regular";
+    src: url("https://db.onlinewebfonts.com/t/3f7725f6e641df6ad0e55c6350983a43.eot");
+    src: url("https://db.onlinewebfonts.com/t/3f7725f6e641df6ad0e55c6350983a43.eot?#iefix") format("embedded-opentype"),
+        url("https://db.onlinewebfonts.com/t/3f7725f6e641df6ad0e55c6350983a43.woff2") format("woff2"),
+        url("https://db.onlinewebfonts.com/t/3f7725f6e641df6ad0e55c6350983a43.woff") format("woff"),
+        url("https://db.onlinewebfonts.com/t/3f7725f6e641df6ad0e55c6350983a43.ttf") format("truetype"),
+        url("https://db.onlinewebfonts.com/t/3f7725f6e641df6ad0e55c6350983a43.svg#Casino 3D Marquee Regular") format("svg");
+}
+
+@font-face {
+    font-family: "timer";
+    src: url("../assets/fonts/timer.woff") format("woff");
+    font-weight: normal;
+    font-style: normal;
+    font-display: swap;
+}
+
+.worli3-main-container {
+    width: 100%;
+    background-color: #2a2f36;
+    color: #e0e0e0;
+    font-family: inherit;
+}
+
+/* ---------- Coin Bar ---------- */
+.worli3-coin-bar {
+    background-color: #3a4149;
+    /* border-bottom: 1px solid #1f252b; */
+    padding: 8px 12px;
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.worli3-coin-label {
+    background: linear-gradient(180deg, #f5d76e 0%, #d4af37 100%);
+    color: #1a1a1a;
+    font-size: 11px;
+    font-weight: 600;
+    line-height: 1.8;
+    text-transform: uppercase;
+    padding: 6px 10px;
+    border-radius: 3px;
+    /* max-width: 160px; */
+    letter-spacing: 0.3px;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.4);
+}
+
+.worli3-reset-btn {
+    background-color: #e53935;
+    color: #ffffff;
+    border: none;
+    padding: 6px 12px;
+    font-size: 12px;
+    font-weight: 500;
+    cursor: pointer;
+    transition: background-color 0.15s;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.35);
+}
+
+.worli3-reset-btn:hover {
+    background-color: #c62828;
+}
+
+/* Chips */
+.worli3-casino-chip {
+    width: 40px;
+    height: 40px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    cursor: pointer;
+    user-select: none;
+    transition: transform 0.15s ease, box-shadow 0.15s ease;
+    flex-shrink: 0;
+}
+
+.worli3-casino-chip:hover {
+    transform: scale(1.08);
+}
+
+.worli3-casino-chip.chip-active-glow {
+    box-shadow: 0 0 0 2px #00e676, 0 0 12px rgba(0, 230, 118, 0.9);
+}
+
+.worli3-chip-svg {
+    display: block;
+    width: 40px;
+    height: 40px;
+}
+
+.worli3-equal-sign {
+    font-size: 18px;
+    font-weight: 700;
+    color: #ffffff;
+    margin: 0 4px;
+}
+
+.worli3-chip-group {
+    display: flex;
+    align-items: center;
+    gap: 4px;
+    flex-wrap: wrap;
+}
+
+.worli3-chip-item-wrap {
+    display: inline-flex;
+    align-items: center;
+    gap: 2px;
+}
+
+.worli3-chip-plus {
+    font-size: 14px;
+    font-weight: 700;
+    color: #fff;
+}
+
+/* ---------- Body Layout ---------- */
+.worli3-body-layout {
+    display: flex;
+    width: 100%;
+    background-color: #2a2f36;
+    min-height: 320px;
+}
+
+/* Left Sidebar Tabs */
+.worli3-sidebar-tabs {
+    width:100px;
+    flex: 0 0 100px;
+    background-color: #1e242b;
+    border-right: 1px solid #141a20;
+    display: flex;
+    flex-direction: column;
+}
+
+.worli3-tab-item {
+    height: 32px;
+    line-height: 32px;
+    font-size: 12px;
+    font-weight: 400;
+    color: #ddd;
+    background-color: var(--app-teenpatti-input-bg);
+    border: none;
+    border-bottom: 1px solid #141a20;
+    text-align: left;
+    padding: 0 12px;
+    cursor: pointer;
+    transition: background-color 0.15s, color 0.15s;
+}
+
+.worli3-tab-item:hover {
+    background-color: #2a323c;
+    color: #ffffff;
+}
+
+.worli3-tab-item.active {
+    background-color: #444 !important;
+    color: #ddd !important;
+    font-weight: 700;
+    /* border-left: 3px solid #00bcd4; */
+}
+
+/* Right Content Area */
+.worli3-content-area {
+    flex: 1;
+    padding: 0;
+    background-color: #2a2f36;
+    overflow-x: auto;
+    position: relative;
+}
+
+/* ---------- Jodi 10×10 Grid (exact look from image) ---------- */
+.worli3-jodi-grid {
+    display: grid;
+    grid-template-columns: repeat(10, 1fr);
+    gap: 0;
+    width: 100%;
+    background-color: #1a2a35;
+    border: 1px solid #3a5a6a;
+}
+
+.worli3-jodi-cell {
+    background-color: #1e3a4a;
+    height: 42px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: "Roboto Condensed", Impact, "Arial Black", sans-serif;
+    font-size: 18px;
+    font-weight: 700;
+    color: #cfd8dc;
+    cursor: pointer;
+    border: 1px solid #3a5a6a;
+    transition: background-color 0.12s, color 0.12s;
+}
+
+.worli3-jodi-cell:hover {
+    background-color: #2a4a5a;
+    color: #ffffff;
+}
+
+.worli3-jodi-cell.selected {
+    background-color: #00a86b !important;
+    color: #ffffff !important;
+    border-color: #00c878;
+}
+
+/* ---------- Single Grid ---------- */
+.worli3-single-grid {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    gap: 0;
+    background-color: #1a2a35;
+}
+
+.worli3-single-row {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr) 1.6fr 1.6fr;
+    gap: 0;
+    width: 100%;
+}
+
+.worli3-cell {
+    background-color: #1e3a4a;
+    height: 64px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    user-select: none;
+    border: 1px solid #3a5a6a;
+    transition: background-color 0.12s;
+    position: relative;
+    text-align: center;
+    padding: 2px 4px;
+}
+
+.worli3-cell:hover {
+    background-color: #2a4a5a;
+}
+
+.worli3-cell.selected {
+    background-color: #00a86b !important;
+    color: #ffffff !important;
+    border-color: #00c878;
+}
+
+.worli3-cell-3d {
+    font-family: "Roboto Condensed", Impact, "Arial Black", sans-serif;
+    font-size: 32px;
+    line-height: 1;
+    color: #cfd8dc;
+    letter-spacing: 0.5px;
+}
+
+.worli3-cell-title {
+    font-family: "Roboto Condensed", Impact, "Arial Black", sans-serif;
+    font-size: 18px;
+    line-height: 1.1;
+    color: #cfd8dc;
+    letter-spacing: 0.5px;
+}
+
+.worli3-cell-sub {
+    font-family: "Roboto Condensed", Arial, sans-serif;
+    font-size: 11px;
+    font-weight: 600;
+    color: #90a4ae;
+    margin-top: 2px;
+}
+
+.worli3-cell.selected .worli3-cell-3d,
+.worli3-cell.selected .worli3-cell-title,
+.worli3-cell.selected .worli3-cell-sub {
+    color: #ffffff !important;
+}
+
+/* ---------- Bottom Result Section ---------- */
+.worli3-bottom-result {
+    width: 100%;
+    background-color: #2a2f36;
+    border-top: 1px solid #1f252b;
+}
+
+.worli3-result-header {
+    background-color: #1e242b;
+    color: #ffffff;
+    padding: 7px 14px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    font-size: 13px;
+    font-weight: 700;
+}
+
+.worli3-result-link {
+    color: #4fc3f7;
+    font-size: 12px;
+    text-decoration: underline;
+    cursor: pointer;
+}
+
+.worli3-result-link:hover {
+    color: #81d4fa;
+}
+
+.worli3-location-buttons {
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    gap: 8px;
+    padding: 10px 12px;
+    flex-wrap: wrap;
+    background-color: #2a2f36;
+}
+
+.worli3-location-btn {
+    background-color: #3a4654;
+    color: #cfd8dc;
+    border: 1px solid #4a5664;
+    border-radius: 3px;
+    padding: 5px 14px;
+    font-size: 12px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background-color 0.15s, color 0.15s;
+}
+
+.worli3-location-btn:hover {
+    background-color: #4a5664;
+    color: #ffffff;
+}
+
+.worli3-location-btn.active {
+    background-color: #007399 !important;
+    color: #ffffff !important;
+    border-color: #00a8d6 !important;
+    font-weight: 700;
+}
+
+
+/* Jodi grid — match the first screenshot */
+.worli3-main-container .worli3-jodi-grid {
+    display: grid;
+    grid-template-columns: repeat(10, minmax(50px, 1fr));
+    gap: 3px;
+    width: 100%;
+    min-width: 500px;
+    background-color: #2e3338;
+    border: none;
+    padding: 0;
+}
+
+.worli3-main-container .worli3-jodi-cell {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    height: 50px;
+    min-width: 0;
+    padding: 0;
+
+    /* Background and border from the first screenshot */
+    background-color: #3e5667;
+    border: 2px solid #72bbef;
+    border-radius: 0;
+
+    color: #dedede;
+    font-family: "Casino 3D Marquee Regular", Impact, "Arial Black", sans-serif;
+    font-size: 40px;
+    font-weight: 400;
+    line-height: 1;
+    font-family: Timer;
+    cursor: pointer;
+    user-select: none;
+    touch-action: manipulation;
+    -webkit-tap-highlight-color: transparent;
+}
+
+.worli3-main-container .worli3-jodi-cell:hover {
+    background-color: #476477;
+}
+
+.worli3-main-container .worli3-jodi-cell.selected {
+    background-color: #28a745 !important;
+    border-color: #76b9ed;
+    color: #ffffff !important;
+}
+
+
+
+.worli3-content-area {
+    min-width: 0;
+    overflow-x: auto;
+}
+
+/* Single: five number boxes + Line + Odd/Even */
+.worli3-single-grid {
+    min-width: 0;
+    gap: 3px;
+    background: #2e3338;
+}
+
+.worli3-single-row {
+    grid-template-columns: repeat(5, minmax(70px, 1fr)) minmax(108px, 1.8fr) minmax(108px, 1.8fr);
+    gap: 4px;
+}
+
+.worli3-single-row .worli3-cell {
+    height: 70px;
+    background: #3e5667;
+    border: 2px solid #76b9ed;
+}
+
+.worli3-single-row .worli3-cell-3d {
+    font-family: "timer";
+    font-size: 40px;
+    color: #dedede;
+}
+
+.worli3-single-row .worli3-cell-title {
+    font-family: "timer";
+    font-size: 40px;
+    color: #dedede;
+    height: 40px;
+}
+
+.worli3-single-row .worli3-cell-sub {
+    font-size: 13px;
+    color: #dedede;
+    font-weight: 400;
+}
+
+/* Pana: ten columns */
+.worli3-pana-board {
+    min-width: 0;
+    padding: 0 6px 8px;
+    background: #2e3338;
+}
+
+.worli3-pana-headings {
+    display: flex;
+    gap: 4px;
+    margin-bottom: 8px;
+}
+
+.worli3-pana-headings div {
+    padding: 10px 12px;
+    background: #414548;
+    color: #dedede;
+    font-size: 18px;
+    font-weight: 700;
+    white-space: nowrap;
+}
+
+.worli3-pana-columns {
+    display: grid;
+    grid-template-columns: repeat(10, minmax(0, 1fr));
+    gap: 8px;
+}
+
+.worli3-pana-column {
+    min-width: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+}
+
+.worli3-pana-digit {
+    height: 60px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #76b9ed;
+    color: #111820;
+    font-size: 38px;
+    font-weight: 800;
+}
+
+
+.worli3-pana-number:hover {
+    background: #476477;
+}
+
+.worli3-pana-number.selected {
+    background: #28a745 !important;
+    color: #fff !important;
+}
+
+/* SP: two rows of five + large SP ALL box */
+.worli3-sp-board {
+    display: grid;
+    grid-template-columns: minmax(0, 1.3fr) minmax(220px, 1fr);
+    gap: 8px;
+    padding: 0 6px;
+    background: #2e3338;
+}
+
+.worli3-sp-numbers {
+    display: grid;
+    grid-template-columns: repeat(5, minmax(0, 1fr));
+    gap: 4px;
+}
+
+.worli3-sp-numbers .worli3-cell {
+    height: 70px;
+    background: #72bbef40;
+    border: 2px solid #72bbef;
+}
+
+.worli3-sp-numbers .worli3-cell-3d {
+    font-family: "timer", Impact, sans-serif;
+    font-size: 40px;
+    color: #dedede;
+}
+
+.worli3-sp-all {
+    height: auto;
+    min-height: 142px;
+    background: #3e5667;
+    border: 2px solid #72bbef;
+}
+
+.worli3-sp-all .worli3-cell-title {
+    font-family: "timer", Impact, sans-serif;
+    font-size: 40px;
+    color: #dedede;
+}
+
+
+
+
+.worli3-main-container .worli3-pana-board {
+    width: 100%;
+    padding: 0 6px 8px;
+    background: #2e3338;
+    box-sizing: border-box;
+}
+
+/* Ten digit columns */
+.worli3-main-container .worli3-pana-columns {
+    display: grid;
+    grid-template-columns: repeat(10, minmax(0, 1fr));
+    gap: 6px;
+    align-items: stretch;
+    width: 100%;
+}
+
+/* Outer border around every column */
+.worli3-main-container .worli3-pana-column {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 4px;
+
+    min-width: 0;
+    padding: 0 4px 4px;
+
+    border: 2px solid #72bbef;
+    background: #2e3338;
+    box-sizing: border-box;
+}
+
+/* Digit heading: 35 × 40 px */
+.worli3-main-container .worli3-pana-digit {
+    width: 35px;
+    height: 40px;
+    flex: 0 0 40px;
+
+    margin: 0 0 3px;
+    padding: 0;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    background: #76b9ed;
+    color: #111820;
+    border: none;
+    border-radius: 0;
+
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 30px;
+    font-weight: 700;
+    line-height: 1;
+
+    box-sizing: border-box;
+}
+
+/* Pana number boxes: 33 × 30 px */
+.worli3-main-container .worli3-pana-number {
+    width: 37px;
+    min-width: 37px;
+    height: 34px;
+    flex: 0 0 34px;
+
+    margin: 0;
+    padding: 0;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    background: #3e5667;
+    color: #d7d7d7;
+
+    border: 2px solid #72bbef;
+    border-radius: 0;
+
+    font-family: Timer;
+    font-size: 30px;
+    font-weight: 400;
+    font-style: normal;
+    line-height: 1;
+    letter-spacing: -0.8px;
+    white-space: nowrap;
+
+    box-sizing: border-box;
+    cursor: pointer;
+    user-select: none;
+    touch-action: manipulation;
+    -webkit-tap-highlight-color: transparent;
+    -webkit-font-smoothing: antialiased;
+    text-shadow: none;
+    -webkit-text-stroke: 0;
+}
+
+/* Hover */
+.worli3-main-container .worli3-pana-number:hover {
+    background: #476477;
+}
+
+/* Selected number */
+.worli3-main-container .worli3-pana-number.selected {
+    background: #28a745 !important;
+    color: #ffffff !important;
+    border-color: #76b9ed !important;
+}
+
+
+
+.worli3-main-container .worli3-pana-column {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 4px;
+    min-width: 0;
+    padding: 0 4px 4px;
+    border: none;
+    background: #2e3338;
+    box-sizing: border-box;
+}
+
+/* Outer border starts halfway down the digit box */
+.worli3-main-container .worli3-pana-column::before {
+    content: "";
+    position: absolute;
+    top: 25px;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    border: 1px solid #76b9ed;
+    pointer-events: none;
+}
+
+.worli3-main-container .worli3-pana-digit {
+    position: relative;
+    z-index: 1;
+}
+
+.worli3-main-container .worli3-pana-number {
+    position: relative;
+    z-index: 1;
+}
+
+
+/* Suspended game board */
+.worli3-game-board {
+    position: relative;
+    width: 100%;
+    min-height: 320px;
+    isolation: isolate;
+}
+
+/* Dark overlay */
+.worli3-suspended-overlay {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    min-height: 100%;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    background-color: var(--app-lucky-suspended-box-bg);
+
+    z-index: 10;
+    cursor: not-allowed;
+}
+
+/* Lock container */
+.worli3-suspended-lock {
+    position: relative !important;
+    z-index: 12 !important;
+
+    display: flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+
+    width: 100%;
+    height: 36px;
+    pointer-events: none;
+}
+
+/* Lock icon */
+.worli3-suspended-lock .lock-img {
+    position: relative !important;
+    top: auto !important;
+    left: auto !important;
+    transform: none !important;
+
+    width: 20px !important;
+    height: 20px !important;
+
+    display: block !important;
+    visibility: visible !important;
+    opacity: 1 !important;
+
+    filter: var(--app-poison-lock-filter) !important;
+}
+
+
+
+
+    /* Common number grid - 1 to 0 */
+    .worli3-main-container .worli3-custom-number-grid {
+        display: grid;
+        grid-template-columns: repeat(5, minmax(0, 1fr));
+        grid-template-rows: repeat(2, 70px);
+        gap: 4px;
+        width: 100%;
+        min-width: 0;
+    }
+
+    .worli3-main-container .worli3-custom-number-grid .worli3-cell {
+        width: 100%;
+        height: 70px;
+        min-width: 0;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        background: #3e5667;
+        border: 2px solid #72bbef;
+        border-radius: 0;
+        box-sizing: border-box;
+        padding: 0;
+    }
+
+    .worli3-main-container .worli3-custom-number-grid .worli3-cell-3d {
+        font-family: "timer";
+        font-size: 40px;
+        color: #dedede;
+        line-height: 1;
+    }
+
+    /* ========================================
+       DP / 56 CHARTS / 64 CHARTS / COLOR DP
+       ======================================== */
+
+    .worli3-main-container .worli3-number-all-board {
+        display: grid;
+        grid-template-columns: minmax(0, 1.3fr) minmax(220px, 1fr);
+        gap: 8px;
+        width: 100%;
+        padding: 0 6px;
+        box-sizing: border-box;
+        background: #2e3338;
+    }
+
+    .worli3-main-container .worli3-custom-all-cell {
+        width: 100%;
+        height: 142px;
+        min-height: 142px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        background: #3e5667;
+        border: 2px solid #72bbef;
+        box-sizing: border-box;
+        cursor: pointer;
+        text-align: center;
+    }
+
+    .worli3-main-container .worli3-custom-all-cell .worli3-cell-title {
+        font-family: "timer";
+        font-size: 40px;
+        color: #dedede;
+        line-height: 1.1;
+    }
+
+    /* Selected */
+    .worli3-main-container .worli3-custom-all-cell.selected,
+    .worli3-main-container .worli3-abr-cell.selected {
+        background: #28a745 !important;
+        color: #fff !important;
+    }
+
+    /* ========================================
+       CYCLE / MOTOR SP / COMMON SP / COMMON DP
+       ======================================== */
+
+    .worli3-main-container .worli3-number-only-board {
+        width: 100%;
+        padding: 0 6px;
+        box-sizing: border-box;
+        background: #2e3338;
+    }
+
+    /* ========================================
+       TRIO - FULL WIDTH ALL TRIO
+       ======================================== */
+
+    .worli3-main-container .worli3-trio-board {
+        width: 100%;
+        padding: 0 6px;
+        box-sizing: border-box;
+        background: #2e3338;
+    }
+
+    .worli3-main-container .worli3-trio-board .worli3-custom-all-cell {
+        width: 100%;
+        height: 70px;
+        min-height: 70px;
+    }
+
+    /* ========================================
+       ABR SECTION
+       ======================================== */
+
+    .worli3-main-container .worli3-abr-board {
+        display: grid;
+        grid-template-columns: minmax(0, 1.3fr) minmax(220px, 1fr);
+        gap: 8px;
+        width: 100%;
+        padding: 0 6px;
+        box-sizing: border-box;
+        background: #2e3338;
+    }
+
+    /* A B R / AB AR BR */
+    .worli3-main-container .worli3-abr-left {
+        display: grid;
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        grid-template-rows: repeat(2, 70px);
+        gap: 4px;
+        min-width: 0;
+    }
+
+    /* ABR / ABR CUT */
+    .worli3-main-container .worli3-abr-right {
+        display: grid;
+        grid-template-columns: 1fr;
+        grid-template-rows: repeat(2, 70px);
+        gap: 4px;
+        min-width: 0;
+    }
+
+    .worli3-main-container .worli3-abr-cell {
+        width: 100%;
+        height: 70px;
+        min-width: 0;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        background: #3e5667;
+        border: 2px solid #72bbef;
+        box-sizing: border-box;
+        color: #dedede;
+        font-family: "timer";
+        font-size: 40px;
+        text-align: center;
+        cursor: pointer;
+    }
+
+    /* Hover effects */
+    .worli3-main-container .worli3-custom-number-grid .worli3-cell:hover,
+    .worli3-main-container .worli3-custom-all-cell:hover,
+    .worli3-main-container .worli3-abr-cell:hover {
+        background: #476477;
+    }
+
+    /* Selected number */
+    .worli3-main-container .worli3-custom-number-grid .worli3-cell.selected {
+        background: #28a745 !important;
+        border-color: #76b9ed;
+        color: #fff;
+    }
+
+
+
+.worli3-cycle-actions {
+  width: 100%;
+  min-height: 50px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 7px 20px;
+  background: #444;
+  box-sizing: border-box;
+  margin-top: 10px;
+}
+
+.worli3-cycle-buttons {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.worli3-clear-btn,
+.worli3-place-btn {
+  padding: 6px 12px;
+  color: #fff;
+  font-size: 16px;
+  cursor: pointer;
+  text-align: center;
+}
+
+.worli3-clear-btn {
+  background: #dc3545;
+}
+
+.worli3-place-btn {
+  background: #28a745;
+}
+
+.worli3-cycle-selected {
+  color: #ddd;
+  font-size: 16px;
+}
+
+
+
+@media (max-width: 768px) {
+  .worli3-main-container .worli3-content-area {
+    min-width: 0;
+    width: 100%;
+    overflow-x: hidden;
+  }
+
+  .worli3-main-container .worli3-jodi-grid {
+    grid-template-columns: repeat(5, minmax(0, 1fr));
+    width: 100%;
+    min-width: 0;
+    max-width: 100%;
+    gap: 3px;
+    padding: 0;
+    box-sizing: border-box;
+  }
+
+  .worli3-main-container .worli3-jodi-cell {
+    width: 100%;
+    min-width: 0;
+    height: 42px;
+    padding: 0;
+    border-width: 2px;
+    font-size: 24px;
+    box-sizing: border-box;
+  }
+  .worli3-main-container .worli3-pana-columns{
+        grid-template-columns: repeat(5, minmax(0, 1fr));
+  }
+  .worli3-pana-headings div{
+    font-size: 11px;
+  }
+}
+
+
+
+/* Mobile coin bar layout */
+
+/* Mobile: equal sign beside the selected chip */
+@media (max-width: 768px) {
+    .worli3-main-container .worli3-coin-bar {
+        display: grid;
+        grid-template-columns: auto minmax(0, 1fr);
+        grid-template-rows: auto auto;
+        align-items: center;
+        column-gap: 6px;
+        row-gap: 5px;
+        padding: 5px 4px;
+        width: 100%;
+        box-sizing: border-box;
+        background: #252a30;
+        overflow: hidden;
+    }
+
+    /* Keep selected coin and equal sign together */
+    .worli3-main-container .worli3-coin-bar > .worli3-casino-chip {
+        display: inline-flex;
+        grid-column: 1;
+        grid-row: 2;
+        justify-self: start;
+        width: 35px;
+        height: 35px;
+    }
+
+    .worli3-main-container .worli3-equal-sign {
+        display: block;
+        grid-column: 1;
+        grid-row: 2;
+        justify-self: start;
+        align-self: center;
+        margin-left: 50px;
+        font-size: 16px;
+        line-height: 1;
+        color: #fff;
+    }
+
+    /* Move denomination chips beside the equal sign */
+    .worli3-main-container .worli3-chip-group {
+        grid-column: 2;
+        grid-row: 2;
+        display: flex;
+        width: 100%;
+        min-width: 0;
+        align-items: center;
+        justify-content: flex-start;
+        flex-wrap: nowrap;
+        gap: 2px;
+        /* margin: 0; */
+        margin-left: -85px;
+    }
+
+
+    .worli3-main-container .worli3-pana-number {
+        font-size: 22px;
+    }
+}
+
+
+/* Extra-small mobile screens */
+@media (max-width: 380px) {
+    .worli3-main-container .worli3-coin-bar {
+        column-gap: 3px;
+        padding: 5px 3px;
+    }
+
+    .worli3-main-container .worli3-reset-btn {
+        padding: 4px;
+        font-size: 8px;
+    }
+
+
+    .worli3-main-container .worli3-casino-chip,
+    .worli3-main-container .worli3-chip-svg {
+        width: 35px;
+        height: 35px;
+    }
+
+    .worli3-main-container .worli3-casino-chip {
+        flex-basis: 23px;
+    }
+
+    .worli3-main-container .worli3-chip-plus {
+        font-size: 15px;
+    }
+}
+
+
+
+/* =========================================
+   MOBILE SINGLE SECTION LAYOUT
+   ========================================= */
+
+@media (max-width: 768px) {
+
+    .worli3-main-container .worli3-single-grid {
+        display: grid;
+        grid-template-columns: repeat(10, minmax(0, 1fr));
+        grid-template-rows: repeat(4, auto);
+        gap: 3px;
+        width: 100%;
+        min-width: 0;
+        padding: 0 3px;
+        box-sizing: border-box;
+        background: #2e3338;
+    }
+
+    /* Remove individual row layout */
+    .worli3-main-container .worli3-single-row {
+        display: contents;
+    }
+
+    /* Number boxes */
+    .worli3-main-container .worli3-single-row .worli3-cell:nth-child(-n+5) {
+        grid-column: span 2;
+        height: 56px;
+        min-width: 0;
+        padding: 0;
+        background: #3e5667;
+        border: 2px solid #76b9ed;
+        box-sizing: border-box;
+    }
+
+    /* First row numbers */
+    .worli3-main-container .worli3-single-row:nth-child(1) .worli3-cell:nth-child(-n+5) {
+        grid-row: 1;
+    }
+
+    /* Second row numbers */
+    .worli3-main-container .worli3-single-row:nth-child(2) .worli3-cell:nth-child(-n+5) {
+        grid-row: 2;
+    }
+
+    /* LINE 1, ODD, LINE 2, EVEN */
+    .worli3-main-container .worli3-single-row .worli3-cell:nth-child(n+6) {
+        grid-column: span 5;
+        height: 60px;
+        min-width: 0;
+        padding: 2px;
+        background: #3e5667;
+        border: 2px solid #76b9ed;
+        box-sizing: border-box;
+    }
+
+    /* LINE 1 and ODD */
+    .worli3-main-container .worli3-single-row:nth-child(1) .worli3-cell:nth-child(n+6) {
+        grid-row: 3;
+    }
+
+    /* LINE 2 and EVEN */
+    .worli3-main-container .worli3-single-row:nth-child(2) .worli3-cell:nth-child(n+6) {
+        grid-row: 4;
+    }
+
+    /* Number font */
+    .worli3-main-container .worli3-single-row .worli3-cell-3d {
+        font-family: "timer";
+        font-size: 34px;
+        line-height: 1;
+    }
+
+    /* LINE / ODD / EVEN headings */
+    .worli3-main-container .worli3-single-row .worli3-cell-title {
+        font-family: "timer";
+        font-size: 24px;
+        line-height: 1.1;
+    }
+
+    /* Sub numbers */
+    .worli3-main-container .worli3-single-row .worli3-cell-sub {
+        font-size: 12px;
+        letter-spacing: 3px;
+        /* line-height: 1.2;
+        margin-top: 2px; */
+    }
+}
+
+
+/* =========================================
+   MOBILE SP SECTION LAYOUT
+   ========================================= */
+
+@media (max-width: 768px) {
+
+    /* SP main container */
+    .worli3-main-container .worli3-sp-board {
+        display: grid;
+        grid-template-columns: 1fr;
+        grid-template-rows: auto auto;
+        gap: 3px;
+        width: 100%;
+        min-width: 0;
+        padding: 0 3px;
+        box-sizing: border-box;
+        background: #2e3338;
+    }
+
+    /* Five numbers in each row */
+    .worli3-main-container .worli3-sp-numbers {
+        display: grid;
+        grid-template-columns: repeat(5, minmax(0, 1fr));
+        gap: 3px;
+        width: 100%;
+        min-width: 0;
+    }
+
+    /* Number boxes */
+    .worli3-main-container .worli3-sp-numbers .worli3-cell {
+        width: 100%;
+        height: 56px;
+        min-width: 0;
+        padding: 0;
+        background: #3e5667;
+        border: 2px solid #76b9ed;
+        box-sizing: border-box;
+    }
+
+    /* Number font */
+    .worli3-main-container .worli3-sp-numbers .worli3-cell-3d {
+        font-family: "timer";
+        font-size: 34px;
+        line-height: 1;
+    }
+
+    /* SP ALL full width */
+    .worli3-main-container .worli3-sp-all {
+        width: 100%;
+        min-width: 0;
+        min-height: 56px;
+        height: 56px;
+        padding: 0;
+        background: #3e5667;
+        border: 2px solid #76b9ed;
+        box-sizing: border-box;
+        margin-top: 10px;
+    }
+
+    .worli3-main-container .worli3-sp-all .worli3-cell-title {
+        font-family: "timer";
+        font-size: 22px;
+    }
+}
+
+
+/* ==========================================
+   WORLI3 MOBILE ALL SECTION LAYOUTS
+   ========================================== */
+
+@media (max-width: 768px) {
+
+    /* Common content area */
+    .worli3-main-container .worli3-content-area {
+        min-width: 0;
+        width: 100%;
+        overflow-x: hidden;
+    }
+
+    .worli3-main-container .worli3-game-board {
+        width: 100%;
+        min-width: 0;
+        min-height: 0;
+        background: #2e3338;
+        box-sizing: border-box;
+    }
+
+    /* ======================================
+       COMMON NUMBER GRID
+       Used by DP, Cycle, Motor SP,
+       56 Charts, 64 Charts, Common SP,
+       Common DP and Color DP
+       ====================================== */
+
+    .worli3-main-container .worli3-custom-number-grid {
+        display: grid;
+        grid-template-columns: repeat(5, minmax(0, 1fr));
+        grid-template-rows: repeat(2, 60px);
+        gap: 3px;
+        width: 100%;
+        min-width: 0;
+        box-sizing: border-box;
+    }
+
+    .worli3-main-container .worli3-custom-number-grid .worli3-cell {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        width: 100%;
+        height: 60px;
+        min-width: 0;
+        padding: 0;
+        margin: 0;
+        box-sizing: border-box;
+
+        background: #3e5667;
+        border: 2px solid #76b9ed;
+        border-radius: 0;
+    }
+
+    .worli3-main-container .worli3-custom-number-grid .worli3-cell-3d {
+        font-family: "timer";
+        font-size: 24px;
+        line-height: 1;
+        color: #dedede;
+    }
+
+    /* ======================================
+       DP / 56 CHARTS / 64 CHARTS / COLOR DP
+       ALL BUTTON BELOW NUMBER GRID
+       ====================================== */
+
+    .worli3-main-container .worli3-number-all-board {
+        display: flex;
+        flex-direction: column;
+        align-items: stretch;
+        gap: 8px;
+        width: 100%;
+        min-width: 0;
+        padding: 0 3px;
+        box-sizing: border-box;
+        background: #2e3338;
+    }
+
+    .worli3-main-container .worli3-number-all-board
+    .worli3-custom-number-grid {
+        width: 100%;
+    }
+
+    .worli3-main-container .worli3-number-all-board
+    .worli3-custom-all-cell {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        width: 100%;
+        height: 60px;
+        min-height: 60px;
+        padding: 0;
+        box-sizing: border-box;
+
+        background: #3e5667;
+        border: 2px solid #76b9ed;
+        border-radius: 0;
+    }
+
+    .worli3-main-container .worli3-number-all-board
+    .worli3-custom-all-cell .worli3-cell-title {
+        font-family: "timer";
+        font-size: 24px;
+        line-height: 1;
+        color: #dedede;
+    }
+
+    /* ======================================
+       TRIO - FULL WIDTH ALL TRIO
+       ====================================== */
+
+    .worli3-main-container .worli3-trio-board {
+        width: 100%;
+        padding: 0 3px;
+        box-sizing: border-box;
+        background: #2e3338;
+    }
+
+    .worli3-main-container .worli3-trio-board
+    .worli3-custom-all-cell {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        width: 100%;
+        height: 60px;
+        min-height: 60px;
+        padding: 0;
+        box-sizing: border-box;
+
+        background: #3e5667;
+        border: 2px solid #76b9ed;
+    }
+
+    .worli3-main-container .worli3-trio-board
+    .worli3-cell-title {
+        font-family: "timer";
+        font-size: 24px;
+        color: #dedede;
+    }
+
+    /* ======================================
+       CYCLE / MOTOR SP / COMMON SP / COMMON DP
+       NUMBERS ONLY
+       ====================================== */
+
+    .worli3-main-container .worli3-number-only-board {
+        width: 100%;
+        padding: 0 3px;
+        box-sizing: border-box;
+        background: #2e3338;
+    }
+
+    /* ======================================
+       ABR SECTION
+       ====================================== */
+
+    .worli3-main-container .worli3-abr-board {
+        display: flex;
+        flex-direction: column;
+        gap: 8px;
+        width: 100%;
+        min-width: 0;
+        padding: 0 3px;
+        box-sizing: border-box;
+        background: #2e3338;
+    }
+
+    /* A B R / AB AR BR */
+    .worli3-main-container .worli3-abr-left {
+        display: grid;
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        grid-template-rows: repeat(2, 60px);
+        gap: 3px;
+        width: 100%;
+        min-width: 0;
+    }
+
+    .worli3-main-container .worli3-abr-left
+    .worli3-abr-cell {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        width: 100%;
+        height: 60px;
+        min-width: 0;
+        padding: 0;
+        box-sizing: border-box;
+
+        background: #3e5667;
+        border: 2px solid #76b9ed;
+        color: #dedede;
+        font-family: "timer";
+        font-size: 24px;
+    }
+
+    /* ABR / ABR CUT full width */
+    .worli3-main-container .worli3-abr-right {
+        display: grid;
+        grid-template-columns: 1fr;
+        grid-template-rows: repeat(2, 60px);
+        gap: 3px;
+        width: 100%;
+        min-width: 0;
+    }
+
+    .worli3-main-container .worli3-abr-right
+    .worli3-abr-cell {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        width: 100%;
+        height: 60px;
+        min-width: 0;
+        padding: 0;
+        box-sizing: border-box;
+
+        background: #3e5667;
+        border: 2px solid #76b9ed;
+        color: #dedede;
+        font-family: "timer";
+        font-size: 24px;
+    }
+
+    /* ======================================
+       SELECTED CELLS
+       ====================================== */
+
+    .worli3-main-container .worli3-custom-number-grid
+    .worli3-cell.selected,
+    .worli3-main-container .worli3-custom-all-cell.selected,
+    .worli3-main-container .worli3-abr-cell.selected {
+        background: #28a745 !important;
+        color: #ffffff !important;
+    }
+
+    /* ======================================
+       MOBILE HOVER
+       ====================================== */
+
+    .worli3-main-container .worli3-custom-number-grid
+    .worli3-cell:hover,
+    .worli3-main-container .worli3-custom-all-cell:hover,
+    .worli3-main-container .worli3-abr-cell:hover {
+        background: #476477;
+    }
+}
+
+
+
+
+/* =========================================
+   WORLI3 COIN SECTION - DESKTOP
+   ========================================= */
+
+.worli3-main-container .worli3-coin-bar {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    flex-wrap: nowrap;
+    padding: 8px 12px;
+    background: #484d52;
+}
+
+.worli3-main-container .worli3-coin-label {
+    width: 200px;
+    max-width: 200px;
+    padding: 8px 14px;
+    box-sizing: border-box;
+    font-size: 12px;
+    background: #292d31;
+    color: #ffd600;
+}
+
+.worli3-main-container .worli3-reset-btn {
+    padding: 6px 12px;
+    font-size: 12px;
+}
+
+/* Desktop coin row */
+.worli3-main-container .worli3-chip-section {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    padding: 4px 12px 8px;
+    background: #484d52;
+}
+
+.worli3-main-container .worli3-chip-section .worli3-casino-chip,
+.worli3-main-container .worli3-chip-section .worli3-chip-svg {
+    width: 50px;
+    height: 50px;
+}
+
+.worli3-main-container .worli3-chip-group {
+    display: flex;
+    align-items: center;
+    flex-wrap: nowrap;
+    gap: 5px;
+}
+
+.worli3-main-container .worli3-chip-plus {
+    font-size: 20px;
+}
+
+.matka-market-odds{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+
+@media (max-width: 768px) {
+
+    /* First row: Reset left, text right */
+    .worli3-main-container .worli3-coin-bar {
+        display: grid;
+        grid-template-columns: 44px minmax(0, 1fr);
+        grid-template-rows: 30px;
+        align-items: center;
+        gap: 5px;
+        padding: 5px 4px;
+        background: #171c21;
+        width: 100%;
+        box-sizing: border-box;
+    }
+
+    .worli3-main-container .worli3-reset-btn {
+        grid-column: 1;
+        grid-row: 1;
+        justify-self: start;
+        padding: 5px 7px;
+        font-size: 10px;
+        line-height: 1;
+        white-space: nowrap;
+    }
+
+    .worli3-main-container .worli3-coin-label {
+        grid-column: 2;
+        grid-row: 1;
+        width: 100%;
+        max-width: none;
+        padding: 0;
+        margin: 0;
+        background: transparent;
+        box-shadow: none;
+        border-radius: 0;
+        color: #ffd600;
+        font-size: 10px;
+        font-weight: 800;
+        line-height: 1;
+        text-align: center;
+        white-space: nowrap;
+        letter-spacing: 0;
+    }
+
+    /* Second row: All coins in one line */
+    .worli3-main-container .worli3-chip-section {
+        display: flex;
+        align-items: center;
+        justify-content: flex-start;
+        flex-wrap: nowrap;
+        gap: 2px;
+        width: 100%;
+        padding: 4px 5px;
+        box-sizing: border-box;
+        background: #171c21;
+        overflow: hidden;
+    }
+
+    /* Purple selected coin */
+    .worli3-main-container .worli3-chip-section > .worli3-casino-chip {
+        width: 34px;
+        height: 34px;
+        flex: 0 0 34px;
+    }
+
+    .worli3-main-container .worli3-chip-section > .worli3-casino-chip .worli3-chip-svg {
+        width: 34px;
+        height: 34px;
+    }
+
+    /* Equal sign */
+    .worli3-main-container .worli3-chip-section .worli3-equal-sign {
+        flex: 0 0 auto;
+        margin: 0 2px;
+        font-size: 12px;
+    }
+
+    /* Blue denomination chips */
+    .worli3-main-container .worli3-chip-group {
+        display: flex;
+        align-items: center;
+        flex-wrap: nowrap;
+        flex: 1;
+        min-width: 0;
+        gap: 2px;
+        margin: 0;
+        justify-content: space-between;
+    }
+
+    .worli3-main-container .worli3-chip-item-wrap {
+        display: inline-flex;
+        align-items: center;
+        flex: 0 0 auto;
+        gap: 4px;
+    }
+
+    .worli3-main-container .worli3-chip-item-wrap .worli3-casino-chip,
+    .worli3-main-container .worli3-chip-item-wrap .worli3-chip-svg {
+        width: 34px;
+        height: 34px;
+    }
+
+    .worli3-main-container .worli3-chip-plus {
+        font-size: 11px;
+        font-weight: 700;
+    }
+}
+
+/* Extra small screens */
+@media (max-width: 380px) {
+
+    .worli3-main-container .worli3-chip-section > .worli3-casino-chip,
+    .worli3-main-container .worli3-chip-section > .worli3-casino-chip .worli3-chip-svg,
+    .worli3-main-container .worli3-chip-item-wrap .worli3-casino-chip,
+    .worli3-main-container .worli3-chip-item-wrap .worli3-chip-svg {
+        width: 35px;
+        height: 35px;
+    }
+
+    .worli3-main-container .worli3-chip-section > .worli3-casino-chip {
+        flex-basis: 35px;
+    }
+
+    .worli3-main-container .worli3-chip-item-wrap .worli3-chip-plus {
+        font-size: 12px;
+    }
+
+    .worli3-main-container .worli3-chip-group {
+        gap: 0;
+    }
+
+    .worli3-main-container .worli3-coin-label {
+        font-size: 11px;
+        font-weight: 600;
+    }
+}
+
+
+
+/* =====================================
+   NEW PANA INNER TABS
+   Existing CSS remains unchanged
+===================================== */
+
+.worli3-pana-tabs {
+    display: flex;
+    align-items: center;
+    gap: 2px;
+    margin-bottom: 16px;
+}
+
+.worli3-pana-tab {
+    background: #414548;
+    color: #dedede;
+    border: none;
+    padding: 10px 16px;
+    font-size: 12px;
+    font-weight: 400;
+    white-space: nowrap;
+    cursor: pointer;
+}
+
+.worli3-pana-tab.active {
+    background: #565b60;
+    color: #fff;
+}
+
+/* DP PANA heading */
+.worli3-pana-section-title {
+    display: table;
+    color: #fff;
+    font-size: 18px;
+    font-weight: 800;
+    margin: 0 0 12px;
+    padding: 0 10px 5px;
+    border-bottom: 2px solid #008f70;
+}
+
+/* TP PANA */
+.worli3-tp-title {
+    margin-top: 12px;
+}
+
+.worli3-tp-pana-grid {
+    display: grid;
+    grid-template-columns: repeat(10, minmax(0, 1fr));
+    gap: 8px;
+    padding-bottom: 10px;
+}
+
+.worli3-tp-pana-cell {
+    height: 40px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #3e5667;
+    border: 2px solid #72bbef;
+    color: #d7d7d7;
+    font-family: "timer";
+    font-size: 30px;
+    cursor: pointer;
+    box-sizing: border-box;
+}
+
+.worli3-tp-pana-cell.selected {
+    background: #28a745 !important;
+    color: #fff !important;
+}
+
+/* Mobile only */
+@media (max-width: 768px) {
+    .worli3-pana-tab {
+        padding: 9px 12px;
+        font-size: 13px;
+    }
+
+    .worli3-pana-section-title {
+        font-size: 14px;
+    }
+
+    .worli3-tp-pana-cell {
+        height: 55px;
+        font-size: 28px;
+    }
+}
+
+/* =====================================
+   MOBILE TP PANA LAYOUT
+   5 columns x 2 rows
+===================================== */
+
+@media (max-width: 768px) {
+
+    .worli3-main-container .worli3-dp-pana-section {
+        min-width: 0 !important;
+        width: 100%;
+        box-sizing: border-box;
+    }
+
+    .worli3-main-container .worli3-tp-pana-grid {
+        display: grid;
+        grid-template-columns: repeat(5, minmax(0, 1fr));
+        grid-template-rows: repeat(2, 34px);
+        gap: 5px;
+        width: 100%;
+        padding: 0 4px 8px;
+        box-sizing: border-box;
+    }
+
+    .worli3-main-container .worli3-tp-pana-cell {
+        width: 100%;
+        height: 34px;
+        min-width: 0;
+        padding: 0;
+        font-family: "timer";
+        font-size: 30px;
+        line-height: 1;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        box-sizing: border-box;
+    }
+
+    .worli3-main-container .worli3-tp-title {
+        font-size: 14px;
+        margin-top: 8px;
+        margin-bottom: 8px;
+        padding-bottom: 3px;
+    }
+
+    .worli3-cycle-actions{
+        flex-direction: column;
+        align-items: flex-start;
+    }
+}
+
+/* =========================================
+   MOBILE STICKY HEADER + COIN SECTION
+========================================= */
+
+@media (max-width: 768px) {
+
+    /* Market timing header */
+    .market-timing-header {
+        position: sticky;
+        top: 0;
+        z-index: 1002;
+        width: 100%;
+    }
+
+    /* Coin amount / Reset section */
+    .worli3-main-container .worli3-coin-bar {
+        position: sticky;
+        top: var(--market-header-height, 45px);
+        z-index: 1001;
+    }
+
+    /* Chip section */
+    .worli3-main-container .worli3-chip-section {
+        position: sticky;
+        top: calc(var(--market-header-height, 45px) + 40px);
+        z-index: 1001;
+    }
+
+}
+
+
+
+
+/* =========================================
+   MOBILE SINGLE SECTION - SECOND IMAGE LAYOUT
+========================================= */
+
+@media (max-width: 768px) {
+
+    /* Main game board */
+    .worli3-main-container .worli3-game-board:has(.worli3-single-grid) {
+        display: grid;
+        grid-template-columns: repeat(10, minmax(0, 1fr));
+        grid-template-rows: 16px 56px 56px 16px 60px 60px;
+        gap: 3px;
+        width: 100%;
+        min-width: 0;
+        padding: 0 3px;
+        box-sizing: border-box;
+    }
+
+    /* Remove nested grid wrappers */
+    .worli3-main-container .worli3-single-grid,
+    .worli3-main-container .worli3-single-row,
+    .worli3-main-container .matka-market-odds {
+        display: contents;
+    }
+
+    /* Both odds values */
+    .worli3-main-container .matka-market-odds > div {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        grid-column: 1 / -1;
+        color: #bfc4c8;
+        font-size: 12px;
+        font-weight: 600;
+        line-height: 1;
+    }
+
+    /* First 0 - above number boxes */
+    .worli3-main-container .matka-market-odds > div:nth-child(1) {
+        grid-row: 1;
+    }
+
+    /* Second 0 - above LINE 1 and ODD */
+    .worli3-main-container .matka-market-odds > div:nth-child(2) {
+        grid-row: 4;
+    }
+
+    /* Number boxes */
+    .worli3-main-container .worli3-single-row .worli3-cell:nth-child(-n+5) {
+        grid-column: span 2;
+        height: 56px;
+        min-width: 0;
+        padding: 0;
+        background: #3e5667;
+        border: 2px solid #76b9ed;
+        box-sizing: border-box;
+    }
+
+    /* First row: 1 2 3 4 5 */
+    .worli3-main-container .worli3-single-row:nth-child(1) .worli3-cell:nth-child(-n+5) {
+        grid-row: 2;
+    }
+
+    /* Second row: 6 7 8 9 0 */
+    .worli3-main-container .worli3-single-row:nth-child(2) .worli3-cell:nth-child(-n+5) {
+        grid-row: 3;
+    }
+
+    /* LINE 1, ODD, LINE 2, EVEN */
+    .worli3-main-container .worli3-single-row .worli3-cell:nth-child(n+6) {
+        grid-column: span 5;
+        height: 60px;
+        min-width: 0;
+        padding: 2px;
+        background: #3e5667;
+        border: 2px solid #76b9ed;
+        box-sizing: border-box;
+    }
+
+    /* LINE 1 and ODD */
+    .worli3-main-container .worli3-single-row:nth-child(1) .worli3-cell:nth-child(n+6) {
+        grid-row: 5;
+    }
+
+    /* LINE 2 and EVEN */
+    .worli3-main-container .worli3-single-row:nth-child(2) .worli3-cell:nth-child(n+6) {
+        grid-row: 6;
+    }
+
+    /* Number font */
+    .worli3-main-container .worli3-single-row .worli3-cell-3d {
+        font-family: "timer";
+        font-size: 34px;
+        line-height: 1;
+    }
+
+    /* LINE / ODD / EVEN headings */
+    .worli3-main-container .worli3-single-row .worli3-cell-title {
+        font-family: "timer";
+        font-size: 24px;
+        line-height: 1.1;
+        height: auto;
+    }
+
+    /* Sub numbers */
+    .worli3-main-container .worli3-single-row .worli3-cell-sub {
+        font-size: 12px;
+        letter-spacing: 3px;
+    }
+}

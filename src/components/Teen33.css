@@ -1,0 +1,606 @@
+
+.teen33-table-box {
+  width: 100%;
+  display: flex;
+  flex-wrap: nowrap;
+  align-items: stretch;
+  gap: 0;
+  box-sizing: border-box;
+
+  position: relative;
+}
+
+.teen33-player-box {
+  width: 49%;
+  flex: 0 0 49%;
+  min-width: 0;
+  box-sizing: border-box;
+}
+
+
+
+.teen33-middle-divider {
+  width: 12px;
+  min-width: 12px;
+  flex: 0 0 12px;
+  align-self: stretch;
+  position: relative;
+}
+
+.teen33-middle-divider::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  left: 50%;
+  width: 2px;
+  transform: translateX(-50%);
+  background-color: #777;
+}
+
+
+
+
+.teen33-player-box:first-child {
+  padding-right: 5px;
+}
+
+.teen33-player-box:nth-child(2) {
+  padding-left: 5px;
+}
+
+.teen33-player-box:nth-child(2)::before {
+  content: "";
+
+  position: absolute;
+
+  top: 8px;
+  bottom: 8px;
+
+  left: 50%;
+
+  width: 2px;
+
+  background-color: #777;
+
+  transform: translateX(-50%);
+
+  z-index: 50;
+
+  pointer-events: none;
+}
+
+
+/* =========================================
+   HEADER
+   Player A | Back | Lay
+========================================= */
+
+.teen33-header {
+  width: 100%;
+  min-height: 40px;
+
+  display: grid;
+  grid-template-columns: 50% 25% 25%;
+
+  align-items: center;
+
+  box-sizing: border-box;
+}
+
+
+/* =========================================
+   PLAYER NAME
+========================================= */
+
+.teen33-header-name {
+  height: 40px;
+
+  display: flex;
+  align-items: center;
+
+  padding: 0 8px;
+
+  font-size: 14px;
+  font-weight: 400;
+
+  box-sizing: border-box;
+}
+
+
+/* PLAYER A */
+
+.teen33-player-a {
+  color: #ff3b3b !important;
+}
+
+
+/* PLAYER B */
+
+.teen33-player-b {
+  color: #ffd900 !important;
+}
+
+
+/* =========================================
+   BACK HEADER
+========================================= */
+
+.teen33-header-back {
+  height: 40px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  color: var(--app-teenpatti-header-text);
+
+  font-size: 14px;
+  font-weight: 700;
+
+  box-sizing: border-box;
+}
+
+
+/* =========================================
+   LAY HEADER
+========================================= */
+
+.teen33-header-lay {
+  height: 40px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  color: var(--app-teenpatti-header-text);
+
+  font-size: 14px;
+  font-weight: 700;
+
+  box-sizing: border-box;
+}
+
+
+/* =========================================
+   MAIN ROW
+   Main | Back | Lay
+========================================= */
+
+.teen33-main-row {
+  width: 100%;
+
+  display: flex;
+  align-items: center;
+
+  min-height: 30px;
+
+  box-sizing: border-box;
+}
+
+
+.teen33-main-cell {
+  width: 50%;
+  flex: 0 0 50%;
+
+  height: 30px;
+
+  display: flex;
+  align-items: center;
+
+  padding: 0 8px;
+
+  background-color: var(--app-teenpatti-input-bg);
+
+  color: var(--text-table);
+
+  box-sizing: border-box;
+}
+
+
+/* =========================================
+   MAIN TEXT
+========================================= */
+
+.teen33-main-content {
+  width: 100%;
+
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+  color:var(--app-casino-title-text);
+
+  font-size: 14px;
+  font-weight: 700;
+
+  gap: 5px;
+}
+
+
+/* =========================================
+   ODDS CELL
+========================================= */
+
+.teen33-odd-cell {
+  width: 25%;
+  flex: 0 0 25%;
+
+  height: 32px;
+  min-height: 32px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  position: relative;
+
+  font-size: 18px;
+  font-weight: 700;
+
+  cursor: pointer;
+
+  box-sizing: border-box;
+}
+
+
+/* =========================================
+   BACK
+========================================= */
+
+.teen33-back-cell {
+  background: color-mix(
+    in srgb,
+    var(--app-teenpatti-box-bg) 45%,
+    rgba(0, 0, 0, 0.5)
+  ) !important;
+
+  border: 2px solid #73c8ff !important;
+
+  color: var(--app-teenpatti-header-text) !important;
+}
+
+
+/* =========================================
+   LAY
+========================================= */
+
+.teen33-lay-cell {
+  background: color-mix(
+    in srgb,
+    var(--app-teenpati-ley-box-bg) 45%,
+    rgba(0, 0, 0, 0.5)
+  ) !important;
+
+  border: 2px solid #ef9db9 !important;
+
+  margin-left: 4px;
+
+  color: var(--app-teenpatti-header-text) !important;
+}
+
+
+/* =========================================
+   SUSPENDED
+========================================= */
+
+.teen33-locked {
+  position: relative !important;
+
+  overflow: hidden !important;
+
+  cursor: not-allowed !important;
+
+  background-color: var(
+    --app-lucky-suspended-box-bg
+  ) !important;
+}
+
+
+/* Overlay */
+
+.teen33-locked::before {
+  content: "";
+
+  position: absolute;
+
+  inset: 0;
+
+  background-color: var(
+    --app-lucky-suspended-box-bg
+  );
+
+  z-index: 5;
+
+  pointer-events: none;
+}
+
+
+/* Lock */
+
+.teen33-locked .lock-img {
+  position: absolute !important;
+
+  top: 50%;
+  left: 50%;
+
+  transform: translate(-50%, -50%);
+
+  width: 20px !important;
+  height: 20px !important;
+
+  z-index: 10 !important;
+
+  display: block !important;
+
+  pointer-events: none;
+
+  filter: var(
+    --app-poison-lock-filter
+  ) !important;
+}
+
+
+/* =========================================
+   MOBILE VIEW
+   Main | Back | Lay
+   Player A
+   Player B
+========================================= */
+
+.teen33-mobile-box {
+  display: none;
+}
+
+
+@media (max-width: 767px) {
+
+
+  .teen33-table-box {
+    display: none !important;
+  }
+
+
+
+  .teen33-mobile-box {
+    display: block;
+
+    width: 100%;
+    
+    box-sizing: border-box;
+
+    background: var(--app-casino-mogambo-bg);
+
+    overflow: hidden;
+  }
+
+
+
+
+  .teen33-mobile-header {
+    width: 100%;
+
+    height: 24px;
+
+    display: grid;
+
+    grid-template-columns: 35% 32.5% 32.5%;
+
+    align-items: center;
+
+    box-sizing: border-box;
+
+    /* background: #292f33; */
+  }
+
+
+  .teen33-mobile-header-main,
+  .teen33-mobile-header-back,
+  .teen33-mobile-header-lay {
+    height: 24px;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    color: var(--app-teenpatti-header-text);
+
+    font-size: 8px;
+
+    font-weight: 700;
+
+    text-transform: uppercase;
+
+    box-sizing: border-box;
+  }
+
+
+  .teen33-mobile-header-main {
+    justify-content: flex-start;
+
+    padding-left: 6px;
+  }
+
+
+
+  .teen33-mobile-player-row {
+    width: 100%;
+
+    height: 25px;
+    margin-top: 6px;
+    display: grid;
+
+    grid-template-columns: 35% 32.5% 32.5%;
+
+    align-items: center;
+
+    box-sizing: border-box;
+
+    background: var(--app-teenpatti-input-bg);
+  }
+
+
+  /* =========================================
+     PLAYER NAME
+  ========================================= */
+
+  .teen33-mobile-player-name {
+    width: 100%;
+
+    height: 25px;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: space-between;
+
+    padding: 0 6px;
+
+    color: #ffffff;
+
+    font-size: 9px;
+
+    font-weight: 700;
+
+    box-sizing: border-box;
+
+    overflow: hidden;
+  }
+
+
+  /* =========================================
+     ODDS BOX
+  ========================================= */
+
+  .teen33-mobile-odd-cell {
+    width: calc(100% - 6px);
+
+    height: 23px;
+
+    margin: 0 3px;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    position: relative;
+
+    font-size: 10px;
+
+    font-weight: 700;
+
+    box-sizing: border-box;
+
+    cursor: pointer;
+  }
+
+
+  /* =========================================
+     BACK
+  ========================================= */
+
+  .teen33-mobile-back {
+    background: color-mix(
+      in srgb,
+      var(--app-teenpatti-box-bg) 45%,
+      rgba(0, 0, 0, 0.5)
+    ) !important;
+
+    border: 2px solid #73c8ff !important;
+
+    color: var(--app-teenpatti-header-text) !important;
+  }
+
+
+  /* =========================================
+     LAY
+  ========================================= */
+
+  .teen33-mobile-lay {
+    background: color-mix(
+      in srgb,
+      var(--app-teenpati-ley-box-bg) 45%,
+      rgba(0, 0, 0, 0.5)
+    ) !important;
+
+    border: 2px solid #ef9db9 !important;
+
+    color: var(--app-teenpatti-header-text) !important;
+  }
+
+
+  /* =========================================
+     PLAYER COLORS
+  ========================================= */
+
+  .teen33-mobile-player-name.teen33-player-a {
+    color: var(--app-casino-title-text) !important;
+  }
+
+  .teen33-mobile-player-name.teen33-player-b {
+    color: var(--app-casino-title-text) !important;
+  }
+
+
+  /* =========================================
+     SUSPENDED
+  ========================================= */
+
+  .teen33-mobile-odd-cell.teen33-locked {
+    position: relative !important;
+
+    overflow: hidden !important;
+
+    background-color: var(
+      --app-lucky-suspended-box-bg
+    ) !important;
+  }
+
+
+  .teen33-mobile-odd-cell.teen33-locked::before {
+    content: "";
+
+    position: absolute;
+
+    inset: 0;
+
+    background-color: var(
+      --app-lucky-suspended-box-bg
+    );
+
+    z-index: 5;
+
+    pointer-events: none;
+  }
+
+
+  .teen33-mobile-odd-cell.teen33-locked .lock-img {
+    position: absolute !important;
+
+    top: 50% !important;
+
+    left: 50% !important;
+
+    transform: translate(-50%, -50%) !important;
+
+    width: 15px !important;
+
+    height: 15px !important;
+
+    z-index: 10 !important;
+
+    display: block !important;
+
+    pointer-events: none;
+
+    filter: var(
+      --app-poison-lock-filter
+    ) !important;
+  }
+
+}

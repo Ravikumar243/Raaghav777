@@ -1,0 +1,521 @@
+.teen120-container {
+  width: 100%;
+  overflow: visible;
+}
+
+.teen120-layout {
+  position: relative;
+  width: 100%;
+  min-height: 60px;
+
+  display: flex;
+  align-items: center;
+
+  /* Only 4px gap between Dealer and Pair */
+  gap: 4px;
+
+  overflow: visible;
+}
+
+/* --------------------------------
+   COMMON BOX
+-------------------------------- */
+
+.teen120-result-box {
+  position: relative;
+
+  height: 60px;
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+
+  box-sizing: border-box;
+
+  cursor: pointer;
+}
+
+/* --------------------------------
+   PLAYER
+-------------------------------- */
+
+.teen120-player-box {
+  flex: 1;
+  min-width: 40%;
+
+  border: 3px solid #ff4b55;
+  background: rgba(255, 75, 85, 0.18);
+
+  align-items: flex-start;
+
+  padding-left: 10px;
+}
+
+/* --------------------------------
+   DEALER
+-------------------------------- */
+
+.teen120-dealer-box {
+  flex: 1;
+  min-width: 40%;
+
+  border: 3px solid #e5c51d;
+  background: rgba(229, 197, 29, 0.18);
+
+  align-items: flex-start;
+
+  padding-left: 10px;
+}
+
+/* --------------------------------
+   TIE
+-------------------------------- */
+
+.teen120-tie-box {
+  position: absolute;
+
+  left: 41%;
+  top: 50%;
+
+  transform: translate(-50%, -50%);
+
+  width: 100px;
+  height: 100px;
+
+  min-width: 100px;
+
+  border: none;
+  border-radius: 50%;
+
+  background: #08b88b;
+
+  color: #fff;
+
+  z-index: 10;
+
+  display: flex;
+  flex-direction: column;
+
+  justify-content: center;
+  align-items: center;
+
+  padding: 0;
+}
+
+/* --------------------------------
+   PAIR
+-------------------------------- */
+
+.teen120-pair-box {
+  flex: 1;
+
+  width: 20%;
+
+  height: 60px;
+
+  border: 3px solid #0068d9;
+  background: rgba(0, 80, 180, 0.18);
+
+  padding: 8px 10px;
+
+  align-items: stretch;
+}
+
+/* --------------------------------
+   ODDS
+-------------------------------- */
+
+.teen120-odds {
+  font-size: 20px;
+  font-weight: 700;
+
+  color: #aaa;
+
+  line-height: 1.2;
+}
+
+/* --------------------------------
+   NAME
+-------------------------------- */
+
+.teen120-name {
+  font-size: 24px;
+  font-weight: 700;
+
+  color: #aaa;
+
+  line-height: 1.2;
+
+  margin-top: 2px;
+}
+
+/* --------------------------------
+   BOOK / AMOUNT
+-------------------------------- */
+
+.teen120-book {
+  font-size: 12px;
+
+  line-height: 1.2;
+
+  margin-top: 3px;
+  z-index: 1000;
+}
+
+/* --------------------------------
+   PLAYER / DEALER
+-------------------------------- */
+
+.teen120-player-box .teen120-odds {
+  position: absolute;
+
+  /* move Player odds toward Tie */
+  right: 48px;
+
+  top: 50%;
+  transform: translateY(-50%);
+
+  font-size: 18px;
+}
+
+
+/* Dealer odds */
+.teen120-dealer-box .teen120-odds {
+  position: absolute;
+
+  right: 10px;
+
+  top: 50%;
+  transform: translateY(-50%);
+
+  font-size: 18px;
+}
+
+
+/* --------------------------------
+   PLAYER TEXT
+-------------------------------- */
+
+.teen120-player-box .teen120-name {
+  font-size: 18px;
+
+  /* keep Player text on left */
+  margin-left: 0;
+}
+
+
+/* --------------------------------
+   DEALER TEXT
+-------------------------------- */
+
+.teen120-dealer-box .teen120-name {
+  font-size: 18px;
+
+  margin-left: 45px;
+}
+
+/* Book under name */
+.teen120-player-box .teen120-book,
+.teen120-dealer-box .teen120-book {
+  margin-top: 3px;
+}
+
+/* --------------------------------
+   TIE TEXT
+-------------------------------- */
+
+.teen120-tie-box .teen120-odds {
+  order: 2;
+
+  font-size: 18px;
+
+  color: #fff;
+}
+
+.teen120-tie-box .teen120-name {
+  order: 1;
+
+  font-size: 18px;
+  font-weight: 700;
+
+  color: #fff;
+
+  margin: 0;
+}
+
+.teen120-tie-box .teen120-book {
+  order: 3;
+
+  font-size: 18px;
+
+  color: #fff;
+
+  margin: 0;
+}
+
+.teen120-tie-box .text-success,
+.teen120-tie-box .text-danger {
+  color: #fff !important;
+}
+
+/* --------------------------------
+   PAIR
+-------------------------------- */
+
+.teen120-pair-box .teen120-name {
+  align-self: flex-start;
+
+  font-size: 18px;
+  font-weight: 700;
+
+  margin: 0;
+}
+
+.teen120-pair-box .teen120-odds {
+  position: absolute;
+
+  right: 10px;
+  top: 10px;
+
+  font-size: 18px;
+}
+
+.teen120-pair-box .teen120-book {
+  align-self: flex-start;
+
+  margin-top: 4px;
+}
+
+
+
+.teen120-result-box {
+  overflow: hidden;
+}
+
+.teen120-tie-box {
+  overflow: hidden;
+}
+
+/* --------------------------------
+   SUSPENDED / LOCKED (same pattern as baccarat)
+-------------------------------- */
+
+/* Ensure boxes can host the overlay */
+.teen120-result-box.baccarat-locked {
+  position: relative !important;
+  overflow: hidden !important;
+  cursor: not-allowed !important;
+  opacity: 1 !important;
+}
+
+/* Overlay – covers the whole box */
+.teen120-result-box.baccarat-locked::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background-color: var(--app-lucky-suspended-box-bg);
+  z-index: 5;
+  pointer-events: none;
+}
+
+/* White lock – centered */
+.teen120-result-box.baccarat-locked .lock-img {
+  position: absolute !important;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+
+  width: 20px !important;
+  height: 20px !important;
+
+  z-index: 10 !important;
+  display: block !important;
+  pointer-events: none;
+
+  filter: var(--app-poison-lock-filter) !important;
+}
+
+/* Tie is circular – keep overlay + lock working the same way */
+.teen120-tie-box.baccarat-locked {
+  position: absolute !important;
+  /* preserve original absolute positioning */
+  overflow: hidden !important;
+  cursor: not-allowed !important;
+}
+
+.teen120-tie-box.baccarat-locked::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border-radius: 50%;
+  /* keep circle shape */
+  background-color: var(--app-lucky-suspended-box-bg);
+  z-index: 5;
+  pointer-events: none;
+}
+
+.teen120-tie-box.baccarat-locked .lock-img {
+  position: absolute !important;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 20px !important;
+  height: 20px !important;
+  z-index: 10 !important;
+  display: block !important;
+  pointer-events: none;
+  filter: var(--app-poison-lock-filter) !important;
+}
+
+
+/* =========================================================
+   MOBILE ONLY
+   Player + Dealer in first row
+   Pair in second row
+   ========================================================= */
+@media (max-width: 767px) {
+
+  .teen120-layout {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    grid-template-rows: 60px 60px;
+
+    gap: 4px;
+
+    position: relative;
+    width: 100%;
+    min-height: 124px;
+
+    align-items: stretch;
+  }
+
+  /* -------------------------
+     PLAYER
+  ------------------------- */
+  .teen120-player-box {
+    grid-column: 1;
+    grid-row: 1;
+
+    width: 100%;
+    min-width: 0;
+
+    height: 60px;
+  }
+
+  /* -------------------------
+     DEALER
+  ------------------------- */
+  .teen120-dealer-box {
+    grid-column: 2;
+    grid-row: 1;
+
+    width: 100%;
+    min-width: 0;
+
+    height: 60px;
+  }
+
+  /* -------------------------
+     TIE
+     Keep it floating over
+     Player + Dealer
+  ------------------------- */
+  .teen120-tie-box {
+    position: absolute;
+
+    left: 50%;
+    top: 30px;
+
+    transform: translate(-50%, -50%);
+
+    width: 60px;
+    height: 60px;
+    min-width: 60px;
+
+    z-index: 10;
+  }
+
+  /* -------------------------
+     PAIR
+     Second row
+  ------------------------- */
+  .teen120-pair-box {
+    grid-column: 1 / 3;
+    grid-row: 2;
+
+    width: 100%;
+    min-width: 0;
+
+    height: 60px;
+
+    padding: 8px 10px;
+    margin-top: 10px;
+  }
+
+  /* Pair text */
+  .teen120-pair-box .teen120-name {
+    font-size: 12px;
+  }
+
+  /* Pair odds */
+  .teen120-pair-box .teen120-odds {
+    right: 10px;
+    top: 10px;
+
+    font-size: 12px;
+  }
+
+  /* -------------------------
+     PLAYER TEXT
+  ------------------------- */
+  .teen120-player-box .teen120-name {
+    font-size: 12px;
+  }
+
+  .teen120-player-box .teen120-odds {
+    right: 32px;
+    font-size: 12px;
+  }
+
+  /* -------------------------
+     DEALER TEXT
+  ------------------------- */
+  .teen120-dealer-box .teen120-name {
+    font-size: 12px;
+    margin-left: 20px;
+  }
+
+  .teen120-dealer-box .teen120-odds {
+    right: 10px;
+    font-size: 12px;
+  }
+
+  /* -------------------------
+     TIE TEXT
+  ------------------------- */
+  .teen120-tie-box .teen120-name {
+    font-size: 15px;
+  }
+
+  .teen120-tie-box .teen120-odds {
+    font-size: 15px;
+  }
+
+  .teen120-tie-box .teen120-book {
+    font-size: 13px;
+  }
+
+  /* -------------------------
+     BOOK AMOUNT
+  ------------------------- */
+  .teen120-player-box .teen120-book,
+  .teen120-dealer-box .teen120-book {
+    margin-top: 2px;
+
+  }
+
+  .teen120-dealer-box .teen120-book {
+    margin-left: 20px;
+  }
+}

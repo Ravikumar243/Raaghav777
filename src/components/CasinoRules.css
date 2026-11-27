@@ -1,0 +1,147 @@
+/* =========================================
+   CASINO RULES
+========================================= */
+
+.patti2-rules-section {
+  width: 100%;
+  margin: 0;
+  padding: 12px 3px 8px;
+  box-sizing: border-box;
+  background: #2c3339;
+}
+
+
+/* =========================================
+   RULES TITLE
+========================================= */
+
+.patti2-rules-title {
+  width: 100%;
+  margin: 0 0 6px;
+  padding: 10px 6px;
+
+  color: #FDCF13;
+
+  font-size: 14px;
+  font-weight: bold;
+  line-height: 1.2;
+  background-color: #126E51;
+;
+
+  text-transform: uppercase;
+  box-sizing: border-box;
+}
+
+
+/* =========================================
+   RULE BOX
+========================================= */
+
+.patti2-rule-box {
+  width: 100%;
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+
+/* =========================================
+   COLOR PLUS RULES - FULL WIDTH
+========================================= */
+
+.patti2-rule-heading {
+  width: 100%;
+  height: 30px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  background: #126E51;
+  color: #ffffff;
+
+  font-size: 12px;
+  font-weight: 700;
+  line-height: 1;
+
+  box-sizing: border-box;
+}
+
+
+/* =========================================
+   RULE LIST
+========================================= */
+
+.patti2-rule-list {
+  width: 100%;
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+
+/* =========================================
+   EACH ROW
+========================================= */
+
+.patti2-rule-row {
+  width: 100%;
+  min-height: 35px;
+
+  display: flex;
+  align-items: stretch;
+
+  background: #2c3339;
+
+  border-left: 1px solid #3d454b;
+  border-right: 1px solid #3d454b;
+  border-bottom: 1px solid #3d454b;
+
+  box-sizing: border-box;
+}
+
+
+/* =========================================
+   LEFT COLUMN
+========================================= */
+
+.patti2-rule-name {
+  width: 50%;
+
+  display: flex;
+  align-items: center;
+
+  padding: 6px 7px;
+
+  color: var(--app-game-bet-text);
+
+  font-size: 12px;
+  font-weight: 400;
+
+  line-height: 1.2;
+
+  box-sizing: border-box;
+}
+
+
+/* =========================================
+   RIGHT COLUMN
+========================================= */
+
+.patti2-rule-payout {
+  width: 50%;
+
+  display: flex;
+  align-items: center;
+
+  padding: 6px 7px;
+
+    color: var(--app-game-bet-text);
+
+  font-size: 12px;
+  font-weight: 400;
+
+  line-height: 1.2;
+
+  box-sizing: border-box;
+}

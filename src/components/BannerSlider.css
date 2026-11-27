@@ -1,0 +1,74 @@
+.banner-slider {
+  position: relative;
+  width: 100%;
+  height: 180px;
+  overflow: hidden;
+  border-radius: 2px;
+}
+
+.banner-slide {
+  position: absolute;
+  top: 0;
+  left: 0;
+
+  width: 100%;
+  height: 100%;
+
+  object-fit: cover;
+
+  transition: transform 1.2s cubic-bezier(0.65, 0, 0.35, 1);
+  will-change: transform;
+}
+
+
+/* =========================
+   MOBILE
+========================= */
+
+@media (max-width: 768px) {
+  .banner-slider {
+    width: 100%;
+    height: 120px;
+    border-radius: 0;
+  }
+
+  .banner-slide {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+  }
+}
+
+
+@media (max-width: 480px) {
+  .banner-slider {
+    height: 100px;
+  }
+}
+
+.banner-slide.active {
+  transform: translateX(0);
+  z-index: 2;
+}
+
+
+/* =========================
+   PREVIOUS IMAGE
+   GOING LEFT
+========================= */
+
+.banner-slide.prev {
+  transform: translateX(-100%);
+  z-index: 1;
+}
+
+
+/* =========================
+   NEXT IMAGE
+   COMES FROM RIGHT
+========================= */
+
+.banner-slide.next {
+  transform: translateX(100%);
+  z-index: 1;
+}

@@ -1,0 +1,219 @@
+@font-face {
+    font-family: "Casino 3D Marquee Regular";
+    src: url("https://db.onlinewebfonts.com/t/3f7725f6e641df6ad0e55c6350983a43.eot");
+    src: url("https://db.onlinewebfonts.com/t/3f7725f6e641df6ad0e55c6350983a43.eot?#iefix") format("embedded-opentype"),
+        url("https://db.onlinewebfonts.com/t/3f7725f6e641df6ad0e55c6350983a43.woff2") format("woff2"),
+        url("https://db.onlinewebfonts.com/t/3f7725f6e641df6ad0e55c6350983a43.woff") format("woff"),
+        url("https://db.onlinewebfonts.com/t/3f7725f6e641df6ad0e55c6350983a43.ttf") format("truetype"),
+        url("https://db.onlinewebfonts.com/t/3f7725f6e641df6ad0e55c6350983a43.svg#Casino 3D Marquee Regular") format("svg");
+}
+
+@font-face {
+    font-family: "timer";
+    src: url("../assets/fonts/timer.woff") format("woff");
+    font-weight: normal;
+    font-style: normal;
+    font-display: swap;
+}
+
+.rules-model .modal-content {
+  background-color: var() !important;
+  /* Pink background */
+  border: 0 !important;
+  border-radius: 0 !important;
+}
+
+
+.rules-model .modal-body {
+  background-color: var(--app-modal-bg) !important;
+  padding: 8px !important;
+}
+
+.rules-model .modal-dialog {
+  background-color: #3f3e3e !important;
+}
+
+.rules-model ::-webkit-scrollbar {
+  width: 12px;
+}
+
+.rules-model ::-webkit-scrollbar-track {
+  background: #454243;
+}
+
+.rules-model ::-webkit-scrollbar-thumb {
+  background: #777 !important;
+  border-radius: 8px;
+  border: 2px solid #201d1d;
+}
+
+.rules-model ::-webkit-scrollbar-thumb:hover {
+  background: #555 !important;
+}
+
+.casino-page {
+  width: calc(100% - 280px);
+  display: flex;
+  flex-wrap: nowrap;
+  gap: 5px;
+  align-items: flex-start;
+}
+
+.casino-page .center-container {
+  flex: 1 1 0%;
+  width: auto !important;
+  min-width: 0;
+  padding-bottom: 10px;
+}
+
+.casino-page .right-sidebar {
+  flex: 0 0 450px;
+  width: 450px !important;
+  min-width: 0;
+  max-width: none;
+  margin-left: 0;
+  padding: 0;
+  background-color: var(--app-sidebar-bg);
+
+  min-height: calc(100vh - 135px);
+  max-height: calc(100vh - 135px);
+
+  overflow-x: hidden;
+  overflow-y: auto;
+}
+
+.bet-table-wrapper tr td {
+  background-color: #72bbef !important;
+}
+
+.rules-section {
+  text-align: left;
+  margin-bottom: 10px;
+}
+
+.rules-section .rules-highlight {
+  color: var(--bg-primary) !important;
+  font-weight: bold;
+  font-size: 18px !important;
+}
+
+.game-details-page-container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: flex-start;
+  align-content: flex-start;
+}
+
+.game-details-page-container .market-title {
+  width: 100%;
+}
+
+.live-match-content {
+  overflow: hidden;
+  max-height: 2000px;
+  opacity: 1;
+  transform: translateY(0);
+
+  transition:
+    max-height 0.4s ease,
+    opacity 0.3s ease,
+    transform 0.4s ease;
+}
+
+.live-match-content.collapsed {
+  max-height: 0;
+  opacity: 0;
+  transform: translateY(-20px);
+}
+
+.live-match-content.expanded {
+  max-height: 2000px;
+  opacity: 1;
+  transform: translateY(0);
+}
+
+
+
+.my-bets-modal-content {
+  background: #2c3339;
+  color: #fff;
+  min-height: 200px;
+}
+
+.my-bets-modal-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 8px 12px;
+  background: #117457;
+  color: #fff;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.my-bets-close-btn {
+  border: none;
+  background: transparent;
+  color: #fff;
+  font-size: 23px;
+  line-height: 1;
+  cursor: pointer;
+}
+
+.my-bets-table-wrapper {
+  width: 100%;
+  max-height: 70vh;
+  overflow-y: auto;
+  overflow-x: auto;
+  padding: 0;
+}
+
+.floating-my-bets-btn{
+  display: none;
+}
+
+@media (max-width: 768px) {
+
+
+  .floating-my-bets-btn {
+    position: fixed;
+    right: 12px;
+    bottom: 20px;
+    z-index: 1050;
+    width: 50px;
+    height: 50px;
+    border: none;
+    border-radius: 50%;
+    background: #08b88a;
+    color: #fff;
+    font-size: 24px;
+    font-weight: 700;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+     font-family: "Casino 3D Marquee Regular", Impact, sans-serif;
+    font-family: Timer;
+  }
+}
+
+.mobile-scorecard-toggle {
+  display: none;
+}
+
+/* @media (max-width: 767px) {
+  .mobile-scorecard-toggle {
+    display: block;
+    position: absolute;
+    top: 112px;
+    right: 5px;
+    z-index: 20;
+    padding: 5px 10px;
+    font-size: 11px;
+    border: 0;
+    border-radius: 4px;
+    background: #333;
+    color: #fff;
+  }
+} */

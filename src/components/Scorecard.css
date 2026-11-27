@@ -1,0 +1,38 @@
+.scorecard {
+  width: calc(100% - 8px);
+  margin: 0 4px 8px 4px;
+  padding: 0;
+  position: relative;
+  border-radius: 10px;
+  overflow: visible !important;   /* critical */
+  background: transparent;
+  transition: height 0.25s ease;
+}
+
+/* remove the dark overlay */
+.scorecard::before {
+  display: none !important;
+}
+
+.scorecard-iframe {
+  display: block;
+  width: 100%;
+  border: none;
+  overflow: hidden;               /* hide any internal scrollbar */
+  transition: height 0.25s ease;
+  min-height: 220px;
+}
+
+/* kill every old fixed height rule */
+@media (max-width: 768px) {
+  .scorecard {
+    height: auto !important;
+    min-height: 0 !important;
+  }
+}
+
+@media (max-width: 400px) {
+  .scorecard {
+     width: calc(100% - 12px);
+  }
+}
